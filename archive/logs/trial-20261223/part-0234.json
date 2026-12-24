@@ -1,0 +1,146 @@
+{
+  "pending": 3210,
+  "results": [
+    {
+      "file": "archive/objects/51/510ccfc8ff875c36700c1193b1bd3c1299a1c4c3434d7ac20306b303dd7db25c.html",
+      "sha256": "510ccfc8ff875c36700c1193b1bd3c1299a1c4c3434d7ac20306b303dd7db25c",
+      "status": "初回",
+      "title": "第1款　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_01_01.htm"
+    },
+    {
+      "file": "archive/objects/9b/9bfb71d88539660fe12d7e01d9aa0cf5d89ff0121d59e2e94cf020ef528adb08.html",
+      "sha256": "9bfb71d88539660fe12d7e01d9aa0cf5d89ff0121d59e2e94cf020ef528adb08",
+      "status": "初回",
+      "title": "第2款　棚卸資産の評価損｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_01_02.htm"
+    },
+    {
+      "file": "archive/objects/51/510e0ee456d8791c0453e96f7be248d165ae5205f47c5e33b987ce4e57be791e.html",
+      "sha256": "510e0ee456d8791c0453e96f7be248d165ae5205f47c5e33b987ce4e57be791e",
+      "status": "初回",
+      "title": "第3款　有価証券の評価損｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_01_03.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a5f66cce6366ce1ffcaff4e27ebc73e5a99506def47e260bff6dfc68c2fad17.html",
+      "sha256": "5a5f66cce6366ce1ffcaff4e27ebc73e5a99506def47e260bff6dfc68c2fad17",
+      "status": "初回",
+      "title": "第4款　固定資産の評価損｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_01_04.htm"
+    },
+    {
+      "file": "archive/objects/0a/0a4d04accb285dff8e3c870035070870c4b89e9f1696141b5087542568ef88d3.html",
+      "sha256": "0a4d04accb285dff8e3c870035070870c4b89e9f1696141b5087542568ef88d3",
+      "status": "初回",
+      "title": "第1款　役員等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_01.htm"
+    },
+    {
+      "file": "archive/objects/31/31395b0ca6990486110623565ad4877870820636cef1f8f95821133561b6a1a5.html",
+      "sha256": "31395b0ca6990486110623565ad4877870820636cef1f8f95821133561b6a1a5",
+      "status": "初回",
+      "title": "第2款　経済的な利益の供与｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_02.htm"
+    },
+    {
+      "file": "archive/objects/21/21417fac72132b7b2bbb0c790bfa26ace7dd8d4184cfaa63a8dd824060368b62.html",
+      "sha256": "21417fac72132b7b2bbb0c790bfa26ace7dd8d4184cfaa63a8dd824060368b62",
+      "status": "初回",
+      "title": "第3款　定期同額給与｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_03.htm"
+    },
+    {
+      "file": "archive/objects/ff/ff53badcfc9cf54411550db832f58bae8502eef616a0d07f1bdf039bacd31e46.html",
+      "sha256": "ff53badcfc9cf54411550db832f58bae8502eef616a0d07f1bdf039bacd31e46",
+      "status": "初回",
+      "title": "第4款　事前確定届出給与｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_04.htm"
+    },
+    {
+      "file": "archive/objects/17/17ce50a8f72bb080450f985dec074d1ba0ec3ba3a04670b0b1c1042a9c928141.html",
+      "sha256": "17ce50a8f72bb080450f985dec074d1ba0ec3ba3a04670b0b1c1042a9c928141",
+      "status": "初回",
+      "title": "第5款　損金の額に算入される業績連動給与｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_05.htm"
+    },
+    {
+      "file": "archive/objects/d7/d700d90f7e99d3af67f6f657457e01812204194acb398fd89d7ee1d53295e665.html",
+      "sha256": "d700d90f7e99d3af67f6f657457e01812204194acb398fd89d7ee1d53295e665",
+      "status": "初回",
+      "title": "第6款　過大な役員給与の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_06.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a2fa03d4d068c46db2422504d442dba2755f26cc4245339ec50d10fb73beb75.html",
+      "sha256": "5a2fa03d4d068c46db2422504d442dba2755f26cc4245339ec50d10fb73beb75",
+      "status": "初回",
+      "title": "第7款　退職給与｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_07.htm"
+    },
+    {
+      "file": "archive/objects/ab/abc9718393330969d112b092ad2ec11c19dd3bed2d3258b8a460a89e94714885.html",
+      "sha256": "abc9718393330969d112b092ad2ec11c19dd3bed2d3258b8a460a89e94714885",
+      "status": "初回",
+      "title": "第8款　使用人給与｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_08.htm"
+    },
+    {
+      "file": "archive/objects/de/de218bcd9fda361b6d143edf2c6c8be6fce6fb6b6e11cfc79c02b9b1021134a9.html",
+      "sha256": "de218bcd9fda361b6d143edf2c6c8be6fce6fb6b6e11cfc79c02b9b1021134a9",
+      "status": "初回",
+      "title": "第9款　転籍、出向者に対する給与等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_02_09.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7c411a9141b9fe60417c360bdc664adcc5175c447b600ab2852329489f30013.html",
+      "sha256": "d7c411a9141b9fe60417c360bdc664adcc5175c447b600ab2852329489f30013",
+      "status": "初回",
+      "title": "第3節　保険料等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_03.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c2a4d2d289d033ef9a6807cdc1c3c268c153498c5ea621a8303e44a2f87bdd8.html",
+      "sha256": "1c2a4d2d289d033ef9a6807cdc1c3c268c153498c5ea621a8303e44a2f87bdd8",
+      "status": "初回",
+      "title": "第1款　寄附金の範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_04_01.htm"
+    },
+    {
+      "file": "archive/objects/7c/7c75bd1ff554fdecda095636e987576198d91c3550bb17a7306689c94a1da815.html",
+      "sha256": "7c75bd1ff554fdecda095636e987576198d91c3550bb17a7306689c94a1da815",
+      "status": "初回",
+      "title": "第2款　完全支配関係がある法人間の寄附金｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_04_02.htm"
+    },
+    {
+      "file": "archive/objects/82/825af43bd8f4c89851a13e21265d5cb9fe78abc6161ee0d139948c4413957856.html",
+      "sha256": "825af43bd8f4c89851a13e21265d5cb9fe78abc6161ee0d139948c4413957856",
+      "status": "初回",
+      "title": "第3款　国等に対する寄附金｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_04_03.htm"
+    },
+    {
+      "file": "archive/objects/97/972b37a71728f05d60df0480a7cdc344b842b400247042772e748e6cfe3a2fd6.html",
+      "sha256": "972b37a71728f05d60df0480a7cdc344b842b400247042772e748e6cfe3a2fd6",
+      "status": "初回",
+      "title": "第4款　被災者に対する義援金等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_04_04.htm"
+    },
+    {
+      "file": "archive/objects/d1/d12c4262ec604915a65456dfbb058d90fc9ea828f6da7d9b27f51899c7eb4247.html",
+      "sha256": "d12c4262ec604915a65456dfbb058d90fc9ea828f6da7d9b27f51899c7eb4247",
+      "status": "初回",
+      "title": "第5款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_04_05.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c59fcb869e20dfdb0a6df8f71049f1a9bfde2664ff751e5f001e37ff5910816.html",
+      "sha256": "6c59fcb869e20dfdb0a6df8f71049f1a9bfde2664ff751e5f001e37ff5910816",
+      "status": "初回",
+      "title": "第1款　租税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/08/08_05_01.htm"
+    }
+  ],
+  "total": 7909
+}

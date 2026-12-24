@@ -1,0 +1,146 @@
+{
+  "pending": 2523,
+  "results": [
+    {
+      "file": "archive/objects/9c/9cc072f78d06e08536dc6901e0c046a9f4bfab398fb9afca537842598d394f89.html",
+      "sha256": "9cc072f78d06e08536dc6901e0c046a9f4bfab398fb9afca537842598d394f89",
+      "status": "初回",
+      "title": "債務の保証の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/16/03.htm"
+    },
+    {
+      "file": "archive/objects/b9/b967504cc530c31e0ec32dacc1c9c4d3f1674f83b988c9c65dcef003a1f70608.html",
+      "sha256": "b967504cc530c31e0ec32dacc1c9c4d3f1674f83b988c9c65dcef003a1f70608",
+      "status": "初回",
+      "title": "債務者と保証人の保証委託契約｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/16/04.htm"
+    },
+    {
+      "file": "archive/objects/06/067bb73702554c80d642bf97d7d97d262d0284d55b54e22c82f111fe4d8140a8.html",
+      "sha256": "067bb73702554c80d642bf97d7d97d262d0284d55b54e22c82f111fe4d8140a8",
+      "status": "初回",
+      "title": "主たる債務の契約書に併記した債務の保証に関する契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/16/05.htm"
+    },
+    {
+      "file": "archive/objects/f4/f4ad441a04f13996e65e0d28212b797876b0ff8e2792588d8a367c7d63ddfe30.html",
+      "sha256": "f4ad441a04f13996e65e0d28212b797876b0ff8e2792588d8a367c7d63ddfe30",
+      "status": "初回",
+      "title": "身元保証に関する契約書の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/16/06.htm"
+    },
+    {
+      "file": "archive/objects/e0/e02845e300ca9f20f3e91a70f29896c89f2509567a5f309e71f9f1437c8d0382.html",
+      "sha256": "e02845e300ca9f20f3e91a70f29896c89f2509567a5f309e71f9f1437c8d0382",
+      "status": "初回",
+      "title": "元利金等の支払いに関する念書（債務等の預金口座振替の念書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/01.htm"
+    },
+    {
+      "file": "archive/objects/b0/b00c653e5607dc4f7d39708d5e69ac5d36b093c7456b2ecec0f3a8777c3a7044.html",
+      "sha256": "b00c653e5607dc4f7d39708d5e69ac5d36b093c7456b2ecec0f3a8777c3a7044",
+      "status": "初回",
+      "title": "取引保証金提供契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/02.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a840b9889d4ba21c3adf0b285d42956fba28dcd0f58d20163be9f1e4b1715cf.html",
+      "sha256": "7a840b9889d4ba21c3adf0b285d42956fba28dcd0f58d20163be9f1e4b1715cf",
+      "status": "初回",
+      "title": "寄託の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/03.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad7389002128daceb130aed8c52307fd79a5143f0ae90c72eab832be2eeb6f4e.html",
+      "sha256": "ad7389002128daceb130aed8c52307fd79a5143f0ae90c72eab832be2eeb6f4e",
+      "status": "初回",
+      "title": "寄託契約書と金銭の受取書との判別｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/04.htm"
+    },
+    {
+      "file": "archive/objects/80/80e692bd69b79fd1fa25a19e3a38fba6152291b9c2613691dff0cbeb104ca552.html",
+      "sha256": "80e692bd69b79fd1fa25a19e3a38fba6152291b9c2613691dff0cbeb104ca552",
+      "status": "初回",
+      "title": "依頼票（控）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/05.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe0933d891c5bc2843f8d12db9aefb8be5dde7ddfb276d87dda53effe157d848.html",
+      "sha256": "fe0933d891c5bc2843f8d12db9aefb8be5dde7ddfb276d87dda53effe157d848",
+      "status": "初回",
+      "title": "敷金の預り証｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/06.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e1a3e45e939fe681f96a4afc5906ba290356e9847f345ce433d1f3c7794bb9a.html",
+      "sha256": "3e1a3e45e939fe681f96a4afc5906ba290356e9847f345ce433d1f3c7794bb9a",
+      "status": "初回",
+      "title": "入金依頼書等が画像で表示された受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/07.htm"
+    },
+    {
+      "file": "archive/objects/e7/e7808af510704e33554c125aa8ccdd9357396872daf04cd66de150a7500c1b10.html",
+      "sha256": "e7808af510704e33554c125aa8ccdd9357396872daf04cd66de150a7500c1b10",
+      "status": "初回",
+      "title": "老人ホームにおいて入居者から生活費を預かる際に作成する文書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/17/08.htm"
+    },
+    {
+      "file": "archive/objects/13/1365712279e8f0a00b85ef7ae024143ce82b9a2dfc60e69e63628453c21f30c9.html",
+      "sha256": "1365712279e8f0a00b85ef7ae024143ce82b9a2dfc60e69e63628453c21f30c9",
+      "status": "初回",
+      "title": "債権譲渡通知書等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/01.htm"
+    },
+    {
+      "file": "archive/objects/12/12afc2dce4e95ab238b516e53bbf829be0b9a62de548cc5f37bfc46d16d503f2.html",
+      "sha256": "12afc2dce4e95ab238b516e53bbf829be0b9a62de548cc5f37bfc46d16d503f2",
+      "status": "初回",
+      "title": "債権譲渡の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/02.htm"
+    },
+    {
+      "file": "archive/objects/46/4643e9164a6e9a96817a8f0e44511f5d3f4ce9b30587a440d27481755c414c4e.html",
+      "sha256": "4643e9164a6e9a96817a8f0e44511f5d3f4ce9b30587a440d27481755c414c4e",
+      "status": "初回",
+      "title": "債務引受けの意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/03.htm"
+    },
+    {
+      "file": "archive/objects/bc/bccc553d5ee4013c051ea5f1ba6ac43e726e3f7ec0cf4cdc5590864a8d43341d.html",
+      "sha256": "bccc553d5ee4013c051ea5f1ba6ac43e726e3f7ec0cf4cdc5590864a8d43341d",
+      "status": "初回",
+      "title": "債務の履行引受契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/04.htm"
+    },
+    {
+      "file": "archive/objects/53/5306d532be2b77f262c0c2d2e6d612f6cb05c752452da7c13d7732a8adf45b4c.html",
+      "sha256": "5306d532be2b77f262c0c2d2e6d612f6cb05c752452da7c13d7732a8adf45b4c",
+      "status": "初回",
+      "title": "根抵当権設定契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/05.htm"
+    },
+    {
+      "file": "archive/objects/27/277555176cd3f162b21a869c589fbf69f2771988f5b4e1f5276c0d04c6ff5d9b.html",
+      "sha256": "277555176cd3f162b21a869c589fbf69f2771988f5b4e1f5276c0d04c6ff5d9b",
+      "status": "初回",
+      "title": "売掛債権譲渡契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/06.htm"
+    },
+    {
+      "file": "archive/objects/39/39f73e2e027b32f4dd3f554f3651bb5cd00a5bea8e1d19850ba899653d31fc5a.html",
+      "sha256": "39f73e2e027b32f4dd3f554f3651bb5cd00a5bea8e1d19850ba899653d31fc5a",
+      "status": "初回",
+      "title": "電子記録債権譲渡担保約定書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/07.htm"
+    },
+    {
+      "file": "archive/objects/90/90cdaa241fdb3284a493e3e5dd0038afc3a4bdf01805efbf4214b0e8340a69f6.html",
+      "sha256": "90cdaa241fdb3284a493e3e5dd0038afc3a4bdf01805efbf4214b0e8340a69f6",
+      "status": "初回",
+      "title": "電子記録債権割引利用契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/18/08.htm"
+    }
+  ],
+  "total": 4150
+}

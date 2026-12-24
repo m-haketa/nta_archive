@@ -1,0 +1,146 @@
+{
+  "pending": 4524,
+  "results": [
+    {
+      "file": "archive/objects/2d/2d1bd7ea8ece83ccf1eac5cf70a08d78da264fad3e246bf8f41f2e7e7bc413c1.pdf",
+      "sha256": "2d1bd7ea8ece83ccf1eac5cf70a08d78da264fad3e246bf8f41f2e7e7bc413c1",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/12.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0cb86d3f68f73f6b1b1ebc6b0170c27d33453c7810fc095a89f20012aa71e122.pdf",
+      "sha256": "0cb86d3f68f73f6b1b1ebc6b0170c27d33453c7810fc095a89f20012aa71e122",
+      "status": "初回",
+      "title": "12-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/12-02.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7a97bf0ee94f29138a65bd70a912f7ae2da69e7a41a2f6d832d97134e659db59.pdf",
+      "sha256": "7a97bf0ee94f29138a65bd70a912f7ae2da69e7a41a2f6d832d97134e659db59",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/13.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8c696c24fba984e531b9f155b053e342c05883b27b26803235c07eeb08e4901c.pdf",
+      "sha256": "8c696c24fba984e531b9f155b053e342c05883b27b26803235c07eeb08e4901c",
+      "status": "初回",
+      "title": "13-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/13-02.pdf"
+    },
+    {
+      "file": "archive/objects/10/100c1043106b8a7fb98092511071f5875d328f3e544e9463bd0c3b2d5ac2d8ef.html",
+      "sha256": "100c1043106b8a7fb98092511071f5875d328f3e544e9463bd0c3b2d5ac2d8ef",
+      "status": "初回",
+      "title": "「駐留軍用揮発油に対する揮発油税及び地方揮発油税の免除等の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/150629/index.htm"
+    },
+    {
+      "file": "archive/objects/37/37a81b13782753f2a3ee5a1a4e30cf6b705c5e5871a2b520903d1f180058ef6c.pdf",
+      "sha256": "37a81b13782753f2a3ee5a1a4e30cf6b705c5e5871a2b520903d1f180058ef6c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/64/64b0bbacd810ba3774c5e06908798886e0285cdf9f9c3743d72c48744b1b03b6.pdf",
+      "sha256": "64b0bbacd810ba3774c5e06908798886e0285cdf9f9c3743d72c48744b1b03b6",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/34/34e3d88940d331bda4370c1104d33f7b0d192af6cfa70e08a4bc29f5893b77ec.pdf",
+      "sha256": "34e3d88940d331bda4370c1104d33f7b0d192af6cfa70e08a4bc29f5893b77ec",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0c47328369be56774bf0382d42ee7f19c00d05772dab38445bcc6585fe24ec36.pdf",
+      "sha256": "0c47328369be56774bf0382d42ee7f19c00d05772dab38445bcc6585fe24ec36",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/06/06a2e4f125601c03b1bda31cce90454f9af58a3be2ad1855f3e7448bf1b1ec6a.pdf",
+      "sha256": "06a2e4f125601c03b1bda31cce90454f9af58a3be2ad1855f3e7448bf1b1ec6a",
+      "status": "初回",
+      "title": "04-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/04-02.pdf"
+    },
+    {
+      "file": "archive/objects/4e/4e053c0eb738b45ba8e7acbbd1afe8ab796dd0b2985a9982f8ffe1b30caaf998.pdf",
+      "sha256": "4e053c0eb738b45ba8e7acbbd1afe8ab796dd0b2985a9982f8ffe1b30caaf998",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/98/9858c0de241352acffffd8ab04e5e2518e6eb086ab4eb9326d54e588f0730c75.pdf",
+      "sha256": "9858c0de241352acffffd8ab04e5e2518e6eb086ab4eb9326d54e588f0730c75",
+      "status": "初回",
+      "title": "05-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/05-02.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4bb5bbb4ad4f6f515afafb0ab75785c284082f42a1f9941ac9c3cb160e9207f7.pdf",
+      "sha256": "4bb5bbb4ad4f6f515afafb0ab75785c284082f42a1f9941ac9c3cb160e9207f7",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0ae28efe939b82d8e2dac004badeacbf9e353c75de9fec65fbbb0b0b5219017e.pdf",
+      "sha256": "0ae28efe939b82d8e2dac004badeacbf9e353c75de9fec65fbbb0b0b5219017e",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/131217/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/18/18ed320b7ae8aa8ea7e075cd280ee9bca3bd3b824b8a7933391b4bef6a84e8a5.pdf",
+      "sha256": "18ed320b7ae8aa8ea7e075cd280ee9bca3bd3b824b8a7933391b4bef6a84e8a5",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/131217/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/60/6003a4b165499c6e50c0c7ff3a9d9d4b52ecea807b11d2ddc9518ba2889ab410.pdf",
+      "sha256": "6003a4b165499c6e50c0c7ff3a9d9d4b52ecea807b11d2ddc9518ba2889ab410",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/131217/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/e3/e3a4fd49289d9265336b1f70624c57b39aa5023be58b3b31e909c9b82972e1a6.html",
+      "sha256": "e3a4fd49289d9265336b1f70624c57b39aa5023be58b3b31e909c9b82972e1a6",
+      "status": "初回",
+      "title": "「租税条約に関する特例届出書に係る上場株式等の配当等に関する事項等を光ディスク等により提供する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/240426/index.htm"
+    },
+    {
+      "file": "archive/objects/68/6864550a749e1cd2e6258703d86e9381c182ba9dab6415b54ecf46c36b8799e8.html",
+      "sha256": "6864550a749e1cd2e6258703d86e9381c182ba9dab6415b54ecf46c36b8799e8",
+      "status": "初回",
+      "title": "「租税条約に関する特例届出書に係る上場株式等の配当等に関する事項等を光ディスク等により提供する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/161115/index.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa13ba650b90daf833f8e11558b4f0500470a11f5d06de33fa5e6848ca61902d.html",
+      "sha256": "aa13ba650b90daf833f8e11558b4f0500470a11f5d06de33fa5e6848ca61902d",
+      "status": "初回",
+      "title": "「租税条約に関する特例届出書に係る上場株式等の配当等に関する事項等を光ディスク等により提供する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/160613/index.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee3cba340cd1afe7c4e905edfe09636c317dff4cc3cb6adbd62dfdf0063a4718.pdf",
+      "sha256": "ee3cba340cd1afe7c4e905edfe09636c317dff4cc3cb6adbd62dfdf0063a4718",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/130628/pdf/08.pdf"
+    }
+  ],
+  "total": 15599
+}

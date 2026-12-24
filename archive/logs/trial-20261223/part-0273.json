@@ -1,0 +1,146 @@
+{
+  "pending": 3002,
+  "results": [
+    {
+      "file": "archive/objects/04/048ce011ca0b672f5ef44deb2fa44614a8c8b9810d9fa8ca4a8ad2c8ef638e02.html",
+      "sha256": "048ce011ca0b672f5ef44deb2fa44614a8c8b9810d9fa8ca4a8ad2c8ef638e02",
+      "status": "初回",
+      "title": "第6章　附則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/10.htm"
+    },
+    {
+      "file": "archive/objects/22/22e3a789e1a0e708fda357c4312a33d9751f0076f1fc7113f882dc227434a062.html",
+      "sha256": "22e3a789e1a0e708fda357c4312a33d9751f0076f1fc7113f882dc227434a062",
+      "status": "初回",
+      "title": "第1条関係　趣旨｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/01/01/01.htm"
+    },
+    {
+      "file": "archive/objects/9b/9b45bb2a0f8c0b849cf15939028a77154a6380847c11d9a2c30be5934e28b80b.html",
+      "sha256": "9b45bb2a0f8c0b849cf15939028a77154a6380847c11d9a2c30be5934e28b80b",
+      "status": "初回",
+      "title": "第2条関係　定義｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/01/01/02.htm"
+    },
+    {
+      "file": "archive/objects/ce/cea4e7a4df6c34f8a3d1edb7a37014f3e13702583af7902eb245e6844c37b315.html",
+      "sha256": "cea4e7a4df6c34f8a3d1edb7a37014f3e13702583af7902eb245e6844c37b315",
+      "status": "初回",
+      "title": "第3条関係　強制執行による差押え｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/03.htm"
+    },
+    {
+      "file": "archive/objects/ea/eaaf80ea744d7020d01695688ef514e83b415b8a6c1f7f65674f27f9391caf87.html",
+      "sha256": "eaaf80ea744d7020d01695688ef514e83b415b8a6c1f7f65674f27f9391caf87",
+      "status": "初回",
+      "title": "第4条関係　売却手続きの制限｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/04.htm"
+    },
+    {
+      "file": "archive/objects/c8/c8ff0c76235c17118b641e5793a09ce161d7e513102a9c0ae302a8e37aea8e51.html",
+      "sha256": "c8ff0c76235c17118b641e5793a09ce161d7e513102a9c0ae302a8e37aea8e51",
+      "status": "初回",
+      "title": "第5条関係　滞納処分による差押えの解除時の処置等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/05.htm"
+    },
+    {
+      "file": "archive/objects/19/194a0a1fe4716ad7593f04b4ee41b396851582864e4b17fac361cd0f9891e5d2.html",
+      "sha256": "194a0a1fe4716ad7593f04b4ee41b396851582864e4b17fac361cd0f9891e5d2",
+      "status": "初回",
+      "title": "第6条関係　売却代金の残余の交付等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/06.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad986d1c8462dd1a9e2a65810f155ff381464b035d1f9b8ee30187de14abf24a.html",
+      "sha256": "ad986d1c8462dd1a9e2a65810f155ff381464b035d1f9b8ee30187de14abf24a",
+      "status": "初回",
+      "title": "第7条関係　強制執行による差押えの取消しの方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/07.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e271bcbc882ab9d64cbbc57b0f03c06fef2b101b13e9e51ad042202cf44ea91.html",
+      "sha256": "2e271bcbc882ab9d64cbbc57b0f03c06fef2b101b13e9e51ad042202cf44ea91",
+      "status": "初回",
+      "title": "第8条関係　強制執行続行の決定の申請｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/08.htm"
+    },
+    {
+      "file": "archive/objects/0e/0efe442c5ce0e8dbeb488b62bb6b0593e13871f38656640b930417df0fa6887c.html",
+      "sha256": "0efe442c5ce0e8dbeb488b62bb6b0593e13871f38656640b930417df0fa6887c",
+      "status": "初回",
+      "title": "第9条関係　強制執行続行の決定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/09.htm"
+    },
+    {
+      "file": "archive/objects/94/9426004b4ec7da7f9ca62a8a11113687a4f6e1b0a673a64e0692590f1283a78f.html",
+      "sha256": "9426004b4ec7da7f9ca62a8a11113687a4f6e1b0a673a64e0692590f1283a78f",
+      "status": "初回",
+      "title": "第10条関係　強制執行続行の決定の効果｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/10.htm"
+    },
+    {
+      "file": "archive/objects/fc/fcfcc3831d0ca3853dcf635f11aac164a2db32b33667a5f31af0c8bce66cf722.html",
+      "sha256": "fcfcc3831d0ca3853dcf635f11aac164a2db32b33667a5f31af0c8bce66cf722",
+      "status": "初回",
+      "title": "第11条関係　仮差押えの執行｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/11.htm"
+    },
+    {
+      "file": "archive/objects/37/377a1f37c748e7f2795b274ccc696a950d87a0e81a30248688f036f40e86c864.html",
+      "sha256": "377a1f37c748e7f2795b274ccc696a950d87a0e81a30248688f036f40e86c864",
+      "status": "初回",
+      "title": "第11条の2関係　競売｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/01/11_02.htm"
+    },
+    {
+      "file": "archive/objects/65/653d0ad2944782a127067adca71a5b0500e6f705b23fe48017092b7e18df3ec4.html",
+      "sha256": "653d0ad2944782a127067adca71a5b0500e6f705b23fe48017092b7e18df3ec4",
+      "status": "初回",
+      "title": "第12条関係　強制競売開始の通知｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/11_02.htm"
+    },
+    {
+      "file": "archive/objects/17/176e65b2b1e60b5dbb84d6ee72b466ba4f257086d3bd0b1fb95881b3d9bdb311.html",
+      "sha256": "176e65b2b1e60b5dbb84d6ee72b466ba4f257086d3bd0b1fb95881b3d9bdb311",
+      "status": "初回",
+      "title": "第13条関係　強制競売の手続の制限｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/13.htm"
+    },
+    {
+      "file": "archive/objects/86/860ddbb4e24cfbf32b5af2bf0ad607a5e7ee518e4f40c6a9839cd1b07b2e6837.html",
+      "sha256": "860ddbb4e24cfbf32b5af2bf0ad607a5e7ee518e4f40c6a9839cd1b07b2e6837",
+      "status": "初回",
+      "title": "第14条関係　滞納処分による差押えの解除の通知｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/14.htm"
+    },
+    {
+      "file": "archive/objects/b3/b32a3b18b3e27c77f734be3a823e4cf527c8ab70f5557315561ab879c0564168.html",
+      "sha256": "b32a3b18b3e27c77f734be3a823e4cf527c8ab70f5557315561ab879c0564168",
+      "status": "初回",
+      "title": "第15条関係　強制競売の申立ての取下げ等の通知｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/15.htm"
+    },
+    {
+      "file": "archive/objects/dc/dc22f846f078309f21bd8b7da9a1048e5cec9054a4d7db5e62bfd48c7fa5df6b.html",
+      "sha256": "dc22f846f078309f21bd8b7da9a1048e5cec9054a4d7db5e62bfd48c7fa5df6b",
+      "status": "初回",
+      "title": "第16条関係　差押えの登記のまつ消｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/16.htm"
+    },
+    {
+      "file": "archive/objects/38/38272ee6e49b7c1e2e0d132253882318ae9b49e6e183a95bf917ccce72b8d34c.html",
+      "sha256": "38272ee6e49b7c1e2e0d132253882318ae9b49e6e183a95bf917ccce72b8d34c",
+      "status": "初回",
+      "title": "第17条関係　売却代金の残余の交付等の規定の準用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/17.htm"
+    },
+    {
+      "file": "archive/objects/ba/bac91a05265f888f83771a97623d3140037871d1f7d5d031094872d985b28d6e.html",
+      "sha256": "bac91a05265f888f83771a97623d3140037871d1f7d5d031094872d985b28d6e",
+      "status": "初回",
+      "title": "第18条関係　仮差押えの執行｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tainoshobun/02/02/18.htm"
+    }
+  ],
+  "total": 8472
+}

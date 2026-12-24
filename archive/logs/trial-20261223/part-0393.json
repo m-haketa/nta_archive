@@ -1,0 +1,146 @@
+{
+  "pending": 4690,
+  "results": [
+    {
+      "file": "archive/objects/b1/b11eef8ff2a4e54edf796ec3133cf00bae96b5bf812429589c064c224ddb194a.pdf",
+      "sha256": "b11eef8ff2a4e54edf796ec3133cf00bae96b5bf812429589c064c224ddb194a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/20250401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/84/84bf498c2d68e5a54182f4bfe97178f04792d4f613fdd69aed404e13c0b11950.pdf",
+      "sha256": "84bf498c2d68e5a54182f4bfe97178f04792d4f613fdd69aed404e13c0b11950",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/220926/01.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f9e5901d7ebf371d787e73dbc8b86aa08833ae4c0282a3b2cff97f4996562dd1.pdf",
+      "sha256": "f9e5901d7ebf371d787e73dbc8b86aa08833ae4c0282a3b2cff97f4996562dd1",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/01.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1ba2fcb9a9aaf316bd56f34b01535d791e76132d11c210f1fc4076453a911ed.pdf",
+      "sha256": "a1ba2fcb9a9aaf316bd56f34b01535d791e76132d11c210f1fc4076453a911ed",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/02.pdf"
+    },
+    {
+      "file": "archive/objects/2e/2ee4f3c020084ea14798de33f083ec5fdb4617c5831182cd5c1b1000b4dfaf18.pdf",
+      "sha256": "2ee4f3c020084ea14798de33f083ec5fdb4617c5831182cd5c1b1000b4dfaf18",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/03.pdf"
+    },
+    {
+      "file": "archive/objects/87/872f95848792a71eca782f13f5e73236590b46bb7d83b4f2399714cefe88eebe.pdf",
+      "sha256": "872f95848792a71eca782f13f5e73236590b46bb7d83b4f2399714cefe88eebe",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/04.pdf"
+    },
+    {
+      "file": "archive/objects/9a/9a488597695e61d9c279c2f112fc6569e4d3fcc36f0bf53f776a367c240d695e.pdf",
+      "sha256": "9a488597695e61d9c279c2f112fc6569e4d3fcc36f0bf53f776a367c240d695e",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/05.pdf"
+    },
+    {
+      "file": "archive/objects/37/371b5ef8135831100e4b43b899f1f6b0dc04c5d30f674fa578402069194ca51c.pdf",
+      "sha256": "371b5ef8135831100e4b43b899f1f6b0dc04c5d30f674fa578402069194ca51c",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/06.pdf"
+    },
+    {
+      "file": "archive/objects/72/72caed980dc6c3d2064cc49e062f53c916b21e6bf94fe6a3e9a8a17405efd779.pdf",
+      "sha256": "72caed980dc6c3d2064cc49e062f53c916b21e6bf94fe6a3e9a8a17405efd779",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/inshi/kaisei/210401/07.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0f7754e6dfad7f9ab075b84e7da72a0bd0a0033ef35ff3897ed55b26882013e8.pdf",
+      "sha256": "0f7754e6dfad7f9ab075b84e7da72a0bd0a0033ef35ff3897ed55b26882013e8",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20200401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/5e/5ed4419ed89f8876ead3eb87e64652665cb2fbbd04c262c893f763eb33781bec.pdf",
+      "sha256": "5ed4419ed89f8876ead3eb87e64652665cb2fbbd04c262c893f763eb33781bec",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20200401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0be90c18af0aee274357ed60c4c4bfce9896e84fdd1894c0cc248aff3165da09.pdf",
+      "sha256": "0be90c18af0aee274357ed60c4c4bfce9896e84fdd1894c0cc248aff3165da09",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20200401/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/31/319a220c8a118895da0b55f239d0b1f71b17e7de081e71b64d6c63ba2140ff3c.pdf",
+      "sha256": "319a220c8a118895da0b55f239d0b1f71b17e7de081e71b64d6c63ba2140ff3c",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20200401/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/f0/f0d5d10b2eb494abe7f4d3bbc7153547fa94dea083d1eb4c968d3d8c9c8e2278.pdf",
+      "sha256": "f0d5d10b2eb494abe7f4d3bbc7153547fa94dea083d1eb4c968d3d8c9c8e2278",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20200401/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/ca/cac17cd1824279a3ac8b0fea4c534c4d4085e15853847abc09d0d772f764a83b.pdf",
+      "sha256": "cac17cd1824279a3ac8b0fea4c534c4d4085e15853847abc09d0d772f764a83b",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20200401/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/eb/eb425a4b761156d57c3ea1b30cbeb0b6f807972639ada2713422eaf5678af91c.pdf",
+      "sha256": "eb425a4b761156d57c3ea1b30cbeb0b6f807972639ada2713422eaf5678af91c",
+      "status": "初回",
+      "title": "001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/sochiho/kaisei/190401/pdf/001.pdf"
+    },
+    {
+      "file": "archive/objects/44/4483627afb55a612b27266055b67967921b6fd76d1e1218ac02f1d5f421e104b.pdf",
+      "sha256": "4483627afb55a612b27266055b67967921b6fd76d1e1218ac02f1d5f421e104b",
+      "status": "初回",
+      "title": "002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/sochiho/kaisei/190401/pdf/002.pdf"
+    },
+    {
+      "file": "archive/objects/26/26b97879ba8bad398772905c3e4b114e8fcca410ce053256561665e90c42dbdf.pdf",
+      "sha256": "26b97879ba8bad398772905c3e4b114e8fcca410ce053256561665e90c42dbdf",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/180402/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/84/84cb3cdefb9cc3afe5bbe68b6d2a51af697812bd1523398a08246b181d05a40c.pdf",
+      "sha256": "84cb3cdefb9cc3afe5bbe68b6d2a51af697812bd1523398a08246b181d05a40c",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/180402/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/8d/8d1bea56a18dfa232617ed43f8f4dd44d4cdf63eb6123b4c60c29b18058ffdcb.pdf",
+      "sha256": "8d1bea56a18dfa232617ed43f8f4dd44d4cdf63eb6123b4c60c29b18058ffdcb",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/180402/pdf/03.pdf"
+    }
+  ],
+  "total": 12526
+}

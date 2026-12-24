@@ -1,0 +1,146 @@
+{
+  "pending": 2742,
+  "results": [
+    {
+      "file": "archive/objects/aa/aafd479fcbddc8dd2363067fe7670f0159432eed041a4b33d17e1c679bb9c4fd.html",
+      "sha256": "aafd479fcbddc8dd2363067fe7670f0159432eed041a4b33d17e1c679bb9c4fd",
+      "status": "初回",
+      "title": "事業年度を変更している場合の「直前期末以前1年間における取引金額」の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/01.htm"
+    },
+    {
+      "file": "archive/objects/6b/6b283b0fa851b028881fd608e8b3c2946895f193a9370cb6e6c8db730917229a.html",
+      "sha256": "6b283b0fa851b028881fd608e8b3c2946895f193a9370cb6e6c8db730917229a",
+      "status": "初回",
+      "title": "従業員の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm"
+    },
+    {
+      "file": "archive/objects/4f/4fc389d309e02b4b47b6988208edd72e86af7d430ea77954abc18d1744b1b9b4.html",
+      "sha256": "4fc389d309e02b4b47b6988208edd72e86af7d430ea77954abc18d1744b1b9b4",
+      "status": "初回",
+      "title": "直後期末の方が課税時期に近い場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/01.htm"
+    },
+    {
+      "file": "archive/objects/21/21b3644da69264f2e4d5fa2d0ed9c4e076f916db76ff6dfadc0484d72bec2938.html",
+      "sha256": "21b3644da69264f2e4d5fa2d0ed9c4e076f916db76ff6dfadc0484d72bec2938",
+      "status": "初回",
+      "title": "1株当たりの利益金額C――固定資産の譲渡が数回ある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/03.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed17d4b068065488e18c91d76b0765f4a9e59e1d992dec7de48fac3412f02c8e.html",
+      "sha256": "ed17d4b068065488e18c91d76b0765f4a9e59e1d992dec7de48fac3412f02c8e",
+      "status": "初回",
+      "title": "1株当たりの配当金額B――株主優待利用券等による経済的利益相当額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/06.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e4f7541388f88116e3c35e7b18d2e60119f0a74f97d7e2b5176877328b05415.html",
+      "sha256": "1e4f7541388f88116e3c35e7b18d2e60119f0a74f97d7e2b5176877328b05415",
+      "status": "初回",
+      "title": "1株当たりの利益金額C――継続的に有価証券売却益がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/07.htm"
+    },
+    {
+      "file": "archive/objects/c8/c822c5f76ecbbb57f18ee6669e76b514496ba3ca0ed8af930f494c65a4e47d30.html",
+      "sha256": "c822c5f76ecbbb57f18ee6669e76b514496ba3ca0ed8af930f494c65a4e47d30",
+      "status": "初回",
+      "title": "1株当たりの利益金額C−外国子会社等から剰余金の配当等がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/08.htm"
+    },
+    {
+      "file": "archive/objects/8a/8aa794a9c0f8e5780142c2997950691707a1b248c70324a99d466d6a052ccfd7.html",
+      "sha256": "8aa794a9c0f8e5780142c2997950691707a1b248c70324a99d466d6a052ccfd7",
+      "status": "初回",
+      "title": "1株当たりの利益金額C−譲渡損益調整資産の譲渡等があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/09.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a419d1f763b535c9f5c0d5eedb3745181db853e365b5a1c381d45895875baa3.html",
+      "sha256": "6a419d1f763b535c9f5c0d5eedb3745181db853e365b5a1c381d45895875baa3",
+      "status": "初回",
+      "title": "1株当たりの純資産価額D−寄附修正により利益積立金額が変動する場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/10.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1910be78060b973c75eb4b84ad4facc0be985353d1c0fdab167c77924ec2251.html",
+      "sha256": "f1910be78060b973c75eb4b84ad4facc0be985353d1c0fdab167c77924ec2251",
+      "status": "初回",
+      "title": "1株当たりの配当金額B−自己株式の取得によるみなし配当の金額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/11.htm"
+    },
+    {
+      "file": "archive/objects/a6/a68e3adc94bd08961491755919d90414a4d01d36c0c63e0137ccadeb11822083.html",
+      "sha256": "a68e3adc94bd08961491755919d90414a4d01d36c0c63e0137ccadeb11822083",
+      "status": "初回",
+      "title": "1株当たりの利益金額C−みなし配当の金額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/12.htm"
+    },
+    {
+      "file": "archive/objects/03/03dee99e9ae650bfdc15e3af0fd47515b978454d3fe2f875deeb8e81bff9f563.html",
+      "sha256": "03dee99e9ae650bfdc15e3af0fd47515b978454d3fe2f875deeb8e81bff9f563",
+      "status": "初回",
+      "title": "1株当たりの配当金額Ｂ−現物分配により資産の移転をした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/13.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea9952a4e7b795d3b86ca6bc85c5da49d5c9ab5aef0ece22789836b032ddebc7.html",
+      "sha256": "ea9952a4e7b795d3b86ca6bc85c5da49d5c9ab5aef0ece22789836b032ddebc7",
+      "status": "初回",
+      "title": "1株当たりの利益金額C−適格現物分配により資産の移転を受けた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/14.htm"
+    },
+    {
+      "file": "archive/objects/67/674201e2b1346221462cd6b76cde685d3e6e442d6e1bae83feceab4012d9fcf5.html",
+      "sha256": "674201e2b1346221462cd6b76cde685d3e6e442d6e1bae83feceab4012d9fcf5",
+      "status": "初回",
+      "title": "1株当たりの利益金額C－グループ通算制度における損益通算等の適用がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/15.htm"
+    },
+    {
+      "file": "archive/objects/c2/c24503787b0f149ade7d8e6259772e6920541e4c453e2c2d5de0cd6d1ad09b29.html",
+      "sha256": "c24503787b0f149ade7d8e6259772e6920541e4c453e2c2d5de0cd6d1ad09b29",
+      "status": "初回",
+      "title": "評価会社が受け取った生命保険金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/01.htm"
+    },
+    {
+      "file": "archive/objects/67/67ad9049afd5eeb9c0cb2760a84381739fb209d68d337ec6e974b4cfe12990cc.html",
+      "sha256": "67ad9049afd5eeb9c0cb2760a84381739fb209d68d337ec6e974b4cfe12990cc",
+      "status": "初回",
+      "title": "欠損法人の負債に計上する保険差益に対応する法人税額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/02.htm"
+    },
+    {
+      "file": "archive/objects/34/346d6a98965e8a213fbc8a9a45a6f4aeecd55d613a2a1ba9b131c77c9b5694c2.html",
+      "sha256": "346d6a98965e8a213fbc8a9a45a6f4aeecd55d613a2a1ba9b131c77c9b5694c2",
+      "status": "初回",
+      "title": "売買目的で保有する有価証券の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/03.htm"
+    },
+    {
+      "file": "archive/objects/fe/fed924666cdff6679685a4bc7ffccf6b5e19c5894138f1fd5268c0165b7fdb6f.html",
+      "sha256": "fed924666cdff6679685a4bc7ffccf6b5e19c5894138f1fd5268c0165b7fdb6f",
+      "status": "初回",
+      "title": "評価会社が支払った弔慰金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/04.htm"
+    },
+    {
+      "file": "archive/objects/b1/b17f36dc4059503581c78ff09a2d49732963ba3302841e07ba0b9b70916ed2fb.html",
+      "sha256": "b17f36dc4059503581c78ff09a2d49732963ba3302841e07ba0b9b70916ed2fb",
+      "status": "初回",
+      "title": "金利スワップ（デリバティブ）の純資産価額計算上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/05.htm"
+    },
+    {
+      "file": "archive/objects/1f/1feddcf27a4dac10545d9984109a46e59979d1b6b9d3435d98745f79a5df67e4.html",
+      "sha256": "1feddcf27a4dac10545d9984109a46e59979d1b6b9d3435d98745f79a5df67e4",
+      "status": "初回",
+      "title": "匿名組合契約に係る権利の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/06.htm"
+    }
+  ],
+  "total": 4149
+}

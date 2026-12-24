@@ -1,0 +1,146 @@
+{
+  "pending": 4070,
+  "results": [
+    {
+      "file": "archive/objects/1e/1edca0c761a7a12e8cca86d2cfe262d3b3871989881c57253d28b784702f1d10.pdf",
+      "sha256": "1edca0c761a7a12e8cca86d2cfe262d3b3871989881c57253d28b784702f1d10",
+      "status": "初回",
+      "title": "001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/1806xx/pdf/001.pdf"
+    },
+    {
+      "file": "archive/objects/65/65e1a29c14ab3a9edb2c90246add05981cfe65428e305ef6277a105193b5f5d4.pdf",
+      "sha256": "65e1a29c14ab3a9edb2c90246add05981cfe65428e305ef6277a105193b5f5d4",
+      "status": "初回",
+      "title": "002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/1806xx/pdf/002.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d3c129ee1ece0d5cd11773eb304df3e4d508270294a377f4ec452cc103f3c0cd.pdf",
+      "sha256": "d3c129ee1ece0d5cd11773eb304df3e4d508270294a377f4ec452cc103f3c0cd",
+      "status": "初回",
+      "title": "003.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/1806xx/pdf/003.pdf"
+    },
+    {
+      "file": "archive/objects/ff/ff9afa8b394687db12d6b8b0560fbf44f57b7bdfe751f3e1cd6d011561291211.pdf",
+      "sha256": "ff9afa8b394687db12d6b8b0560fbf44f57b7bdfe751f3e1cd6d011561291211",
+      "status": "初回",
+      "title": "bessi1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/170623/pdf/bessi1.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4084ebc3bdcf11a5dac4b6ea372f9300d2694b63793a342c4fce8597e279694.pdf",
+      "sha256": "b4084ebc3bdcf11a5dac4b6ea372f9300d2694b63793a342c4fce8597e279694",
+      "status": "初回",
+      "title": "bessi2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/170623/pdf/bessi2.pdf"
+    },
+    {
+      "file": "archive/objects/f4/f446fccfdaf4afbc832a16b2bbb6819b7f2b5461665f67d3a63250aaaf4a55fc.pdf",
+      "sha256": "f446fccfdaf4afbc832a16b2bbb6819b7f2b5461665f67d3a63250aaaf4a55fc",
+      "status": "初回",
+      "title": "bessi1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/160624/pdf/bessi1.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1015ca775b9f3b9d66d6db1e3dc7f601037eb53f1ef9368a9d5c4426866590b.pdf",
+      "sha256": "a1015ca775b9f3b9d66d6db1e3dc7f601037eb53f1ef9368a9d5c4426866590b",
+      "status": "初回",
+      "title": "bessi2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/160624/pdf/bessi2.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c30ea52ab6f575c05a1fb5c99bde94e07fce1b8137eb5175dc94117dfbd6e26a.pdf",
+      "sha256": "c30ea52ab6f575c05a1fb5c99bde94e07fce1b8137eb5175dc94117dfbd6e26a",
+      "status": "初回",
+      "title": "bessi3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/160624/pdf/bessi3.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0297e97ca90d9587be0913ee23c8dd42498d0a866beefcd0a48a34eddf4957b.pdf",
+      "sha256": "b0297e97ca90d9587be0913ee23c8dd42498d0a866beefcd0a48a34eddf4957b",
+      "status": "初回",
+      "title": "bessi4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/160624/pdf/bessi4.pdf"
+    },
+    {
+      "file": "archive/objects/53/53280ba6e95092ec78fdc8116cebcd4f3f1ec45d0c9fc6f3156fbfb94db831fa.pdf",
+      "sha256": "53280ba6e95092ec78fdc8116cebcd4f3f1ec45d0c9fc6f3156fbfb94db831fa",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/150626/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7aa638991b38544ff2027c82058ad33a68392f236eb3f81d67e0b2309d66d60b.pdf",
+      "sha256": "7aa638991b38544ff2027c82058ad33a68392f236eb3f81d67e0b2309d66d60b",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/150626/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/87/8751a07c1f4ec11c65efdd3eb02d764ebdfa73cd9259a52bfa39b4cf881692f2.pdf",
+      "sha256": "8751a07c1f4ec11c65efdd3eb02d764ebdfa73cd9259a52bfa39b4cf881692f2",
+      "status": "初回",
+      "title": "bessi1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/140630/pdf/bessi1.pdf"
+    },
+    {
+      "file": "archive/objects/be/be53905a96ac30c9e539d40cf93b3d928da8e8423bf72a4629e5e135fe907dd8.pdf",
+      "sha256": "be53905a96ac30c9e539d40cf93b3d928da8e8423bf72a4629e5e135fe907dd8",
+      "status": "初回",
+      "title": "bessi2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/140630/pdf/bessi2.pdf"
+    },
+    {
+      "file": "archive/objects/19/1916798ce945bf31f1fbe5f8e5ce28bb736fc611012b9e944782da900a4c7d16.pdf",
+      "sha256": "1916798ce945bf31f1fbe5f8e5ce28bb736fc611012b9e944782da900a4c7d16",
+      "status": "初回",
+      "title": "bessi3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/140630/pdf/bessi3.pdf"
+    },
+    {
+      "file": "archive/objects/66/6659755da2818f40bd47547dd2f8e7f5fdca0d76053307d63b88a2c9a20485c0.pdf",
+      "sha256": "6659755da2818f40bd47547dd2f8e7f5fdca0d76053307d63b88a2c9a20485c0",
+      "status": "初回",
+      "title": "bessi4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/140630/pdf/bessi4.pdf"
+    },
+    {
+      "file": "archive/objects/a5/a5730b349c70bf8a108ffeb764475e12cc2717d512d708339d1a1eaec1196741.pdf",
+      "sha256": "a5730b349c70bf8a108ffeb764475e12cc2717d512d708339d1a1eaec1196741",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/140602/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f1/f10a88a50f29e6dc39465b2917ba3d3ff5f74b81f9959bfd035831978e2dc960.pdf",
+      "sha256": "f10a88a50f29e6dc39465b2917ba3d3ff5f74b81f9959bfd035831978e2dc960",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/130620/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/37/3724992e32e22b598d5ec2be5d635e6355ed07a30e0dacfcefc96bc1bc0dde8f.pdf",
+      "sha256": "3724992e32e22b598d5ec2be5d635e6355ed07a30e0dacfcefc96bc1bc0dde8f",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/130620/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/08/089dff6087874b1507687b7396f775578d9d0c6159d38ad7913618fc895bab2c.pdf",
+      "sha256": "089dff6087874b1507687b7396f775578d9d0c6159d38ad7913618fc895bab2c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/130131/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/83/83d0ee9c4ce5629b905f2e90710cb1f9917e43d9acb8eac8cd22c570e42a6699.pdf",
+      "sha256": "83d0ee9c4ce5629b905f2e90710cb1f9917e43d9acb8eac8cd22c570e42a6699",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/120706/pdf/01.pdf"
+    }
+  ],
+  "total": 12526
+}

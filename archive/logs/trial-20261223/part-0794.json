@@ -1,0 +1,146 @@
+{
+  "pending": 1083,
+  "results": [
+    {
+      "file": "archive/objects/fb/fbc75f83fd432f426f8ee8357338f37013e8b277a1660a30c508a391c445b78b.pdf",
+      "sha256": "fbc75f83fd432f426f8ee8357338f37013e8b277a1660a30c508a391c445b78b",
+      "status": "初回",
+      "title": "68.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/131218/pdf/68.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b8912cbe9f49c65deac69dc458fd002401e7cb872db6755707e89cf18d9bb945.pdf",
+      "sha256": "b8912cbe9f49c65deac69dc458fd002401e7cb872db6755707e89cf18d9bb945",
+      "status": "初回",
+      "title": "69.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/131218/pdf/69.pdf"
+    },
+    {
+      "file": "archive/objects/1f/1f3b1f956cea7d7a69c8d2cee36848158c7b348c51c41037ec218044267fb38f.pdf",
+      "sha256": "1f3b1f956cea7d7a69c8d2cee36848158c7b348c51c41037ec218044267fb38f",
+      "status": "初回",
+      "title": "70.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/131218/pdf/70.pdf"
+    },
+    {
+      "file": "archive/objects/13/134a1bf58d35d5fbcdbcb91a5bf9382a0649f639bc9488131a9c03712b625d67.pdf",
+      "sha256": "134a1bf58d35d5fbcdbcb91a5bf9382a0649f639bc9488131a9c03712b625d67",
+      "status": "初回",
+      "title": "71.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/131218/pdf/71.pdf"
+    },
+    {
+      "file": "archive/objects/02/028b29ff724b55fea3139c9295e2e3347d4e834b8f594575b92504d2b19ab831.pdf",
+      "sha256": "028b29ff724b55fea3139c9295e2e3347d4e834b8f594575b92504d2b19ab831",
+      "status": "初回",
+      "title": "besshi.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/130627_1/pdf/besshi.pdf"
+    },
+    {
+      "file": "archive/objects/c8/c83b9a189f2942cb213aec4e7c8de8f6fc8bd940cd8a646b4db375171f55c559.pdf",
+      "sha256": "c83b9a189f2942cb213aec4e7c8de8f6fc8bd940cd8a646b4db375171f55c559",
+      "status": "初回",
+      "title": "besshi.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/130327/pdf/besshi.pdf"
+    },
+    {
+      "file": "archive/objects/6e/6e75f49ea476bc31b8596ce7268700145d960b595f47401cc3b55753577445b7.pdf",
+      "sha256": "6e75f49ea476bc31b8596ce7268700145d960b595f47401cc3b55753577445b7",
+      "status": "初回",
+      "title": "001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/001.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4d497cfe1dd3cb8a7bfda71319e25fe427a73ac0a3ce80d8e52874b3f4ff62bd.pdf",
+      "sha256": "4d497cfe1dd3cb8a7bfda71319e25fe427a73ac0a3ce80d8e52874b3f4ff62bd",
+      "status": "初回",
+      "title": "002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/002.pdf"
+    },
+    {
+      "file": "archive/objects/a4/a45fc0ff50afa0531329c1f66c271b8db745f05af8829cdae4fe0dec5445b002.pdf",
+      "sha256": "a45fc0ff50afa0531329c1f66c271b8db745f05af8829cdae4fe0dec5445b002",
+      "status": "初回",
+      "title": "003.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/003.pdf"
+    },
+    {
+      "file": "archive/objects/cb/cbdadce666299120cbc2661422f0b014dd8bcc939f8160abcb0e57c1cc10a2f6.pdf",
+      "sha256": "cbdadce666299120cbc2661422f0b014dd8bcc939f8160abcb0e57c1cc10a2f6",
+      "status": "初回",
+      "title": "004.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/004.pdf"
+    },
+    {
+      "file": "archive/objects/d6/d6f2d7586abde0d0100728b9f7960f9d5f90aa0ee79dd66ae4f11e98b0112f93.pdf",
+      "sha256": "d6f2d7586abde0d0100728b9f7960f9d5f90aa0ee79dd66ae4f11e98b0112f93",
+      "status": "初回",
+      "title": "005.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/005.pdf"
+    },
+    {
+      "file": "archive/objects/a5/a571ff17d0017463c3692b2225ae4b41cd7970b386f797387896242600f09e2b.pdf",
+      "sha256": "a571ff17d0017463c3692b2225ae4b41cd7970b386f797387896242600f09e2b",
+      "status": "初回",
+      "title": "006.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/006.pdf"
+    },
+    {
+      "file": "archive/objects/f8/f8f3b0ca5451297747654dd48d9b6a6ec2eb36bab15e247da5be68db01b160de.pdf",
+      "sha256": "f8f3b0ca5451297747654dd48d9b6a6ec2eb36bab15e247da5be68db01b160de",
+      "status": "初回",
+      "title": "007.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/007.pdf"
+    },
+    {
+      "file": "archive/objects/54/54540cfce4d94888490f29d9e6157074b8695b9dc8d9a4752e9d142e35085930.pdf",
+      "sha256": "54540cfce4d94888490f29d9e6157074b8695b9dc8d9a4752e9d142e35085930",
+      "status": "初回",
+      "title": "008.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/008.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e76da8e91365da0e31572f425162516cd972a5ca6d97e6cc95ac4abc293b6555.pdf",
+      "sha256": "e76da8e91365da0e31572f425162516cd972a5ca6d97e6cc95ac4abc293b6555",
+      "status": "初回",
+      "title": "009.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/009.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b316bf267c39f9f58e8a201f1cbe65bc9e694eb59b1587ff4ddfac06a4c65e51.pdf",
+      "sha256": "b316bf267c39f9f58e8a201f1cbe65bc9e694eb59b1587ff4ddfac06a4c65e51",
+      "status": "初回",
+      "title": "010.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/010.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0dca8965ebd45fade6c94d5efd6a0c81243f9c336d200fd822214ed194fbddec.pdf",
+      "sha256": "0dca8965ebd45fade6c94d5efd6a0c81243f9c336d200fd822214ed194fbddec",
+      "status": "初回",
+      "title": "011.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/011.pdf"
+    },
+    {
+      "file": "archive/objects/26/265e6e6ba5d799d30b9a7fbc828065ba96cbf88a5dbcc639ea93995642d96080.pdf",
+      "sha256": "265e6e6ba5d799d30b9a7fbc828065ba96cbf88a5dbcc639ea93995642d96080",
+      "status": "初回",
+      "title": "012.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/012.pdf"
+    },
+    {
+      "file": "archive/objects/bb/bb4567b221401646ae2b062df62d71a99ddf770f487345ce3b7a96f8775efad9.pdf",
+      "sha256": "bb4567b221401646ae2b062df62d71a99ddf770f487345ce3b7a96f8775efad9",
+      "status": "初回",
+      "title": "013.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/013.pdf"
+    },
+    {
+      "file": "archive/objects/28/28a3d1fda2d0240d86d6d726745657071e59d61f36542f1dce48019d5347e84f.pdf",
+      "sha256": "28a3d1fda2d0240d86d6d726745657071e59d61f36542f1dce48019d5347e84f",
+      "status": "初回",
+      "title": "014.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/121221/pdf/014.pdf"
+    }
+  ],
+  "total": 16928
+}

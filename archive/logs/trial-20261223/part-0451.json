@@ -1,0 +1,146 @@
+{
+  "pending": 3571,
+  "results": [
+    {
+      "file": "archive/objects/a1/a1b0af01f96f7969e855102f765ff13b5dd5802e1346bfdece1733ceec20bca7.pdf",
+      "sha256": "a1b0af01f96f7969e855102f765ff13b5dd5802e1346bfdece1733ceec20bca7",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/101130/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/fd/fd0e89e1407fa8f17ea82281d3ccd55d568f946ddba110331b3625f740297556.pdf",
+      "sha256": "fd0e89e1407fa8f17ea82281d3ccd55d568f946ddba110331b3625f740297556",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040623/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/82/825a9be59c66133fe0c9f08fc7aee5c4e09f4904eab9cd51bb5be56b1026aa93.html",
+      "sha256": "825a9be59c66133fe0c9f08fc7aee5c4e09f4904eab9cd51bb5be56b1026aa93",
+      "status": "初回",
+      "title": "租税特別措置法関係通達（法人税編）の制定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e30587eb9fc41bd5aa8d3f8bd65770e69b2ccef944e60600092242aaa57a658.html",
+      "sha256": "3e30587eb9fc41bd5aa8d3f8bd65770e69b2ccef944e60600092242aaa57a658",
+      "status": "初回",
+      "title": "第42条の3の2 《中小企業者等の法人税率の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_03.htm"
+    },
+    {
+      "file": "archive/objects/22/221550658efab2ef81e950b9aaf4adcbbbc15f21deb823396ee85c921220d973.html",
+      "sha256": "221550658efab2ef81e950b9aaf4adcbbbc15f21deb823396ee85c921220d973",
+      "status": "初回",
+      "title": "第1款　試験研究の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04a.htm"
+    },
+    {
+      "file": "archive/objects/c0/c069f80d8d23586aeb243ddab6a7787357a5e89d993de013117bd54495ac87ad.html",
+      "sha256": "c069f80d8d23586aeb243ddab6a7787357a5e89d993de013117bd54495ac87ad",
+      "status": "初回",
+      "title": "第2款　試験研究費の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04b.htm"
+    },
+    {
+      "file": "archive/objects/10/108ba15aac67529a3b969751293b9665f52e7733a681f11ac164436cc4840b74.html",
+      "sha256": "108ba15aac67529a3b969751293b9665f52e7733a681f11ac164436cc4840b74",
+      "status": "初回",
+      "title": "第3款　中小企業者｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04c.htm"
+    },
+    {
+      "file": "archive/objects/f1/f156f18c06464f1815713f8c72083e9d921ad1f7d30748ac097c1f976b4cb94e.html",
+      "sha256": "f156f18c06464f1815713f8c72083e9d921ad1f7d30748ac097c1f976b4cb94e",
+      "status": "初回",
+      "title": "第4款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04d.htm"
+    },
+    {
+      "file": "archive/objects/97/970725ffbd9810ab2a975fe046f2186ee1e75db6ff02b89d4570bcacfda5cb8a.html",
+      "sha256": "970725ffbd9810ab2a975fe046f2186ee1e75db6ff02b89d4570bcacfda5cb8a",
+      "status": "初回",
+      "title": "第42条の6〜第47条《共通事項》 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_05_1.htm"
+    },
+    {
+      "file": "archive/objects/f8/f838577e19b8983e951e36344e0aceec59b34796f89dbb587380ecda176f0664.html",
+      "sha256": "f838577e19b8983e951e36344e0aceec59b34796f89dbb587380ecda176f0664",
+      "status": "初回",
+      "title": "第42条の6《中小企業者等が機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_06.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd0b1cea03bde2cacb37d79e4c707bbac5526d5a9c315d7803c015fe203dd5f6.html",
+      "sha256": "bd0b1cea03bde2cacb37d79e4c707bbac5526d5a9c315d7803c015fe203dd5f6",
+      "status": "初回",
+      "title": "第42条の9《沖縄の特定地域において工業用機械等を取得した場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_09.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a3c18bfe7e3f1dc50bf3cc4f24cde9b75f5058d2faf7e72b82569a3d1c74f48.html",
+      "sha256": "3a3c18bfe7e3f1dc50bf3cc4f24cde9b75f5058d2faf7e72b82569a3d1c74f48",
+      "status": "初回",
+      "title": "第42条の10《国家戦略特別区域において機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_10.htm"
+    },
+    {
+      "file": "archive/objects/86/862cf800b7634016c93e58b0d73d23940a765a0d3fbe2fdfdae7cc7756de3464.html",
+      "sha256": "862cf800b7634016c93e58b0d73d23940a765a0d3fbe2fdfdae7cc7756de3464",
+      "status": "初回",
+      "title": "第42条の11《国際戦略総合特別区域において機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_11.htm"
+    },
+    {
+      "file": "archive/objects/5c/5c7ccbce7fd1a887aaff313ada88312d41e54dca7f75451cf60bfef66eb4b8c3.html",
+      "sha256": "5c7ccbce7fd1a887aaff313ada88312d41e54dca7f75451cf60bfef66eb4b8c3",
+      "status": "初回",
+      "title": "第42条の11の2《地域経済牽引事業の促進区域内において特定事業用機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_11_2.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a0891b29ebbd0dab65b9e062f6869ae4aa1e9e3be993325e8c652dac13daa83.html",
+      "sha256": "9a0891b29ebbd0dab65b9e062f6869ae4aa1e9e3be993325e8c652dac13daa83",
+      "status": "初回",
+      "title": "第42条の12《地方活力向上地域等において特定建物等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_11_3.htm"
+    },
+    {
+      "file": "archive/objects/95/95a02579d47c5b37541dc543fc2a4b148c76339dca87998a91f6ab30d0b36e07.html",
+      "sha256": "95a02579d47c5b37541dc543fc2a4b148c76339dca87998a91f6ab30d0b36e07",
+      "status": "初回",
+      "title": "第42条の12の2　《認定地方公共団体の寄附活用事業に関連する寄附をした場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_2.htm"
+    },
+    {
+      "file": "archive/objects/19/190789305bfcd506886d5278b1d0c5577d197557f6f6fe063ea9e559cfd0a51c.html",
+      "sha256": "190789305bfcd506886d5278b1d0c5577d197557f6f6fe063ea9e559cfd0a51c",
+      "status": "初回",
+      "title": "第42条の12の4《中小企業者等が特定経営力向上設備等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_4.htm"
+    },
+    {
+      "file": "archive/objects/d6/d67b4792526a56cb8c24988c0e66183996b27d4e1e03ade6162e0576274ac77f.html",
+      "sha256": "d67b4792526a56cb8c24988c0e66183996b27d4e1e03ade6162e0576274ac77f",
+      "status": "初回",
+      "title": "第42条の12の5《給与等の支給額が増加した場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_5.htm"
+    },
+    {
+      "file": "archive/objects/35/35081702909209ebb3c1c8d6180a55406dfdf226190b730a00f8962b928c3619.html",
+      "sha256": "35081702909209ebb3c1c8d6180a55406dfdf226190b730a00f8962b928c3619",
+      "status": "初回",
+      "title": "第42条の12の6《生産工程効率化等設備を取得した場合等の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_7.htm"
+    },
+    {
+      "file": "archive/objects/43/431e7c2f33c9a46a7330447e074dab37957782f72ffd57365d00ac952161358c.html",
+      "sha256": "431e7c2f33c9a46a7330447e074dab37957782f72ffd57365d00ac952161358c",
+      "status": "初回",
+      "title": "第42条の12の７《特定生産性向上設備等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_8.htm"
+    }
+  ],
+  "total": 12567
+}

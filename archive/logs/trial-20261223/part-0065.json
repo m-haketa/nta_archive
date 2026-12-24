@@ -1,0 +1,146 @@
+{
+  "pending": 2822,
+  "results": [
+    {
+      "file": "archive/objects/3a/3a3ef8a9c48234f8447a672984a6a33d1b1c4df9cb4f245be3c724c4d47c4a60.html",
+      "sha256": "3a3ef8a9c48234f8447a672984a6a33d1b1c4df9cb4f245be3c724c4d47c4a60",
+      "status": "初回",
+      "title": "間口距離の求め方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/08.htm"
+    },
+    {
+      "file": "archive/objects/73/73b7e6d14fdd105302572a61742345c0ea2c913c6108dbdeb1fac45bac688cd4.html",
+      "sha256": "73b7e6d14fdd105302572a61742345c0ea2c913c6108dbdeb1fac45bac688cd4",
+      "status": "初回",
+      "title": "間口が狭い宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/09.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f0f8163fc95fe134c592ccb7a9d31fbf24a0b30569bae56d5a12c5663fedf73.html",
+      "sha256": "8f0f8163fc95fe134c592ccb7a9d31fbf24a0b30569bae56d5a12c5663fedf73",
+      "status": "初回",
+      "title": "屈折路に面する宅地の間口距離の求め方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/10.htm"
+    },
+    {
+      "file": "archive/objects/71/71fe80864aaf2e36fcb647d0adc312deaf72c1dbbeced4e8cabc7bd2de247b16.html",
+      "sha256": "71fe80864aaf2e36fcb647d0adc312deaf72c1dbbeced4e8cabc7bd2de247b16",
+      "status": "初回",
+      "title": "不整形地の奥行距離の求め方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/11.htm"
+    },
+    {
+      "file": "archive/objects/d5/d5e27e10dae90bd7cdf932b6bf41b1887a698263fc2833209254dca40f0964ca.html",
+      "sha256": "d5e27e10dae90bd7cdf932b6bf41b1887a698263fc2833209254dca40f0964ca",
+      "status": "初回",
+      "title": "屈折路に面する不整形地の想定整形地のとり方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/12.htm"
+    },
+    {
+      "file": "archive/objects/79/79f19e87d5c76c935c431e25fa75978d9495d4b7c91afc56a4c9a38202ae1094.html",
+      "sha256": "79f19e87d5c76c935c431e25fa75978d9495d4b7c91afc56a4c9a38202ae1094",
+      "status": "初回",
+      "title": "不整形地の評価――区分した整形地を基として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/13.htm"
+    },
+    {
+      "file": "archive/objects/d9/d97625de25b4ac0e78dd10f537946f4b0d2f5147e6aa9c625f97b41e8a5d8794.html",
+      "sha256": "d97625de25b4ac0e78dd10f537946f4b0d2f5147e6aa9c625f97b41e8a5d8794",
+      "status": "初回",
+      "title": "不整形地の評価――計算上の奥行距離を基として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/14.htm"
+    },
+    {
+      "file": "archive/objects/b2/b28dfc0151b41e51a97bb87e908a257a64be25d344f8cf555f0afd0433ec03e9.html",
+      "sha256": "b28dfc0151b41e51a97bb87e908a257a64be25d344f8cf555f0afd0433ec03e9",
+      "status": "初回",
+      "title": "不整形地の評価――近似整形地を基として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/15.htm"
+    },
+    {
+      "file": "archive/objects/de/dedec159c9b8803dbe7cfc179490cbaefd2674e44dbb0fb1f6ae20be9807f4c1.html",
+      "sha256": "dedec159c9b8803dbe7cfc179490cbaefd2674e44dbb0fb1f6ae20be9807f4c1",
+      "status": "初回",
+      "title": "不整形地の評価――差引き計算により評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/16.htm"
+    },
+    {
+      "file": "archive/objects/c9/c958ecda204e60d95b5a8c82fc058c81b97001c2f9ab3e945d82a95e529170d5.html",
+      "sha256": "c958ecda204e60d95b5a8c82fc058c81b97001c2f9ab3e945d82a95e529170d5",
+      "status": "初回",
+      "title": "不整形地の評価――不整形地としての評価を行わない場合(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/17.htm"
+    },
+    {
+      "file": "archive/objects/e4/e46f6ca9b4b58887ec1e697729ba71c68d6cd488aec474f99e568d890aaa953a.html",
+      "sha256": "e46f6ca9b4b58887ec1e697729ba71c68d6cd488aec474f99e568d890aaa953a",
+      "status": "初回",
+      "title": "不整形地の評価――不整形地としての評価を行わない場合(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/18.htm"
+    },
+    {
+      "file": "archive/objects/07/07b7fd37957c496a3127611f800c8924ee6d092b6b9a8f15a3c5483a831f1c06.html",
+      "sha256": "07b7fd37957c496a3127611f800c8924ee6d092b6b9a8f15a3c5483a831f1c06",
+      "status": "初回",
+      "title": "接道義務を満たしていない宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/19.htm"
+    },
+    {
+      "file": "archive/objects/da/da127c8bf81be1e0a25dec69924f50023684e55f97a50d9c902331b8f4ad1399.html",
+      "sha256": "da127c8bf81be1e0a25dec69924f50023684e55f97a50d9c902331b8f4ad1399",
+      "status": "初回",
+      "title": "がけ地等を有する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/20.htm"
+    },
+    {
+      "file": "archive/objects/6a/6ae2620dfc4e34d985fa16b04183c8d58b333a1c6a93c29b3ca20b363909499a.html",
+      "sha256": "6ae2620dfc4e34d985fa16b04183c8d58b333a1c6a93c29b3ca20b363909499a",
+      "status": "初回",
+      "title": "がけ地等を有する宅地の評価――南東を向いている場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/21.htm"
+    },
+    {
+      "file": "archive/objects/8f/8fac4c197028be98a53fbd8638b38e568622216f22c69b8538290871d018dc98.html",
+      "sha256": "8fac4c197028be98a53fbd8638b38e568622216f22c69b8538290871d018dc98",
+      "status": "初回",
+      "title": "がけ地等を有する宅地の評価――2方向にがけ地部分を有する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/22.htm"
+    },
+    {
+      "file": "archive/objects/85/85f7dfa015fcda22f2ba4f994cd3db747a7d464b776d046cdd323af34436ba80.html",
+      "sha256": "85f7dfa015fcda22f2ba4f994cd3db747a7d464b776d046cdd323af34436ba80",
+      "status": "初回",
+      "title": "宅地が2以上の地区にまたがる場合の画地調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/23.htm"
+    },
+    {
+      "file": "archive/objects/e3/e3672db0d6f21e39acb11da980b8714392afa441117075aec137f1b330aa2907.html",
+      "sha256": "e3672db0d6f21e39acb11da980b8714392afa441117075aec137f1b330aa2907",
+      "status": "初回",
+      "title": "側方路線影響加算の計算例――不整形地の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/24.htm"
+    },
+    {
+      "file": "archive/objects/7e/7e9d01325e55a63a61c32b3f0f1765a1eb9e7adda58ef926441688d36d7a8c91.html",
+      "sha256": "7e9d01325e55a63a61c32b3f0f1765a1eb9e7adda58ef926441688d36d7a8c91",
+      "status": "初回",
+      "title": "二方路線影響加算の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/25.htm"
+    },
+    {
+      "file": "archive/objects/c9/c987b4fd64a4c032c39230b1359f8c433ee4bfdca2e91273ef81d44a80c628bf.html",
+      "sha256": "c987b4fd64a4c032c39230b1359f8c433ee4bfdca2e91273ef81d44a80c628bf",
+      "status": "初回",
+      "title": "側方路線影響加算等の計算――特定路線価を設定した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/26.htm"
+    },
+    {
+      "file": "archive/objects/4b/4bb441a8f73636be611fd339e0cf5998dd894833b52f846a7888b66b36f78c81.html",
+      "sha256": "4bb441a8f73636be611fd339e0cf5998dd894833b52f846a7888b66b36f78c81",
+      "status": "初回",
+      "title": "2の路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/27.htm"
+    }
+  ],
+  "total": 4149
+}

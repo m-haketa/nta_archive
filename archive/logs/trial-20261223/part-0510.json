@@ -1,0 +1,146 @@
+{
+  "pending": 5301,
+  "results": [
+    {
+      "file": "archive/objects/6a/6a6184ad1a3edd5bb2aaf5b7de5a60d2396a74bd29d600cdf37a08596f8de9aa.pdf",
+      "sha256": "6a6184ad1a3edd5bb2aaf5b7de5a60d2396a74bd29d600cdf37a08596f8de9aa",
+      "status": "初回",
+      "title": "010.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/190222/pdf/010.pdf"
+    },
+    {
+      "file": "archive/objects/09/09cc81e1a2fee4f5380c8b2527eb5a7008b4b8f5477feb8158c5cb4608a05b40.pdf",
+      "sha256": "09cc81e1a2fee4f5380c8b2527eb5a7008b4b8f5477feb8158c5cb4608a05b40",
+      "status": "初回",
+      "title": "011.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/190222/pdf/011.pdf"
+    },
+    {
+      "file": "archive/objects/73/737d75a88345e147a0deb6703db8e49ca99960bd88d77df0d4c657a3c8c85395.html",
+      "sha256": "737d75a88345e147a0deb6703db8e49ca99960bd88d77df0d4c657a3c8c85395",
+      "status": "初回",
+      "title": "「消費税の仕入税額控除制度における適格請求書等保存方式に関する取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/200628/index.htm"
+    },
+    {
+      "file": "archive/objects/9c/9cf79a25ac6e935482c69e585656a3f092b93ca06e486e37f989c0e07f382e71.html",
+      "sha256": "9cf79a25ac6e935482c69e585656a3f092b93ca06e486e37f989c0e07f382e71",
+      "status": "初回",
+      "title": "「消費税の軽減税率制度に関する取扱通達の制定について」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/200401/index.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4fc67c7322771a2e2bbacbac34fc539e0b486e86e28e4db6c5a02d89de31cc8.pdf",
+      "sha256": "c4fc67c7322771a2e2bbacbac34fc539e0b486e86e28e4db6c5a02d89de31cc8",
+      "status": "初回",
+      "title": "01_1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/01_1.pdf"
+    },
+    {
+      "file": "archive/objects/df/df996a5488d7e35c9f3ae49d682c254989c1cc3c3b2298cf3052837a70c8282a.pdf",
+      "sha256": "df996a5488d7e35c9f3ae49d682c254989c1cc3c3b2298cf3052837a70c8282a",
+      "status": "初回",
+      "title": "01_2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/01_2.pdf"
+    },
+    {
+      "file": "archive/objects/de/de2e65da93d39d0bd7b526e988ef543f16832139b57201e2e7c4fb9c61c37411.pdf",
+      "sha256": "de2e65da93d39d0bd7b526e988ef543f16832139b57201e2e7c4fb9c61c37411",
+      "status": "初回",
+      "title": "01_3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/01_3.pdf"
+    },
+    {
+      "file": "archive/objects/e9/e9f1343afe751525e986963bae4f3173e3bab54223ae5e23f77ea3972624afaa.pdf",
+      "sha256": "e9f1343afe751525e986963bae4f3173e3bab54223ae5e23f77ea3972624afaa",
+      "status": "初回",
+      "title": "01_4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/01_4.pdf"
+    },
+    {
+      "file": "archive/objects/e8/e8c04b0d46b89fe6ad855779de633e8918ef38a58391d024989e06737daca8cd.pdf",
+      "sha256": "e8c04b0d46b89fe6ad855779de633e8918ef38a58391d024989e06737daca8cd",
+      "status": "初回",
+      "title": "01_5.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/01_5.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0ef0cb9cf54f9b131cc8c5c4f94b7ca3ee0e71842ecc58778aa139d49b71f3b.pdf",
+      "sha256": "b0ef0cb9cf54f9b131cc8c5c4f94b7ca3ee0e71842ecc58778aa139d49b71f3b",
+      "status": "初回",
+      "title": "01_6.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/01_6.pdf"
+    },
+    {
+      "file": "archive/objects/79/7913bcc765dd69811e61a49e2fdc0b6e97df373926c88060ff0887b18cab5342.pdf",
+      "sha256": "7913bcc765dd69811e61a49e2fdc0b6e97df373926c88060ff0887b18cab5342",
+      "status": "初回",
+      "title": "02_1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/02_1.pdf"
+    },
+    {
+      "file": "archive/objects/a5/a5e3557e8ae5f3464a4cbe748e9d3bfff864ac161779d0c4b5c0bbca1525a233.pdf",
+      "sha256": "a5e3557e8ae5f3464a4cbe748e9d3bfff864ac161779d0c4b5c0bbca1525a233",
+      "status": "初回",
+      "title": "02_2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/02_2.pdf"
+    },
+    {
+      "file": "archive/objects/aa/aa9f7417f644384265176e41617629179b92e11437edcfe45816c17de4f5da12.pdf",
+      "sha256": "aa9f7417f644384265176e41617629179b92e11437edcfe45816c17de4f5da12",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/e8/e8e6b5f10cbcae2087c935f8e0c0401aeda34f89bb6bc1b2ccbeb9728d93ace7.pdf",
+      "sha256": "e8e6b5f10cbcae2087c935f8e0c0401aeda34f89bb6bc1b2ccbeb9728d93ace7",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4b53fe78eafaa8decc189fe0a00079edd8daffaaaadedad4bb84e460975e8b48.pdf",
+      "sha256": "4b53fe78eafaa8decc189fe0a00079edd8daffaaaadedad4bb84e460975e8b48",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/f6/f6e670dbe5e54f90de4db726e51fafcbc1f144124a3cad270f0c52eeaa5cdab3.pdf",
+      "sha256": "f6e670dbe5e54f90de4db726e51fafcbc1f144124a3cad270f0c52eeaa5cdab3",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/92/92d812a8b76617a10602daba2f69cfe3cae6aa2c041eee573029d3495adf6fff.pdf",
+      "sha256": "92d812a8b76617a10602daba2f69cfe3cae6aa2c041eee573029d3495adf6fff",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/97/97b15c09e0c0c615287f7ed4f53b9feeb08fcddb5567565fce04094b42f282e9.pdf",
+      "sha256": "97b15c09e0c0c615287f7ed4f53b9feeb08fcddb5567565fce04094b42f282e9",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/39/39a881a4c304bce9a8e5e0127e33339279f53e347dc0e120524b10b88022e040.pdf",
+      "sha256": "39a881a4c304bce9a8e5e0127e33339279f53e347dc0e120524b10b88022e040",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/1806xx_2/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/9d/9d819a52dee158d1e1edf963875bb14e78a6443921920bdb662bcc50e98b569c.html",
+      "sha256": "9d819a52dee158d1e1edf963875bb14e78a6443921920bdb662bcc50e98b569c",
+      "status": "初回",
+      "title": "「消費税の仕入税額控除制度における適格請求書等保存方式に関する申請書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/240401/index.htm"
+    }
+  ],
+  "total": 15477
+}

@@ -1,0 +1,146 @@
+{
+  "pending": 5089,
+  "results": [
+    {
+      "file": "archive/objects/19/1990234f3ee5cac6dbdb6438241c1b7e42502ed529ebbe53c230cc31d4ccf2d5.pdf",
+      "sha256": "1990234f3ee5cac6dbdb6438241c1b7e42502ed529ebbe53c230cc31d4ccf2d5",
+      "status": "初回",
+      "title": "1095.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/730222/1095.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c0b64810385e0bb0c60f491747ffd6e0afd626184e09fce97529ca8cc722f27b.pdf",
+      "sha256": "c0b64810385e0bb0c60f491747ffd6e0afd626184e09fce97529ca8cc722f27b",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/060112-2/01.pdf"
+    },
+    {
+      "file": "archive/objects/1c/1cb753b762e0554ccbb2d541f4b7bbc49dcba8a8bfadb5624c215495d433acfd.html",
+      "sha256": "1cb753b762e0554ccbb2d541f4b7bbc49dcba8a8bfadb5624c215495d433acfd",
+      "status": "初回",
+      "title": "「「生計を一にしている親族間における農業の経営者の判定について」通達の運営について」通達の一部改正について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/670123/index.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e25209aa212c6783db74f0e1e18abc097db9f6407a4064d09ebd498d076bea9.html",
+      "sha256": "8e25209aa212c6783db74f0e1e18abc097db9f6407a4064d09ebd498d076bea9",
+      "status": "初回",
+      "title": "租税特別措置法に係る所得税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/a1/a1ae09b93a5d1f9184d9895500dfda3700d342d621a47501b1b7857387955d66.html",
+      "sha256": "a1ae09b93a5d1f9184d9895500dfda3700d342d621a47501b1b7857387955d66",
+      "status": "初回",
+      "title": "第3条（（利子所得の分離課税等））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/03/00.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a2aab0dae5f2fecbac46f2d213e902527a43f70e2de97101c8682f526e74177.html",
+      "sha256": "5a2aab0dae5f2fecbac46f2d213e902527a43f70e2de97101c8682f526e74177",
+      "status": "初回",
+      "title": "第8条の4（（上場株式等に係る配当所得等の課税の特例））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/08/04.htm"
+    },
+    {
+      "file": "archive/objects/26/26204373a4257088a10652d723ddbe7defb70f92068b518deeabdb578b379b92.html",
+      "sha256": "26204373a4257088a10652d723ddbe7defb70f92068b518deeabdb578b379b92",
+      "status": "初回",
+      "title": "第8条の5（（確定申告を要しない配当所得等））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/08/06.htm"
+    },
+    {
+      "file": "archive/objects/da/da6da49f3d6067a620787f43326aae95ca9099964bfaa0d54ab8a6eb4c7559fe.html",
+      "sha256": "da6da49f3d6067a620787f43326aae95ca9099964bfaa0d54ab8a6eb4c7559fe",
+      "status": "初回",
+      "title": "第10条及び第10条の２（（試験研究を行った場合の所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/01.htm"
+    },
+    {
+      "file": "archive/objects/0d/0dbd344dd8bb059300d5b2013161fe680fb8693d97e3b2d72355f73bf6171ab8.html",
+      "sha256": "0dbd344dd8bb059300d5b2013161fe680fb8693d97e3b2d72355f73bf6171ab8",
+      "status": "初回",
+      "title": "第10条の3から第14条まで（（特別税額控除及び減価償却の特例））共通関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/00.htm"
+    },
+    {
+      "file": "archive/objects/b8/b8ca7e992a6e0f6b1a1826cc82d41f6d181f9637a31c982b3ca57e1dfa5212c4.html",
+      "sha256": "b8ca7e992a6e0f6b1a1826cc82d41f6d181f9637a31c982b3ca57e1dfa5212c4",
+      "status": "初回",
+      "title": "第10条の3（（中小事業者が機械等を取得した場合の特別償却又は所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/07.htm"
+    },
+    {
+      "file": "archive/objects/52/524b9aaf864fec39c347647417cce0eb5c388212014b1def48a5fd06ebf7d6aa.html",
+      "sha256": "524b9aaf864fec39c347647417cce0eb5c388212014b1def48a5fd06ebf7d6aa",
+      "status": "初回",
+      "title": "第10条の4（（地域経済牽引事業の促進区域内において特定事業用機械等を取得した場合の特別償却又は所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/04_2.htm"
+    },
+    {
+      "file": "archive/objects/d6/d642058d0f736311aaaa3d1a3e685326aab647e74b1b01fa583d8318c6b48304.html",
+      "sha256": "d642058d0f736311aaaa3d1a3e685326aab647e74b1b01fa583d8318c6b48304",
+      "status": "初回",
+      "title": "第10条の5（（地方活力向上地域等において特定建物等を取得した場合の特別償却又は所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/04.htm"
+    },
+    {
+      "file": "archive/objects/58/58f092c58cb64781026ea902fd028281a2d37387ce2cdf1d6460da034472787f.html",
+      "sha256": "58f092c58cb64781026ea902fd028281a2d37387ce2cdf1d6460da034472787f",
+      "status": "初回",
+      "title": "第10条の5の3（（特定中小事業者が特定経営力向上設備等を取得した場合の特別償却又は所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/05_6.htm"
+    },
+    {
+      "file": "archive/objects/b7/b709980a4765707f6a1223c684c13a1a2708a81df329a03a07ea95b60e846bd4.html",
+      "sha256": "b709980a4765707f6a1223c684c13a1a2708a81df329a03a07ea95b60e846bd4",
+      "status": "初回",
+      "title": "第10条の5の4（（給与等の支給額が増加した場合の所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/05_4.htm"
+    },
+    {
+      "file": "archive/objects/0d/0d497d9a08910db7ea0505f123e4915b8a982f92046f0a55ee19c8f9a915673e.html",
+      "sha256": "0d497d9a08910db7ea0505f123e4915b8a982f92046f0a55ee19c8f9a915673e",
+      "status": "初回",
+      "title": "第10条の5の5（（生産工程効率化等設備を取得した場合の特別償却又は所得税額の特別控除））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/08.htm"
+    },
+    {
+      "file": "archive/objects/b3/b330741a7cb997c13a890e010c24681848705cc78ed3317a3905363d2e3ef916.html",
+      "sha256": "b330741a7cb997c13a890e010c24681848705cc78ed3317a3905363d2e3ef916",
+      "status": "初回",
+      "title": "第10条の6（（所得税の額から控除される特別控除額の特例））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/10/06.htm"
+    },
+    {
+      "file": "archive/objects/d4/d4a480df957820e45409dcbadd3f1bbcee4a6dfb3bca7c6a6ef856e44bf3931a.html",
+      "sha256": "d4a480df957820e45409dcbadd3f1bbcee4a6dfb3bca7c6a6ef856e44bf3931a",
+      "status": "初回",
+      "title": "第11条（（特定船舶の特別償却））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/11/01.htm"
+    },
+    {
+      "file": "archive/objects/63/635f3930c1a191fbbac22a78e98885d8800884f50799f087c81a9a86ca471850.html",
+      "sha256": "635f3930c1a191fbbac22a78e98885d8800884f50799f087c81a9a86ca471850",
+      "status": "初回",
+      "title": "第11条の2（（被災代替資産等の特別償却））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/11/08.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4cc7b34f6ac63c30e31c632d76dcbe97c846b6705727810b630e723d635139d.html",
+      "sha256": "c4cc7b34f6ac63c30e31c632d76dcbe97c846b6705727810b630e723d635139d",
+      "status": "初回",
+      "title": "第11条の3（（特定事業継続力強化設備等の特別償却））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/11/09.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf4e21e44436b9b0fb9c57ca2bea7fb04fa4dd570210a137dfea751e13bf3c87.html",
+      "sha256": "cf4e21e44436b9b0fb9c57ca2bea7fb04fa4dd570210a137dfea751e13bf3c87",
+      "status": "初回",
+      "title": "第11条の4（（環境負荷低減事業活動用資産等の特別償却））関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/11/10.htm"
+    }
+  ],
+  "total": 16624
+}

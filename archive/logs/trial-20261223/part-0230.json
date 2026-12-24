@@ -1,0 +1,146 @@
+{
+  "pending": 3288,
+  "results": [
+    {
+      "file": "archive/objects/82/82fbd9b41e306025074fe0d556433e72539bee51c368db1f3797f4c581e66f0c.html",
+      "sha256": "82fbd9b41e306025074fe0d556433e72539bee51c368db1f3797f4c581e66f0c",
+      "status": "初回",
+      "title": "第1節　納税地及び納税義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_01.htm"
+    },
+    {
+      "file": "archive/objects/5e/5e5ef3d3f04cb8b2e007e1c13ee2627985d6d256822e917ab3b08d5cfcb08331.html",
+      "sha256": "5e5ef3d3f04cb8b2e007e1c13ee2627985d6d256822e917ab3b08d5cfcb08331",
+      "status": "初回",
+      "title": "第2節　支配関係及び完全支配関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_02.htm"
+    },
+    {
+      "file": "archive/objects/2f/2f35216eb2c034c34736d11ed477e0fd3af4d36659fe0208a3dc39bb51930e2d.html",
+      "sha256": "2f35216eb2c034c34736d11ed477e0fd3af4d36659fe0208a3dc39bb51930e2d",
+      "status": "初回",
+      "title": "第3節 連結納税に係る承認申請等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_03.htm"
+    },
+    {
+      "file": "archive/objects/ad/adeab586b725e52e4ff55ea8a5d1f72bf3e41c295d77ca67588bfbb8896cb578.html",
+      "sha256": "adeab586b725e52e4ff55ea8a5d1f72bf3e41c295d77ca67588bfbb8896cb578",
+      "status": "初回",
+      "title": "第4節　事業年度及び連結事業年度｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_04.htm"
+    },
+    {
+      "file": "archive/objects/77/77d141ce623f8c3c40c8109f9adfe94db15863365eed5ed0e13306c07fccf29b.html",
+      "sha256": "77d141ce623f8c3c40c8109f9adfe94db15863365eed5ed0e13306c07fccf29b",
+      "status": "初回",
+      "title": "第5節　連結同族会社｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_05.htm"
+    },
+    {
+      "file": "archive/objects/8c/8c7308080c2e60fca4a36bfb854e8f079f9e2dceb16457477d1961c227b0f99d.html",
+      "sha256": "8c7308080c2e60fca4a36bfb854e8f079f9e2dceb16457477d1961c227b0f99d",
+      "status": "初回",
+      "title": "第6節　組織再編成｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_06.htm"
+    },
+    {
+      "file": "archive/objects/57/571b5bc342550eb5fa96e628915a01c53b58ae641e4883086348eac22301ce89.html",
+      "sha256": "571b5bc342550eb5fa96e628915a01c53b58ae641e4883086348eac22301ce89",
+      "status": "初回",
+      "title": "第7節　資本金等の額及び資本等取引｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_07.htm"
+    },
+    {
+      "file": "archive/objects/52/527324695dadc02370eab535fc696df8c808ddfc432f601596000ae1abd96f00.html",
+      "sha256": "527324695dadc02370eab535fc696df8c808ddfc432f601596000ae1abd96f00",
+      "status": "初回",
+      "title": "第8節　連結利益積立金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_08.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d9c096314897eeda931d271d230271489e215215318b3c84b6787887fad27c1.html",
+      "sha256": "2d9c096314897eeda931d271d230271489e215215318b3c84b6787887fad27c1",
+      "status": "初回",
+      "title": "第9節　仮決算における経理｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/01/01_09.htm"
+    },
+    {
+      "file": "archive/objects/33/33c5c47f6cac111f33b1e870228a379f63501d83cfaecc89dd56d06235e3b501.html",
+      "sha256": "33c5c47f6cac111f33b1e870228a379f63501d83cfaecc89dd56d06235e3b501",
+      "status": "初回",
+      "title": "第1款　資産の販売等に係る収益計上に関する通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_01.htm"
+    },
+    {
+      "file": "archive/objects/a1/a1ae06a8324b8f5af27562f7ab727dc26b7f6c464ce4a6a9e1d341d0cca24511.html",
+      "sha256": "a1ae06a8324b8f5af27562f7ab727dc26b7f6c464ce4a6a9e1d341d0cca24511",
+      "status": "初回",
+      "title": "第1款の2　棚卸資産の販売に係る収益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_01_2.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2b8e70daa0f7c40d6dd4dd7e49179b23b6a7ec916a788612f10d6560a6e688d.html",
+      "sha256": "a2b8e70daa0f7c40d6dd4dd7e49179b23b6a7ec916a788612f10d6560a6e688d",
+      "status": "初回",
+      "title": "第2款　固定資産の譲渡等に係る収益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_02.htm"
+    },
+    {
+      "file": "archive/objects/ed/edf5e29a6d4450d13a74d3fa9feb6cd1f8bfec7fd0f6ae6efdfcfae0e8afb6f2.html",
+      "sha256": "edf5e29a6d4450d13a74d3fa9feb6cd1f8bfec7fd0f6ae6efdfcfae0e8afb6f2",
+      "status": "初回",
+      "title": "第3款　役務の提供に係る収益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_03.htm"
+    },
+    {
+      "file": "archive/objects/8b/8bcd12882261f0baaefbf8496a8f20d3aab834a723282363112db938f5272c25.html",
+      "sha256": "8bcd12882261f0baaefbf8496a8f20d3aab834a723282363112db938f5272c25",
+      "status": "初回",
+      "title": "第4款　短期売買商品等の譲渡に係る損益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_03_01.htm"
+    },
+    {
+      "file": "archive/objects/12/1256066ac606ef3bf3d2df3157ea565543655fa12f03291680335b7ba34d1df9.html",
+      "sha256": "1256066ac606ef3bf3d2df3157ea565543655fa12f03291680335b7ba34d1df9",
+      "status": "初回",
+      "title": "第5款　有価証券の譲渡による損益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_04.htm"
+    },
+    {
+      "file": "archive/objects/24/246d091ac2cfaec7a95babaea30fb2d2d1335d2e454f6e151932548b4b9b0417.html",
+      "sha256": "246d091ac2cfaec7a95babaea30fb2d2d1335d2e454f6e151932548b4b9b0417",
+      "status": "初回",
+      "title": "第6款　利子、配当、使用料等に係る収益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_05.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad7f3bd080bac2a89fb675057d470a4b231d30248ababcd7c5f2649c2d675ecf.html",
+      "sha256": "ad7f3bd080bac2a89fb675057d470a4b231d30248ababcd7c5f2649c2d675ecf",
+      "status": "初回",
+      "title": "第7款　その他の収益等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_01_06.htm"
+    },
+    {
+      "file": "archive/objects/a6/a6da0763fc3222595b53629b442cbb05a7a582709ea01ab2b15974391696f492.html",
+      "sha256": "a6da0763fc3222595b53629b442cbb05a7a582709ea01ab2b15974391696f492",
+      "status": "初回",
+      "title": "第1款　売上原価等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_02_01.htm"
+    },
+    {
+      "file": "archive/objects/13/133f653979f3ea72bb0bb05ef6e4f59b034a5883441647394815fc3e127177fc.html",
+      "sha256": "133f653979f3ea72bb0bb05ef6e4f59b034a5883441647394815fc3e127177fc",
+      "status": "初回",
+      "title": "第2款　販売費及び一般管理費等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_02_02.htm"
+    },
+    {
+      "file": "archive/objects/c1/c1f869d7dbb1553a5da6835d499e653685c0f8b086056acf0da67ce6ecba71cd.html",
+      "sha256": "c1f869d7dbb1553a5da6835d499e653685c0f8b086056acf0da67ce6ecba71cd",
+      "status": "初回",
+      "title": "第3款　損失｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/02/02_02_03.htm"
+    }
+  ],
+  "total": 7909
+}

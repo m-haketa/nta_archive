@@ -1,0 +1,125 @@
+{
+  "pending": 3004,
+  "results": [
+    {
+      "file": "archive/objects/83/83bf2563010c9f97134bb04fdfe3a2d09835cd927e36d67bdea59ba2fd647f47.pdf",
+      "sha256": "83bf2563010c9f97134bb04fdfe3a2d09835cd927e36d67bdea59ba2fd647f47",
+      "status": "初回",
+      "title": "HOZ600.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/HOZ600.pdf"
+    },
+    {
+      "file": "archive/objects/06/0635f125192ac3f71387a6815397508e87709f9ebc18bfb27f133aefc558f754.pdf",
+      "sha256": "0635f125192ac3f71387a6815397508e87709f9ebc18bfb27f133aefc558f754",
+      "status": "初回",
+      "title": "001-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/001-1.pdf"
+    },
+    {
+      "file": "archive/objects/a8/a8c75d3e041a25eeae03b1c7ededd88f518312ecc033aba974b5ddc14c95655f.pdf",
+      "sha256": "a8c75d3e041a25eeae03b1c7ededd88f518312ecc033aba974b5ddc14c95655f",
+      "status": "初回",
+      "title": "HOZ060.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/HOZ060.pdf"
+    },
+    {
+      "file": "archive/objects/99/992c6c3ff55b23e9aef6a556803b4694ef109da48fe5621216ae0f4d1e67a1b7.pdf",
+      "sha256": "992c6c3ff55b23e9aef6a556803b4694ef109da48fe5621216ae0f4d1e67a1b7",
+      "status": "初回",
+      "title": "002-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/002-1.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7e829339cb7334a797ba7a34582149c7310e075c44a63452c5e31da32fcbf83b.pdf",
+      "sha256": "7e829339cb7334a797ba7a34582149c7310e075c44a63452c5e31da32fcbf83b",
+      "status": "初回",
+      "title": "HOZ200.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/HOZ200.pdf"
+    },
+    {
+      "file": "archive/objects/a3/a31f27ba4bc2b74ea883c57f2d4dbe906a240e2338557b019795193a6b76f4d1.pdf",
+      "sha256": "a31f27ba4bc2b74ea883c57f2d4dbe906a240e2338557b019795193a6b76f4d1",
+      "status": "初回",
+      "title": "003-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/003-1.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7debce83056170ce80f2abc15a9abb1513960997b070e2492a4ae35da4141335.pdf",
+      "sha256": "7debce83056170ce80f2abc15a9abb1513960997b070e2492a4ae35da4141335",
+      "status": "初回",
+      "title": "VHX562.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/VHX562.pdf"
+    },
+    {
+      "file": "archive/objects/36/36c535212a34dbf76cd254bded113c464603fb95d59d84559c327f4aceb4603b.pdf",
+      "sha256": "36c535212a34dbf76cd254bded113c464603fb95d59d84559c327f4aceb4603b",
+      "status": "初回",
+      "title": "004-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/004-1.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7e4e755223667fbe437b5047709893a7e66122cb33d273f2526454b926ed7f92.pdf",
+      "sha256": "7e4e755223667fbe437b5047709893a7e66122cb33d273f2526454b926ed7f92",
+      "status": "初回",
+      "title": "HOZ170.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/HOZ170.pdf"
+    },
+    {
+      "file": "archive/objects/f8/f822b7b5690e5ad949dcd48caa4116ad3094791063d06ebc7ea8908025612a3d.pdf",
+      "sha256": "f822b7b5690e5ad949dcd48caa4116ad3094791063d06ebc7ea8908025612a3d",
+      "status": "初回",
+      "title": "005-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/005-1.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0dfbe588bc0a1eebdc468849558123be4435e275136d28f6b95f1188930e1141.pdf",
+      "sha256": "0dfbe588bc0a1eebdc468849558123be4435e275136d28f6b95f1188930e1141",
+      "status": "初回",
+      "title": "VHX554.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/VHX554.pdf"
+    },
+    {
+      "file": "archive/objects/38/38c58f3f49f5b184a7fd981c833790f4f9ae9525041710466d08559bf5c692ba.pdf",
+      "sha256": "38c58f3f49f5b184a7fd981c833790f4f9ae9525041710466d08559bf5c692ba",
+      "status": "初回",
+      "title": "006-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/006-1.pdf"
+    },
+    {
+      "file": "archive/objects/51/511a0980d81ac14abca83382b1b1e98476900f83c12cc8fd63e512284b4768a4.pdf",
+      "sha256": "511a0980d81ac14abca83382b1b1e98476900f83c12cc8fd63e512284b4768a4",
+      "status": "初回",
+      "title": "VHX555.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/VHX555.pdf"
+    },
+    {
+      "file": "archive/objects/e3/e3a89c9077743130dd20391a0418bc37cd742be373efc9fe0633dce33d47b4ec.pdf",
+      "sha256": "e3a89c9077743130dd20391a0418bc37cd742be373efc9fe0633dce33d47b4ec",
+      "status": "初回",
+      "title": "007-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/007-1.pdf"
+    },
+    {
+      "file": "archive/objects/3d/3da56d6cfdf52a452311d7eb68af688ca74173d0d002641295765342c6245ebb.pdf",
+      "sha256": "3da56d6cfdf52a452311d7eb68af688ca74173d0d002641295765342c6245ebb",
+      "status": "初回",
+      "title": "GEZ310.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/GEZ310.pdf"
+    },
+    {
+      "file": "archive/objects/ea/eaf59ce742c9e2374365fc3e4fd20859b69c6b983cbe33d8814f6cfba545b204.pdf",
+      "sha256": "eaf59ce742c9e2374365fc3e4fd20859b69c6b983cbe33d8814f6cfba545b204",
+      "status": "初回",
+      "title": "008-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/008-1.pdf"
+    },
+    {
+      "file": "archive/objects/84/84877e87e5f3e344011d52f365f7ace30486dd620df6b37edea2e96a14349eeb.pdf",
+      "sha256": "84877e87e5f3e344011d52f365f7ace30486dd620df6b37edea2e96a14349eeb",
+      "status": "初回",
+      "title": "GEZ310_2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/010705/pdf/GEZ310_2.pdf"
+    }
+  ],
+  "total": 8622
+}

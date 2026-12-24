@@ -1,0 +1,34 @@
+{
+  "pending": 0,
+  "results": [
+    {
+      "file": "archive/objects/d9/d98c239a1ff7d7193766b5bf4a236f88d5c65d66ebf52aafc86384ca3178001d.pdf",
+      "sha256": "d98c239a1ff7d7193766b5bf4a236f88d5c65d66ebf52aafc86384ca3178001d",
+      "status": "初回",
+      "title": "list2_12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_12.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bcf3c53ab92021540c4c7a03e8bfea39883bf13dc290d2df7b1463b3637a0ae7.pdf",
+      "sha256": "bcf3c53ab92021540c4c7a03e8bfea39883bf13dc290d2df7b1463b3637a0ae7",
+      "status": "初回",
+      "title": "list2_13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_13.pdf"
+    },
+    {
+      "file": "archive/objects/51/5197c7490efcaa950399ea2a00c6ed096db1813f98b3fccacf5053afdb5c6f92.pdf",
+      "sha256": "5197c7490efcaa950399ea2a00c6ed096db1813f98b3fccacf5053afdb5c6f92",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/140317/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0c5804a7b26d0932c995dd3eb9122e67c4752eb7ffa75b5ac270b18cf41ff18b.html",
+      "sha256": "0c5804a7b26d0932c995dd3eb9122e67c4752eb7ffa75b5ac270b18cf41ff18b",
+      "status": "初回",
+      "title": "○　取得対価の額を証する書類（措規18の15の2(3)） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/02.htm"
+    }
+  ],
+  "total": 16929
+}

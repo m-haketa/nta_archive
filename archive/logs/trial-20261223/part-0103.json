@@ -1,0 +1,146 @@
+{
+  "pending": 2065,
+  "results": [
+    {
+      "file": "archive/objects/7d/7da38647c3300c5bcb6ef4cd809ebaec9bfa06a493f4a76766ce1d80df948fac.html",
+      "sha256": "7da38647c3300c5bcb6ef4cd809ebaec9bfa06a493f4a76766ce1d80df948fac",
+      "status": "初回",
+      "title": "棚卸資産の自家消費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/03.htm"
+    },
+    {
+      "file": "archive/objects/8e/8ef3e8caf58c3c4135e3be2495d76b64432647359eb13c1ba18df4d8d1d96082.html",
+      "sha256": "8ef3e8caf58c3c4135e3be2495d76b64432647359eb13c1ba18df4d8d1d96082",
+      "status": "初回",
+      "title": "建物と土地との一括譲渡の場合の課税標準｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/04.htm"
+    },
+    {
+      "file": "archive/objects/4e/4e4b0814765f1e9b98723ae72f9949bee4678811c88a4e92f42fcb8bd252d8af.html",
+      "sha256": "4e4b0814765f1e9b98723ae72f9949bee4678811c88a4e92f42fcb8bd252d8af",
+      "status": "初回",
+      "title": "不動産鑑定業者による鑑定評価額を課税標準とする場合の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/05.htm"
+    },
+    {
+      "file": "archive/objects/86/86c075322f3c5ea5f7b58b04367690726dbcbe644394f34b31e5ab1de92b5fe8.html",
+      "sha256": "86c075322f3c5ea5f7b58b04367690726dbcbe644394f34b31e5ab1de92b5fe8",
+      "status": "初回",
+      "title": "外貨建取引の課税標準｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/06.htm"
+    },
+    {
+      "file": "archive/objects/34/34b531991c86dc81f8df622c0a556a0fbb154935c15225d122ae7e488af8ed4b.html",
+      "sha256": "34b531991c86dc81f8df622c0a556a0fbb154935c15225d122ae7e488af8ed4b",
+      "status": "初回",
+      "title": "確定していない対価の処理｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/07.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b3a27f081b2d96995b30f12da0ba19365bdacb316f669e4d370556dcde71130.html",
+      "sha256": "0b3a27f081b2d96995b30f12da0ba19365bdacb316f669e4d370556dcde71130",
+      "status": "初回",
+      "title": "嘱託者から受領する立替税金、手数料等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/08.htm"
+    },
+    {
+      "file": "archive/objects/39/39dabedc8303322282a8437e593504120e1460c333d6c492665f7d955d6604ba.html",
+      "sha256": "39dabedc8303322282a8437e593504120e1460c333d6c492665f7d955d6604ba",
+      "status": "初回",
+      "title": "みなし譲渡の場合の時価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/14/09.htm"
+    },
+    {
+      "file": "archive/objects/c0/c01972ff61ece6ab00a01fa7ab533a72a448aefb0ded672a150e3b8a5f4df818.html",
+      "sha256": "c01972ff61ece6ab00a01fa7ab533a72a448aefb0ded672a150e3b8a5f4df818",
+      "status": "初回",
+      "title": "免税期間の資産の譲渡に係る対価の返還等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/15/01.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d322065a4577823a34ec61817e9ecd32ce368e9341628e66bf7ecf0a7125823.html",
+      "sha256": "6d322065a4577823a34ec61817e9ecd32ce368e9341628e66bf7ecf0a7125823",
+      "status": "初回",
+      "title": "消費者に対するキャッシュバックサービスの課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/15/02.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b969523070865899890fd4cd959f676535e5165503aa5e719c9ad0f6d2e4a5b.html",
+      "sha256": "2b969523070865899890fd4cd959f676535e5165503aa5e719c9ad0f6d2e4a5b",
+      "status": "初回",
+      "title": "課税資産の譲渡等に該当しない売掛債権の取得に係る貸倒れ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/15/03.htm"
+    },
+    {
+      "file": "archive/objects/5e/5e0f384604e569d1f7b3c0d7f90a2f0b062a9ca140050f48bc63de137edcc8de.html",
+      "sha256": "5e0f384604e569d1f7b3c0d7f90a2f0b062a9ca140050f48bc63de137edcc8de",
+      "status": "初回",
+      "title": "輸入物品について海外の購入先から受ける割戻し｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/15/04.htm"
+    },
+    {
+      "file": "archive/objects/49/4916927b3d41369e3edc1315026560e40eb9e6fc06da3375462fe57051ada461.html",
+      "sha256": "4916927b3d41369e3edc1315026560e40eb9e6fc06da3375462fe57051ada461",
+      "status": "初回",
+      "title": "メーカークーポン広告の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/15/05.htm"
+    },
+    {
+      "file": "archive/objects/06/069c869d355b3979fe63f52cebaf06bfad0791839f3fa7558c97adf535571c01.html",
+      "sha256": "069c869d355b3979fe63f52cebaf06bfad0791839f3fa7558c97adf535571c01",
+      "status": "初回",
+      "title": "新株発行費用等についての仕入税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/01.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb3089ca11c5f7a726ed89ca0c40222e2deefa55dddaf22c2cbe676e6bf3d420.html",
+      "sha256": "bb3089ca11c5f7a726ed89ca0c40222e2deefa55dddaf22c2cbe676e6bf3d420",
+      "status": "初回",
+      "title": "野球場のシーズン予約席料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/02.htm"
+    },
+    {
+      "file": "archive/objects/34/34dc3f25759ae04f1bcda457719e3f9c6228e8f81178782e9eccb41449b1a737.html",
+      "sha256": "34dc3f25759ae04f1bcda457719e3f9c6228e8f81178782e9eccb41449b1a737",
+      "status": "初回",
+      "title": "給与とされた交通費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/03.htm"
+    },
+    {
+      "file": "archive/objects/de/deb25d953f9bb7ac1bdbb27b8e720b2e3eeab4894c416331df68c2079ea6538f.html",
+      "sha256": "deb25d953f9bb7ac1bdbb27b8e720b2e3eeab4894c416331df68c2079ea6538f",
+      "status": "初回",
+      "title": "通勤手当、住居手当｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/04.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b8e1ac7a7bf019fce584695d1fd3334806c6a127a9cbcb6432e3c0e6996a9fa.html",
+      "sha256": "2b8e1ac7a7bf019fce584695d1fd3334806c6a127a9cbcb6432e3c0e6996a9fa",
+      "status": "初回",
+      "title": "単身赴任手当等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/05.htm"
+    },
+    {
+      "file": "archive/objects/fd/fd0bef43458d95697b6fdffabe1336738c0ac38a07b0a7471bdc5eb0187cd359.html",
+      "sha256": "fd0bef43458d95697b6fdffabe1336738c0ac38a07b0a7471bdc5eb0187cd359",
+      "status": "初回",
+      "title": "社員の通信教育費を負担するときの仕入税額控除の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/07.htm"
+    },
+    {
+      "file": "archive/objects/82/825756e644ddf4f84bf9d101a491a4d666d592a758273ee7703ccb911ddb370b.html",
+      "sha256": "825756e644ddf4f84bf9d101a491a4d666d592a758273ee7703ccb911ddb370b",
+      "status": "初回",
+      "title": "大学で行う社員研修の授業料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/09.htm"
+    },
+    {
+      "file": "archive/objects/f8/f8a9e27fad6abbf70db08906c3de848dd430b48802e9eac21b4f92f70423fcf6.html",
+      "sha256": "f8a9e27fad6abbf70db08906c3de848dd430b48802e9eac21b4f92f70423fcf6",
+      "status": "初回",
+      "title": "会社が負担する社員の食事代金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/16/10.htm"
+    }
+  ],
+  "total": 4152
+}

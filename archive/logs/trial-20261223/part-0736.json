@@ -1,0 +1,146 @@
+{
+  "pending": 2233,
+  "results": [
+    {
+      "file": "archive/objects/b3/b348c502d0e650d03297a2cfeedd10d8ad0923dec785fdfbbff6048ff38c6157.pdf",
+      "sha256": "b348c502d0e650d03297a2cfeedd10d8ad0923dec785fdfbbff6048ff38c6157",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/070111/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/d8/d8f241b6b2481f5b0e6c0d635a03d1d4edf16e10ec47dc86240c7f195cc5f804.pdf",
+      "sha256": "d8f241b6b2481f5b0e6c0d635a03d1d4edf16e10ec47dc86240c7f195cc5f804",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/070111/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/d7/d7488f19167b682fb11a36690c4f3d2a9858965898947cb317fa3e07759b1ab0.pdf",
+      "sha256": "d7488f19167b682fb11a36690c4f3d2a9858965898947cb317fa3e07759b1ab0",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/070111/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e1fe255ab5f920c9b3de813b307b5bb7c87bf1bc125b883bdb7fefa68ef2d0b1.pdf",
+      "sha256": "e1fe255ab5f920c9b3de813b307b5bb7c87bf1bc125b883bdb7fefa68ef2d0b1",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/070111/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/bf/bf7ebc374d847a197a828810c5b27cd912dc2d9cce2a2ab0e1a7f87762ba43da.pdf",
+      "sha256": "bf7ebc374d847a197a828810c5b27cd912dc2d9cce2a2ab0e1a7f87762ba43da",
+      "status": "初回",
+      "title": "sanko1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/061013-2/pdf/sanko1.pdf"
+    },
+    {
+      "file": "archive/objects/02/023a19fe97b2dca5844629be726b7ecba19b6fcc2550ad838c71de3316b77a1a.pdf",
+      "sha256": "023a19fe97b2dca5844629be726b7ecba19b6fcc2550ad838c71de3316b77a1a",
+      "status": "初回",
+      "title": "sanko2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/061013-2/pdf/sanko2.pdf"
+    },
+    {
+      "file": "archive/objects/82/822b2600ae20f5c5decb77e591f9c274388454d9622b706e8f812dd7115a433b.pdf",
+      "sha256": "822b2600ae20f5c5decb77e591f9c274388454d9622b706e8f812dd7115a433b",
+      "status": "初回",
+      "title": "sanko3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/061013-2/pdf/sanko3.pdf"
+    },
+    {
+      "file": "archive/objects/21/217dd4b1d8e8dfe77e08025c52e9bf18f9963522dd991d1b92fa39e4370bd4bc.pdf",
+      "sha256": "217dd4b1d8e8dfe77e08025c52e9bf18f9963522dd991d1b92fa39e4370bd4bc",
+      "status": "初回",
+      "title": "sanko4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/061013-2/pdf/sanko4.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4d1411755c93e0a9f1235adc0a351422eb4aa457c15428129537adac51392665.pdf",
+      "sha256": "4d1411755c93e0a9f1235adc0a351422eb4aa457c15428129537adac51392665",
+      "status": "初回",
+      "title": "sanko5.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/061013-2/pdf/sanko5.pdf"
+    },
+    {
+      "file": "archive/objects/42/4224beed8d9a91fa8cdcf41109cde4025eef518dbfbbf8db96c02fa612e5da0e.pdf",
+      "sha256": "4224beed8d9a91fa8cdcf41109cde4025eef518dbfbbf8db96c02fa612e5da0e",
+      "status": "初回",
+      "title": "sanko1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/sanko1.pdf"
+    },
+    {
+      "file": "archive/objects/93/933a97f9c06e6398cb221fc58f0aa67bd368775a7a5cc732b32b2e0ff1ed74f5.pdf",
+      "sha256": "933a97f9c06e6398cb221fc58f0aa67bd368775a7a5cc732b32b2e0ff1ed74f5",
+      "status": "初回",
+      "title": "sanko2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/sanko2.pdf"
+    },
+    {
+      "file": "archive/objects/3f/3f57e16c5debb017c161b43ee762f2f9e16ae174b8aef40108dc76c995056e9a.pdf",
+      "sha256": "3f57e16c5debb017c161b43ee762f2f9e16ae174b8aef40108dc76c995056e9a",
+      "status": "初回",
+      "title": "sanko3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/sanko3.pdf"
+    },
+    {
+      "file": "archive/objects/bb/bbb57692c8c3c24d7d9a2e265fc417382ed92765395f3f685557e08c8bbbeba7.pdf",
+      "sha256": "bbb57692c8c3c24d7d9a2e265fc417382ed92765395f3f685557e08c8bbbeba7",
+      "status": "初回",
+      "title": "sanko4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/sanko4.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0e61ac459f4a8ab5797389d42179a2f71295304cdd112b14418c91d77941946d.pdf",
+      "sha256": "0e61ac459f4a8ab5797389d42179a2f71295304cdd112b14418c91d77941946d",
+      "status": "初回",
+      "title": "sanko5.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/sanko5.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2df507ed6bf55762367a233e91b8f569dbeec24c96143e3c5892a2090206d4e2.html",
+      "sha256": "2df507ed6bf55762367a233e91b8f569dbeec24c96143e3c5892a2090206d4e2",
+      "status": "初回",
+      "title": "類似業種比準価額計算上の業種目及び業種目別株価等（平成17年分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/060113-3/02.htm"
+    },
+    {
+      "file": "archive/objects/92/9236efebda5c896352d28214ed16637d65f5ade97e3fd1ac1a693e30e6c23cbd.html",
+      "sha256": "9236efebda5c896352d28214ed16637d65f5ade97e3fd1ac1a693e30e6c23cbd",
+      "status": "初回",
+      "title": "類似業種比準価額計算上の業種目及び業種目別株価等 （平成17年分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/060113-3/03.htm"
+    },
+    {
+      "file": "archive/objects/fb/fba021e425345e428a1603e06c9a46f352009e9948a21480ba3705cb0fd587f8.html",
+      "sha256": "fba021e425345e428a1603e06c9a46f352009e9948a21480ba3705cb0fd587f8",
+      "status": "初回",
+      "title": "類似業種比準価額計算上の業種目及び業種目別株価等（平成17年分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/060113-3/04.htm"
+    },
+    {
+      "file": "archive/objects/28/289963af45b5ca259248309da242c650c59fb4eeab5614de867e43ce34f454d0.html",
+      "sha256": "289963af45b5ca259248309da242c650c59fb4eeab5614de867e43ce34f454d0",
+      "status": "初回",
+      "title": "類似業種比準価額計算上の業種目及び業種目別株価等（平成17年分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/060113-3/05.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe1b4c6c24ff946a52f1d5af65213c46c308fbb526148a89eb2bbfc1ce2da6ae.html",
+      "sha256": "fe1b4c6c24ff946a52f1d5af65213c46c308fbb526148a89eb2bbfc1ce2da6ae",
+      "status": "初回",
+      "title": "類似業種比準価額計算上の業種目及び業種目別株価等（平成17年分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/060113-3/06.htm"
+    },
+    {
+      "file": "archive/objects/96/96a60399cfb70bac2f3033df229f6a36b154c167c4e7c81ff6001519c04e8834.html",
+      "sha256": "96a60399cfb70bac2f3033df229f6a36b154c167c4e7c81ff6001519c04e8834",
+      "status": "初回",
+      "title": "類似業種比準価額計算上の業種目及び業種目別株価等（平成17年分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/051214/02.htm"
+    }
+  ],
+  "total": 16928
+}

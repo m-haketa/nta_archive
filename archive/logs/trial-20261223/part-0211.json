@@ -1,0 +1,146 @@
+{
+  "pending": 3203,
+  "results": [
+    {
+      "file": "archive/objects/aa/aab57be76b2265b60e8a30a2ef989ca5518b4183625f67a2b52831b4ecfc1497.html",
+      "sha256": "aab57be76b2265b60e8a30a2ef989ca5518b4183625f67a2b52831b4ecfc1497",
+      "status": "初回",
+      "title": "第1款　購入した棚卸資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_01_01.htm"
+    },
+    {
+      "file": "archive/objects/ce/ce897d18b764254c542ee640d4f4889bbef7821296ed0c11cd5af47f2a453076.html",
+      "sha256": "ce897d18b764254c542ee640d4f4889bbef7821296ed0c11cd5af47f2a453076",
+      "status": "初回",
+      "title": "第2款　製造等に係る棚卸資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_01_02.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1ebb35639dfbc75e7a6cfd09dd42a76d902934fb1caec7961bc79eecd634090.html",
+      "sha256": "f1ebb35639dfbc75e7a6cfd09dd42a76d902934fb1caec7961bc79eecd634090",
+      "status": "初回",
+      "title": "第1款　原価法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_02_01.htm"
+    },
+    {
+      "file": "archive/objects/97/9705649916ebf81e8812cd635a95667fc28598e9e5672638f8fdf8967e9fc5cb.html",
+      "sha256": "9705649916ebf81e8812cd635a95667fc28598e9e5672638f8fdf8967e9fc5cb",
+      "status": "初回",
+      "title": "第2款　低価法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_02_02.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f6848ec98e8e49f41dc785ee893a3800e9d1e76e63675813a896ffbb4f66c09.html",
+      "sha256": "0f6848ec98e8e49f41dc785ee893a3800e9d1e76e63675813a896ffbb4f66c09",
+      "status": "初回",
+      "title": "第3款　評価の方法の選定及び変更｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_02_04.htm"
+    },
+    {
+      "file": "archive/objects/7d/7d57e55ea4fc44210fa0f801f3fc055ed8d5069a93246ccc149fb88094ff1698.html",
+      "sha256": "7d57e55ea4fc44210fa0f801f3fc055ed8d5069a93246ccc149fb88094ff1698",
+      "status": "初回",
+      "title": "第3節　原価差額の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_03.htm"
+    },
+    {
+      "file": "archive/objects/79/7991cb90bd2f7d6c54aac570a9675a280c09f20741cba1375d1f3f60eaca2ec8.html",
+      "sha256": "7991cb90bd2f7d6c54aac570a9675a280c09f20741cba1375d1f3f60eaca2ec8",
+      "status": "初回",
+      "title": "第4節　棚卸しの手続｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/05/05_04.htm"
+    },
+    {
+      "file": "archive/objects/d8/d89884defc034ee2225ea6741c683c724c63b2fdcb1035376e282d6ecd180404.html",
+      "sha256": "d89884defc034ee2225ea6741c683c724c63b2fdcb1035376e282d6ecd180404",
+      "status": "初回",
+      "title": "第1款　減価償却資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_01_01.htm"
+    },
+    {
+      "file": "archive/objects/20/2072ea50c9a0be4271b6bb6f7395bd103e94d6680af8b5ac9662a7cbe51ee006.html",
+      "sha256": "2072ea50c9a0be4271b6bb6f7395bd103e94d6680af8b5ac9662a7cbe51ee006",
+      "status": "初回",
+      "title": "第2款　少額の減価償却資産等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_01_02.htm"
+    },
+    {
+      "file": "archive/objects/ce/cec2ce0fbaa53e9e3ce01961c05b7283e62d1c3dde61a7cfac8183bacc3f1068.html",
+      "sha256": "cec2ce0fbaa53e9e3ce01961c05b7283e62d1c3dde61a7cfac8183bacc3f1068",
+      "status": "初回",
+      "title": "第2節　減価償却の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_02.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c5d8c4861833f3b4b9c61869c756855379b8c8ce116fdc8570732682a7da99b.html",
+      "sha256": "9c5d8c4861833f3b4b9c61869c756855379b8c8ce116fdc8570732682a7da99b",
+      "status": "初回",
+      "title": "第1款　固定資産の取得価額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_03_01.htm"
+    },
+    {
+      "file": "archive/objects/51/51ae77b44287be1cc90d8c6e754ad889e3239a64515aca76eca4105e73a42956.html",
+      "sha256": "51ae77b44287be1cc90d8c6e754ad889e3239a64515aca76eca4105e73a42956",
+      "status": "初回",
+      "title": "第2款　耐用年数の短縮｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_03_02.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9b027d1420c7d571deb3135c2bc958ca243089aed3b651b3c690ca517e6dff5.html",
+      "sha256": "e9b027d1420c7d571deb3135c2bc958ca243089aed3b651b3c690ca517e6dff5",
+      "status": "初回",
+      "title": "第1款　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_04_01.htm"
+    },
+    {
+      "file": "archive/objects/ce/ce7c125f00b4870978e20e49a785d78a8151b8a31e88b5b89c338c070a7cc772.html",
+      "sha256": "ce7c125f00b4870978e20e49a785d78a8151b8a31e88b5b89c338c070a7cc772",
+      "status": "初回",
+      "title": "第2款　償却方法を変更した場合の償却限度額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_04_02.htm"
+    },
+    {
+      "file": "archive/objects/a5/a50bfa5dad7b80c97f72fecd334b18579ee066ab71694fd940bc37962fac1edf.html",
+      "sha256": "a50bfa5dad7b80c97f72fecd334b18579ee066ab71694fd940bc37962fac1edf",
+      "status": "初回",
+      "title": "第3款　増加償却｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_04_03.htm"
+    },
+    {
+      "file": "archive/objects/43/4305c910416b4303317d77eb4767cea3d4726d723069ecda682d5367bdef933d.html",
+      "sha256": "4305c910416b4303317d77eb4767cea3d4726d723069ecda682d5367bdef933d",
+      "status": "初回",
+      "title": "第4款　償却累積額による償却限度額の特例の適用を受ける資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_04_05.htm"
+    },
+    {
+      "file": "archive/objects/20/208e107288eed599b5f4ffcb4c5d209026dfb4ac4e40689c0c0dd0976ff82396.html",
+      "sha256": "208e107288eed599b5f4ffcb4c5d209026dfb4ac4e40689c0c0dd0976ff82396",
+      "status": "初回",
+      "title": "第5節　償却費の損金経理｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_05.htm"
+    },
+    {
+      "file": "archive/objects/c3/c35900a1c0d84128c8775db95db71bafe3616a500f9b06ae009a0cd4013cef27.html",
+      "sha256": "c35900a1c0d84128c8775db95db71bafe3616a500f9b06ae009a0cd4013cef27",
+      "status": "初回",
+      "title": "第1款　鉱業用減価償却資産等の償却｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_06_01.htm"
+    },
+    {
+      "file": "archive/objects/d6/d67324d4499f30c84c13e33b731247651eccc00a8fbb370fa117eede99f4f259.html",
+      "sha256": "d67324d4499f30c84c13e33b731247651eccc00a8fbb370fa117eede99f4f259",
+      "status": "初回",
+      "title": "第2款　取替資産についての償却｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_06_02.htm"
+    },
+    {
+      "file": "archive/objects/e7/e71ff0449096d978d1504a44981bbcec05cd94718d926f9237a04fb83fb85bd9.html",
+      "sha256": "e71ff0449096d978d1504a44981bbcec05cd94718d926f9237a04fb83fb85bd9",
+      "status": "初回",
+      "title": "第3款　特別な償却率を適用する資産の償却｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/07/07_06_03.htm"
+    }
+  ],
+  "total": 7450
+}

@@ -1,0 +1,146 @@
+{
+  "pending": 3098,
+  "results": [
+    {
+      "file": "archive/objects/15/15a6b348882703482076c78489ad306810ffb9c3fe7baf70d4cf1b4067961e90.html",
+      "sha256": "15a6b348882703482076c78489ad306810ffb9c3fe7baf70d4cf1b4067961e90",
+      "status": "初回",
+      "title": "損失負担（支援）割合の合理性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/12.htm"
+    },
+    {
+      "file": "archive/objects/7f/7f4c8d17a1febb7c5df843b33f9f4490801cb8818558bc4e80a3ce3967ae816c.html",
+      "sha256": "7f4c8d17a1febb7c5df843b33f9f4490801cb8818558bc4e80a3ce3967ae816c",
+      "status": "初回",
+      "title": "支援者が複数いる場合の損失負担（支援）割合の合理性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/13.htm"
+    },
+    {
+      "file": "archive/objects/70/7073661531cdc1c9dbd75de1b09e53e3b593eb117aaec7c35d012c114a1bbc89.html",
+      "sha256": "7073661531cdc1c9dbd75de1b09e53e3b593eb117aaec7c35d012c114a1bbc89",
+      "status": "初回",
+      "title": "支援者によって支援方法が異なる場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/14.htm"
+    },
+    {
+      "file": "archive/objects/a6/a6351f701dab89194df22d8f59a5fc89a99d64ee90c61e49a8ff9ffebbdbed1b.html",
+      "sha256": "a6351f701dab89194df22d8f59a5fc89a99d64ee90c61e49a8ff9ffebbdbed1b",
+      "status": "初回",
+      "title": "大口の債権者（親会社）だけでなく一般の（小口）債権者も債権放棄する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/15.htm"
+    },
+    {
+      "file": "archive/objects/73/7374bcd5a3804449492d67f186ec4d4f7ea675bd37349bb66fc2fe8b6e07d4ee.html",
+      "sha256": "7374bcd5a3804449492d67f186ec4d4f7ea675bd37349bb66fc2fe8b6e07d4ee",
+      "status": "初回",
+      "title": "利害の対立する複数の支援者の合意により策定された再建計画｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/16.htm"
+    },
+    {
+      "file": "archive/objects/39/39f85838f1e82822880021ab4924e4b6c1acdf6bd307a23cf63fbef0b4112895.html",
+      "sha256": "39f85838f1e82822880021ab4924e4b6c1acdf6bd307a23cf63fbef0b4112895",
+      "status": "初回",
+      "title": "支援者が極少数である場合の支援者の合意｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/17.htm"
+    },
+    {
+      "file": "archive/objects/b8/b82824d9ac77dca49d70dbf10c03718148f8f368a2015b306d5f808c7e1cac6f.html",
+      "sha256": "b82824d9ac77dca49d70dbf10c03718148f8f368a2015b306d5f808c7e1cac6f",
+      "status": "初回",
+      "title": "子会社等の合併・営業譲渡が予定されている再建計画の相当な理由の検討｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/18.htm"
+    },
+    {
+      "file": "archive/objects/24/2403af75f032426239f64823639879e52e251c010e112cba2a08a36e19e92d2d.html",
+      "sha256": "2403af75f032426239f64823639879e52e251c010e112cba2a08a36e19e92d2d",
+      "status": "初回",
+      "title": "当期において累積欠損金を抱えることとなる子会社に対する支援｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/19.htm"
+    },
+    {
+      "file": "archive/objects/60/60aa606d9eea1550cf9107bab18d3d5d9bf5954bb769a74382a1c107de036d2c.html",
+      "sha256": "60aa606d9eea1550cf9107bab18d3d5d9bf5954bb769a74382a1c107de036d2c",
+      "status": "初回",
+      "title": "不確定なままの再建計画に基づく要支援額の合理性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/20.htm"
+    },
+    {
+      "file": "archive/objects/64/6403c0c76f168777c2dc42019f8c2ba76f1f274b3e740a9441767c4a97b5ed3b.html",
+      "sha256": "6403c0c76f168777c2dc42019f8c2ba76f1f274b3e740a9441767c4a97b5ed3b",
+      "status": "初回",
+      "title": "被支援者に対する要支援額の算定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/21.htm"
+    },
+    {
+      "file": "archive/objects/c8/c8fe1f7ee4fc5c77b5deede36e4721c6ea110534c507a26c62eac85c1cb9112d.html",
+      "sha256": "c8fe1f7ee4fc5c77b5deede36e4721c6ea110534c507a26c62eac85c1cb9112d",
+      "status": "初回",
+      "title": "被支援者による自己努力の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/22.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9751a212dbca27a0f6d40a515d2688c5d0bdfbc3ea973413e6d6375b6a24429.html",
+      "sha256": "b9751a212dbca27a0f6d40a515d2688c5d0bdfbc3ea973413e6d6375b6a24429",
+      "status": "初回",
+      "title": "再建管理の有無｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/23.htm"
+    },
+    {
+      "file": "archive/objects/7d/7da02054179f3b7704f345b2cce2690723c54a14c2c029447d6279bf2be230de.html",
+      "sha256": "7da02054179f3b7704f345b2cce2690723c54a14c2c029447d6279bf2be230de",
+      "status": "初回",
+      "title": "支援方法が異なる場合の支援者の範囲の相当性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/24.htm"
+    },
+    {
+      "file": "archive/objects/1e/1efa340f84b3fe700bae50e51342aa91b594de6703d4ecb90e3cc405ed59cf0e.html",
+      "sha256": "1efa340f84b3fe700bae50e51342aa91b594de6703d4ecb90e3cc405ed59cf0e",
+      "status": "初回",
+      "title": "再建計画の策定中にやむを得ず行う支援の合理性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/25.htm"
+    },
+    {
+      "file": "archive/objects/86/8659d959abf0b0f4ae346ab700ac371c849bfe5a1cd7ddb42bd2421e9cb8dcdf.html",
+      "sha256": "8659d959abf0b0f4ae346ab700ac371c849bfe5a1cd7ddb42bd2421e9cb8dcdf",
+      "status": "初回",
+      "title": "親会社が毎期行う貸付債権の一部放棄による経済的利益の供与｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/26.htm"
+    },
+    {
+      "file": "archive/objects/02/02bc6683c371ffea1017a49fc73871367914b4c1777ad3f2e5701c9cb947eb9e.html",
+      "sha256": "02bc6683c371ffea1017a49fc73871367914b4c1777ad3f2e5701c9cb947eb9e",
+      "status": "初回",
+      "title": "経営権の譲渡に伴う債権放棄による経済的利益の供与｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/27.htm"
+    },
+    {
+      "file": "archive/objects/76/766129f0ccd0d9658bfc6ba1efee2bca61dace6583c7968fa6c4e7e245e74b92.html",
+      "sha256": "766129f0ccd0d9658bfc6ba1efee2bca61dace6583c7968fa6c4e7e245e74b92",
+      "status": "初回",
+      "title": "完全支配関係にある内国法人間の支援損について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/28.htm"
+    },
+    {
+      "file": "archive/objects/29/29450645a4a29db7b583b60af438f5b62659d877140b92448f45e52956086ef2.html",
+      "sha256": "29450645a4a29db7b583b60af438f5b62659d877140b92448f45e52956086ef2",
+      "status": "初回",
+      "title": "特別勘定を設けて圧縮記帳した買換資産を先行取得資産として圧縮記帳することの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/13/29.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a20275347b41b5149f60a7001a181d48c14c78397369cd07d200e8b8a7ae8a4.html",
+      "sha256": "9a20275347b41b5149f60a7001a181d48c14c78397369cd07d200e8b8a7ae8a4",
+      "status": "初回",
+      "title": "特定調停において弁済期限の延長等が行われた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/14/01.htm"
+    },
+    {
+      "file": "archive/objects/7d/7db1bff53de420e238a28687f30bd3d460a57b2c518d94a9a63e3d26f3834034.html",
+      "sha256": "7db1bff53de420e238a28687f30bd3d460a57b2c518d94a9a63e3d26f3834034",
+      "status": "初回",
+      "title": "貸倒損失に該当する債権放棄（特定調停）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/14/02.htm"
+    }
+  ],
+  "total": 4145
+}

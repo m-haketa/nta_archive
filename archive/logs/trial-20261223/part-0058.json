@@ -1,0 +1,146 @@
+{
+  "pending": 2960,
+  "results": [
+    {
+      "file": "archive/objects/14/1400feae20aa92ce0e556f124313e68e0089291d529e761756ce54c55efe3bfb.html",
+      "sha256": "1400feae20aa92ce0e556f124313e68e0089291d529e761756ce54c55efe3bfb",
+      "status": "初回",
+      "title": "確定申告書の提出期限の延長特例法人に係る無申告加算税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/32/01.htm"
+    },
+    {
+      "file": "archive/objects/78/78b9d7fb216e8d65e9d19ca5772b84f2f432852f87f3b33303bcc0ede8d2c8d8.html",
+      "sha256": "78b9d7fb216e8d65e9d19ca5772b84f2f432852f87f3b33303bcc0ede8d2c8d8",
+      "status": "初回",
+      "title": "資本関係がグループ内で完結している場合の完全支配関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/01.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9782843e57c473ba6bf9ed123a523dd625c45c4d0844aa19ab6e12e9bcce368.html",
+      "sha256": "b9782843e57c473ba6bf9ed123a523dd625c45c4d0844aa19ab6e12e9bcce368",
+      "status": "初回",
+      "title": "事業関連性要件における相互に関連するものについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/02.htm"
+    },
+    {
+      "file": "archive/objects/c3/c3ffb2034a0c2261d837d8b0c1008afaec0b558045b3891d43e31f6cc7b1cb60.html",
+      "sha256": "c3ffb2034a0c2261d837d8b0c1008afaec0b558045b3891d43e31f6cc7b1cb60",
+      "status": "初回",
+      "title": "特定役員引継要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/03.htm"
+    },
+    {
+      "file": "archive/objects/2b/2bfead49f19f4735aa3977ea7d74db48f6f30c892906d5a32b216428f568ff79.html",
+      "sha256": "2bfead49f19f4735aa3977ea7d74db48f6f30c892906d5a32b216428f568ff79",
+      "status": "初回",
+      "title": "事業規模要件における「これらに準ずるもの」｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/04.htm"
+    },
+    {
+      "file": "archive/objects/d8/d8a35936bf661039344d5a8825c18e68a2165d38999443ac934d185c9b3eab37.html",
+      "sha256": "d8a35936bf661039344d5a8825c18e68a2165d38999443ac934d185c9b3eab37",
+      "status": "初回",
+      "title": "持株会社と事業会社が合併する場合の事業関連性の判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/05.htm"
+    },
+    {
+      "file": "archive/objects/ab/abb9cf1910b3fdb6950ae36476d09deecf78eba9af151586137efd62a490b449.html",
+      "sha256": "abb9cf1910b3fdb6950ae36476d09deecf78eba9af151586137efd62a490b449",
+      "status": "初回",
+      "title": "分割後に分割承継法人が上場する場合の株式継続保有要件について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/06.htm"
+    },
+    {
+      "file": "archive/objects/3b/3b626d7a630599d2d545a5ee8c948ca52b23425e6495c03547b9844231a934f6.html",
+      "sha256": "3b626d7a630599d2d545a5ee8c948ca52b23425e6495c03547b9844231a934f6",
+      "status": "初回",
+      "title": "企業グループ内の分割型分割における株式の保有関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/07.htm"
+    },
+    {
+      "file": "archive/objects/8c/8c769e81b8178c9b1b2f3e57058addc77312a383c45e02c63bde8c0d95da0441.html",
+      "sha256": "8c769e81b8178c9b1b2f3e57058addc77312a383c45e02c63bde8c0d95da0441",
+      "status": "初回",
+      "title": "分割後に分割法人が解散することが予定されている場合における適格要件の判定について（支配関係継続要件）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/08.htm"
+    },
+    {
+      "file": "archive/objects/d8/d8d21557e9476eb52c9e6ce179f62f45087bc3374494719769f043daf263d16f.html",
+      "sha256": "d8d21557e9476eb52c9e6ce179f62f45087bc3374494719769f043daf263d16f",
+      "status": "初回",
+      "title": "合併法人と被合併法人との間に「当事者間の完全支配関係」と「法人相互の完全支配関係」のいずれにも該当する関係がある場合の適格判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/09.htm"
+    },
+    {
+      "file": "archive/objects/6e/6ee88903fa809332a4025c568fd5556f60c68b6a5a2e15cb8274b3ce7afd4922.html",
+      "sha256": "6ee88903fa809332a4025c568fd5556f60c68b6a5a2e15cb8274b3ce7afd4922",
+      "status": "初回",
+      "title": "新設合併の登記が遅れた場合の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/10.htm"
+    },
+    {
+      "file": "archive/objects/08/082d8200fe0990ce46402964abdde1a50d2194843215038f11a12e79788085f1.html",
+      "sha256": "082d8200fe0990ce46402964abdde1a50d2194843215038f11a12e79788085f1",
+      "status": "初回",
+      "title": "合併法人と被合併法人との間に「当事者間の完全支配関係」と「法人相互の支配関係」のいずれにも該当する関係がある場合の適格要件の適用関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/11.htm"
+    },
+    {
+      "file": "archive/objects/a7/a7b28fb96a8498a7321c26c738b834433c36d4f30c1e29de5a99c96b9498d0cc.html",
+      "sha256": "a7b28fb96a8498a7321c26c738b834433c36d4f30c1e29de5a99c96b9498d0cc",
+      "status": "初回",
+      "title": "特定役員引継要件（みなし役員）の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/12.htm"
+    },
+    {
+      "file": "archive/objects/95/95586b7decc8aacfdf780d0afd108a56679051cb40715763e9c3d2f03deb6ba8.html",
+      "sha256": "95586b7decc8aacfdf780d0afd108a56679051cb40715763e9c3d2f03deb6ba8",
+      "status": "初回",
+      "title": "現物出資と金銭出資が同時に行われる場合の適格判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/13.htm"
+    },
+    {
+      "file": "archive/objects/c3/c3c3d3a485bbbb1377a879bda2ea897284574b51b7b160ab9a7bff8ee5b840c0.html",
+      "sha256": "c3c3d3a485bbbb1377a879bda2ea897284574b51b7b160ab9a7bff8ee5b840c0",
+      "status": "初回",
+      "title": "株式移転における特定役員継続要件の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/14.htm"
+    },
+    {
+      "file": "archive/objects/84/84048a16e20b702f1c6f613dd710e673633b97847e480b6d3be7e4d40e1435af.html",
+      "sha256": "84048a16e20b702f1c6f613dd710e673633b97847e480b6d3be7e4d40e1435af",
+      "status": "初回",
+      "title": "一般財団法人間の合併に対する適格判定における「事業関連性要件」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/15.htm"
+    },
+    {
+      "file": "archive/objects/b8/b823b450a9882b7792cde7f27bb20ee60ebf5582f3064d88d98e6d7762984d08.html",
+      "sha256": "b823b450a9882b7792cde7f27bb20ee60ebf5582f3064d88d98e6d7762984d08",
+      "status": "初回",
+      "title": "一般財団法人間において適格合併を行った場合の青色欠損金額の引継ぎ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/16.htm"
+    },
+    {
+      "file": "archive/objects/20/20b4d3571c6a35c542bbc289749c5704e2aaf7411e50b3a3f59fc7925d760b99.html",
+      "sha256": "20b4d3571c6a35c542bbc289749c5704e2aaf7411e50b3a3f59fc7925d760b99",
+      "status": "初回",
+      "title": "株式の保有関係が変更している場合の青色欠損金額の引継ぎ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/17.htm"
+    },
+    {
+      "file": "archive/objects/37/375e850e4d88dc2cd9bff95cce474c940de12c44e48bcb76a919d59abc70e02d.html",
+      "sha256": "375e850e4d88dc2cd9bff95cce474c940de12c44e48bcb76a919d59abc70e02d",
+      "status": "初回",
+      "title": "合併が行われた場合の棚卸資産の評価方法（合併法人の評価方法に合わせる場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/18.htm"
+    },
+    {
+      "file": "archive/objects/31/31b172897955b31835516c7639818f9abfccef1b8c262e954b44cd7a87fa4a3b.html",
+      "sha256": "31b172897955b31835516c7639818f9abfccef1b8c262e954b44cd7a87fa4a3b",
+      "status": "初回",
+      "title": "適格合併により移転を受けた減価償却資産に係る耐用年数｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/19.htm"
+    }
+  ],
+  "total": 4147
+}

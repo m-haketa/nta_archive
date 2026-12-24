@@ -1,0 +1,146 @@
+{
+  "pending": 4577,
+  "results": [
+    {
+      "file": "archive/objects/e0/e0909e7215cc4da4e416cb54f91eb79967676c6d2dfb453eba66405d76a6425a.pdf",
+      "sha256": "e0909e7215cc4da4e416cb54f91eb79967676c6d2dfb453eba66405d76a6425a",
+      "status": "初回",
+      "title": "youshiki_074.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_074.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7c99092d1c46c44a82231473d697c9748cd031294022e1c6fbb0e88d656fbf5b.pdf",
+      "sha256": "7c99092d1c46c44a82231473d697c9748cd031294022e1c6fbb0e88d656fbf5b",
+      "status": "初回",
+      "title": "youryou_074.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_074.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0c166c900298f2f4cf5b1756939336fc559613364503ac03e556bc98b10e3660.pdf",
+      "sha256": "0c166c900298f2f4cf5b1756939336fc559613364503ac03e556bc98b10e3660",
+      "status": "初回",
+      "title": "youshiki_077.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_077.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8edadbd0979fd88b648ffbffeaea123e07cad262504cc4799ab77bbd47ffd7b3.pdf",
+      "sha256": "8edadbd0979fd88b648ffbffeaea123e07cad262504cc4799ab77bbd47ffd7b3",
+      "status": "初回",
+      "title": "youshiki_081.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_081.pdf"
+    },
+    {
+      "file": "archive/objects/03/031274394703f0e411b4044686f601958c4d873a85be0568e9cc571903962589.pdf",
+      "sha256": "031274394703f0e411b4044686f601958c4d873a85be0568e9cc571903962589",
+      "status": "初回",
+      "title": "youryou_081.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_081.pdf"
+    },
+    {
+      "file": "archive/objects/88/8852178359170616702b8194beb7b2238ea2a5fcbcda18356dbb6ec07e9aa25a.pdf",
+      "sha256": "8852178359170616702b8194beb7b2238ea2a5fcbcda18356dbb6ec07e9aa25a",
+      "status": "初回",
+      "title": "youshiki_082.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_082.pdf"
+    },
+    {
+      "file": "archive/objects/62/6277ebeb080def86707a92e0a6ac1c292fd24156cf685dee4caf649bd60ba966.pdf",
+      "sha256": "6277ebeb080def86707a92e0a6ac1c292fd24156cf685dee4caf649bd60ba966",
+      "status": "初回",
+      "title": "youryou_082.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_082.pdf"
+    },
+    {
+      "file": "archive/objects/48/48e667acf8b0ed8c2aa42b944b4b72c64102cfb31673be8fd2975fcbc8a816d3.pdf",
+      "sha256": "48e667acf8b0ed8c2aa42b944b4b72c64102cfb31673be8fd2975fcbc8a816d3",
+      "status": "初回",
+      "title": "youshiki_083.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_083.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b3a99da77a40cec9ebe1c727c1abe8d5175dc9d4495aa7ee994ee414bd028f66.pdf",
+      "sha256": "b3a99da77a40cec9ebe1c727c1abe8d5175dc9d4495aa7ee994ee414bd028f66",
+      "status": "初回",
+      "title": "youryou_083.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_083.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9e45797e80347df3a3f8be049dc98ee64eaed62a59480b76b65de108e2f01e9e.pdf",
+      "sha256": "9e45797e80347df3a3f8be049dc98ee64eaed62a59480b76b65de108e2f01e9e",
+      "status": "初回",
+      "title": "youshiki_084.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_084.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4d1cf3b3f34ffba99247d9909b10874b42aeced315bd150ac58ab83959cff913.pdf",
+      "sha256": "4d1cf3b3f34ffba99247d9909b10874b42aeced315bd150ac58ab83959cff913",
+      "status": "初回",
+      "title": "youryou_084.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_084.pdf"
+    },
+    {
+      "file": "archive/objects/31/31639d0a7da756c785707425b3bbb3b13358a7c3b5206cbc0805cc5244978528.pdf",
+      "sha256": "31639d0a7da756c785707425b3bbb3b13358a7c3b5206cbc0805cc5244978528",
+      "status": "初回",
+      "title": "youshiki_085.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_085.pdf"
+    },
+    {
+      "file": "archive/objects/52/524ac9f53620ef0f1783646147539c9c04257a53bc995e98ab1c641054af434a.pdf",
+      "sha256": "524ac9f53620ef0f1783646147539c9c04257a53bc995e98ab1c641054af434a",
+      "status": "初回",
+      "title": "youryou_085.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_085.pdf"
+    },
+    {
+      "file": "archive/objects/85/850c6b7dd492ec4d2e8cdf7779a3a8b04a425604eee5dd8af602f84a44587ead.pdf",
+      "sha256": "850c6b7dd492ec4d2e8cdf7779a3a8b04a425604eee5dd8af602f84a44587ead",
+      "status": "初回",
+      "title": "youshiki_086.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_086.pdf"
+    },
+    {
+      "file": "archive/objects/cd/cd1c10a41bfc971afc793ad4cdcda5951ad7d2bab2bb4c917e485eef2d9c5725.pdf",
+      "sha256": "cd1c10a41bfc971afc793ad4cdcda5951ad7d2bab2bb4c917e485eef2d9c5725",
+      "status": "初回",
+      "title": "youryou_086.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youryou_086.pdf"
+    },
+    {
+      "file": "archive/objects/20/202cbec1c83cb573aeb19bdf0a6dbfab7b1c971d3f7645dee43bdafcd86806c3.pdf",
+      "sha256": "202cbec1c83cb573aeb19bdf0a6dbfab7b1c971d3f7645dee43bdafcd86806c3",
+      "status": "初回",
+      "title": "youshiki_087.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_087.pdf"
+    },
+    {
+      "file": "archive/objects/ab/ab987126e740b5b16f94bdac8918009d83deab1924d5de7436e21e94426ecb6c.pdf",
+      "sha256": "ab987126e740b5b16f94bdac8918009d83deab1924d5de7436e21e94426ecb6c",
+      "status": "初回",
+      "title": "youshiki_088.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_088.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a10547acf342fba375469b46ecb3679f1f3bfc0820658c83b94091363878f8e2.pdf",
+      "sha256": "a10547acf342fba375469b46ecb3679f1f3bfc0820658c83b94091363878f8e2",
+      "status": "初回",
+      "title": "youshiki_089.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_089.pdf"
+    },
+    {
+      "file": "archive/objects/60/60fd02d8fbf67901f6593b883a7dd3601e3dfbac01c75befbc6fd4c268b59ec4.pdf",
+      "sha256": "60fd02d8fbf67901f6593b883a7dd3601e3dfbac01c75befbc6fd4c268b59ec4",
+      "status": "初回",
+      "title": "youshiki_090.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_090.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c05581452ba08fcc25fa1c8d51f25bb983c69c01d7e7f2e145560ae1a032c53f.pdf",
+      "sha256": "c05581452ba08fcc25fa1c8d51f25bb983c69c01d7e7f2e145560ae1a032c53f",
+      "status": "初回",
+      "title": "youshiki_091.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf2/youshiki_091.pdf"
+    }
+  ],
+  "total": 15572
+}

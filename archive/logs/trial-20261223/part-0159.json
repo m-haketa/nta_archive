@@ -1,0 +1,146 @@
+{
+  "pending": 3890,
+  "results": [
+    {
+      "file": "archive/objects/a2/a261b111f772d902ac35cbfb64c2b8f9894ca476064b0ad78a8b3e0db598dc45.pdf",
+      "sha256": "a261b111f772d902ac35cbfb64c2b8f9894ca476064b0ad78a8b3e0db598dc45",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/210225/02.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4d8a7d323237b14b45bbc0f90759b8934abad68f2f7951aae204bb5e278cba25.html",
+      "sha256": "4d8a7d323237b14b45bbc0f90759b8934abad68f2f7951aae204bb5e278cba25",
+      "status": "初回",
+      "title": "「中小企業の事業再生等に関するガイドライン（再生型私的整理手続）」に基づき策定された事業再生計画により債権放棄等が行われた場合の税務上の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311/besshi.htm"
+    },
+    {
+      "file": "archive/objects/14/14407fab14b7180f6009650a6aedc0cd9c8f5f268efeee90cd190cb9157fe985.pdf",
+      "sha256": "14407fab14b7180f6009650a6aedc0cd9c8f5f268efeee90cd190cb9157fe985",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311/01.pdf"
+    },
+    {
+      "file": "archive/objects/be/befd8d8ea953f564d85722f52891ea1c65f3c1cc08debfdc66a46d7927004137.pdf",
+      "sha256": "befd8d8ea953f564d85722f52891ea1c65f3c1cc08debfdc66a46d7927004137",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311/02.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b3aaf903e9541bba97221499d325dcbb86079552defedb804a674e4573a93cc6.pdf",
+      "sha256": "b3aaf903e9541bba97221499d325dcbb86079552defedb804a674e4573a93cc6",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311/03.pdf"
+    },
+    {
+      "file": "archive/objects/9d/9dff07e2b2754432a40fc0df553ca9fb9053aa518b7460a6e9d5bceeeab6fdee.pdf",
+      "sha256": "9dff07e2b2754432a40fc0df553ca9fb9053aa518b7460a6e9d5bceeeab6fdee",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311/04.pdf"
+    },
+    {
+      "file": "archive/objects/06/067f09ff9e2e7ad343573e621780d55e9489fdb4dd17812fc11aaa718950a09f.html",
+      "sha256": "067f09ff9e2e7ad343573e621780d55e9489fdb4dd17812fc11aaa718950a09f",
+      "status": "初回",
+      "title": "「中小企業の事業再生等に関するガイドライン（廃業型私的整理手続）」に基づき策定された弁済計画により債権放棄が行われた場合の税務上の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311_02/besshi.htm"
+    },
+    {
+      "file": "archive/objects/b4/b41e24a61a8c77ae31683c301007cb79547f1f0de778561e71a3064054e95e09.pdf",
+      "sha256": "b41e24a61a8c77ae31683c301007cb79547f1f0de778561e71a3064054e95e09",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311_02/01.pdf"
+    },
+    {
+      "file": "archive/objects/9a/9ac52366187e2ed6f63a4b9b80c6cdfb8cd13a50466df3a60abfa271f53af3a2.pdf",
+      "sha256": "9ac52366187e2ed6f63a4b9b80c6cdfb8cd13a50466df3a60abfa271f53af3a2",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311_02/02.pdf"
+    },
+    {
+      "file": "archive/objects/f0/f09135e74d464176d70b3673a37ee1de7117e786f9b1b327b6d82f8faa059225.pdf",
+      "sha256": "f09135e74d464176d70b3673a37ee1de7117e786f9b1b327b6d82f8faa059225",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311_02/03.pdf"
+    },
+    {
+      "file": "archive/objects/59/5957e3011a38a2e3691ee98f80f4937c7d0e5ea282041fb0d7a3fcf2940c9629.pdf",
+      "sha256": "5957e3011a38a2e3691ee98f80f4937c7d0e5ea282041fb0d7a3fcf2940c9629",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311_02/04.pdf"
+    },
+    {
+      "file": "archive/objects/ec/ec66c8a4d3656b9caf2dcdd35886ef4a4616452a1a041f494cb1e0491a6ed4ca.html",
+      "sha256": "ec66c8a4d3656b9caf2dcdd35886ef4a4616452a1a041f494cb1e0491a6ed4ca",
+      "status": "初回",
+      "title": "中小企業活性化協議会の「中小企業活性化協議会実施基本要領」に基づき策定された再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/besshi.htm"
+    },
+    {
+      "file": "archive/objects/ce/cece7a86b114138d399a257941000493e5308c3206d906e007bd3529d63c5a56.pdf",
+      "sha256": "cece7a86b114138d399a257941000493e5308c3206d906e007bd3529d63c5a56",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/01.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e1fe7f00d8b77f0b1f90ae5914282736ce63c19387a163898cbfff3f3cfa3d22.pdf",
+      "sha256": "e1fe7f00d8b77f0b1f90ae5914282736ce63c19387a163898cbfff3f3cfa3d22",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/02.pdf"
+    },
+    {
+      "file": "archive/objects/39/3919bf1749de985522ffb6dff2184c3178876c1b20dd59c472d5e9483eca7c5a.pdf",
+      "sha256": "3919bf1749de985522ffb6dff2184c3178876c1b20dd59c472d5e9483eca7c5a",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/03.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7d9b7245b179c4ff814df82ae5bcc30110191b56361fe8732018701dcccd607a.pdf",
+      "sha256": "7d9b7245b179c4ff814df82ae5bcc30110191b56361fe8732018701dcccd607a",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/04.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0ffb765b41b000d5eafb5e139248f748d7d7c67c985b0f81e3db226332358cbc.pdf",
+      "sha256": "0ffb765b41b000d5eafb5e139248f748d7d7c67c985b0f81e3db226332358cbc",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/05.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0be682661b2b8a1e93f0663e3c61509a04d381349e584d7ef2a37a4cb345184c.pdf",
+      "sha256": "0be682661b2b8a1e93f0663e3c61509a04d381349e584d7ef2a37a4cb345184c",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/06.pdf"
+    },
+    {
+      "file": "archive/objects/6a/6af1bb123ab81cca347899aeab0167aefdff5ec0d7f5c88855ea2dcbad35a485.pdf",
+      "sha256": "6af1bb123ab81cca347899aeab0167aefdff5ec0d7f5c88855ea2dcbad35a485",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/07.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0dd15e10179170916d4b716e2240dace32793a887b531d3cce29ef93c7125aea.html",
+      "sha256": "0dd15e10179170916d4b716e2240dace32793a887b531d3cce29ef93c7125aea",
+      "status": "初回",
+      "title": "従業員に対して職場つみたてＮＩＳＡの奨励金を給付した場合の賃上げ促進税制（租税特別措置法第10条の５の４又は第42条の12の５）の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/230331/besshi.htm"
+    }
+  ],
+  "total": 7097
+}

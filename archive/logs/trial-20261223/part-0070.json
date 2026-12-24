@@ -1,0 +1,146 @@
+{
+  "pending": 2722,
+  "results": [
+    {
+      "file": "archive/objects/79/79f1b28594ee16991952c6ce934daee01767d356f8f1c04911d9ab24d98ae9e2.html",
+      "sha256": "79f1b28594ee16991952c6ce934daee01767d356f8f1c04911d9ab24d98ae9e2",
+      "status": "初回",
+      "title": "新株引受権等が発生している場合の価額修正の要否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/09/01.htm"
+    },
+    {
+      "file": "archive/objects/28/2814031dcba314c5678b0947ae33d989cfab77395b38ca64c933773c6078a2f8.html",
+      "sha256": "2814031dcba314c5678b0947ae33d989cfab77395b38ca64c933773c6078a2f8",
+      "status": "初回",
+      "title": "判定の基礎となる「株式等」の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/01.htm"
+    },
+    {
+      "file": "archive/objects/79/7944a3a9fd7d413a0371be1b2e2f9930cb0e47cd337613dc44c59a85b061301c.html",
+      "sha256": "7944a3a9fd7d413a0371be1b2e2f9930cb0e47cd337613dc44c59a85b061301c",
+      "status": "初回",
+      "title": "受取配当金等収受割合が負数となる場合の計算方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/02.htm"
+    },
+    {
+      "file": "archive/objects/e5/e5e1198dec6741f241883e4c99ebacd8b22161050fe559aa3af5736f1763b49a.html",
+      "sha256": "e5e1198dec6741f241883e4c99ebacd8b22161050fe559aa3af5736f1763b49a",
+      "status": "初回",
+      "title": "「比準要素数1の会社」の判定の際の端数処理｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/11/01.htm"
+    },
+    {
+      "file": "archive/objects/0b/0ba8c11b3dfdc27b331d3dd05af0f25771f1c1fa0ab059c54b497b4ee8b344cd.html",
+      "sha256": "0ba8c11b3dfdc27b331d3dd05af0f25771f1c1fa0ab059c54b497b4ee8b344cd",
+      "status": "初回",
+      "title": "長期間清算中の会社｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/12/01.htm"
+    },
+    {
+      "file": "archive/objects/65/65a15b33787f8113112393196cb1fd7c790c65c93a8887f9e17d866d2b0a4805.html",
+      "sha256": "65a15b33787f8113112393196cb1fd7c790c65c93a8887f9e17d866d2b0a4805",
+      "status": "初回",
+      "title": "信用金庫等の出資の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/01.htm"
+    },
+    {
+      "file": "archive/objects/be/be177d77b070d7f3f8ac895034b1d17420aa4968ba3f2b04c13bdb7577957675.html",
+      "sha256": "be177d77b070d7f3f8ac895034b1d17420aa4968ba3f2b04c13bdb7577957675",
+      "status": "初回",
+      "title": "医療法人の出資を類似業種比準方式により評価する場合の業種目の判定等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/02.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1ca7f60b409c9f63d9636c55400b2949ee118a743cc7a9f1fd159b1ce1cea76.html",
+      "sha256": "f1ca7f60b409c9f63d9636c55400b2949ee118a743cc7a9f1fd159b1ce1cea76",
+      "status": "初回",
+      "title": "持分会社の退社時の出資の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/03.htm"
+    },
+    {
+      "file": "archive/objects/a9/a983ba31a2aeec826feb824ac0bb10f28d7c604f76adb11d62e4d5460d65cc8c.html",
+      "sha256": "a983ba31a2aeec826feb824ac0bb10f28d7c604f76adb11d62e4d5460d65cc8c",
+      "status": "初回",
+      "title": "企業組合の定款に特別の定めがある場合の出資の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/04.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf27c2de55ceae0f6ec44867d55f36b383daee0b974fb91dcc6d5823ab14c9bc.html",
+      "sha256": "cf27c2de55ceae0f6ec44867d55f36b383daee0b974fb91dcc6d5823ab14c9bc",
+      "status": "初回",
+      "title": "外国の証券取引所に上場されている株式の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/14/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac1a455ec4005364a0dfddda96a41c3f489ddceef55b602ed089f2b56c9b6a4e.html",
+      "sha256": "ac1a455ec4005364a0dfddda96a41c3f489ddceef55b602ed089f2b56c9b6a4e",
+      "status": "初回",
+      "title": "国外財産の評価――取引金融機関の為替相場(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/01.htm"
+    },
+    {
+      "file": "archive/objects/1b/1b296710180cf7134fdb14c8a95dd0078b519af0e2f37ae65bcfa3cce085464a.html",
+      "sha256": "1b296710180cf7134fdb14c8a95dd0078b519af0e2f37ae65bcfa3cce085464a",
+      "status": "初回",
+      "title": "国外財産の評価――取引金融機関の為替相場(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/02.htm"
+    },
+    {
+      "file": "archive/objects/35/35c2d852f203bd59614c7c44f5220177472a5b1a5a22ce8138a0f2b2ece86cb6.html",
+      "sha256": "35c2d852f203bd59614c7c44f5220177472a5b1a5a22ce8138a0f2b2ece86cb6",
+      "status": "初回",
+      "title": "国外財産の評価――取得価額等を基に評価することについて課税上弊害がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/03.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbb9a55a4a2477710c4ff37bd562806773afcc71603fb6be67c69383f866ea9e.html",
+      "sha256": "fbb9a55a4a2477710c4ff37bd562806773afcc71603fb6be67c69383f866ea9e",
+      "status": "初回",
+      "title": "国外財産の評価――国外で相続税に相当する税が課せられた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/04.htm"
+    },
+    {
+      "file": "archive/objects/75/753836a3b418c061a17acbb087943659ca891c8279a7690a4236eeda2e9d41d7.html",
+      "sha256": "753836a3b418c061a17acbb087943659ca891c8279a7690a4236eeda2e9d41d7",
+      "status": "初回",
+      "title": "外貨(現金)の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/05.htm"
+    },
+    {
+      "file": "archive/objects/23/2384b86c87b231412087f58506d8c81f21699864b46146505b486beb5f2c6830.html",
+      "sha256": "2384b86c87b231412087f58506d8c81f21699864b46146505b486beb5f2c6830",
+      "status": "初回",
+      "title": "個人向け国債の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/06.htm"
+    },
+    {
+      "file": "archive/objects/35/35c9c36b98d432608d8ab85821d1f4869b8ff7419b669da6fa758f6af07b32d7.html",
+      "sha256": "35c9c36b98d432608d8ab85821d1f4869b8ff7419b669da6fa758f6af07b32d7",
+      "status": "初回",
+      "title": "EB債（他社株転換債）の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/07.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad4f746246182f4fa5de60cfbc7bdc0767ac1cb8fdb1a29f52398bc67738e98e.html",
+      "sha256": "ad4f746246182f4fa5de60cfbc7bdc0767ac1cb8fdb1a29f52398bc67738e98e",
+      "status": "初回",
+      "title": "ディスカウント債の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/08.htm"
+    },
+    {
+      "file": "archive/objects/75/753197b1a1982d0752d8225bdfc4fed27dd66ab3a030ebe05be7a2895af9a2ae.html",
+      "sha256": "753197b1a1982d0752d8225bdfc4fed27dd66ab3a030ebe05be7a2895af9a2ae",
+      "status": "初回",
+      "title": "不動産所有権付リゾート会員権の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/09.htm"
+    },
+    {
+      "file": "archive/objects/80/80567adbc285fb5e2808ed6f6e8e4fa13f640094dcc3a00a591b3ec158e36c2f.html",
+      "sha256": "80567adbc285fb5e2808ed6f6e8e4fa13f640094dcc3a00a591b3ec158e36c2f",
+      "status": "初回",
+      "title": "国外財産の評価−土地の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/10.htm"
+    }
+  ],
+  "total": 4149
+}

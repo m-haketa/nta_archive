@@ -1,0 +1,146 @@
+{
+  "pending": 3745,
+  "results": [
+    {
+      "file": "archive/objects/4c/4cffda63252081a31858ac2858bb6069d200ee865ccfecaf21e2ace15260346b.pdf",
+      "sha256": "4cffda63252081a31858ac2858bb6069d200ee865ccfecaf21e2ace15260346b",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/050629/01.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e786e6c384f921680df986f9516c6c1f11271d37dfd2b5ee0cbb6fb5ef8022f4.pdf",
+      "sha256": "e786e6c384f921680df986f9516c6c1f11271d37dfd2b5ee0cbb6fb5ef8022f4",
+      "status": "初回",
+      "title": "01-01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/050629/01-01.pdf"
+    },
+    {
+      "file": "archive/objects/81/818c889ad95408d5746a624228f1e9e10e8bc6a7ac6983ba114e371bb3d82d54.pdf",
+      "sha256": "818c889ad95408d5746a624228f1e9e10e8bc6a7ac6983ba114e371bb3d82d54",
+      "status": "初回",
+      "title": "01-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/050629/01-02.pdf"
+    },
+    {
+      "file": "archive/objects/a3/a37d729362b171fcf668bc13a15afc2e26bf086b78d0703533180cd579979b9c.pdf",
+      "sha256": "a37d729362b171fcf668bc13a15afc2e26bf086b78d0703533180cd579979b9c",
+      "status": "初回",
+      "title": "01-03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/050629/01-03.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e1452cf6bfaa2df174f3f4306f8e9e4b68a48049bad80e54bf0e09a053096580.pdf",
+      "sha256": "e1452cf6bfaa2df174f3f4306f8e9e4b68a48049bad80e54bf0e09a053096580",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/050307/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/25/25889da4a039226394ac6d6d9cfb55604b28feaa7faf58450f2378b14ad6f454.pdf",
+      "sha256": "25889da4a039226394ac6d6d9cfb55604b28feaa7faf58450f2378b14ad6f454",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040628/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0f8d6a6253f373dfd0c8284bd6834a88a65c2e3aa81fdcdc78f4abe574380ea.pdf",
+      "sha256": "b0f8d6a6253f373dfd0c8284bd6834a88a65c2e3aa81fdcdc78f4abe574380ea",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/e9/e9e0aa93f5288beea5c7aab9117acdd5f8208397f1766185162ad028d90a5833.pdf",
+      "sha256": "e9e0aa93f5288beea5c7aab9117acdd5f8208397f1766185162ad028d90a5833",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/01.pdf"
+    },
+    {
+      "file": "archive/objects/79/79c3fd8ea823323867ece97bd27cd8cddae65e1eea103fe8d72929a936971227.pdf",
+      "sha256": "79c3fd8ea823323867ece97bd27cd8cddae65e1eea103fe8d72929a936971227",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/02.pdf"
+    },
+    {
+      "file": "archive/objects/3d/3dc2403270f5a0ebf0e7210004bb6004ebc615ad6297c9d1be0feb4f70856a5c.pdf",
+      "sha256": "3dc2403270f5a0ebf0e7210004bb6004ebc615ad6297c9d1be0feb4f70856a5c",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/03.pdf"
+    },
+    {
+      "file": "archive/objects/93/93720b53f431bfffc85ff0371027a14fadb3e5758953c708c648a92082b8f9a6.pdf",
+      "sha256": "93720b53f431bfffc85ff0371027a14fadb3e5758953c708c648a92082b8f9a6",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/06.pdf"
+    },
+    {
+      "file": "archive/objects/75/756541db786f2e9e127707f234017b1cf308ce212e23cf4a360db5e4eb2ec787.pdf",
+      "sha256": "756541db786f2e9e127707f234017b1cf308ce212e23cf4a360db5e4eb2ec787",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/07.pdf"
+    },
+    {
+      "file": "archive/objects/46/467825909c69aeb466fe514b35b8d9e3cfa6954a89263bb598b7a77b1d2a0e2f.pdf",
+      "sha256": "467825909c69aeb466fe514b35b8d9e3cfa6954a89263bb598b7a77b1d2a0e2f",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/08.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b867f76d730db5a8e9c8efeab7724794371c8d781377b6336b73a4ea5f293140.pdf",
+      "sha256": "b867f76d730db5a8e9c8efeab7724794371c8d781377b6336b73a4ea5f293140",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/09.pdf"
+    },
+    {
+      "file": "archive/objects/20/20e31a1b305bb362bec7d71fe5056b260f72e074a7603dd39e10dabbdb00ab5d.pdf",
+      "sha256": "20e31a1b305bb362bec7d71fe5056b260f72e074a7603dd39e10dabbdb00ab5d",
+      "status": "初回",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/10.pdf"
+    },
+    {
+      "file": "archive/objects/16/16d41a23a7dc06f8e140d3b6cab43eb3f3706408eb4c0469657628a54bb6d78a.pdf",
+      "sha256": "16d41a23a7dc06f8e140d3b6cab43eb3f3706408eb4c0469657628a54bb6d78a",
+      "status": "初回",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/11.pdf"
+    },
+    {
+      "file": "archive/objects/37/37b5ba28c60fef2741f955cc65a4a86cc7ef30f59c0d58f6dce2e9dff1d5394d.pdf",
+      "sha256": "37b5ba28c60fef2741f955cc65a4a86cc7ef30f59c0d58f6dce2e9dff1d5394d",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/12.pdf"
+    },
+    {
+      "file": "archive/objects/d5/d59d440cab43f13ccd4ebc4cec9bcf77062f0b928ffb26d12520c7dae2cfe382.pdf",
+      "sha256": "d59d440cab43f13ccd4ebc4cec9bcf77062f0b928ffb26d12520c7dae2cfe382",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/13.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bc82d3e344fe135c91c6d0e80f033223872abd70522a78021c67a20060e394b6.pdf",
+      "sha256": "bc82d3e344fe135c91c6d0e80f033223872abd70522a78021c67a20060e394b6",
+      "status": "初回",
+      "title": "14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/14.pdf"
+    },
+    {
+      "file": "archive/objects/9f/9f16a2e88222e0bef601d1018c3a8ba53768a07ff51e6af8011927624a353ee7.pdf",
+      "sha256": "9f16a2e88222e0bef601d1018c3a8ba53768a07ff51e6af8011927624a353ee7",
+      "status": "初回",
+      "title": "15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040520/pdf/youshiki/15.pdf"
+    }
+  ],
+  "total": 12561
+}

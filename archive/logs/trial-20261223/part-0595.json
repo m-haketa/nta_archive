@@ -1,0 +1,146 @@
+{
+  "pending": 4942,
+  "results": [
+    {
+      "file": "archive/objects/bd/bde454e85a4bf5b110da51526929b825a9bf475a45f1f49e7e3a091b7fa5fee7.pdf",
+      "sha256": "bde454e85a4bf5b110da51526929b825a9bf475a45f1f49e7e3a091b7fa5fee7",
+      "status": "初回",
+      "title": "21.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/21.pdf"
+    },
+    {
+      "file": "archive/objects/78/7858b7fc8a37dfc8afdb9d36d2664f4b86c6e3255517eb2d050fbcd4bf21d954.pdf",
+      "sha256": "7858b7fc8a37dfc8afdb9d36d2664f4b86c6e3255517eb2d050fbcd4bf21d954",
+      "status": "初回",
+      "title": "101.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/101.pdf"
+    },
+    {
+      "file": "archive/objects/ea/eadd8735ec72e4e8dd2e2d9ffe1e6c950575ebb263b5c4bb151fe33410b43815.pdf",
+      "sha256": "eadd8735ec72e4e8dd2e2d9ffe1e6c950575ebb263b5c4bb151fe33410b43815",
+      "status": "初回",
+      "title": "201.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/201.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f945b014b93e922a14b6cb79e45c597d9b18ddbfacbc1d60384a9db16c6f397d.pdf",
+      "sha256": "f945b014b93e922a14b6cb79e45c597d9b18ddbfacbc1d60384a9db16c6f397d",
+      "status": "初回",
+      "title": "202.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/202.pdf"
+    },
+    {
+      "file": "archive/objects/66/66eada3b5f978fb0ca3d17cc5afc6cc91bc8ec21f190a3d0ec56c171ec631d23.pdf",
+      "sha256": "66eada3b5f978fb0ca3d17cc5afc6cc91bc8ec21f190a3d0ec56c171ec631d23",
+      "status": "初回",
+      "title": "203.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/203.pdf"
+    },
+    {
+      "file": "archive/objects/11/112079f8a2c9fbc30a8d2aa0dda72f64e195b89049e43e85e5f7bbcee65caa8d.pdf",
+      "sha256": "112079f8a2c9fbc30a8d2aa0dda72f64e195b89049e43e85e5f7bbcee65caa8d",
+      "status": "初回",
+      "title": "204.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/204.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0bcfa0b5d510c595b09fcf03c9004bc6e93c0ad4237d0fb6d3e4378babaff78f.pdf",
+      "sha256": "0bcfa0b5d510c595b09fcf03c9004bc6e93c0ad4237d0fb6d3e4378babaff78f",
+      "status": "初回",
+      "title": "205.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/205.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0f8226db83c52ff26226a4b9b0d53f93cee45f2565ef7f4299dee4d11a6a1501.pdf",
+      "sha256": "0f8226db83c52ff26226a4b9b0d53f93cee45f2565ef7f4299dee4d11a6a1501",
+      "status": "初回",
+      "title": "206.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/206.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d35f3a3c90b22e7e6342cb1db9e29fde36145077f656d003c762ab28d06064ee.pdf",
+      "sha256": "d35f3a3c90b22e7e6342cb1db9e29fde36145077f656d003c762ab28d06064ee",
+      "status": "初回",
+      "title": "207.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/207.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9edbd212870f9464c5ba79672a86b19262b72c6a67659b332d81d5fe64e1ede3.pdf",
+      "sha256": "9edbd212870f9464c5ba79672a86b19262b72c6a67659b332d81d5fe64e1ede3",
+      "status": "初回",
+      "title": "211.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/211.pdf"
+    },
+    {
+      "file": "archive/objects/34/3498ca4b12ec5f900ee4df00a000f83e03c0a05f767503a163d67e10f189b67d.pdf",
+      "sha256": "3498ca4b12ec5f900ee4df00a000f83e03c0a05f767503a163d67e10f189b67d",
+      "status": "初回",
+      "title": "221.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/221.pdf"
+    },
+    {
+      "file": "archive/objects/ea/ea9ca6e702bc02c465627a37ae2cf5a86fe1bab64c3081a38b7640ee4ae4d5ac.pdf",
+      "sha256": "ea9ca6e702bc02c465627a37ae2cf5a86fe1bab64c3081a38b7640ee4ae4d5ac",
+      "status": "初回",
+      "title": "231.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/231.pdf"
+    },
+    {
+      "file": "archive/objects/f5/f5d49fe8ef9908718e4f596e98a62150be6a081e686c6b22d9e71beae86f9e20.pdf",
+      "sha256": "f5d49fe8ef9908718e4f596e98a62150be6a081e686c6b22d9e71beae86f9e20",
+      "status": "初回",
+      "title": "fl01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl01.pdf"
+    },
+    {
+      "file": "archive/objects/55/558dac571db1c22cda40d439699902d7c0a19babb7573134d9e38a70774901e8.pdf",
+      "sha256": "558dac571db1c22cda40d439699902d7c0a19babb7573134d9e38a70774901e8",
+      "status": "初回",
+      "title": "fl02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl02.pdf"
+    },
+    {
+      "file": "archive/objects/00/00bc6bd52b5edb43f6cfec3f8d0169fecae7a2ca4d0e46dbd8e24eda771b0f2e.pdf",
+      "sha256": "00bc6bd52b5edb43f6cfec3f8d0169fecae7a2ca4d0e46dbd8e24eda771b0f2e",
+      "status": "初回",
+      "title": "fl03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl03.pdf"
+    },
+    {
+      "file": "archive/objects/84/84b29a50a09063be98a0bc7b38c364f36df8d65f6e43154bf43492167541f081.pdf",
+      "sha256": "84b29a50a09063be98a0bc7b38c364f36df8d65f6e43154bf43492167541f081",
+      "status": "初回",
+      "title": "fl04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl04.pdf"
+    },
+    {
+      "file": "archive/objects/83/835a38dff7354608002a3c00b7a7da5b4fcdbce6b14afffe105f692251627ddb.pdf",
+      "sha256": "835a38dff7354608002a3c00b7a7da5b4fcdbce6b14afffe105f692251627ddb",
+      "status": "初回",
+      "title": "fl05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl05.pdf"
+    },
+    {
+      "file": "archive/objects/04/0440d496dc1b9448a4833209ef4065e0ae2a267cc96db7ff05ba303e6230a539.html",
+      "sha256": "0440d496dc1b9448a4833209ef4065e0ae2a267cc96db7ff05ba303e6230a539",
+      "status": "初回",
+      "title": "国税庁所定分析法の一部を改正する訓令（令和６年９月３日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei240828/01.htm"
+    },
+    {
+      "file": "archive/objects/24/24db8ac40d065ba78265b228536030dc7c99e95706187fd12dae59625aa122bd.html",
+      "sha256": "24db8ac40d065ba78265b228536030dc7c99e95706187fd12dae59625aa122bd",
+      "status": "初回",
+      "title": "国税庁所定分析法の一部を改正する訓令（令和4年6月24日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei220624/02.htm"
+    },
+    {
+      "file": "archive/objects/9b/9bd173353e15e55d340b77368b80df7f14e0d3811833c9d713179861a3ed4dfb.html",
+      "sha256": "9bd173353e15e55d340b77368b80df7f14e0d3811833c9d713179861a3ed4dfb",
+      "status": "初回",
+      "title": "国税庁所定分析法の一部を改正する訓令（令和2年6月24日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei200624/01.htm"
+    }
+  ],
+  "total": 16817
+}

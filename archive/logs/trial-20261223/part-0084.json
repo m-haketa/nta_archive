@@ -1,0 +1,146 @@
+{
+  "pending": 2444,
+  "results": [
+    {
+      "file": "archive/objects/80/80b023451d31e54c2e70865d43074605c81aadbdaf03b880d5d1be5dde27c7c2.html",
+      "sha256": "80b023451d31e54c2e70865d43074605c81aadbdaf03b880d5d1be5dde27c7c2",
+      "status": "初回",
+      "title": "他の文書を引用している文書の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/22/03.htm"
+    },
+    {
+      "file": "archive/objects/82/829d65f569a942a77879ee4ae3bac29504438efd70419b9b5607e0bb3a7d1a86.html",
+      "sha256": "829d65f569a942a77879ee4ae3bac29504438efd70419b9b5607e0bb3a7d1a86",
+      "status": "初回",
+      "title": "一の文書の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/22/04.htm"
+    },
+    {
+      "file": "archive/objects/91/91c7a57439083fb5da09419cc36fe8e714ea19ca368983a9bd7aba9a36c3071c.html",
+      "sha256": "91c7a57439083fb5da09419cc36fe8e714ea19ca368983a9bd7aba9a36c3071c",
+      "status": "初回",
+      "title": "消費税及び地方消費税と手形金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/23/02.htm"
+    },
+    {
+      "file": "archive/objects/96/961abe8f6381336c4fc059891eacc9e26691c7cc7524e70e8971ceef685b931c.html",
+      "sha256": "961abe8f6381336c4fc059891eacc9e26691c7cc7524e70e8971ceef685b931c",
+      "status": "初回",
+      "title": "課税される定款の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/24/01.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b3f9d358dfb7e9be66e3a10223677999d94cddc9f7eea5a8dadb4c2d3948b52.html",
+      "sha256": "2b3f9d358dfb7e9be66e3a10223677999d94cddc9f7eea5a8dadb4c2d3948b52",
+      "status": "初回",
+      "title": "変更定款｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/24/02.htm"
+    },
+    {
+      "file": "archive/objects/70/70281687ffaa7d53dccd35f2f6feea1db516a694c32e1170f994a1df3b4aef2b.html",
+      "sha256": "70281687ffaa7d53dccd35f2f6feea1db516a694c32e1170f994a1df3b4aef2b",
+      "status": "初回",
+      "title": "一般社団法人等が作成する定款｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/24/03.htm"
+    },
+    {
+      "file": "archive/objects/13/1398778117839cba1aabdbdd865bcc8e78ac3ac8ce3fa9b50e9e2c2131f57764.html",
+      "sha256": "1398778117839cba1aabdbdd865bcc8e78ac3ac8ce3fa9b50e9e2c2131f57764",
+      "status": "初回",
+      "title": "預貯金通帳の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/25/01.htm"
+    },
+    {
+      "file": "archive/objects/ce/cedec002362071b2ee154e9b97139c132316548cb25584299be6d98954f7cbc8.html",
+      "sha256": "cedec002362071b2ee154e9b97139c132316548cb25584299be6d98954f7cbc8",
+      "status": "初回",
+      "title": "預貯金通帳の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/25/02.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c2da74ab86b77e114f0dace8e2b67d4e25749d97a19f21f4719a35200f7d3d6.html",
+      "sha256": "6c2da74ab86b77e114f0dace8e2b67d4e25749d97a19f21f4719a35200f7d3d6",
+      "status": "初回",
+      "title": "資力喪失者が債務引受けの対価として資産を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/01/01.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf97e9f4cebc6beb0cbab625a78fdb1bde24954f180f079dc542bc7cf9aa4b23.html",
+      "sha256": "cf97e9f4cebc6beb0cbab625a78fdb1bde24954f180f079dc542bc7cf9aa4b23",
+      "status": "初回",
+      "title": "超過物納に係る過誤納金に対する譲渡所得の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/01/02.htm"
+    },
+    {
+      "file": "archive/objects/a0/a0cfbd6702c4315776f8acd242030f29cee6453c4490fa4f68016e73d94f4785.html",
+      "sha256": "a0cfbd6702c4315776f8acd242030f29cee6453c4490fa4f68016e73d94f4785",
+      "status": "初回",
+      "title": "物納申請中に相続税の減額更正があったことにより生じた過誤納金に対する譲渡所得の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/01/03.htm"
+    },
+    {
+      "file": "archive/objects/47/47edfa31ea5c426b0353c94d23105fd3ee593a509318c824561a99c93394a24a.html",
+      "sha256": "47edfa31ea5c426b0353c94d23105fd3ee593a509318c824561a99c93394a24a",
+      "status": "初回",
+      "title": "自己所有不動産を落札した場合の譲渡所得の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/01/04.htm"
+    },
+    {
+      "file": "archive/objects/0a/0a8a096251c290f35f45e9db33f25c35a95a87fe558bb87896165f8677392c08.html",
+      "sha256": "0a8a096251c290f35f45e9db33f25c35a95a87fe558bb87896165f8677392c08",
+      "status": "初回",
+      "title": "遺留分侵害額の請求に基づく金銭の支払に代えて土地を移転した場合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/01/05.htm"
+    },
+    {
+      "file": "archive/objects/ef/ef983a28a457775d56894612058fe23cb51ef960d0be7b5768e247cc1ab59679.html",
+      "sha256": "ef983a28a457775d56894612058fe23cb51ef960d0be7b5768e247cc1ab59679",
+      "status": "初回",
+      "title": "新聞販売権の譲渡｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/01.htm"
+    },
+    {
+      "file": "archive/objects/8b/8bc8f425210e3b43a3f0d2835188fdf60b6467be4b951f22ab6e88c993bc7c1d.html",
+      "sha256": "8bc8f425210e3b43a3f0d2835188fdf60b6467be4b951f22ab6e88c993bc7c1d",
+      "status": "初回",
+      "title": "長期間保有していた土地に区画形質の変更を加えて譲渡した場合の所得計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/02.htm"
+    },
+    {
+      "file": "archive/objects/39/397e86356ae3f0589c4fad6765bb64fa66872bbc5c4cb4772c77e472254e6dea.html",
+      "sha256": "397e86356ae3f0589c4fad6765bb64fa66872bbc5c4cb4772c77e472254e6dea",
+      "status": "初回",
+      "title": "造成未了の土地を相続して造成未了のまま譲渡した場合の所得区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/03.htm"
+    },
+    {
+      "file": "archive/objects/df/df86f8edf2c7ce5e21307f2f883f753ac9ec84b817d9655888df77f1172c2978.html",
+      "sha256": "df86f8edf2c7ce5e21307f2f883f753ac9ec84b817d9655888df77f1172c2978",
+      "status": "初回",
+      "title": "地区所有の土地の譲渡｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/04.htm"
+    },
+    {
+      "file": "archive/objects/8d/8d63bc11eb67222453deea0ea99c8c03c398f6371a8f349369b6d5d44035a8f9.html",
+      "sha256": "8d63bc11eb67222453deea0ea99c8c03c398f6371a8f349369b6d5d44035a8f9",
+      "status": "初回",
+      "title": "資産の譲渡に関連して追加的に受ける一時金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/05.htm"
+    },
+    {
+      "file": "archive/objects/4c/4cddcf6f202fa96d60d41235aee065aa6c6155578030374cac0790db229b8cb2.html",
+      "sha256": "4cddcf6f202fa96d60d41235aee065aa6c6155578030374cac0790db229b8cb2",
+      "status": "初回",
+      "title": "不動産取引業廃業後の一定期間経過後において譲渡した土地の所得区分等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/06.htm"
+    },
+    {
+      "file": "archive/objects/bd/bdf76ccb6c49c13184eaf78c8514d4b4178875c3d5131926a00b560700bf4634.html",
+      "sha256": "bdf76ccb6c49c13184eaf78c8514d4b4178875c3d5131926a00b560700bf4634",
+      "status": "初回",
+      "title": "漁業協同組合から漁業補償金とともに利息相当額の分配を受けた場合の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/02/07.htm"
+    }
+  ],
+  "total": 4151
+}

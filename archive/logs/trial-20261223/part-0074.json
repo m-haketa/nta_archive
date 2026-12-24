@@ -1,0 +1,146 @@
+{
+  "pending": 2642,
+  "results": [
+    {
+      "file": "archive/objects/be/bec4ea2658bbb9ccb61fa3f91a2cf86dc6a62b384b2c2fc9cf6ffa277623a756.html",
+      "sha256": "bec4ea2658bbb9ccb61fa3f91a2cf86dc6a62b384b2c2fc9cf6ffa277623a756",
+      "status": "初回",
+      "title": "書式表示の承認の効力｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/12.htm"
+    },
+    {
+      "file": "archive/objects/5d/5d93e3cbc4d2baf0fe6d9dc1326d2b309a9ea2ed74e5017686db3f4618a73489.html",
+      "sha256": "5d93e3cbc4d2baf0fe6d9dc1326d2b309a9ea2ed74e5017686db3f4618a73489",
+      "status": "初回",
+      "title": "非課税文書への書式表示｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/13.htm"
+    },
+    {
+      "file": "archive/objects/06/06645287ab3e75c46a202e52f45b160f26167e59b82b5ee3c402945402f94d73.html",
+      "sha256": "06645287ab3e75c46a202e52f45b160f26167e59b82b5ee3c402945402f94d73",
+      "status": "初回",
+      "title": "預貯金通帳に係る納付の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/14.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc4bc706d4f2e4ce53caa5a4ed56d9c0bcc326e8a3a618a95518fdef5ba6169e.html",
+      "sha256": "cc4bc706d4f2e4ce53caa5a4ed56d9c0bcc326e8a3a618a95518fdef5ba6169e",
+      "status": "初回",
+      "title": "預貯金通帳に係る一括納付の承認区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/15.htm"
+    },
+    {
+      "file": "archive/objects/a8/a84309867569f2ebf6216ed336321704a879c2a64576952776015af6472edfae.html",
+      "sha256": "a84309867569f2ebf6216ed336321704a879c2a64576952776015af6472edfae",
+      "status": "初回",
+      "title": "一括納付をする場合の口座の数の計算方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/16.htm"
+    },
+    {
+      "file": "archive/objects/62/6278a1df06ff4625bcdbfc234788ff2075c493320fe5385a2851ffb663f4bb6b.html",
+      "sha256": "6278a1df06ff4625bcdbfc234788ff2075c493320fe5385a2851ffb663f4bb6b",
+      "status": "初回",
+      "title": "複合預金通帳及び複合寄託通帳に係る口座の数の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/17.htm"
+    },
+    {
+      "file": "archive/objects/28/28bd42b879df626a7128d04853f6c3e48d4e4c736b55712bf10ea19fc5c4d965.html",
+      "sha256": "28bd42b879df626a7128d04853f6c3e48d4e4c736b55712bf10ea19fc5c4d965",
+      "status": "初回",
+      "title": "印紙税の還付が受けられる範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/18.htm"
+    },
+    {
+      "file": "archive/objects/84/84fe89f6b62d11f2d344fcefec053e16a50e3fd3694cd8d91493ef9a912f8c7a.html",
+      "sha256": "84fe89f6b62d11f2d344fcefec053e16a50e3fd3694cd8d91493ef9a912f8c7a",
+      "status": "初回",
+      "title": "納付印を誤って押した場合の印紙税の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/19.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d5a3113f518064bdba714db898d5e2753a2c34821b2bf50fe7c50a3cbdf3f55.html",
+      "sha256": "1d5a3113f518064bdba714db898d5e2753a2c34821b2bf50fe7c50a3cbdf3f55",
+      "status": "初回",
+      "title": "交付を受けた文書に過誤納があった場合の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/20.htm"
+    },
+    {
+      "file": "archive/objects/a8/a8d19e7895a33980de608f606fc6973462d14add1d3da037cc6acfce74e311cb.html",
+      "sha256": "a8d19e7895a33980de608f606fc6973462d14add1d3da037cc6acfce74e311cb",
+      "status": "初回",
+      "title": "印紙を貼り付けなかった場合の過怠税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/21.htm"
+    },
+    {
+      "file": "archive/objects/52/52ee944a36cd323a7be58ea924403f5eb3425298220928fb6fd0ec96b52d1905.html",
+      "sha256": "52ee944a36cd323a7be58ea924403f5eb3425298220928fb6fd0ec96b52d1905",
+      "status": "初回",
+      "title": "未使用の収入印紙についての印紙税過誤納還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/22.htm"
+    },
+    {
+      "file": "archive/objects/c1/c1950ad1c5691cf76a8d667f4c36fccaea406c9ce2092eaaba62574dffb4d8de.html",
+      "sha256": "c1950ad1c5691cf76a8d667f4c36fccaea406c9ce2092eaaba62574dffb4d8de",
+      "status": "初回",
+      "title": "収入印紙の交換制度｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/07/01.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e4e4768532e69d0572a70b7db2bd8f70f47283d0479d240c532d1acda6766fd.html",
+      "sha256": "8e4e4768532e69d0572a70b7db2bd8f70f47283d0479d240c532d1acda6766fd",
+      "status": "初回",
+      "title": "不動産購入申込書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/01.htm"
+    },
+    {
+      "file": "archive/objects/8c/8cf14d89a6227491e71ab0221dfaed6d359d1b92979bf7bfa37f5f5bc858c7cf.html",
+      "sha256": "8cf14d89a6227491e71ab0221dfaed6d359d1b92979bf7bfa37f5f5bc858c7cf",
+      "status": "初回",
+      "title": "土地売買契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm"
+    },
+    {
+      "file": "archive/objects/3c/3cc3ff0e25943412c45a6e6f552857831e431a41ae3221508cc4dc543e457763.html",
+      "sha256": "3cc3ff0e25943412c45a6e6f552857831e431a41ae3221508cc4dc543e457763",
+      "status": "初回",
+      "title": "不動産の売渡証書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/03.htm"
+    },
+    {
+      "file": "archive/objects/46/4637b133599f9d10d50f8fd4bb47d91a66b59d72b1023bff0d2a008f7183f7f6.html",
+      "sha256": "4637b133599f9d10d50f8fd4bb47d91a66b59d72b1023bff0d2a008f7183f7f6",
+      "status": "初回",
+      "title": "土地贈与契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/04.htm"
+    },
+    {
+      "file": "archive/objects/ea/eacab7911e23f572922300db7bcacd0f923921bb00c1119a3bab1940974b4670.html",
+      "sha256": "eacab7911e23f572922300db7bcacd0f923921bb00c1119a3bab1940974b4670",
+      "status": "初回",
+      "title": "不動産の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/05.htm"
+    },
+    {
+      "file": "archive/objects/51/511d3fd49a819fe02ec4994f464e891c5cf71bcee2909ba02543830d4580303f.html",
+      "sha256": "511d3fd49a819fe02ec4994f464e891c5cf71bcee2909ba02543830d4580303f",
+      "status": "初回",
+      "title": "無体財産権の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/06.htm"
+    },
+    {
+      "file": "archive/objects/62/62960a0b881a25f9f6592fbcee74a9b9f0e4907877012c5c8968f903b32a3eb9.html",
+      "sha256": "62960a0b881a25f9f6592fbcee74a9b9f0e4907877012c5c8968f903b32a3eb9",
+      "status": "初回",
+      "title": "船舶の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/07.htm"
+    },
+    {
+      "file": "archive/objects/36/36076503518e4ec643202d877b370f233626a7e965f91f0a6b0d3df57d3e5f97.html",
+      "sha256": "36076503518e4ec643202d877b370f233626a7e965f91f0a6b0d3df57d3e5f97",
+      "status": "初回",
+      "title": "航空機の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/08.htm"
+    }
+  ],
+  "total": 4149
+}

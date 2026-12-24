@@ -1,0 +1,146 @@
+{
+  "pending": 2861,
+  "results": [
+    {
+      "file": "archive/objects/ae/ae858666c804300e490c09505cdbf7e4e1a6a101eb4b32edc62b1882438d3629.html",
+      "sha256": "ae858666c804300e490c09505cdbf7e4e1a6a101eb4b32edc62b1882438d3629",
+      "status": "初回",
+      "title": "死亡により退職した者の給与に係る源泉徴収票の交付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/16.htm"
+    },
+    {
+      "file": "archive/objects/74/747ccc0fde73f8610df7b89f5258629fbd40bfd8e06c075e2c4ec963dd5856bd.html",
+      "sha256": "747ccc0fde73f8610df7b89f5258629fbd40bfd8e06c075e2c4ec963dd5856bd",
+      "status": "初回",
+      "title": "退職後に改訂差額を支給する場合の源泉徴収票の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/17.htm"
+    },
+    {
+      "file": "archive/objects/9b/9b601aa41394daa059925963eac758ec7a785fb22fff87d84c7551656d4beb34.html",
+      "sha256": "9b601aa41394daa059925963eac758ec7a785fb22fff87d84c7551656d4beb34",
+      "status": "初回",
+      "title": "租税条約に基づき課税の免除を受ける給与等がある場合の「給与所得の源泉徴収票」の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/18.htm"
+    },
+    {
+      "file": "archive/objects/02/021270c9d1cc467a0596fc193d6b76f16193b8e6c7cefe18e6cff7dddae5512f.html",
+      "sha256": "021270c9d1cc467a0596fc193d6b76f16193b8e6c7cefe18e6cff7dddae5512f",
+      "status": "初回",
+      "title": "役員等に支給する渡切交際費がある場合の「給与所得の源泉徴収票」の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/19.htm"
+    },
+    {
+      "file": "archive/objects/90/90fc76c8cddee58402ec6240827c0a6ac3e508bf0cde4116884b8aab2c533d29.html",
+      "sha256": "90fc76c8cddee58402ec6240827c0a6ac3e508bf0cde4116884b8aab2c533d29",
+      "status": "初回",
+      "title": "年末調整が未済の場合に作成する「給与所得の源泉徴収票」の記載事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/20.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6c9273ce4938d80bf5822692c782b4880ecd3ca58f950d93981619a8ba4fe18.html",
+      "sha256": "c6c9273ce4938d80bf5822692c782b4880ecd3ca58f950d93981619a8ba4fe18",
+      "status": "初回",
+      "title": "同一年中に2か所からの退職手当等の支給があった場合の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/8/01.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3ade93c30610168ffc852d19e607b384d1c26901df2303764f976759353a5de.html",
+      "sha256": "d3ade93c30610168ffc852d19e607b384d1c26901df2303764f976759353a5de",
+      "status": "初回",
+      "title": "死亡による退職の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/8/02.htm"
+    },
+    {
+      "file": "archive/objects/c1/c12a845b8d495a704c069939bae6d8861dbfc68d3c513dfa1252619475cb4c41.html",
+      "sha256": "c12a845b8d495a704c069939bae6d8861dbfc68d3c513dfa1252619475cb4c41",
+      "status": "初回",
+      "title": "同一年中に一の勤務先から、使用人としての退職金と役員退職金の双方の支給があった場合の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/8/03.htm"
+    },
+    {
+      "file": "archive/objects/22/22c7b6579f2ea54775b6439726f11b906e68fa7e0355cf0b5e255b17ffbdb129.html",
+      "sha256": "22c7b6579f2ea54775b6439726f11b906e68fa7e0355cf0b5e255b17ffbdb129",
+      "status": "初回",
+      "title": "死亡退職した場合の「退職手当金等受給者別支払調書」の記載方法と提出省略範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/01.htm"
+    },
+    {
+      "file": "archive/objects/b0/b0729450ffcee06553ede26bcd3d83c4d8b570a60672e161a467f681c9a895c8.html",
+      "sha256": "b0729450ffcee06553ede26bcd3d83c4d8b570a60672e161a467f681c9a895c8",
+      "status": "初回",
+      "title": "退職手当金等を年金で支給する場合の「退職手当金等受給者別支払調書」の提出期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/02.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e2d3d462375cc703616449b09942e642e55ff6e24344c800ddfbd7619eb70a9.html",
+      "sha256": "3e2d3d462375cc703616449b09942e642e55ff6e24344c800ddfbd7619eb70a9",
+      "status": "初回",
+      "title": "適格退職年金の受給権の相続と「退職手当金等受給者別支払調書」の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/03.htm"
+    },
+    {
+      "file": "archive/objects/00/00763a69e0ab31bbaa28dbda4355315ae8d789eb69d68e1cc08672ea8e4d985d.html",
+      "sha256": "00763a69e0ab31bbaa28dbda4355315ae8d789eb69d68e1cc08672ea8e4d985d",
+      "status": "初回",
+      "title": "厚生年金基金が支給する死亡一時金に係る「退職手当金等受給者別支払調書」の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/04.htm"
+    },
+    {
+      "file": "archive/objects/c9/c914d2d9b6e82d30686ae501935a0ea254f761a6f05e64faee70621d830735ee.html",
+      "sha256": "c914d2d9b6e82d30686ae501935a0ea254f761a6f05e64faee70621d830735ee",
+      "status": "初回",
+      "title": "弔慰金名目での支給がある場合の「退職手当金等受給者別支払調書」の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/05.htm"
+    },
+    {
+      "file": "archive/objects/0f/0fd4b4ab042723c14745501f93db6c52d45e459ef2d3a4a874b1133c33db7114.html",
+      "sha256": "0fd4b4ab042723c14745501f93db6c52d45e459ef2d3a4a874b1133c33db7114",
+      "status": "初回",
+      "title": "共有地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac3f0c9fa6693649fb8ace6b23ce22d88e10a1861ffac95a21cad3f8d1e451e2.html",
+      "sha256": "ac3f0c9fa6693649fb8ace6b23ce22d88e10a1861ffac95a21cad3f8d1e451e2",
+      "status": "初回",
+      "title": "土地の地目の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/02.htm"
+    },
+    {
+      "file": "archive/objects/5e/5e6e898d7be0a604136e2fadc7fed5917da17d7da4bd9a6ddb625f8c3bbf96ef.html",
+      "sha256": "5e6e898d7be0a604136e2fadc7fed5917da17d7da4bd9a6ddb625f8c3bbf96ef",
+      "status": "初回",
+      "title": "土地の地目の判定−農地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/03.htm"
+    },
+    {
+      "file": "archive/objects/3c/3c4c56ed2305acdaf810c3b3d0b34ce22d373f51d408da426c515bd1dc0f297b.html",
+      "sha256": "3c4c56ed2305acdaf810c3b3d0b34ce22d373f51d408da426c515bd1dc0f297b",
+      "status": "初回",
+      "title": "地目の異なる土地が一体として利用されている場合の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/04.htm"
+    },
+    {
+      "file": "archive/objects/23/2369236cb67de9cb9fd950800d45e07a9e3e3c8278defead21ad66a4876ee3a3.html",
+      "sha256": "2369236cb67de9cb9fd950800d45e07a9e3e3c8278defead21ad66a4876ee3a3",
+      "status": "初回",
+      "title": "「実際の地積」によることの意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/05.htm"
+    },
+    {
+      "file": "archive/objects/db/db38b48408ccda8028a06ac3d7a7a70552e99701a7dea5336bcf37f28dca9f33.html",
+      "sha256": "db38b48408ccda8028a06ac3d7a7a70552e99701a7dea5336bcf37f28dca9f33",
+      "status": "初回",
+      "title": "採草放牧地の地目｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/06.htm"
+    },
+    {
+      "file": "archive/objects/df/dfd7c5c0d9f6f79b1fadb2bd2483c9b1106fe4d259de87adba0ca407b46747e6.html",
+      "sha256": "dfd7c5c0d9f6f79b1fadb2bd2483c9b1106fe4d259de87adba0ca407b46747e6",
+      "status": "初回",
+      "title": "山林の地積｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/07.htm"
+    }
+  ],
+  "total": 4148
+}

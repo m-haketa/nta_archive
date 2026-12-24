@@ -1,0 +1,146 @@
+{
+  "pending": 3680,
+  "results": [
+    {
+      "file": "archive/objects/25/257d548d1c89d9c93af064bed7f5d3d0fb5564257653aec393d5cb8cf797d0bb.pdf",
+      "sha256": "257d548d1c89d9c93af064bed7f5d3d0fb5564257653aec393d5cb8cf797d0bb",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/090401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/82/8238b3a5bff535c1b18d8d4b2c489ac42c60993c7228038476b9a2f418c26f95.pdf",
+      "sha256": "8238b3a5bff535c1b18d8d4b2c489ac42c60993c7228038476b9a2f418c26f95",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/090401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/17/17ad0d7df93348f510d01ff95bbe3bded038d016245e5165e44064305f108e92.html",
+      "sha256": "17ad0d7df93348f510d01ff95bbe3bded038d016245e5165e44064305f108e92",
+      "status": "初回",
+      "title": "第1章 定義及び基本方針｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac8f3a0ced690b0a2a60000312d4cd335a74653c32835b3fb607a3cd664c819c.html",
+      "sha256": "ac8f3a0ced690b0a2a60000312d4cd335a74653c32835b3fb607a3cd664c819c",
+      "status": "初回",
+      "title": "第2章 外国法人の恒久的施設帰属所得に係る調査｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/02.htm"
+    },
+    {
+      "file": "archive/objects/c7/c7953bb14cf870867ff3b223737dc0cd190ea6a8f5c1d60bd2d6793fe180e657.html",
+      "sha256": "c7953bb14cf870867ff3b223737dc0cd190ea6a8f5c1d60bd2d6793fe180e657",
+      "status": "初回",
+      "title": "第3章 外国法人の恒久的施設帰属資本相当額に係る調査｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/03.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3d94a5c698d7dee1a34ab1e6dd7992676bed8ed9888d36d65ddb20f94a0e92b.html",
+      "sha256": "d3d94a5c698d7dee1a34ab1e6dd7992676bed8ed9888d36d65ddb20f94a0e92b",
+      "status": "初回",
+      "title": "第4章 国別報告事項等及び外国法人の内部取引に係る独立企業間価格の算定｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/04.htm"
+    },
+    {
+      "file": "archive/objects/d9/d94b051cc20ec05f275f4b47d130af723d94a37b41393bee439c2fb4cc355c57.html",
+      "sha256": "d94b051cc20ec05f275f4b47d130af723d94a37b41393bee439c2fb4cc355c57",
+      "status": "初回",
+      "title": "第5章 内国法人の国外事業所等帰属所得に係る所得に関する調査｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/05.htm"
+    },
+    {
+      "file": "archive/objects/25/25b50efc20353d965da3c269b4ee17bd864ffa4b1f0ce9d2f6e7810affa43cd7.html",
+      "sha256": "25b50efc20353d965da3c269b4ee17bd864ffa4b1f0ce9d2f6e7810affa43cd7",
+      "status": "初回",
+      "title": "第6章 外国法人の恒久的施設帰属所得に係る所得の金額に関する事前確認｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/06.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4e9a4915ec16aa5e79519199207894330763036a77d855f9cef676dec50d89c.html",
+      "sha256": "c4e9a4915ec16aa5e79519199207894330763036a77d855f9cef676dec50d89c",
+      "status": "初回",
+      "title": "第7章 内国法人の国外事業所等帰属所得に係る所得の金額に関する事前確認｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/07.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecb2324872de79c15c3a0b5db2e97f17146f70523d83c40adef8dcc8a19ca730.html",
+      "sha256": "ecb2324872de79c15c3a0b5db2e97f17146f70523d83c40adef8dcc8a19ca730",
+      "status": "初回",
+      "title": "第8章 平成29年1月31日付官協8−1ほか7課共同「日台民間租税取決め第24条（相互協議手続）の取扱い等について」（事務運営指針）（以下「日台相互協議指針」という。）に定める相互協議が行われる場合の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/08.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a1dbf7bbe65de76c8aa5593c7da16f6a6c15e4879cede43b35329472c869f34.html",
+      "sha256": "7a1dbf7bbe65de76c8aa5593c7da16f6a6c15e4879cede43b35329472c869f34",
+      "status": "初回",
+      "title": "第9章 平成28年６月28日付査調７−２ほか３課共同｢連結法人の国外事業所等帰属所得に係る連結所得に関する調査等に係る事務運営要領の制定について｣（事務運営指針）（以下「連結指針」という。）の廃止に伴う経過的取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/09.htm"
+    },
+    {
+      "file": "archive/objects/11/11e8e85e2c9faa167f15e17c81165ae717080689431b9d87e005db9bda2112a3.pdf",
+      "sha256": "11e8e85e2c9faa167f15e17c81165ae717080689431b9d87e005db9bda2112a3",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/12.pdf"
+    },
+    {
+      "file": "archive/objects/ee/ee3fd3cbb33839d9932fe12207ba0e9fbe421c882c5a6df4f010c92c36a6bb12.pdf",
+      "sha256": "ee3fd3cbb33839d9932fe12207ba0e9fbe421c882c5a6df4f010c92c36a6bb12",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/13.pdf"
+    },
+    {
+      "file": "archive/objects/db/dbbabf09372f0600d6931d23984446ecb7b923ceaffbdabc121143c00dcf6f68.pdf",
+      "sha256": "dbbabf09372f0600d6931d23984446ecb7b923ceaffbdabc121143c00dcf6f68",
+      "status": "初回",
+      "title": "14.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/14.pdf"
+    },
+    {
+      "file": "archive/objects/43/43d0bf6cef511716a9948e8e349aecb9c3542c11b1e59564099c3d283507c56e.pdf",
+      "sha256": "43d0bf6cef511716a9948e8e349aecb9c3542c11b1e59564099c3d283507c56e",
+      "status": "初回",
+      "title": "15.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/15.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4b00d927d3ab3919088af75e1320f295aa5cdf6ced606dfef675ef6148114fb.pdf",
+      "sha256": "b4b00d927d3ab3919088af75e1320f295aa5cdf6ced606dfef675ef6148114fb",
+      "status": "初回",
+      "title": "16.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/16.pdf"
+    },
+    {
+      "file": "archive/objects/8d/8d01aecada222691915e7ab14185f0b0c55246dce7885ca3129c429acd6103d6.pdf",
+      "sha256": "8d01aecada222691915e7ab14185f0b0c55246dce7885ca3129c429acd6103d6",
+      "status": "初回",
+      "title": "17.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/17.pdf"
+    },
+    {
+      "file": "archive/objects/64/6407080745e3c7f348d6b24b3adab70218ae6bed30964b14362c688983788035.pdf",
+      "sha256": "6407080745e3c7f348d6b24b3adab70218ae6bed30964b14362c688983788035",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/10/103ca6f761773fbf24cc53bc239e150d96d4cf22cb61c724b5a7885af68495c2.pdf",
+      "sha256": "103ca6f761773fbf24cc53bc239e150d96d4cf22cb61c724b5a7885af68495c2",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/93/936149acdece580626db855e07166b29f6ab074c161eb2b293e929c128930640.pdf",
+      "sha256": "936149acdece580626db855e07166b29f6ab074c161eb2b293e929c128930640",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/hojin/160630/pdf/06.pdf"
+    }
+  ],
+  "total": 7147
+}

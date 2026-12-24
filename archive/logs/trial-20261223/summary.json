@@ -1,0 +1,16 @@
+{
+  "checked": 16929,
+  "elapsed_seconds": 50831.5,
+  "errors": 25,
+  "excluded": 0,
+  "missing": 4,
+  "note": "前回の47件を除き、未取得分と追加発見分の所要時間を計測",
+  "parts": 849,
+  "pending": 0,
+  "previously_checked": 47,
+  "started": "2026-12-23T11:19:05.064115+09:00",
+  "state": "finished",
+  "timed_requests": 16882,
+  "total": 16929,
+  "updated": "2026-12-24T09:18:22.545827+09:00"
+}

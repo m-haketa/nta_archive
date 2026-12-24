@@ -1,0 +1,146 @@
+{
+  "pending": 2135,
+  "results": [
+    {
+      "file": "archive/objects/56/562dc3ee59c0498e31cef9b68b7b2ec7a0457560daef1058dcdaaef5dd4acd39.pdf",
+      "sha256": "562dc3ee59c0498e31cef9b68b7b2ec7a0457560daef1058dcdaaef5dd4acd39",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/850903/03.pdf"
+    },
+    {
+      "file": "archive/objects/01/01ecdf40a7d1357f0153bf03d6339f8d92157e55f3d50061a044ef65782687ac.html",
+      "sha256": "01ecdf40a7d1357f0153bf03d6339f8d92157e55f3d50061a044ef65782687ac",
+      "status": "初回",
+      "title": "円建銀行引受手形の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/850903/02.htm"
+    },
+    {
+      "file": "archive/objects/58/58782ab446c1cb64e4158b8fe70fc48b7ccb95f1c950a15f01b53ce710265bfb.html",
+      "sha256": "58782ab446c1cb64e4158b8fe70fc48b7ccb95f1c950a15f01b53ce710265bfb",
+      "status": "初回",
+      "title": "円建銀行引受手形の取扱いに関する留意事項について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/850903/03.htm"
+    },
+    {
+      "file": "archive/objects/66/664eff3d80c25c9e7749703067a3ff8d21dd0907c8ff5603b05cf532e8952b9f.pdf",
+      "sha256": "664eff3d80c25c9e7749703067a3ff8d21dd0907c8ff5603b05cf532e8952b9f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/881006/01.pdf"
+    },
+    {
+      "file": "archive/objects/81/8125f603d3b41e4296119b13639695946d496fc9f0220a5462b3e42a6be14540.pdf",
+      "sha256": "8125f603d3b41e4296119b13639695946d496fc9f0220a5462b3e42a6be14540",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/920520/01.pdf"
+    },
+    {
+      "file": "archive/objects/a2/a28b77772bb097e287eb6ad0d9757721d2ee1b3377adbb092512f035be7e87bf.pdf",
+      "sha256": "a28b77772bb097e287eb6ad0d9757721d2ee1b3377adbb092512f035be7e87bf",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/920520/02.pdf"
+    },
+    {
+      "file": "archive/objects/e8/e8b6fecc2725065bdcb15796d1686ddba7ff9b7d212fc2e7ec0d5191ace908bf.pdf",
+      "sha256": "e8b6fecc2725065bdcb15796d1686ddba7ff9b7d212fc2e7ec0d5191ace908bf",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/920520/03.pdf"
+    },
+    {
+      "file": "archive/objects/ae/aeca25cb5123b1c51d89d5e3f7e2fbed9f954d7c9c13d5277721e9399cde6102.pdf",
+      "sha256": "aeca25cb5123b1c51d89d5e3f7e2fbed9f954d7c9c13d5277721e9399cde6102",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/920520/04.pdf"
+    },
+    {
+      "file": "archive/objects/99/99ad30fc2dc9a645451cc0be382eaf13ee9567902acbe1e9a4a31db0931876ba.html",
+      "sha256": "99ad30fc2dc9a645451cc0be382eaf13ee9567902acbe1e9a4a31db0931876ba",
+      "status": "初回",
+      "title": "法人特別税法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/920520/02.htm"
+    },
+    {
+      "file": "archive/objects/d2/d236fa1f7a9bc6bc6d3e79697f5a2b0a28fb1fd9667808409c3cffdc29f52157.html",
+      "sha256": "d236fa1f7a9bc6bc6d3e79697f5a2b0a28fb1fd9667808409c3cffdc29f52157",
+      "status": "初回",
+      "title": "法人特別税法施行令｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/920520/03.htm"
+    },
+    {
+      "file": "archive/objects/24/247c9ecf861a7d8ec290f66521d6378e030e8c47c5c1807981782dfbf2d39451.html",
+      "sha256": "247c9ecf861a7d8ec290f66521d6378e030e8c47c5c1807981782dfbf2d39451",
+      "status": "初回",
+      "title": "日本公認会計士協会、日本不動産鑑定協会からの照会に対する回答｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/02.htm"
+    },
+    {
+      "file": "archive/objects/12/12752a9853e8d722194685f8891726dde8cb0dfd6b803204795777a0760a36f0.html",
+      "sha256": "12752a9853e8d722194685f8891726dde8cb0dfd6b803204795777a0760a36f0",
+      "status": "初回",
+      "title": "「「流動化目的」の債権の適正評価について」に基づいて算定される価額の税務上の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/03.htm"
+    },
+    {
+      "file": "archive/objects/38/38e62e2d48f574e364e4affa270fc7984bfb598e594b7f7537fd1cfec98ecc24.html",
+      "sha256": "38e62e2d48f574e364e4affa270fc7984bfb598e594b7f7537fd1cfec98ecc24",
+      "status": "初回",
+      "title": "「流動化目的」の債権の適正評価について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/04.htm"
+    },
+    {
+      "file": "archive/objects/b8/b888cd9f45f4a219288642803022151510bcce9abcf9b74566c9698962e93d0a.html",
+      "sha256": "b888cd9f45f4a219288642803022151510bcce9abcf9b74566c9698962e93d0a",
+      "status": "初回",
+      "title": "流動化目的の債権の適正評価方法のフローチャート｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/05.htm"
+    },
+    {
+      "file": "archive/objects/8d/8d00da412690948d85149e509587e40177da4773feba8dd4fe50886bee978dad.html",
+      "sha256": "8d00da412690948d85149e509587e40177da4773feba8dd4fe50886bee978dad",
+      "status": "初回",
+      "title": "「不良債権担保不動産の適正評価手続きにおける不動産の鑑定評価に際して特に留意すべき事項について」に基づいて算定される価格の税務上の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/06.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d3544af24a1556d132e7ac2e39ed2d2054d07d8d9561fa5aac8f7cad52d7f6b.html",
+      "sha256": "2d3544af24a1556d132e7ac2e39ed2d2054d07d8d9561fa5aac8f7cad52d7f6b",
+      "status": "初回",
+      "title": "（その1 デフォルト状態にある不良債権の担保不動産）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/07.htm"
+    },
+    {
+      "file": "archive/objects/c4/c48af32fa49b69d5013cd4c4429b3a8d1ef1a2b6b759b69e4398499feaa7475e.html",
+      "sha256": "c48af32fa49b69d5013cd4c4429b3a8d1ef1a2b6b759b69e4398499feaa7475e",
+      "status": "初回",
+      "title": "「不良債権担保不動産の適正評価手続きにおける不動産の鑑定評価に際して特に留意すべき事項について」に基づいて算定される価額の税務上の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/08.htm"
+    },
+    {
+      "file": "archive/objects/fd/fd43eb31360b723b6acce77487ae6f7542abe7533a31869edff3a7be479ce557.html",
+      "sha256": "fd43eb31360b723b6acce77487ae6f7542abe7533a31869edff3a7be479ce557",
+      "status": "初回",
+      "title": "不良債権担保不動産の適正評価手続における不動産の鑑定評価に際して特に留意すべき事項について（概要）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/981204/09.htm"
+    },
+    {
+      "file": "archive/objects/67/67256fe3dbece7d03e50b0dfd65d4fa4ef00c7ef4668ba5ec7f2a85e85eb3d0c.pdf",
+      "sha256": "67256fe3dbece7d03e50b0dfd65d4fa4ef00c7ef4668ba5ec7f2a85e85eb3d0c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/990430/01.pdf"
+    },
+    {
+      "file": "archive/objects/24/24e56537ca2a8447bb95ed0cc0e3480ce13a3bd26c8247244f7f5a21899f4ce0.html",
+      "sha256": "24e56537ca2a8447bb95ed0cc0e3480ce13a3bd26c8247244f7f5a21899f4ce0",
+      "status": "初回",
+      "title": "第1　適格年金契約の要件に関する事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/991220/bessi1.htm"
+    }
+  ],
+  "total": 8637
+}

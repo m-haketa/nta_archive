@@ -1,0 +1,146 @@
+{
+  "pending": 3151,
+  "results": [
+    {
+      "file": "archive/objects/2a/2af8a278ce3f3af2ea92077750b0c171909ffd94ea3446548b4948571bb3471a.html",
+      "sha256": "2af8a278ce3f3af2ea92077750b0c171909ffd94ea3446548b4948571bb3471a",
+      "status": "初回",
+      "title": "第2節　外貨建資産等の換算等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/17/17_02.htm"
+    },
+    {
+      "file": "archive/objects/7e/7e2a4c4e14e5e8bf41388ac90336ed0d0b44bc74b3aa5b887301d6b0a7419c65.html",
+      "sha256": "7e2a4c4e14e5e8bf41388ac90336ed0d0b44bc74b3aa5b887301d6b0a7419c65",
+      "status": "初回",
+      "title": "第1款　組合事業による損益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/18/18_01_01.htm"
+    },
+    {
+      "file": "archive/objects/34/34f37736429e7930015774769e93f7f3845dec36e74584b64e82365d8b7d86bc.html",
+      "sha256": "34f37736429e7930015774769e93f7f3845dec36e74584b64e82365d8b7d86bc",
+      "status": "初回",
+      "title": "第2款　従業員団体の損益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/18/18_01_02.htm"
+    },
+    {
+      "file": "archive/objects/fa/faf6abf70c246c584f1fdba15f7491f436f5956d213e0f3f2abed2a406ac964a.html",
+      "sha256": "faf6abf70c246c584f1fdba15f7491f436f5956d213e0f3f2abed2a406ac964a",
+      "status": "初回",
+      "title": "第1款　事業分量配当等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/18/18_02_01.htm"
+    },
+    {
+      "file": "archive/objects/9b/9bd1b1ec8423937740effc5c2fb618b532c2e2c89244ccbe26c282df89229744.html",
+      "sha256": "9bd1b1ec8423937740effc5c2fb618b532c2e2c89244ccbe26c282df89229744",
+      "status": "初回",
+      "title": "第2款　特別の賦課金｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/18/18_02_02.htm"
+    },
+    {
+      "file": "archive/objects/64/64512040cdc37330d649889c6b254422135ea8959e5b6478788dfd1b91b357cd.html",
+      "sha256": "64512040cdc37330d649889c6b254422135ea8959e5b6478788dfd1b91b357cd",
+      "status": "初回",
+      "title": "第1款　更生会社等の損益等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/18/18_03_01.htm"
+    },
+    {
+      "file": "archive/objects/bc/bc2b2f0b1b64fd7ee2e8a60336c3f607c63a61ec6ffcdc68bf0e9048115e7de6.html",
+      "sha256": "bc2b2f0b1b64fd7ee2e8a60336c3f607c63a61ec6ffcdc68bf0e9048115e7de6",
+      "status": "初回",
+      "title": "第4節　受益者等課税信託による損益｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/18/18_04.htm"
+    },
+    {
+      "file": "archive/objects/31/31a2fb29743902e7980dea6e48ece5cacfe93979011790abed5bc27db4ef4da8.html",
+      "sha256": "31a2fb29743902e7980dea6e48ece5cacfe93979011790abed5bc27db4ef4da8",
+      "status": "初回",
+      "title": "第1款　特別税率の適用を受ける連結特定同族会社の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_01_01.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a6a891cc54fb3b50b6203433557dea136bbdd83a6f12a34d5fad866bcbea5d2.html",
+      "sha256": "9a6a891cc54fb3b50b6203433557dea136bbdd83a6f12a34d5fad866bcbea5d2",
+      "status": "初回",
+      "title": "第2款　連結留保金額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_01_02.htm"
+    },
+    {
+      "file": "archive/objects/14/14ed71409bfcc2319b6d0b2676ab740ad5598cadd3ad3a603810482d479a1981.html",
+      "sha256": "14ed71409bfcc2319b6d0b2676ab740ad5598cadd3ad3a603810482d479a1981",
+      "status": "初回",
+      "title": "第2節　所得税額の控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_02.htm"
+    },
+    {
+      "file": "archive/objects/e9/e95c718199100e898598fbb3626f39c1857cc1f65ea68ee2a36e64252ddccea4.html",
+      "sha256": "e95c718199100e898598fbb3626f39c1857cc1f65ea68ee2a36e64252ddccea4",
+      "status": "初回",
+      "title": "第1款　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_03_01.htm"
+    },
+    {
+      "file": "archive/objects/a5/a5d84696a62d06a73519eaed403a609831ebf0dd1aba12c54a0407332fbef910.html",
+      "sha256": "a5d84696a62d06a73519eaed403a609831ebf0dd1aba12c54a0407332fbef910",
+      "status": "初回",
+      "title": "第2款　外国法人税の控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_03_02a.htm"
+    },
+    {
+      "file": "archive/objects/30/306fb30802e0b7b1e5825f289393ce7fb5ac86c7c88b78d8e8ccc592b44c05a5.html",
+      "sha256": "306fb30802e0b7b1e5825f289393ce7fb5ac86c7c88b78d8e8ccc592b44c05a5",
+      "status": "初回",
+      "title": "第3款 その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_03_03a.htm"
+    },
+    {
+      "file": "archive/objects/d8/d8c9ef3790537a4c131446aa97dac11229f89c35b92c648dc4806af7eb3d5fb1.html",
+      "sha256": "d8c9ef3790537a4c131446aa97dac11229f89c35b92c648dc4806af7eb3d5fb1",
+      "status": "初回",
+      "title": "第3節の2　分配時調整外国税相当額の控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_03_03b.htm"
+    },
+    {
+      "file": "archive/objects/63/63eb5d625d3bf449d732476812fbfd50901659f7b8f4f857844cb40094c6da3f.html",
+      "sha256": "63eb5d625d3bf449d732476812fbfd50901659f7b8f4f857844cb40094c6da3f",
+      "status": "初回",
+      "title": "第4節 連結所得金額の端数計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_04.htm"
+    },
+    {
+      "file": "archive/objects/75/75705b493348db22eabe95ae279b8be70367be0df4adf91cda38c700334b3d07.html",
+      "sha256": "75705b493348db22eabe95ae279b8be70367be0df4adf91cda38c700334b3d07",
+      "status": "初回",
+      "title": "第5節　中小企業者等である連結法人の軽減税率｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/19/19_05.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b96ef51eb704b999fb81a163dfd8c228ea41723199417235f4e1ca244b74608.html",
+      "sha256": "2b96ef51eb704b999fb81a163dfd8c228ea41723199417235f4e1ca244b74608",
+      "status": "初回",
+      "title": "第1節　申告及び納付｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/20/20_01.htm"
+    },
+    {
+      "file": "archive/objects/ea/eabbc40900d9a208d6044c848e39ca30b13f800e6cb84f90e3581c6407b747ec.html",
+      "sha256": "eabbc40900d9a208d6044c848e39ca30b13f800e6cb84f90e3581c6407b747ec",
+      "status": "初回",
+      "title": "第2節　還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/20/20_02.htm"
+    },
+    {
+      "file": "archive/objects/05/05c2dfa4e0efe5aa11932529ffb744a1d9bcd5fda83fed70db169f22660fa12d.html",
+      "sha256": "05c2dfa4e0efe5aa11932529ffb744a1d9bcd5fda83fed70db169f22660fa12d",
+      "status": "初回",
+      "title": "経過的取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/fusoku/01.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d713834ab276c45df4bbd26c17deb055f04ff3bf2e3ee73e29036d2eec1c05a.html",
+      "sha256": "3d713834ab276c45df4bbd26c17deb055f04ff3bf2e3ee73e29036d2eec1c05a",
+      "status": "初回",
+      "title": "酒税法及び酒類行政関係法令等解釈通達の制定について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/00.htm"
+    }
+  ],
+  "total": 7910
+}

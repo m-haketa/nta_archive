@@ -1,0 +1,146 @@
+{
+  "pending": 3274,
+  "results": [
+    {
+      "file": "archive/objects/7e/7e8875994b6e3ca43e5b8b9353883b4524b4e05bc423fa7c966ccb1f79ab8198.pdf",
+      "sha256": "7e8875994b6e3ca43e5b8b9353883b4524b4e05bc423fa7c966ccb1f79ab8198",
+      "status": "初回",
+      "title": "kisai34.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai34.pdf"
+    },
+    {
+      "file": "archive/objects/df/dfe61845395676329d696a4184b21f46d3ffb73b3aba5463152c03d31c3e1260.pdf",
+      "sha256": "dfe61845395676329d696a4184b21f46d3ffb73b3aba5463152c03d31c3e1260",
+      "status": "初回",
+      "title": "goukei35.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei35.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4dfae7e64269207012f983fc51a49f6ccdf15dc5cecf0226e00ca39d9b2020c8.pdf",
+      "sha256": "4dfae7e64269207012f983fc51a49f6ccdf15dc5cecf0226e00ca39d9b2020c8",
+      "status": "初回",
+      "title": "kisai35.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai35.pdf"
+    },
+    {
+      "file": "archive/objects/05/05dee30c738fd34eb4e9ec5f6da6eeb02122cd17c12b74b2e8a154cc1ca81594.pdf",
+      "sha256": "05dee30c738fd34eb4e9ec5f6da6eeb02122cd17c12b74b2e8a154cc1ca81594",
+      "status": "初回",
+      "title": "goukei36.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei36.pdf"
+    },
+    {
+      "file": "archive/objects/26/26a1855cbc5dc32f529b5e5a8a211e548bc88cdf75fd7e5cec975afc641528a0.pdf",
+      "sha256": "26a1855cbc5dc32f529b5e5a8a211e548bc88cdf75fd7e5cec975afc641528a0",
+      "status": "初回",
+      "title": "kisai36.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai36.pdf"
+    },
+    {
+      "file": "archive/objects/81/810df4521cdb7bb38484b191872c9dd2781ad34968e8a69abce5e81f7336c745.pdf",
+      "sha256": "810df4521cdb7bb38484b191872c9dd2781ad34968e8a69abce5e81f7336c745",
+      "status": "初回",
+      "title": "goukei37.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei37.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f2b257f15e6f2b1c2ddc792ed75d4d4c5a778298d071243bf3e8fab173c456a8.pdf",
+      "sha256": "f2b257f15e6f2b1c2ddc792ed75d4d4c5a778298d071243bf3e8fab173c456a8",
+      "status": "初回",
+      "title": "kisai37.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai37.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6fcad52145179bb4df5ee6ad49fde9f2f4b228e47b26752f638efef75dc3f39a.pdf",
+      "sha256": "6fcad52145179bb4df5ee6ad49fde9f2f4b228e47b26752f638efef75dc3f39a",
+      "status": "初回",
+      "title": "goukei38.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei38.pdf"
+    },
+    {
+      "file": "archive/objects/1a/1add30b7a56013750fb4e5af4ceb2d5ccbfd0604ab12904ec7f99b1f198fc5b0.pdf",
+      "sha256": "1add30b7a56013750fb4e5af4ceb2d5ccbfd0604ab12904ec7f99b1f198fc5b0",
+      "status": "初回",
+      "title": "kisai38.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai38.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4d877fb4ef6560f7a9bd26ad25c7707f03ef7467355621533a03f4f27b62a20.pdf",
+      "sha256": "b4d877fb4ef6560f7a9bd26ad25c7707f03ef7467355621533a03f4f27b62a20",
+      "status": "初回",
+      "title": "goukei39.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei39.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5a3d6b3b4505eabbe8d1283f05848048e13fe2c1f9e45e055822f26f7ce4f7d0.pdf",
+      "sha256": "5a3d6b3b4505eabbe8d1283f05848048e13fe2c1f9e45e055822f26f7ce4f7d0",
+      "status": "初回",
+      "title": "kisai39.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai39.pdf"
+    },
+    {
+      "file": "archive/objects/61/61ae7015b2859cbc66ce29284d771c86c54b76543b6a1495eb80fd09aad7b575.pdf",
+      "sha256": "61ae7015b2859cbc66ce29284d771c86c54b76543b6a1495eb80fd09aad7b575",
+      "status": "初回",
+      "title": "goukei40.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei40.pdf"
+    },
+    {
+      "file": "archive/objects/fe/fe6025271cc087db2d6e5af5983cddbd805fab1218627789cffe7dbd6cc9f813.pdf",
+      "sha256": "fe6025271cc087db2d6e5af5983cddbd805fab1218627789cffe7dbd6cc9f813",
+      "status": "初回",
+      "title": "kisai40.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai40.pdf"
+    },
+    {
+      "file": "archive/objects/52/52ab9218d7b7bdf6d52538fb9dde05482f5dc1b00754bf21e2848bc2b8270c51.pdf",
+      "sha256": "52ab9218d7b7bdf6d52538fb9dde05482f5dc1b00754bf21e2848bc2b8270c51",
+      "status": "初回",
+      "title": "goukei41.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei41.pdf"
+    },
+    {
+      "file": "archive/objects/a4/a4c616a3641312935bbe51f8f0e430a41b010e04215270d3c3d6aae34db53b20.pdf",
+      "sha256": "a4c616a3641312935bbe51f8f0e430a41b010e04215270d3c3d6aae34db53b20",
+      "status": "初回",
+      "title": "kisai41.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai41.pdf"
+    },
+    {
+      "file": "archive/objects/e2/e2cb88bfc9f9c854b766a4373666d5a966c95e1e4afdbfe6b549126c7be7feb8.pdf",
+      "sha256": "e2cb88bfc9f9c854b766a4373666d5a966c95e1e4afdbfe6b549126c7be7feb8",
+      "status": "初回",
+      "title": "goukei42.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei42.pdf"
+    },
+    {
+      "file": "archive/objects/b2/b22790d0618a8529c0849ea8e706c5ab496f41bc1006e617a061691392a4dfa7.pdf",
+      "sha256": "b22790d0618a8529c0849ea8e706c5ab496f41bc1006e617a061691392a4dfa7",
+      "status": "初回",
+      "title": "kisai42.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai42.pdf"
+    },
+    {
+      "file": "archive/objects/ab/abb37a422634e5f906533124a0d9471e4debc8f1a1722b2f0cad8e8951b44a85.pdf",
+      "sha256": "abb37a422634e5f906533124a0d9471e4debc8f1a1722b2f0cad8e8951b44a85",
+      "status": "初回",
+      "title": "goukei43.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei43.pdf"
+    },
+    {
+      "file": "archive/objects/79/7996d3696da3c4e6f15462896de8404ad9f5bd359ab6d5ed4458fc554ca97b33.pdf",
+      "sha256": "7996d3696da3c4e6f15462896de8404ad9f5bd359ab6d5ed4458fc554ca97b33",
+      "status": "初回",
+      "title": "kisai43.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai43.pdf"
+    },
+    {
+      "file": "archive/objects/91/9150c8aec8c2d1fe337fc264c59eb0887286f62d64b4865a0803dba4a666cdd1.pdf",
+      "sha256": "9150c8aec8c2d1fe337fc264c59eb0887286f62d64b4865a0803dba4a666cdd1",
+      "status": "初回",
+      "title": "goukei44.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei44.pdf"
+    }
+  ],
+  "total": 12650
+}

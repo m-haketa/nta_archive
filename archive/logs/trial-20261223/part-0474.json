@@ -1,0 +1,146 @@
+{
+  "pending": 3294,
+  "results": [
+    {
+      "file": "archive/objects/9f/9ff1da1bce3426110ca9904795e5d6c8a1009c25500f8e2d26e50219853bda91.pdf",
+      "sha256": "9ff1da1bce3426110ca9904795e5d6c8a1009c25500f8e2d26e50219853bda91",
+      "status": "初回",
+      "title": "list_all.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_all.pdf"
+    },
+    {
+      "file": "archive/objects/38/38003ef8735cd1a4ceb54df4a6a2a63b93180559d2b3a7633efd974ad14d1613.pdf",
+      "sha256": "38003ef8735cd1a4ceb54df4a6a2a63b93180559d2b3a7633efd974ad14d1613",
+      "status": "初回",
+      "title": "list_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_01.pdf"
+    },
+    {
+      "file": "archive/objects/e5/e5ae023cb6ce3d5298275db926d516b6b0ed9b119bbdb8f881981bad7f4f19a9.pdf",
+      "sha256": "e5ae023cb6ce3d5298275db926d516b6b0ed9b119bbdb8f881981bad7f4f19a9",
+      "status": "初回",
+      "title": "list_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_02.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5a64a76f6e65852d2171ce6f61c5a446a10eb85909dd72bab78881242bfa4009.pdf",
+      "sha256": "5a64a76f6e65852d2171ce6f61c5a446a10eb85909dd72bab78881242bfa4009",
+      "status": "初回",
+      "title": "list_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_03.pdf"
+    },
+    {
+      "file": "archive/objects/2a/2a9eec6cd47ee173c8b51b7ff9f34660d8d8750099a0b463c48ea80b25b1af0b.pdf",
+      "sha256": "2a9eec6cd47ee173c8b51b7ff9f34660d8d8750099a0b463c48ea80b25b1af0b",
+      "status": "初回",
+      "title": "list_04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_04.pdf"
+    },
+    {
+      "file": "archive/objects/3d/3d61a5c3a89db8d31cb63ab3f0212e3bd932010c1f00e5b83b05b89bb587aad6.pdf",
+      "sha256": "3d61a5c3a89db8d31cb63ab3f0212e3bd932010c1f00e5b83b05b89bb587aad6",
+      "status": "初回",
+      "title": "list_05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_05.pdf"
+    },
+    {
+      "file": "archive/objects/15/1505d5aeecbab5763fd6d6fb3cbafe422c8dc15c61f6a9d04afb485ca049620d.pdf",
+      "sha256": "1505d5aeecbab5763fd6d6fb3cbafe422c8dc15c61f6a9d04afb485ca049620d",
+      "status": "初回",
+      "title": "list_06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_06.pdf"
+    },
+    {
+      "file": "archive/objects/56/568eedcab794b4508f784df7c934ba55cee3b369f0ef15132675447519609f35.pdf",
+      "sha256": "568eedcab794b4508f784df7c934ba55cee3b369f0ef15132675447519609f35",
+      "status": "初回",
+      "title": "list_07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_07.pdf"
+    },
+    {
+      "file": "archive/objects/7b/7bb74003bfb069f59b94df13e42e57e274271282f94de8ca8bf81759ca76233d.pdf",
+      "sha256": "7bb74003bfb069f59b94df13e42e57e274271282f94de8ca8bf81759ca76233d",
+      "status": "初回",
+      "title": "list_08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_08.pdf"
+    },
+    {
+      "file": "archive/objects/ed/ed76c383214b20afed7c3c824d2efa9b4aaf5e2fd96db0fa58042fb385960d6c.pdf",
+      "sha256": "ed76c383214b20afed7c3c824d2efa9b4aaf5e2fd96db0fa58042fb385960d6c",
+      "status": "初回",
+      "title": "list_09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_09.pdf"
+    },
+    {
+      "file": "archive/objects/4e/4e8dd3e5455d65528d5012e43108f679eea3ef3868f13e16e7eab186b676c8a8.pdf",
+      "sha256": "4e8dd3e5455d65528d5012e43108f679eea3ef3868f13e16e7eab186b676c8a8",
+      "status": "初回",
+      "title": "list_10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_10.pdf"
+    },
+    {
+      "file": "archive/objects/07/07499155edadc79e99865d29698820aa00dd9ef4b87f8c228716f97e395481fe.pdf",
+      "sha256": "07499155edadc79e99865d29698820aa00dd9ef4b87f8c228716f97e395481fe",
+      "status": "初回",
+      "title": "list_11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_11.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7d0fb220ebf2ca5071f884dc15f153b0ce9a16d2c6d45e8190e83a08548dddb9.pdf",
+      "sha256": "7d0fb220ebf2ca5071f884dc15f153b0ce9a16d2c6d45e8190e83a08548dddb9",
+      "status": "初回",
+      "title": "list_12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_12.pdf"
+    },
+    {
+      "file": "archive/objects/57/57b5e797579e2b699cf6f1508c9610e80709148304cff3a20a7399c37611a207.pdf",
+      "sha256": "57b5e797579e2b699cf6f1508c9610e80709148304cff3a20a7399c37611a207",
+      "status": "初回",
+      "title": "list_13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_13.pdf"
+    },
+    {
+      "file": "archive/objects/41/4141d8fb458bbe113b8052d8a898bfc29a2aac8a2859b7ba0d6a508940d523ff.pdf",
+      "sha256": "4141d8fb458bbe113b8052d8a898bfc29a2aac8a2859b7ba0d6a508940d523ff",
+      "status": "初回",
+      "title": "list_14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_14.pdf"
+    },
+    {
+      "file": "archive/objects/9d/9d3b202651c464f24d8c4527163ca0a302ba79f7709cc46a7511cc03c02831d2.pdf",
+      "sha256": "9d3b202651c464f24d8c4527163ca0a302ba79f7709cc46a7511cc03c02831d2",
+      "status": "初回",
+      "title": "list_15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_15.pdf"
+    },
+    {
+      "file": "archive/objects/87/8773eea9c41def3db26245f390a7ab695348185b7d9616533f603555ebdd0664.html",
+      "sha256": "8773eea9c41def3db26245f390a7ab695348185b7d9616533f603555ebdd0664",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和8年1・2月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list1.htm"
+    },
+    {
+      "file": "archive/objects/c3/c3947a93a3daf4fd14a4bb014732b8c949fbd0cd8b119d19160f013121da218b.html",
+      "sha256": "c3947a93a3daf4fd14a4bb014732b8c949fbd0cd8b119d19160f013121da218b",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和8年3・4月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list2.htm"
+    },
+    {
+      "file": "archive/objects/ac/acfc452a2d2476cbf6e037f3a80604a6843bba48b3cb2d61b510a532f63e8443.html",
+      "sha256": "acfc452a2d2476cbf6e037f3a80604a6843bba48b3cb2d61b510a532f63e8443",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和8年5・6月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list3.htm"
+    },
+    {
+      "file": "archive/objects/e6/e60bdbddada4c97765ee9a7924627ac9651fae01c62dc22ef61512f2fadfd420.html",
+      "sha256": "e60bdbddada4c97765ee9a7924627ac9651fae01c62dc22ef61512f2fadfd420",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和8年7・8月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list4.htm"
+    }
+  ],
+  "total": 12750
+}

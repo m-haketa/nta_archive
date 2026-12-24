@@ -1,0 +1,146 @@
+{
+  "pending": 3627,
+  "results": [
+    {
+      "file": "archive/objects/7a/7a69cc3af1284ccfc8a6dba2508f4270389cef537d8e4426b11bf432a57496df.pdf",
+      "sha256": "7a69cc3af1284ccfc8a6dba2508f4270389cef537d8e4426b11bf432a57496df",
+      "status": "初回",
+      "title": "besshi16.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/031107/pdf/besshi16.pdf"
+    },
+    {
+      "file": "archive/objects/57/575f920fba63a34e3dd39fec47cabd1db254fdf150348ed5a7deae759e3f0a3c.pdf",
+      "sha256": "575f920fba63a34e3dd39fec47cabd1db254fdf150348ed5a7deae759e3f0a3c",
+      "status": "初回",
+      "title": "besshi17.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/031107/pdf/besshi17.pdf"
+    },
+    {
+      "file": "archive/objects/a6/a6d8c637760ee2a4b21d3acd007fef6ae4a2f374e2637df7187b53a83ef8f49d.pdf",
+      "sha256": "a6d8c637760ee2a4b21d3acd007fef6ae4a2f374e2637df7187b53a83ef8f49d",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/090401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/4a/4a7529879789ee2c13854e94b1491aac655db6987c99202ceb2ebcb30dd53be5.pdf",
+      "sha256": "4a7529879789ee2c13854e94b1491aac655db6987c99202ceb2ebcb30dd53be5",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/090401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1b997cbfe98d4446f21adf3bc37a0eb3112bed10f3185865e7936b96ffa31ac.html",
+      "sha256": "a1b997cbfe98d4446f21adf3bc37a0eb3112bed10f3185865e7936b96ffa31ac",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/260629/index.htm"
+    },
+    {
+      "file": "archive/objects/49/49a99bb545bd1286d2c33a3247356bac598707c501a5243af12062158c0449a9.html",
+      "sha256": "49a99bb545bd1286d2c33a3247356bac598707c501a5243af12062158c0449a9",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/230630_1/index.htm"
+    },
+    {
+      "file": "archive/objects/92/9227849bbc93ecd034ee7a7bc6cf99adc67607b16d4b401719f74930134cdce6.html",
+      "sha256": "9227849bbc93ecd034ee7a7bc6cf99adc67607b16d4b401719f74930134cdce6",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/2106xx_1/index.htm"
+    },
+    {
+      "file": "archive/objects/c4/c434d99cad17ffa65d2e29527cec1cf5bd94dcee2a738b59bf941cca896c461e.html",
+      "sha256": "c434d99cad17ffa65d2e29527cec1cf5bd94dcee2a738b59bf941cca896c461e",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/201019/index.htm"
+    },
+    {
+      "file": "archive/objects/20/20e030edb8ff1f0804014e55f3671996f60c46f75c09cc3a74a0b13c12969cf0.html",
+      "sha256": "20e030edb8ff1f0804014e55f3671996f60c46f75c09cc3a74a0b13c12969cf0",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/190331/index.htm"
+    },
+    {
+      "file": "archive/objects/86/86625d58e4e0a9b1046c742ea32d0943a55020a0d226cf2d6636701ae86c3223.html",
+      "sha256": "86625d58e4e0a9b1046c742ea32d0943a55020a0d226cf2d6636701ae86c3223",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/080307/index.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd0e377a70cd5cce7d32352fa5aadce9605237e05f2ce42ffb75aa36c76ab7af.html",
+      "sha256": "bd0e377a70cd5cce7d32352fa5aadce9605237e05f2ce42ffb75aa36c76ab7af",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/080307_3/index.htm"
+    },
+    {
+      "file": "archive/objects/d3/d38e29216c4461f1f1b35002cec01d74348ef816ba1530fedeb40414e32cae1f.html",
+      "sha256": "d38e29216c4461f1f1b35002cec01d74348ef816ba1530fedeb40414e32cae1f",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/060529/01.htm"
+    },
+    {
+      "file": "archive/objects/35/35cdfd1c27d5eb43256e9ead1219e00416e7e6366931a6765d39afa9222d772f.html",
+      "sha256": "35cdfd1c27d5eb43256e9ead1219e00416e7e6366931a6765d39afa9222d772f",
+      "status": "初回",
+      "title": "「事前照会に対する文書回答の事務処理手続等について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/040217/01.htm"
+    },
+    {
+      "file": "archive/objects/f1/f15050f750c74228ecf2c603a2657237a8af4b73a7a3cda995c4783bced37134.html",
+      "sha256": "f15050f750c74228ecf2c603a2657237a8af4b73a7a3cda995c4783bced37134",
+      "status": "初回",
+      "title": "「輸入品に対する内国消費税の加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/202312/01.htm"
+    },
+    {
+      "file": "archive/objects/01/01dbde2ace03f932b3b5ab65e6d49e65c1e6712b12382a313abd3ff57d78bec9.pdf",
+      "sha256": "01dbde2ace03f932b3b5ab65e6d49e65c1e6712b12382a313abd3ff57d78bec9",
+      "status": "初回",
+      "title": "0022003-088.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/pdf/0022003-088.pdf"
+    },
+    {
+      "file": "archive/objects/b9/b98cbc22eb8dc3fee6ab0c0f49c084a40b4de7990dead3da00655c030e2a8db3.html",
+      "sha256": "b98cbc22eb8dc3fee6ab0c0f49c084a40b4de7990dead3da00655c030e2a8db3",
+      "status": "初回",
+      "title": "「輸入品に対する内国消費税の加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/161201-6/01.htm"
+    },
+    {
+      "file": "archive/objects/02/02ba227a81bde9071b2a08940056ac1323947b493ca075d63fe6f312813ea2ae.html",
+      "sha256": "02ba227a81bde9071b2a08940056ac1323947b493ca075d63fe6f312813ea2ae",
+      "status": "初回",
+      "title": "「輸入品に対する内国消費税の加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/050928/01.htm"
+    },
+    {
+      "file": "archive/objects/9f/9ffb07ff286e94ea0b922eadc0f8540c9e0e7a7fa8ec4a54b8950383698677e4.html",
+      "sha256": "9ffb07ff286e94ea0b922eadc0f8540c9e0e7a7fa8ec4a54b8950383698677e4",
+      "status": "初回",
+      "title": "「消費税及び地方消費税の更正等及び加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/230630/01.htm"
+    },
+    {
+      "file": "archive/objects/02/024f8ec5292e8a0c2d699ab2604b2b5efc55368922cc2287dee9723dbf05c2ef.html",
+      "sha256": "024f8ec5292e8a0c2d699ab2604b2b5efc55368922cc2287dee9723dbf05c2ef",
+      "status": "初回",
+      "title": "「消費税及び地方消費税の更正等及び加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/221007/01.htm"
+    },
+    {
+      "file": "archive/objects/81/81a530d4e972d12a4f1ca2d9c99711c1208e6bb6c909967ae198174fe59f5b55.pdf",
+      "sha256": "81a530d4e972d12a4f1ca2d9c99711c1208e6bb6c909967ae198174fe59f5b55",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shozei/kaisei/210706/pdf/01.pdf"
+    }
+  ],
+  "total": 7274
+}

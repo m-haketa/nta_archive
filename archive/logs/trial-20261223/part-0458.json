@@ -1,0 +1,146 @@
+{
+  "pending": 3465,
+  "results": [
+    {
+      "file": "archive/objects/a9/a9c60ad1d25219b783aadbf214b133219303d668f4579acca5abb68672089288.html",
+      "sha256": "a9c60ad1d25219b783aadbf214b133219303d668f4579acca5abb68672089288",
+      "status": "初回",
+      "title": "租税特別措置法関係通達（法人税編）の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/000908/01.htm"
+    },
+    {
+      "file": "archive/objects/0b/0bad5d2928f0540894db0a1b4897be4db2b483eebda87198c5b9fbd10e9bbfe2.html",
+      "sha256": "0bad5d2928f0540894db0a1b4897be4db2b483eebda87198c5b9fbd10e9bbfe2",
+      "status": "初回",
+      "title": "租税特別措置法関係通達（連結納税編）の制定について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/d9/d97ddb1b63cb36482697fe37c424cd2815e64f55d5cef6b8ac8a0ea1a3cdc63d.html",
+      "sha256": "d97ddb1b63cb36482697fe37c424cd2815e64f55d5cef6b8ac8a0ea1a3cdc63d",
+      "status": "初回",
+      "title": "第68条の2〜第68条の3《共通事項》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/01/01_68_03.htm"
+    },
+    {
+      "file": "archive/objects/26/26390cb5719b2aa8b2b73b386701165c4818de1527aebea3195dbccc82f3e91c.html",
+      "sha256": "26390cb5719b2aa8b2b73b386701165c4818de1527aebea3195dbccc82f3e91c",
+      "status": "初回",
+      "title": "第68条の8《中小企業者等である連結法人の法人税率の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/01/01_68_08.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d9ed7fcb133b17495a05dd3642b133ba32b804d559a5e14bb256ed3d2024462.html",
+      "sha256": "1d9ed7fcb133b17495a05dd3642b133ba32b804d559a5e14bb256ed3d2024462",
+      "status": "初回",
+      "title": "第1款　試験研究の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_09_04.htm"
+    },
+    {
+      "file": "archive/objects/dc/dcf6a4d4057974f0963d8484c1c4686a5b777d8e592ca89eedb92c00cb2f789f.html",
+      "sha256": "dcf6a4d4057974f0963d8484c1c4686a5b777d8e592ca89eedb92c00cb2f789f",
+      "status": "初回",
+      "title": "第2款　試験研究費の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_09_01.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0e71be282030ba8180b70469c45a381b1386d832fbd68ca06d2092b1c4b1ec9.html",
+      "sha256": "c0e71be282030ba8180b70469c45a381b1386d832fbd68ca06d2092b1c4b1ec9",
+      "status": "初回",
+      "title": "第3款　中小連結親法人｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_09_02.htm"
+    },
+    {
+      "file": "archive/objects/82/821565fe8d1756283c44aa0d74eea7f2fa0f8c309b17f8e07f3c46ddf99a8913.html",
+      "sha256": "821565fe8d1756283c44aa0d74eea7f2fa0f8c309b17f8e07f3c46ddf99a8913",
+      "status": "初回",
+      "title": "第4款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_09_03.htm"
+    },
+    {
+      "file": "archive/objects/dd/dd62eae2b3831b0946ea388b82399c9a49b9da678a1cf55a1052b0831b0e324f.html",
+      "sha256": "dd62eae2b3831b0946ea388b82399c9a49b9da678a1cf55a1052b0831b0e324f",
+      "status": "初回",
+      "title": "第68条の10〜第68条の36　《共通事項》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_10_36.htm"
+    },
+    {
+      "file": "archive/objects/6e/6ec8fc2f7c49a3bdd73ba694189685141ea2d757c71f365aee001ac9d7f211b3.html",
+      "sha256": "6ec8fc2f7c49a3bdd73ba694189685141ea2d757c71f365aee001ac9d7f211b3",
+      "status": "初回",
+      "title": "第68条の11《中小連結法人が機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_11.htm"
+    },
+    {
+      "file": "archive/objects/ae/aec87823d12b013e8c1f4d34503a56c787dafdaa9f7effcda7d750ef871b2441.html",
+      "sha256": "aec87823d12b013e8c1f4d34503a56c787dafdaa9f7effcda7d750ef871b2441",
+      "status": "初回",
+      "title": "第68条の13 《沖縄の特定地域において工業用機械等を取得した場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_13.htm"
+    },
+    {
+      "file": "archive/objects/a9/a96f24c2cbb08bab970383b079129a17dc70824d60e9d46ac675e76508246c50.html",
+      "sha256": "a96f24c2cbb08bab970383b079129a17dc70824d60e9d46ac675e76508246c50",
+      "status": "初回",
+      "title": "第68条の14　《国家戦略特別区域において機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_14.htm"
+    },
+    {
+      "file": "archive/objects/5c/5cdc3840f63918c4ff0c9571bd287b06bc6fa8b53e358cffe6e525868bb051b1.html",
+      "sha256": "5cdc3840f63918c4ff0c9571bd287b06bc6fa8b53e358cffe6e525868bb051b1",
+      "status": "初回",
+      "title": "第68条の14の2《国際戦略総合特別区域において機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_0.htm"
+    },
+    {
+      "file": "archive/objects/23/2398b67d83e39492f847adc49b5f6494eff599d15dabf0f4cf9ec4e48e3dcc2f.html",
+      "sha256": "2398b67d83e39492f847adc49b5f6494eff599d15dabf0f4cf9ec4e48e3dcc2f",
+      "status": "初回",
+      "title": "第68条の14の3《地域経済牽引事業の促進区域内において特定事業用機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_14_3.htm"
+    },
+    {
+      "file": "archive/objects/44/44f63efe9eb544fe5cb381d4637b91ce171d1268f2629beb0688f051ec3a05c5.html",
+      "sha256": "44f63efe9eb544fe5cb381d4637b91ce171d1268f2629beb0688f051ec3a05c5",
+      "status": "初回",
+      "title": "第68条の15《地方活力向上地域等において特定建物等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_0_2.htm"
+    },
+    {
+      "file": "archive/objects/d3/d36de1186d32a97707f329b163c95ce024b40b36939095c297057318fb5378ed.html",
+      "sha256": "d36de1186d32a97707f329b163c95ce024b40b36939095c297057318fb5378ed",
+      "status": "初回",
+      "title": "第68条の15の3《認定地方公共団体の寄附活用事業に関連する寄附をした場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_3.htm"
+    },
+    {
+      "file": "archive/objects/13/13a4f79825263a6093255f74def690d5ba0f0abe34b324db46ac9f4915d3fa91.html",
+      "sha256": "13a4f79825263a6093255f74def690d5ba0f0abe34b324db46ac9f4915d3fa91",
+      "status": "初回",
+      "title": "第68条の15の5《中小連結法人が特定経営能力向上設備等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_7.htm"
+    },
+    {
+      "file": "archive/objects/d0/d0132723e1e04ecd35e094022aa053f549b7f7e3e694852aad45c15c7abd9795.html",
+      "sha256": "d0132723e1e04ecd35e094022aa053f549b7f7e3e694852aad45c15c7abd9795",
+      "status": "初回",
+      "title": "第68条の15の6《給与等の支給額が増加した場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_5.htm"
+    },
+    {
+      "file": "archive/objects/23/23aa3043cfdfb16f7610149c273e4ce72e9498992725fb9db842206340759e5d.html",
+      "sha256": "23aa3043cfdfb16f7610149c273e4ce72e9498992725fb9db842206340759e5d",
+      "status": "初回",
+      "title": "第68条の15の6の2《認定特定高度情報通信技術活用設備を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_6_2.htm"
+    },
+    {
+      "file": "archive/objects/1b/1b60b4baa52b013d7c3c88645c153f48c324c96fe549c0b2fd98c095733973e8.html",
+      "sha256": "1b60b4baa52b013d7c3c88645c153f48c324c96fe549c0b2fd98c095733973e8",
+      "status": "初回",
+      "title": "第68条の15の7《事業適応設備を取得した場合等の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/030228/02/02_68_15_9.htm"
+    }
+  ],
+  "total": 12601
+}

@@ -1,0 +1,146 @@
+{
+  "pending": 4971,
+  "results": [
+    {
+      "file": "archive/objects/03/034446b915152505bf32360d3372fdb69e975f98331fe0ebccfc609271f28de7.pdf",
+      "sha256": "034446b915152505bf32360d3372fdb69e975f98331fe0ebccfc609271f28de7",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/080225/02.pdf"
+    },
+    {
+      "file": "archive/objects/43/433f5e80312eaf05b185c4c5dae624bb6306125350e338b6daff5988d0872654.pdf",
+      "sha256": "433f5e80312eaf05b185c4c5dae624bb6306125350e338b6daff5988d0872654",
+      "status": "初回",
+      "title": "080501.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/080501/pdf/080501.pdf"
+    },
+    {
+      "file": "archive/objects/ed/ed8f7fc660cb755924e9def448aa82a5cbc9ba0e4646e062cc6bbadc44e5d1bc.pdf",
+      "sha256": "ed8f7fc660cb755924e9def448aa82a5cbc9ba0e4646e062cc6bbadc44e5d1bc",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/081102/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/11/11581532699e8533bebfa95bf356fea580aebe7d47feb5607737dc94ad9f76c2.pdf",
+      "sha256": "11581532699e8533bebfa95bf356fea580aebe7d47feb5607737dc94ad9f76c2",
+      "status": "初回",
+      "title": "besshi.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/100331/besshi.pdf"
+    },
+    {
+      "file": "archive/objects/81/81512102365306dc6192f33fae957e6dad06b604cddc5d8758ff3d1b1a664bd7.pdf",
+      "sha256": "81512102365306dc6192f33fae957e6dad06b604cddc5d8758ff3d1b1a664bd7",
+      "status": "初回",
+      "title": "besshi01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/111130/besshi01.pdf"
+    },
+    {
+      "file": "archive/objects/3e/3e45f2c8f84abdbccaff34db381dd8f8867cb15180eb2578107a8d9a712fea0d.pdf",
+      "sha256": "3e45f2c8f84abdbccaff34db381dd8f8867cb15180eb2578107a8d9a712fea0d",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/120627/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/4e/4e85fa0c0f2f2b83ce26a10597eea8a410f097ed8bcc43e97cb6f77efb4d10e3.pdf",
+      "sha256": "4e85fa0c0f2f2b83ce26a10597eea8a410f097ed8bcc43e97cb6f77efb4d10e3",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/120627/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/5e/5edc2f1677e18c3ea66704b5cbad769082c8e50f79c6893459a92e0a121b90c9.pdf",
+      "sha256": "5edc2f1677e18c3ea66704b5cbad769082c8e50f79c6893459a92e0a121b90c9",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/991018/01.pdf"
+    },
+    {
+      "file": "archive/objects/74/744ecb8cc349f2b47c42b44e27605b2b59597b875015558c4f9a139f201c1da7.pdf",
+      "sha256": "744ecb8cc349f2b47c42b44e27605b2b59597b875015558c4f9a139f201c1da7",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/991018/02.pdf"
+    },
+    {
+      "file": "archive/objects/29/2960b0c9670ab6950eba1b3e62ab14ade832cbb7e8d8bd598a5b372d59a045e2.pdf",
+      "sha256": "2960b0c9670ab6950eba1b3e62ab14ade832cbb7e8d8bd598a5b372d59a045e2",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/991018/03.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0b765f65cfa5525177e28b8ee10701d62b37acfc16519964daccb6c44c1c0a9b.pdf",
+      "sha256": "0b765f65cfa5525177e28b8ee10701d62b37acfc16519964daccb6c44c1c0a9b",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/991018/04.pdf"
+    },
+    {
+      "file": "archive/objects/60/60747e88e7dad0aa75692e12ae43d4a6da86a011d000fb772224c91f4751fa17.pdf",
+      "sha256": "60747e88e7dad0aa75692e12ae43d4a6da86a011d000fb772224c91f4751fa17",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/050209/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/1b/1bcd77c4ff9e57e5ee75f064ae17de74f791cfee32c3ab1077a9a37f5a1418c7.pdf",
+      "sha256": "1bcd77c4ff9e57e5ee75f064ae17de74f791cfee32c3ab1077a9a37f5a1418c7",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/050209/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7c634d87e3c9f39c94a854b61776091296e4830c9231736b62ac5635f793c817.pdf",
+      "sha256": "7c634d87e3c9f39c94a854b61776091296e4830c9231736b62ac5635f793c817",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/050530/01.pdf"
+    },
+    {
+      "file": "archive/objects/57/578747bebbb587e2d603b7117e91c9a6af85573564d3073996bcca5befdb1645.pdf",
+      "sha256": "578747bebbb587e2d603b7117e91c9a6af85573564d3073996bcca5befdb1645",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/050530/02.pdf"
+    },
+    {
+      "file": "archive/objects/d1/d1654c17efe3d2779915343e8b904d54b8aa20fec39520bfa7140e43c9174737.pdf",
+      "sha256": "d1654c17efe3d2779915343e8b904d54b8aa20fec39520bfa7140e43c9174737",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/050530/03.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2f4a6b921131948b266fcb27daed50d4ee9b4308cc324a56129431ea3468f819.pdf",
+      "sha256": "2f4a6b921131948b266fcb27daed50d4ee9b4308cc324a56129431ea3468f819",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/050530/04.pdf"
+    },
+    {
+      "file": "archive/objects/40/4072aff59770532bfb22cd0e430ce464188c3ccee9df26e46d96fc9c779c966d.pdf",
+      "sha256": "4072aff59770532bfb22cd0e430ce464188c3ccee9df26e46d96fc9c779c966d",
+      "status": "初回",
+      "title": "btn01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/190614/btn01.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8aa7a3037c1c411cf2fd33403d11d53dbbcc8237185314f263860fa3caf359d2.pdf",
+      "sha256": "8aa7a3037c1c411cf2fd33403d11d53dbbcc8237185314f263860fa3caf359d2",
+      "status": "初回",
+      "title": "btn02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/190614/btn02.pdf"
+    },
+    {
+      "file": "archive/objects/14/142d7fc6328c74877515d0f9517b0f60d8a7e92f5b9d20d70b1f52df91dc00dd.html",
+      "sha256": "142d7fc6328c74877515d0f9517b0f60d8a7e92f5b9d20d70b1f52df91dc00dd",
+      "status": "初回",
+      "title": "概念図｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/011115/b_02.htm"
+    }
+  ],
+  "total": 12107
+}

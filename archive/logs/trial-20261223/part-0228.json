@@ -1,0 +1,146 @@
+{
+  "pending": 3287,
+  "results": [
+    {
+      "file": "archive/objects/6a/6ada677a334fa45e0bcd75d9f01acd4488089543f8fb345d5d5ac4b0a9ed486f.html",
+      "sha256": "6ada677a334fa45e0bcd75d9f01acd4488089543f8fb345d5d5ac4b0a9ed486f",
+      "status": "初回",
+      "title": "○国際観光旅客税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kanko/02.htm"
+    },
+    {
+      "file": "archive/objects/48/482d5f0abc43c6811ad08d00d7e9d84aa94d289b57cc7e63e1338156a3883455.html",
+      "sha256": "482d5f0abc43c6811ad08d00d7e9d84aa94d289b57cc7e63e1338156a3883455",
+      "status": "初回",
+      "title": "国際観光旅客税法取扱通達別添｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kanko/03.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a3cbddecc8627971aa96e47f1b672bdf00c5bf706695c75e9bacfbd34c0f213.html",
+      "sha256": "5a3cbddecc8627971aa96e47f1b672bdf00c5bf706695c75e9bacfbd34c0f213",
+      "status": "初回",
+      "title": "「国際観光旅客税法取扱通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kanko/kaisei/180622/index.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac77efac23247790f08508aee6dfd5f93cc724f4d517e9618b95e4238b3f10f0.html",
+      "sha256": "ac77efac23247790f08508aee6dfd5f93cc724f4d517e9618b95e4238b3f10f0",
+      "status": "初回",
+      "title": "○揮発油税法基本通達の全部改正について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/02.htm"
+    },
+    {
+      "file": "archive/objects/6d/6dbeef6dd23924e969f59934855e22f1693e632448542a281adc272c15a89199.html",
+      "sha256": "6dbeef6dd23924e969f59934855e22f1693e632448542a281adc272c15a89199",
+      "status": "初回",
+      "title": "第1節　共通事項（定義）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu01/01.htm"
+    },
+    {
+      "file": "archive/objects/0e/0e5503c2520232d096d80238613dba06e05184b7c4b53cc90b7f9f1fbcda709a.html",
+      "sha256": "0e5503c2520232d096d80238613dba06e05184b7c4b53cc90b7f9f1fbcda709a",
+      "status": "初回",
+      "title": "第2節　課税物件｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu01/02.htm"
+    },
+    {
+      "file": "archive/objects/6a/6ac2659012ea52320f12cede393bf5151659cf3b511093cab028f243a60c811c.html",
+      "sha256": "6ac2659012ea52320f12cede393bf5151659cf3b511093cab028f243a60c811c",
+      "status": "初回",
+      "title": "第3節　製造及び製造場｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu01/03.htm"
+    },
+    {
+      "file": "archive/objects/b2/b20051dacb0b77ce0b4d2a9f1a6f2457146e240ec53885a73a47f7707480107b.html",
+      "sha256": "b20051dacb0b77ce0b4d2a9f1a6f2457146e240ec53885a73a47f7707480107b",
+      "status": "初回",
+      "title": "第4節　納税義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu01/04.htm"
+    },
+    {
+      "file": "archive/objects/c6/c603eff7bbf8535b8ce9366c7b19c19c47556d61283ecfa51ac9840a114829e6.html",
+      "sha256": "c603eff7bbf8535b8ce9366c7b19c19c47556d61283ecfa51ac9840a114829e6",
+      "status": "初回",
+      "title": "第5節　みなし移出等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu01/05.htm"
+    },
+    {
+      "file": "archive/objects/a6/a6123caf71871a8eefca6128bb4e85ecb71dba9191128be104eda5e6eea38b55.html",
+      "sha256": "a6123caf71871a8eefca6128bb4e85ecb71dba9191128be104eda5e6eea38b55",
+      "status": "初回",
+      "title": "第2章　課税標準及び税額の計算等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu02/01.htm"
+    },
+    {
+      "file": "archive/objects/75/7562b4238d7805f2d9d10b4cdcfcd56e4b12cd72f38051c2321c28d3f213d50c.html",
+      "sha256": "7562b4238d7805f2d9d10b4cdcfcd56e4b12cd72f38051c2321c28d3f213d50c",
+      "status": "初回",
+      "title": "第3章　申告及び納付等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu03/01.htm"
+    },
+    {
+      "file": "archive/objects/dc/dcfd16accf8ee00acf9dd9a38240858f6204770a7a9f57534e8c17a0fd9b1c5b.html",
+      "sha256": "dcfd16accf8ee00acf9dd9a38240858f6204770a7a9f57534e8c17a0fd9b1c5b",
+      "status": "初回",
+      "title": "第1節　共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/01.htm"
+    },
+    {
+      "file": "archive/objects/e0/e0a9b13d77a6c8608efa45e2b9c2ef479273819155797076eca0a6107d277803.html",
+      "sha256": "e0a9b13d77a6c8608efa45e2b9c2ef479273819155797076eca0a6107d277803",
+      "status": "初回",
+      "title": "第2節　未納税免税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/02.htm"
+    },
+    {
+      "file": "archive/objects/93/93f1318732791b54e7fa12d04167f72f6a68f13d6329a6f877fe7ad27a4d473d.html",
+      "sha256": "93f1318732791b54e7fa12d04167f72f6a68f13d6329a6f877fe7ad27a4d473d",
+      "status": "初回",
+      "title": "第3節　輸出免税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/03.htm"
+    },
+    {
+      "file": "archive/objects/a3/a311a1c2b30c3a355d59018bdc977dfc04ba98c45684c5c959e6e9d475f1c701.html",
+      "sha256": "a311a1c2b30c3a355d59018bdc977dfc04ba98c45684c5c959e6e9d475f1c701",
+      "status": "初回",
+      "title": "第4節　灯油免税　（免税手続等）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/04.htm"
+    },
+    {
+      "file": "archive/objects/fa/fa588b69a603cff99a629d68339c582212419de07ae08e23bcee878361a5b427.html",
+      "sha256": "fa588b69a603cff99a629d68339c582212419de07ae08e23bcee878361a5b427",
+      "status": "初回",
+      "title": "第5節　航空機燃料用免税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/05.htm"
+    },
+    {
+      "file": "archive/objects/87/87fab59f8f468db4d36ab09f3d8b20ea6a2b23279b5d49dbc6d9a581c536a443.html",
+      "sha256": "87fab59f8f468db4d36ab09f3d8b20ea6a2b23279b5d49dbc6d9a581c536a443",
+      "status": "初回",
+      "title": "第6節　石油化学用免税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/06.htm"
+    },
+    {
+      "file": "archive/objects/61/61d27f36779fe7fce67d816c33610feb29bb77de43f38d4c5351662fbd311976.html",
+      "sha256": "61d27f36779fe7fce67d816c33610feb29bb77de43f38d4c5351662fbd311976",
+      "status": "初回",
+      "title": "第7節　特定石化製品｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/07.htm"
+    },
+    {
+      "file": "archive/objects/1f/1f93719f8eb8a30d703e9f21cf647f129e0921f50ba885ecda8532a451db0427.html",
+      "sha256": "1f93719f8eb8a30d703e9f21cf647f129e0921f50ba885ecda8532a451db0427",
+      "status": "初回",
+      "title": "第8節　特定用途免税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/08.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c00bd65687c70b04f0e56e5eed0b93b9680037a6fd3639066bf26befaf0c286.html",
+      "sha256": "6c00bd65687c70b04f0e56e5eed0b93b9680037a6fd3639066bf26befaf0c286",
+      "status": "初回",
+      "title": "第9節　外国公館等用免税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/09.htm"
+    }
+  ],
+  "total": 7868
+}

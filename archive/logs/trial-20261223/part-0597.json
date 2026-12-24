@@ -1,0 +1,146 @@
+{
+  "pending": 4914,
+  "results": [
+    {
+      "file": "archive/objects/22/22cfd50edb7141eafcf3ad944e0ba826e1a7a35023c9a0ec3146a6460bb4e372.pdf",
+      "sha256": "22cfd50edb7141eafcf3ad944e0ba826e1a7a35023c9a0ec3146a6460bb4e372",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/08.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0a55291e3e822fda98864178424a1fd2ff6eaf6bdbeb9941fe0c437461461457.pdf",
+      "sha256": "0a55291e3e822fda98864178424a1fd2ff6eaf6bdbeb9941fe0c437461461457",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/09.pdf"
+    },
+    {
+      "file": "archive/objects/78/78c5a270c1e2bef00e6b9a263d0454626998b6f0a5cf53004bc7167cc902bb0f.pdf",
+      "sha256": "78c5a270c1e2bef00e6b9a263d0454626998b6f0a5cf53004bc7167cc902bb0f",
+      "status": "初回",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/10.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6b1f358897127b2d8266d3d9cb76f912f1f9b48eef1f0115ca6aaac88183cb83.pdf",
+      "sha256": "6b1f358897127b2d8266d3d9cb76f912f1f9b48eef1f0115ca6aaac88183cb83",
+      "status": "初回",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/11.pdf"
+    },
+    {
+      "file": "archive/objects/30/30f176c5a12f2187e4386d0efbd254c4e1c321dc08aa5e7732863fff68be6335.pdf",
+      "sha256": "30f176c5a12f2187e4386d0efbd254c4e1c321dc08aa5e7732863fff68be6335",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/12.pdf"
+    },
+    {
+      "file": "archive/objects/15/15b17e24a0991463462c4863f2eeeebc8c5d7a4776fe3987f5b800585062f42b.pdf",
+      "sha256": "15b17e24a0991463462c4863f2eeeebc8c5d7a4776fe3987f5b800585062f42b",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/13.pdf"
+    },
+    {
+      "file": "archive/objects/62/62939d02789730da9fcdcd9b8ae8c7744f638e44b0cb34a501dd04e4433cd788.pdf",
+      "sha256": "62939d02789730da9fcdcd9b8ae8c7744f638e44b0cb34a501dd04e4433cd788",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d7/d7cbb14ac77d11223c12e68ad9941d006f43b1c18e900fb2a0f16ef5599f5f1a.pdf",
+      "sha256": "d7cbb14ac77d11223c12e68ad9941d006f43b1c18e900fb2a0f16ef5599f5f1a",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9ec9bd2ff7d299b6871e1d8cb07bfa782137aef0df09d682833f26691faadac6.pdf",
+      "sha256": "9ec9bd2ff7d299b6871e1d8cb07bfa782137aef0df09d682833f26691faadac6",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7ce5d37e5004cf4727739f3fff1fac3bccd4e9187798644abf3d1ea59b82d249.pdf",
+      "sha256": "7ce5d37e5004cf4727739f3fff1fac3bccd4e9187798644abf3d1ea59b82d249",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/950511-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7ac0e114a55b03ce1b0d44484ad973fdcaa2d760ed72c2aa7de8b8d4b06b1289.pdf",
+      "sha256": "7ac0e114a55b03ce1b0d44484ad973fdcaa2d760ed72c2aa7de8b8d4b06b1289",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/950511-2/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/5b/5ba211ecfb114db0776f56b9978d01ff2baae66f196ed80ad071bea8d59f04ca.pdf",
+      "sha256": "5ba211ecfb114db0776f56b9978d01ff2baae66f196ed80ad071bea8d59f04ca",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/950511-2/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/ec/eceaa3cb75f3d9b2c29c931111cdfac510f534384104dddb9829ab727e9f3b0e.html",
+      "sha256": "eceaa3cb75f3d9b2c29c931111cdfac510f534384104dddb9829ab727e9f3b0e",
+      "status": "初回",
+      "title": "「耐用年数の適用等に関する取扱通達」の制定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/05/05561084515be59edece526f05705bcef73a87fdd71d93c6e9babb4597fe4ba2.html",
+      "sha256": "05561084515be59edece526f05705bcef73a87fdd71d93c6e9babb4597fe4ba2",
+      "status": "初回",
+      "title": "第1節　通　則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_01.htm"
+    },
+    {
+      "file": "archive/objects/20/20b66e0cd73025894bb4c1bba8e945030b68ad00121de8597f0b06d89bf5b045.html",
+      "sha256": "20b66e0cd73025894bb4c1bba8e945030b68ad00121de8597f0b06d89bf5b045",
+      "status": "初回",
+      "title": "第2節　建物関係共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_02.htm"
+    },
+    {
+      "file": "archive/objects/9f/9ff87ade39004e2092a995d0e1a8873df6aba99db9cbfb620fd462b3acda70f4.html",
+      "sha256": "9ff87ade39004e2092a995d0e1a8873df6aba99db9cbfb620fd462b3acda70f4",
+      "status": "初回",
+      "title": "第3節　構築物関係共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_03.htm"
+    },
+    {
+      "file": "archive/objects/28/2866d2191a2b566c1cb69ef6fd1c69f746ff38b00dc597b4c9a004300d8959f0.html",
+      "sha256": "2866d2191a2b566c1cb69ef6fd1c69f746ff38b00dc597b4c9a004300d8959f0",
+      "status": "初回",
+      "title": "第4節　機械及び装置関係共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_04.htm"
+    },
+    {
+      "file": "archive/objects/70/706f91e02fc7e5359e5b13b8cbbe6498095c703ffb17dde1bf712e254ce1fa3c.html",
+      "sha256": "706f91e02fc7e5359e5b13b8cbbe6498095c703ffb17dde1bf712e254ce1fa3c",
+      "status": "初回",
+      "title": "第5節　中古資産の耐用年数｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_05.htm"
+    },
+    {
+      "file": "archive/objects/86/86a4038948b4b0dc57fb06a9147b47c6cb429a7e2dbc48a0607df3858a04b51d.html",
+      "sha256": "86a4038948b4b0dc57fb06a9147b47c6cb429a7e2dbc48a0607df3858a04b51d",
+      "status": "初回",
+      "title": "第6節　耐用年数の短縮｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_06.htm"
+    },
+    {
+      "file": "archive/objects/84/84954f55776d1bade1144583838598adee12898d0387a6867fc01a3d4265fda9.html",
+      "sha256": "84954f55776d1bade1144583838598adee12898d0387a6867fc01a3d4265fda9",
+      "status": "初回",
+      "title": "第7節　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_07.htm"
+    }
+  ],
+  "total": 16829
+}

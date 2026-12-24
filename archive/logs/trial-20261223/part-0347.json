@@ -1,0 +1,146 @@
+{
+  "pending": 4196,
+  "results": [
+    {
+      "file": "archive/objects/68/68bafece5ebdf2ba466356b4c02243030401b3b7b46b20862d4afda7359c87c4.html",
+      "sha256": "68bafece5ebdf2ba466356b4c02243030401b3b7b46b20862d4afda7359c87c4",
+      "status": "初回",
+      "title": "大学の教授等が支給を受ける研究費等に対する所得税の取扱について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/580820/01.htm"
+    },
+    {
+      "file": "archive/objects/11/11317c69a45bc880d10e9ade4e17d3355bbaf105d167da51fce6b094cfc1f552.html",
+      "sha256": "11317c69a45bc880d10e9ade4e17d3355bbaf105d167da51fce6b094cfc1f552",
+      "status": "初回",
+      "title": "生命保険会社が外交員に支給する退職手当等に対する所得税の取扱について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/580214/01.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9b25a0d5b19f6a2fced2944d7374512771d300550c073bc7cbace793a8c9304.html",
+      "sha256": "b9b25a0d5b19f6a2fced2944d7374512771d300550c073bc7cbace793a8c9304",
+      "status": "初回",
+      "title": "外国ニュース映画フィルムの使用料に対する所得税の取扱について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/561221/01.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea9dd305a9b0be72f09dc0d45583a571216480922e0db4c6ae13b60aec4dae04.html",
+      "sha256": "ea9dd305a9b0be72f09dc0d45583a571216480922e0db4c6ae13b60aec4dae04",
+      "status": "初回",
+      "title": "音楽著作権の使用料に対する所得税法第42条第1項の規定の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/501012/01.htm"
+    },
+    {
+      "file": "archive/objects/89/8974632ffd2209801b71b5c8a1531efe55a1530a264090e42d60a915fa63944d.html",
+      "sha256": "8974632ffd2209801b71b5c8a1531efe55a1530a264090e42d60a915fa63944d",
+      "status": "初回",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律の制定等に伴う所得税（譲渡所得関係）の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/120202/01.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e6ffe9e43f29e719d76c90fa0c9bded28dbc738f739157c3fa02f66544ebffb.html",
+      "sha256": "3e6ffe9e43f29e719d76c90fa0c9bded28dbc738f739157c3fa02f66544ebffb",
+      "status": "初回",
+      "title": "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律の制定等に伴う所得税（譲渡所得関係）の取扱いについて　一部改正通達｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/kaisei1.htm"
+    },
+    {
+      "file": "archive/objects/b7/b720ae80a7297b496f21160be5c8ae94097271e6c9b7df2b1446a1b1712ba01b.html",
+      "sha256": "b720ae80a7297b496f21160be5c8ae94097271e6c9b7df2b1446a1b1712ba01b",
+      "status": "初回",
+      "title": "「土地信託に関する所得税、法人税並びに相続税及び贈与税の取扱いについて」及び「信託受益権が分割される土地信託に関する所得税、法人税、消費税並びに相続税及び贈与税の取扱いについて」の廃止について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/070622-2/01.htm"
+    },
+    {
+      "file": "archive/objects/8a/8a1505e0ce9d68fe117fe448bca5a4cf2a85e791331fae26101f75a46c470e75.html",
+      "sha256": "8a1505e0ce9d68fe117fe448bca5a4cf2a85e791331fae26101f75a46c470e75",
+      "status": "初回",
+      "title": "土地改良区内の農地の転用目的での譲渡に際して土地改良区に支払われた農地転用決済金等がある場合における譲渡費用の取扱いについて（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/070622/01.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a0f7c233a154e6085022e09fa21afbe8a2a975cf777f980e90c7568e4d7b515.html",
+      "sha256": "5a0f7c233a154e6085022e09fa21afbe8a2a975cf777f980e90c7568e4d7b515",
+      "status": "初回",
+      "title": "個人が上場・店頭売買株式を売却するとともに直ちに再取得する場合の当該売却に係る源泉分離課税の適用について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/000317/01.htm"
+    },
+    {
+      "file": "archive/objects/d6/d685b22095fae77c9e028116a822d1201170949550ee63918ac1904e4510e1a9.html",
+      "sha256": "d685b22095fae77c9e028116a822d1201170949550ee63918ac1904e4510e1a9",
+      "status": "初回",
+      "title": "個人施行者が施行する土地区画整理事業において保留地を定めた場合における当該保留地の処分に係る所得税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/970401/01.htm"
+    },
+    {
+      "file": "archive/objects/92/928c8cb0f850820b45d1cc0d4440fef6c4719cc5d22dbd2557102f2a16ceacf9.html",
+      "sha256": "928c8cb0f850820b45d1cc0d4440fef6c4719cc5d22dbd2557102f2a16ceacf9",
+      "status": "初回",
+      "title": "優良住宅地の造成等のために土地等を譲渡した場合の軽減税率の特例等に係る一団の宅地の面積要件等の判定における定期借地権設定地の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/970401-2/01.htm"
+    },
+    {
+      "file": "archive/objects/43/4367703f969ceddd08fb93640b87bbe05e9a14d9a28b2fb4d62993cc5273a8a1.html",
+      "sha256": "4367703f969ceddd08fb93640b87bbe05e9a14d9a28b2fb4d62993cc5273a8a1",
+      "status": "初回",
+      "title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部改正に伴う所得税（譲渡所得関係）の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/950425/01.htm"
+    },
+    {
+      "file": "archive/objects/dd/ddb63e220948ede7433ddbd76333c7094e194c12d86fb86a058329ce6b76d975.html",
+      "sha256": "ddb63e220948ede7433ddbd76333c7094e194c12d86fb86a058329ce6b76d975",
+      "status": "初回",
+      "title": "阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部改正に伴う所得税（譲渡所得関係）の取扱いについて　一部改正通達｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/kaisei6.htm"
+    },
+    {
+      "file": "archive/objects/04/04bcd6a43caa335ecf0de2925a4aa67757eb463e77195c5abb982819f9cb3cc7.html",
+      "sha256": "04bcd6a43caa335ecf0de2925a4aa67757eb463e77195c5abb982819f9cb3cc7",
+      "status": "初回",
+      "title": "所有権について争いのある物件を土地収用法の規定に基づき収用した場合の租税特別措置法の適用等について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/810625/01.htm"
+    },
+    {
+      "file": "archive/objects/60/6093f89d55d8a59c7073b117c13ee0de4439943e93ed7a8ff810716055516e63.html",
+      "sha256": "6093f89d55d8a59c7073b117c13ee0de4439943e93ed7a8ff810716055516e63",
+      "status": "初回",
+      "title": "代替地提供者に係る譲渡所得の特別控除の適用範囲について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/800321/01.htm"
+    },
+    {
+      "file": "archive/objects/41/413de3fef3efea685bc94dc9f6e4cdaae8c6fd58b4fc63ad67d8dd6bb0e0b94d.html",
+      "sha256": "413de3fef3efea685bc94dc9f6e4cdaae8c6fd58b4fc63ad67d8dd6bb0e0b94d",
+      "status": "初回",
+      "title": "他人のために農業協同組合等から借入れた債務を弁済するために資産を譲渡した場合における所得税法第64条第2項の規定の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/791027/01.htm"
+    },
+    {
+      "file": "archive/objects/24/24faf61de204d38bbd01ab5bce3b44c96be182b54d85b75828485f0717b35a32.html",
+      "sha256": "24faf61de204d38bbd01ab5bce3b44c96be182b54d85b75828485f0717b35a32",
+      "status": "初回",
+      "title": "仮換地等が土地収用法等の規定に基づいて使用され補償金等を取得する場合の収用等の場合の課税の特例の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/730119/01.htm"
+    },
+    {
+      "file": "archive/objects/90/909495749e05a6bc7481653f53093b6176d3a3beda28da494313121199d56c9b.html",
+      "sha256": "909495749e05a6bc7481653f53093b6176d3a3beda28da494313121199d56c9b",
+      "status": "初回",
+      "title": "住宅地区改良事業に準ずる事業にかかる譲渡所得等の特別控除について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/730615/01.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd8fa6f9b408ec6bba4beb7009895b19e3cf04e04dedea3fd31cfffb58a7f133.html",
+      "sha256": "bd8fa6f9b408ec6bba4beb7009895b19e3cf04e04dedea3fd31cfffb58a7f133",
+      "status": "初回",
+      "title": "公共事業用資産の買取り等の申出証明書等の様式について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/720622/01.htm"
+    },
+    {
+      "file": "archive/objects/d5/d552628de5395f19489958d27dec1437adf69d7512c13aa03626eec2554e89ba.html",
+      "sha256": "d552628de5395f19489958d27dec1437adf69d7512c13aa03626eec2554e89ba",
+      "status": "初回",
+      "title": "市街化区域内の農地等を収用等により譲渡した場合の租税特別措置法第33条の4第3項第1号および第65条の2第3項第1号の規定の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/700701/01.htm"
+    }
+  ],
+  "total": 11112
+}

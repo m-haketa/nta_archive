@@ -1,0 +1,146 @@
+{
+  "pending": 3934,
+  "results": [
+    {
+      "file": "archive/objects/72/72c5bd7739f03e052228d3903fb245b4a5a3d35c9702ce87fa7e8c288693aeff.pdf",
+      "sha256": "72c5bd7739f03e052228d3903fb245b4a5a3d35c9702ce87fa7e8c288693aeff",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/610731/04.pdf"
+    },
+    {
+      "file": "archive/objects/94/94d35d85bd55461f0990af678ac3b05db38fdfc76b8a705d6600036661818d2f.pdf",
+      "sha256": "94d35d85bd55461f0990af678ac3b05db38fdfc76b8a705d6600036661818d2f",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/610731/05.pdf"
+    },
+    {
+      "file": "archive/objects/64/64de304268588c1faa78fc63e7ef0ec51f1fce9ccf958010ba1f2444eaad0d56.html",
+      "sha256": "64de304268588c1faa78fc63e7ef0ec51f1fce9ccf958010ba1f2444eaad0d56",
+      "status": "初回",
+      "title": "弁済供託金の取もどし請求権に対する滞納処分等について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/610211/02.htm"
+    },
+    {
+      "file": "archive/objects/f5/f5957d4a63b27207eca547bb172aa09cfda521e5702e377d55149eabc4eaa938.pdf",
+      "sha256": "f5957d4a63b27207eca547bb172aa09cfda521e5702e377d55149eabc4eaa938",
+      "status": "初回",
+      "title": "0021011-061_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0021011-061_01.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b82b9573b26b9d65b4b12012279a7227c59ae5e18fd8d78a5fd2c9d2095d3b73.pdf",
+      "sha256": "b82b9573b26b9d65b4b12012279a7227c59ae5e18fd8d78a5fd2c9d2095d3b73",
+      "status": "初回",
+      "title": "0021011-061_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0021011-061_02.pdf"
+    },
+    {
+      "file": "archive/objects/c6/c6feff28cc3e2a4bbd4a5d9709e4bf8cadfb2c9c8c939af6d06a89b95cc635a2.pdf",
+      "sha256": "c6feff28cc3e2a4bbd4a5d9709e4bf8cadfb2c9c8c939af6d06a89b95cc635a2",
+      "status": "初回",
+      "title": "0021011-061_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0021011-061_03.pdf"
+    },
+    {
+      "file": "archive/objects/a8/a8c3bb99e0b9ab6232ea2e0c3612a397dda2f3d9f01a9366059522542570f0be.pdf",
+      "sha256": "a8c3bb99e0b9ab6232ea2e0c3612a397dda2f3d9f01a9366059522542570f0be",
+      "status": "初回",
+      "title": "0026001-065_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0026001-065_01.pdf"
+    },
+    {
+      "file": "archive/objects/24/24ddd3f3048e4e4df5fa364c1c733610586711a1079b2b0ab720c00b3de54444.pdf",
+      "sha256": "24ddd3f3048e4e4df5fa364c1c733610586711a1079b2b0ab720c00b3de54444",
+      "status": "初回",
+      "title": "0026001-065_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0026001-065_02.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b86ce7d87925b99d1ac7194993f16c634857164120a50c37a493b9da74077008.pdf",
+      "sha256": "b86ce7d87925b99d1ac7194993f16c634857164120a50c37a493b9da74077008",
+      "status": "初回",
+      "title": "0026001-065_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0026001-065_03.pdf"
+    },
+    {
+      "file": "archive/objects/11/1145b4906a15d973f3cc3dcc7537596b60aced5058a1eb6b192b8ff416ea0416.pdf",
+      "sha256": "1145b4906a15d973f3cc3dcc7537596b60aced5058a1eb6b192b8ff416ea0416",
+      "status": "初回",
+      "title": "0021011-061_04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0021011-061_04.pdf"
+    },
+    {
+      "file": "archive/objects/73/7364ecd5d6588af9f47604b3401c6298cd6763d7648a1944f5ffae9f60eeef96.pdf",
+      "sha256": "7364ecd5d6588af9f47604b3401c6298cd6763d7648a1944f5ffae9f60eeef96",
+      "status": "初回",
+      "title": "0021011-061_05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/211100/pdf/0021011-061_05.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0b530496d7d8dfa5253ef74ccaea8a29801fc02ff71b74d43388275a9b886ae3.html",
+      "sha256": "0b530496d7d8dfa5253ef74ccaea8a29801fc02ff71b74d43388275a9b886ae3",
+      "status": "初回",
+      "title": "「電子帳簿保存法関係届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir0802xx/index2.htm"
+    },
+    {
+      "file": "archive/objects/83/83b7139b76cd6d29aaf2ef1d99b3050e5eca07fe8068ba4d5a5ee282bf948f3d.html",
+      "sha256": "83b7139b76cd6d29aaf2ef1d99b3050e5eca07fe8068ba4d5a5ee282bf948f3d",
+      "status": "初回",
+      "title": "「電子帳簿保存法関係届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir0801xx/index2.htm"
+    },
+    {
+      "file": "archive/objects/a2/a262534b70e702b383b211d2450b74cf964c85af305d9b3c400be0175f23c01f.html",
+      "sha256": "a262534b70e702b383b211d2450b74cf964c85af305d9b3c400be0175f23c01f",
+      "status": "初回",
+      "title": "「電子帳簿保存法関係届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir0506xx/index2.htm"
+    },
+    {
+      "file": "archive/objects/68/68f19b0ac52ccd2a6892643430f12a7586f092ff8fabe22054984bb1605ff5ca.html",
+      "sha256": "68f19b0ac52ccd2a6892643430f12a7586f092ff8fabe22054984bb1605ff5ca",
+      "status": "初回",
+      "title": "「電子帳簿保存法取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir0706xx/index.htm"
+    },
+    {
+      "file": "archive/objects/0d/0d32bdf74124f3724f4a2e2ba43d31e46c2cc42bf448da55d5cf690a2fac02d4.html",
+      "sha256": "0d32bdf74124f3724f4a2e2ba43d31e46c2cc42bf448da55d5cf690a2fac02d4",
+      "status": "初回",
+      "title": "「電子帳簿保存法取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir0506xx/index.htm"
+    },
+    {
+      "file": "archive/objects/10/108bc252979ef83764a98bf30b52b5b35ba93a0cc9971d3d9dcb75e01d2be554.html",
+      "sha256": "108bc252979ef83764a98bf30b52b5b35ba93a0cc9971d3d9dcb75e01d2be554",
+      "status": "初回",
+      "title": "「電子帳簿保存法取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir0406xx/index.htm"
+    },
+    {
+      "file": "archive/objects/49/499dcc51959604a99e966c16097e38e77cb197ebbe92d519f416c96648b195e8.html",
+      "sha256": "499dcc51959604a99e966c16097e38e77cb197ebbe92d519f416c96648b195e8",
+      "status": "初回",
+      "title": "「電子帳簿保存法取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir031227/index.htm"
+    },
+    {
+      "file": "archive/objects/74/742524ee716613a53d978557661260af1e5cf686b5432d127ca23fe22658eb34.html",
+      "sha256": "742524ee716613a53d978557661260af1e5cf686b5432d127ca23fe22658eb34",
+      "status": "初回",
+      "title": "「電子帳簿保存法取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir030709/index.htm"
+    },
+    {
+      "file": "archive/objects/72/72e928bc4993db348a3c7433e7fd5aa32c24b767cc1dc76314051994e37aa74c.html",
+      "sha256": "72e928bc4993db348a3c7433e7fd5aa32c24b767cc1dc76314051994e37aa74c",
+      "status": "初回",
+      "title": "「電子帳簿保存法取扱通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaiseir02xx/index.htm"
+    }
+  ],
+  "total": 12550
+}

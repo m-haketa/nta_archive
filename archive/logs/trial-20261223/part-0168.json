@@ -1,0 +1,146 @@
+{
+  "pending": 3754,
+  "results": [
+    {
+      "file": "archive/objects/71/713d1a4eaf5c02421c0c115482518a2076443b4d6657996e836ed87fef2a3fa0.pdf",
+      "sha256": "713d1a4eaf5c02421c0c115482518a2076443b4d6657996e836ed87fef2a3fa0",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/221110/01.pdf"
+    },
+    {
+      "file": "archive/objects/28/2878b576e3220b7f82ec5894890ac8a389dbb569e2580de879cc043957f5a83c.pdf",
+      "sha256": "2878b576e3220b7f82ec5894890ac8a389dbb569e2580de879cc043957f5a83c",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/221110/02.pdf"
+    },
+    {
+      "file": "archive/objects/42/4213ae3bc8b38a153074f05427ec9370ebd513b0c986e439e091d948c30d59f6.html",
+      "sha256": "4213ae3bc8b38a153074f05427ec9370ebd513b0c986e439e091d948c30d59f6",
+      "status": "初回",
+      "title": "特許権を目的とする共同担保の質権の信託の登録に係る登録免許税の取扱いについて（照会）",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sonota/090330/02.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee3a21ae949236115e915866cdc30caf393dd64e6f65c755beec32936020f3b6.pdf",
+      "sha256": "ee3a21ae949236115e915866cdc30caf393dd64e6f65c755beec32936020f3b6",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sonota/090330/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/44/441181a2e769df36bfa66f46fd2017572c393716988c410966a77579a58b5c80.html",
+      "sha256": "441181a2e769df36bfa66f46fd2017572c393716988c410966a77579a58b5c80",
+      "status": "初回",
+      "title": "「相続分の売買」を登記原因とする土地の所有権の移転の登記に係る登録免許税の租税特別措置法第72条の適用の可否について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sonota/100331/02.htm"
+    },
+    {
+      "file": "archive/objects/73/73f2a543ed99b6d0cf6d0b3839bc58fd3b754d0ea7a7b506e8320905b27dbdea.html",
+      "sha256": "73f2a543ed99b6d0cf6d0b3839bc58fd3b754d0ea7a7b506e8320905b27dbdea",
+      "status": "初回",
+      "title": "二重地番の解消を目的とした地番の変更に伴う商業・法人登記における登記事項の変更の登記に係る登録免許税について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sonota/120322/02.htm"
+    },
+    {
+      "file": "archive/objects/ce/ce1be06e0c7ae881f87ec0294c1fa4789444345f5ca659fc5aa416809541af1a.html",
+      "sha256": "ce1be06e0c7ae881f87ec0294c1fa4789444345f5ca659fc5aa416809541af1a",
+      "status": "初回",
+      "title": "大韓民国で行われた新住所表示の実施に伴う産業財産権の登録名義人の住所表示変更登録に係る登録免許税の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sonota/140425/02.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d311cdb8b53fde104cea281214542242211e430f0ba6e691db8e9d0d5529e0f.html",
+      "sha256": "3d311cdb8b53fde104cea281214542242211e430f0ba6e691db8e9d0d5529e0f",
+      "status": "初回",
+      "title": "市街地再開発事業による施設建築物及びその敷地を民事信託により信託した場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/011115/b_01.htm"
+    },
+    {
+      "file": "archive/objects/80/80dbfea8979d64bbb97fd20b4a91ebbc2a7007b2b19b579fd450994dbe85104e.html",
+      "sha256": "80dbfea8979d64bbb97fd20b4a91ebbc2a7007b2b19b579fd450994dbe85104e",
+      "status": "初回",
+      "title": "持分の定めのある医療法人が出資額限度法人に移行した場合等の課税関係について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/040616/01.htm"
+    },
+    {
+      "file": "archive/objects/37/37d3019f39446aabe10eaeb2f41346ef2c261bee071e0d1dd7178620a1a6f862.html",
+      "sha256": "37d3019f39446aabe10eaeb2f41346ef2c261bee071e0d1dd7178620a1a6f862",
+      "status": "初回",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における相続税の財産評価及び所得税の経済的利益に係る課税等の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/050707/02.htm"
+    },
+    {
+      "file": "archive/objects/05/05d43e04e26bc4cb84eccc01d1ecc08e2248284b0f0b693c8a7b90863f89e818.html",
+      "sha256": "05d43e04e26bc4cb84eccc01d1ecc08e2248284b0f0b693c8a7b90863f89e818",
+      "status": "初回",
+      "title": "相続等により取得した種類株式の評価について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/070226/another.htm"
+    },
+    {
+      "file": "archive/objects/5e/5eedacd6020010ed45b7ab2c17e75f6109ed1a9d4789c2de39bc1037b3cfb1d7.pdf",
+      "sha256": "5eedacd6020010ed45b7ab2c17e75f6109ed1a9d4789c2de39bc1037b3cfb1d7",
+      "status": "初回",
+      "title": "betten.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/070226/betten.pdf"
+    },
+    {
+      "file": "archive/objects/06/06dd1c4f9412fdc81507a0f2682c1d52e66f43d5c470b204493250cb9822cc5a.html",
+      "sha256": "06dd1c4f9412fdc81507a0f2682c1d52e66f43d5c470b204493250cb9822cc5a",
+      "status": "初回",
+      "title": "「水俣病被害者の救済及び水俣病問題の解決に関する特別措置法」の救済措置の方針により対象者が支給を受ける一時金等の課税関係について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/100427/besshi.htm"
+    },
+    {
+      "file": "archive/objects/3a/3accf173a39eb85db78693bc0c62868a58b2df2ba7e1263c455e39dbdfc7b660.html",
+      "sha256": "3accf173a39eb85db78693bc0c62868a58b2df2ba7e1263c455e39dbdfc7b660",
+      "status": "初回",
+      "title": "変額個人年金保険の相続税法第24条の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/101126_1/besshi.htm"
+    },
+    {
+      "file": "archive/objects/c1/c183775b91f8fc1efd16ff35730209519d6a78cebe8dfbfc6f1807df61acea5e.html",
+      "sha256": "c183775b91f8fc1efd16ff35730209519d6a78cebe8dfbfc6f1807df61acea5e",
+      "status": "初回",
+      "title": "据置期間のある個人年金保険の相続税法第24条の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/101126_2/besshi.htm"
+    },
+    {
+      "file": "archive/objects/af/afe22544ef68f200a0d1cb072e7d2d8263c9da408c2b09544f5cf6f5538494d0.html",
+      "sha256": "afe22544ef68f200a0d1cb072e7d2d8263c9da408c2b09544f5cf6f5538494d0",
+      "status": "初回",
+      "title": "金融機関が破綻した場合における預金に係る相続税の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/110225/besshi.htm"
+    },
+    {
+      "file": "archive/objects/97/97a5d2d7ea824576913184c70ac540bcb703a42b2589d4058ce86721c39ed5b9.html",
+      "sha256": "97a5d2d7ea824576913184c70ac540bcb703a42b2589d4058ce86721c39ed5b9",
+      "status": "初回",
+      "title": "年金払積立傷害保険の相続税法第24条及び第25条の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/110225_1/besshi.htm"
+    },
+    {
+      "file": "archive/objects/3f/3fdbf3058d4d01571e9f7c89ee11930bcbb93ddb44734338c2f600bbd922da7b.html",
+      "sha256": "3fdbf3058d4d01571e9f7c89ee11930bcbb93ddb44734338c2f600bbd922da7b",
+      "status": "初回",
+      "title": "集団予防接種等に起因するB型肝炎訴訟における「基本合意」により和解対象者が支払を受ける和解金等の課税関係について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/110704/besshi.htm"
+    },
+    {
+      "file": "archive/objects/f6/f6299850151b127a19b63978d54b4425172af3ea6869b692f3ce4974c4c1a31f.html",
+      "sha256": "f6299850151b127a19b63978d54b4425172af3ea6869b692f3ce4974c4c1a31f",
+      "status": "初回",
+      "title": "人身傷害補償保険金に係る所得税、相続税及び贈与税の取扱い等について（平成11年10月4日付照会に対する回答）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/991018/02.htm"
+    },
+    {
+      "file": "archive/objects/cd/cdbb4f4fdbd598ae009357802f0fd916d714897db9bb3d90101014fddc7530c3.html",
+      "sha256": "cdbb4f4fdbd598ae009357802f0fd916d714897db9bb3d90101014fddc7530c3",
+      "status": "初回",
+      "title": "人身傷害補償保険金に係る所得税、相続税及び贈与税の取り扱い等について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/991018/03.htm"
+    }
+  ],
+  "total": 7141
+}

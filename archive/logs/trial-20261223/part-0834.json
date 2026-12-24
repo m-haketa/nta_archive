@@ -1,0 +1,146 @@
+{
+  "pending": 283,
+  "results": [
+    {
+      "file": "archive/objects/9a/9a5acb1a40a579ff48eddc5db447b730db3578e24e5e7a8e867fe2dd95b8ebd3.pdf",
+      "sha256": "9a5acb1a40a579ff48eddc5db447b730db3578e24e5e7a8e867fe2dd95b8ebd3",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/28/03.pdf"
+    },
+    {
+      "file": "archive/objects/bb/bb24e9625e9c2d898c83fefd1a85d5d1d03cceb1a289e1ae870a6b6523587341.pdf",
+      "sha256": "bb24e9625e9c2d898c83fefd1a85d5d1d03cceb1a289e1ae870a6b6523587341",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/28/04.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2ffdd8f5917be741b2032f40cc013d65473a6803e8af8ec54a3737c68c55785d.pdf",
+      "sha256": "2ffdd8f5917be741b2032f40cc013d65473a6803e8af8ec54a3737c68c55785d",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/801226/sinkoku/57/28/05.pdf"
+    },
+    {
+      "file": "archive/objects/61/6112bacee1eed055dab37d95d8517cc5569a9a2a34b868e3990b48ec8c843b55.pdf",
+      "sha256": "6112bacee1eed055dab37d95d8517cc5569a9a2a34b868e3990b48ec8c843b55",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2609/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/85/85de7b451011d6fe26921359d4d327d2bbb38f30cf5ac4d6d9db4f20302d0e9a.pdf",
+      "sha256": "85de7b451011d6fe26921359d4d327d2bbb38f30cf5ac4d6d9db4f20302d0e9a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2606/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b6/b6fd2f73935b3c6df14fa80014d5234cd0a2139ee02f8005fba3f06c15f2502a.pdf",
+      "sha256": "b6fd2f73935b3c6df14fa80014d5234cd0a2139ee02f8005fba3f06c15f2502a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/250619/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/32/32694b25fd5d379d02155e2fca151883fd6de4001be984e6b78f530e5bf486c4.pdf",
+      "sha256": "32694b25fd5d379d02155e2fca151883fd6de4001be984e6b78f530e5bf486c4",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/240628/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/55/5508b7fccd41113f0b759a87f84f34864f18447275184cd2a5282cc3559ae13f.pdf",
+      "sha256": "5508b7fccd41113f0b759a87f84f34864f18447275184cd2a5282cc3559ae13f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/231006/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8a345b22ad14af41ff7f2535120ee848e322c23e4c592c3f5fc663eec02459ca.pdf",
+      "sha256": "8a345b22ad14af41ff7f2535120ee848e322c23e4c592c3f5fc663eec02459ca",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/230908/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/4c/4c685282fd68e6da661239d7c9aefa6eb8a0123316ce83e2f4d3f1cf47b7f09c.pdf",
+      "sha256": "4c685282fd68e6da661239d7c9aefa6eb8a0123316ce83e2f4d3f1cf47b7f09c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/230707/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/4c/4c4b9dd4b1db338f1795d076c92c268eceb0b16fb675517a56930c9941c97d44.pdf",
+      "sha256": "4c4b9dd4b1db338f1795d076c92c268eceb0b16fb675517a56930c9941c97d44",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/230707/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/e4/e456975729b7b2b73fc061969d4d20353e2e936a0f97b23cc7e78f1881583f55.pdf",
+      "sha256": "e456975729b7b2b73fc061969d4d20353e2e936a0f97b23cc7e78f1881583f55",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/220701/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/72/7282d0a90273f293d1ab65f19137ad6ed8a4328ed0caf43079830f53e723d85c.pdf",
+      "sha256": "7282d0a90273f293d1ab65f19137ad6ed8a4328ed0caf43079830f53e723d85c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/211014/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a9/a9a580ac99353f360584d88f42d1eec00dd922cfa61fe569c0115b5ee02a00b1.pdf",
+      "sha256": "a9a580ac99353f360584d88f42d1eec00dd922cfa61fe569c0115b5ee02a00b1",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/210702/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8a8bde88a39fda829a127905b8b4d337099098e52f7c08d4dc3fb08b703af1a2.pdf",
+      "sha256": "8a8bde88a39fda829a127905b8b4d337099098e52f7c08d4dc3fb08b703af1a2",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/200924/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6b52f40be3b3210b5d02e585da7e9f90628e0dead6258b110ff6c01e30f9209b.pdf",
+      "sha256": "6b52f40be3b3210b5d02e585da7e9f90628e0dead6258b110ff6c01e30f9209b",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/200629/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/95/956cab5caa964993ffb6337e3f8d4e413a7e4e51c67822e3389a00c3f4ed8719.pdf",
+      "sha256": "956cab5caa964993ffb6337e3f8d4e413a7e4e51c67822e3389a00c3f4ed8719",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/191213/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/65/6527182c408334440310242d89560dbf084ad7ac6b8fd0a61ba3d325b5ade1ce.pdf",
+      "sha256": "6527182c408334440310242d89560dbf084ad7ac6b8fd0a61ba3d325b5ade1ce",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/190925/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/1b/1bdfc451b80b97fea4283df5b49838f1e10bb42322c0817fc2073246b25ef7fa.pdf",
+      "sha256": "1bdfc451b80b97fea4283df5b49838f1e10bb42322c0817fc2073246b25ef7fa",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/190628_1/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b6/b66711a97168023b7413c96dd3d7d837004f63e429be0d9f07f72eb959be89bc.pdf",
+      "sha256": "b66711a97168023b7413c96dd3d7d837004f63e429be0d9f07f72eb959be89bc",
+      "status": "初回",
+      "title": "001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/181219/pdf/001.pdf"
+    }
+  ],
+  "total": 16928
+}

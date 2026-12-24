@@ -1,0 +1,146 @@
+{
+  "pending": 3254,
+  "results": [
+    {
+      "file": "archive/objects/96/96701df61f49bb6fd0ceb431086308284351d4b36eff2730c2ef60467256ab3f.pdf",
+      "sha256": "96701df61f49bb6fd0ceb431086308284351d4b36eff2730c2ef60467256ab3f",
+      "status": "初回",
+      "title": "kisai54.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai54.pdf"
+    },
+    {
+      "file": "archive/objects/da/da2512a704c0b43ca856bce126bdfd972957b5ac065bd80536bd6590e15ed348.html",
+      "sha256": "da2512a704c0b43ca856bce126bdfd972957b5ac065bd80536bd6590e15ed348",
+      "status": "初回",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/060426-2/01.htm"
+    },
+    {
+      "file": "archive/objects/59/59ec3c550a7db00100016c0140a033666a77f739a56e66107f75a3f9de8aa980.html",
+      "sha256": "59ec3c550a7db00100016c0140a033666a77f739a56e66107f75a3f9de8aa980",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/0809-1/index.htm"
+    },
+    {
+      "file": "archive/objects/d1/d170dddb0780c9327998e24ca9ccd67490d781c75ba6717edd5eab7a6d303c1d.html",
+      "sha256": "d170dddb0780c9327998e24ca9ccd67490d781c75ba6717edd5eab7a6d303c1d",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2406xx/index.htm"
+    },
+    {
+      "file": "archive/objects/4e/4efa849bc0f805958c2cf01d16dbdf1ca069ee29c973ec5fc1ab0874ec793875.html",
+      "sha256": "4efa849bc0f805958c2cf01d16dbdf1ca069ee29c973ec5fc1ab0874ec793875",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2312xx/index.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba484cc4878fd1a4044332d5637bb2382682efc85ac4389947d5d5129d22d878.html",
+      "sha256": "ba484cc4878fd1a4044332d5637bb2382682efc85ac4389947d5d5129d22d878",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2306xx/index.htm"
+    },
+    {
+      "file": "archive/objects/08/083b204715010ca76612c19d625c35ce6f1985f7db2b5b4f7c3b8c1ea6abe88e.html",
+      "sha256": "083b204715010ca76612c19d625c35ce6f1985f7db2b5b4f7c3b8c1ea6abe88e",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2206xx/index.htm"
+    },
+    {
+      "file": "archive/objects/14/144e51a28af59023f7b04441e5d366af24d19ff96006f52e984f594e46e3008a.html",
+      "sha256": "144e51a28af59023f7b04441e5d366af24d19ff96006f52e984f594e46e3008a",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2106xx/index.htm"
+    },
+    {
+      "file": "archive/objects/64/64bcf31c2c2ab8b967f822f60a3ddc9e3539f4fba74690adf6b6a70cbd0f8449.html",
+      "sha256": "64bcf31c2c2ab8b967f822f60a3ddc9e3539f4fba74690adf6b6a70cbd0f8449",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/190627/index.htm"
+    },
+    {
+      "file": "archive/objects/f5/f5025463318c5e737f4696296d6921b989fe1e2cebdafbfd1ef3fec90e74fd99.html",
+      "sha256": "f5025463318c5e737f4696296d6921b989fe1e2cebdafbfd1ef3fec90e74fd99",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/170628_2/index.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf51fdd5e3659a0522e85e60ef2656fb3ba1e2a5b77bcfc12f66238488606e44.html",
+      "sha256": "bf51fdd5e3659a0522e85e60ef2656fb3ba1e2a5b77bcfc12f66238488606e44",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/160601/index.htm"
+    },
+    {
+      "file": "archive/objects/2c/2cad97a6361b592d65fcdc2038388648e35d71f241c90508a7350854a9efd925.html",
+      "sha256": "2cad97a6361b592d65fcdc2038388648e35d71f241c90508a7350854a9efd925",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/150702/index.htm"
+    },
+    {
+      "file": "archive/objects/37/37af46e40553f8665fab76aad0e581087fe6bb2d1ac4db6552e0f37f78fc34b8.html",
+      "sha256": "37af46e40553f8665fab76aad0e581087fe6bb2d1ac4db6552e0f37f78fc34b8",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/140704-2/index.htm"
+    },
+    {
+      "file": "archive/objects/e4/e456a89caa66c32fd1e8490de2c76407207c6c05ff1648c925f13b2b13f55264.html",
+      "sha256": "e456a89caa66c32fd1e8490de2c76407207c6c05ff1648c925f13b2b13f55264",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/130626/index.htm"
+    },
+    {
+      "file": "archive/objects/a8/a83b4fbeaf58eb609e0b65ec29d36711c601074f32797fc0f5bd4965419c6a51.html",
+      "sha256": "a83b4fbeaf58eb609e0b65ec29d36711c601074f32797fc0f5bd4965419c6a51",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/121031/index.htm"
+    },
+    {
+      "file": "archive/objects/47/4779d010bad1613e90bb2f5288ac5fdce0fb1e96314c9560a6cdf5f711ce8edb.html",
+      "sha256": "4779d010bad1613e90bb2f5288ac5fdce0fb1e96314c9560a6cdf5f711ce8edb",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/120710/index.htm"
+    },
+    {
+      "file": "archive/objects/06/062805529a348b4f4ade62e580c07d4e4fa8c604a657f0de36a229aff1e67c02.html",
+      "sha256": "062805529a348b4f4ade62e580c07d4e4fa8c604a657f0de36a229aff1e67c02",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/111007/index.htm"
+    },
+    {
+      "file": "archive/objects/90/909864c5cbfd2e0af18b15bf33f780b6c4c10547b7694072d6bba8f616df8fc3.html",
+      "sha256": "909864c5cbfd2e0af18b15bf33f780b6c4c10547b7694072d6bba8f616df8fc3",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/100623/index.htm"
+    },
+    {
+      "file": "archive/objects/33/33dc381b647502af99365fe3a424dbcd22538707bd3f250f34666c7656278ea0.html",
+      "sha256": "33dc381b647502af99365fe3a424dbcd22538707bd3f250f34666c7656278ea0",
+      "status": "初回",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/090618/index.htm"
+    },
+    {
+      "file": "archive/objects/80/80b6f1a573ad6ae6c522e6c5ed548bdcff4c7cb9526c5dd3b41cfaa423300ef9.html",
+      "sha256": "80b6f1a573ad6ae6c522e6c5ed548bdcff4c7cb9526c5dd3b41cfaa423300ef9",
+      "status": "初回",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/080618/index.htm"
+    }
+  ],
+  "total": 12670
+}

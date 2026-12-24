@@ -1,0 +1,146 @@
+{
+  "pending": 4170,
+  "results": [
+    {
+      "file": "archive/objects/1e/1e5c6acd793776b53ef6add4a829a050ab10df947798c4abac1d53d59d8f5b0b.pdf",
+      "sha256": "1e5c6acd793776b53ef6add4a829a050ab10df947798c4abac1d53d59d8f5b0b",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/111226/01.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b068a64494054e6d9e6e9b102cea63ccd40a2076dbf4dfaafb94a03d8081bb24.pdf",
+      "sha256": "b068a64494054e6d9e6e9b102cea63ccd40a2076dbf4dfaafb94a03d8081bb24",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/101020/01.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b8e34a1bba138aef7e83b7ccdc0fb6d7621ef8235597877db2c5272d1bfa2469.pdf",
+      "sha256": "b8e34a1bba138aef7e83b7ccdc0fb6d7621ef8235597877db2c5272d1bfa2469",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/100621/01.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0fc2feff2c2a7a64fff714b73d8290c290a585ae00a4d8386fd72bbc784136b2.pdf",
+      "sha256": "0fc2feff2c2a7a64fff714b73d8290c290a585ae00a4d8386fd72bbc784136b2",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/091228/01.pdf"
+    },
+    {
+      "file": "archive/objects/6d/6d0c6018009791a55c0fc1da79c518a7bdb3376f2ec10ac93b03bccff38035cd.pdf",
+      "sha256": "6d0c6018009791a55c0fc1da79c518a7bdb3376f2ec10ac93b03bccff38035cd",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/090625/01.pdf"
+    },
+    {
+      "file": "archive/objects/96/961d580d9659be898d81ea56ef62817aae36ed079510bb56c3785f4d4554a4c0.pdf",
+      "sha256": "961d580d9659be898d81ea56ef62817aae36ed079510bb56c3785f4d4554a4c0",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/081218/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/df/dfe91007882027ed8db07b97343bce8a4148899c9797233f6c8cb83594fb40b8.pdf",
+      "sha256": "dfe91007882027ed8db07b97343bce8a4148899c9797233f6c8cb83594fb40b8",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/080702/01.pdf"
+    },
+    {
+      "file": "archive/objects/d6/d69e700e505792235ffd3f5017a3b93e25a353416afa5ba713e839aa306fd32f.pdf",
+      "sha256": "d69e700e505792235ffd3f5017a3b93e25a353416afa5ba713e839aa306fd32f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/071207/01.pdf"
+    },
+    {
+      "file": "archive/objects/36/362a57f587db668f8028dfa20e43f8aed4c765046278f829a7f0442756e2475d.pdf",
+      "sha256": "362a57f587db668f8028dfa20e43f8aed4c765046278f829a7f0442756e2475d",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/071102/01.pdf"
+    },
+    {
+      "file": "archive/objects/dd/ddddae01e56ea01136cf1966b2c2789d41ce1ea4737e3b516a9ef77fa70126ad.pdf",
+      "sha256": "ddddae01e56ea01136cf1966b2c2789d41ce1ea4737e3b516a9ef77fa70126ad",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/070627/01.pdf"
+    },
+    {
+      "file": "archive/objects/42/4248bba6ae164d392912b1dfaf1a6150093139d41659d7649d3ab3b25867f861.pdf",
+      "sha256": "4248bba6ae164d392912b1dfaf1a6150093139d41659d7649d3ab3b25867f861",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/070622/01.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e7f266d19ff4ff9a240f16a534b02e8ae14a0dff6ba887aadbec006e0b2883f4.pdf",
+      "sha256": "e7f266d19ff4ff9a240f16a534b02e8ae14a0dff6ba887aadbec006e0b2883f4",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/070329/01.pdf"
+    },
+    {
+      "file": "archive/objects/a0/a0082e8048fedae75775f6e8fe9a5e44453457b7a974fde2e59d8d3ee3536760.pdf",
+      "sha256": "a0082e8048fedae75775f6e8fe9a5e44453457b7a974fde2e59d8d3ee3536760",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/061219/01.pdf"
+    },
+    {
+      "file": "archive/objects/05/0510adbf81f98b4c37cc7684649fbcf10ab14f2ab9f971fb2c3912057b753840.pdf",
+      "sha256": "0510adbf81f98b4c37cc7684649fbcf10ab14f2ab9f971fb2c3912057b753840",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/060704/01.pdf"
+    },
+    {
+      "file": "archive/objects/cb/cbf7551cafc3095e759654416bd97241b1e878ae28ad963b5bf7ae08b28b5455.pdf",
+      "sha256": "cbf7551cafc3095e759654416bd97241b1e878ae28ad963b5bf7ae08b28b5455",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/051226/01.pdf"
+    },
+    {
+      "file": "archive/objects/07/077502d585d2d165960358f93e1700a00154abc7321293964d53d6f5c737d740.pdf",
+      "sha256": "077502d585d2d165960358f93e1700a00154abc7321293964d53d6f5c737d740",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/051220/01.pdf"
+    },
+    {
+      "file": "archive/objects/91/915cd2466cd8253147998ad1173c07a920846c45e345dc928d998bc3a30bb987.pdf",
+      "sha256": "915cd2466cd8253147998ad1173c07a920846c45e345dc928d998bc3a30bb987",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/050624/01.pdf"
+    },
+    {
+      "file": "archive/objects/19/197320a5415b8ef1b52e145106c4ce451fe9a5cebc540bd4700de7c1e429563f.pdf",
+      "sha256": "197320a5415b8ef1b52e145106c4ce451fe9a5cebc540bd4700de7c1e429563f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/050620/01.pdf"
+    },
+    {
+      "file": "archive/objects/e5/e5a0f5680cc087f9b73c6e79967d7bb63745c74a454ac03cc4deff353030fb20.pdf",
+      "sha256": "e5a0f5680cc087f9b73c6e79967d7bb63745c74a454ac03cc4deff353030fb20",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/041216/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/3a/3a40b02131cdbbdf90175dd44e7164081b1a84872a5fefbc5b80dab3c3a65c69.pdf",
+      "sha256": "3a40b02131cdbbdf90175dd44e7164081b1a84872a5fefbc5b80dab3c3a65c69",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/040624/pdf/01.pdf"
+    }
+  ],
+  "total": 12526
+}

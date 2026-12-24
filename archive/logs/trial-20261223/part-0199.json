@@ -1,0 +1,146 @@
+{
+  "pending": 3396,
+  "results": [
+    {
+      "file": "archive/objects/6e/6e83de3f2de24323b8e7d8ee0db872ae5505181bafd1af2c957b78be27ce8b2d.html",
+      "sha256": "6e83de3f2de24323b8e7d8ee0db872ae5505181bafd1af2c957b78be27ce8b2d",
+      "status": "初回",
+      "title": "凡例｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/03.htm"
+    },
+    {
+      "file": "archive/objects/c5/c59e461109f8fafcbc7f3d52b1e6d2cb981450edf9e72e5b5d82ff31e6d1221e.html",
+      "sha256": "c59e461109f8fafcbc7f3d52b1e6d2cb981450edf9e72e5b5d82ff31e6d1221e",
+      "status": "初回",
+      "title": "第1章　第1節　財産評価の基本的事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/01/01.htm"
+    },
+    {
+      "file": "archive/objects/63/6357661d884db0748da169bc4dbf03821a1150f39662003517b0554d2e6fe6ff.html",
+      "sha256": "6357661d884db0748da169bc4dbf03821a1150f39662003517b0554d2e6fe6ff",
+      "status": "初回",
+      "title": "第1章　第2節　評価事務の基本的事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/01/02.htm"
+    },
+    {
+      "file": "archive/objects/7e/7e79d6c20d17aacbebd539db2957bb69529059bf0606386f926564d6417bd742.html",
+      "sha256": "7e79d6c20d17aacbebd539db2957bb69529059bf0606386f926564d6417bd742",
+      "status": "初回",
+      "title": "第2章　第1節　評価の手順｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/02/01.htm"
+    },
+    {
+      "file": "archive/objects/2a/2a972a7486c8a39e513c6753a070a88d38e6709e650670ada9ea3b3eaf0842d6.html",
+      "sha256": "2a972a7486c8a39e513c6753a070a88d38e6709e650670ada9ea3b3eaf0842d6",
+      "status": "初回",
+      "title": "第2章　第2節　試算価格の具体的な算定方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/02/02.htm"
+    },
+    {
+      "file": "archive/objects/e7/e70031ac44d96165dce8aaef0156710c092d4d88c0759139c061000cc0cc91ca.html",
+      "sha256": "e70031ac44d96165dce8aaef0156710c092d4d88c0759139c061000cc0cc91ca",
+      "status": "初回",
+      "title": "第2章　第3節　基準価額の算定｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/02/03.htm"
+    },
+    {
+      "file": "archive/objects/f2/f2140bcd70b6362a63be1fd43652da54ef59aa8040a8812a73b1e66955ec31ec.html",
+      "sha256": "f2140bcd70b6362a63be1fd43652da54ef59aa8040a8812a73b1e66955ec31ec",
+      "status": "初回",
+      "title": "第2章　第4節　見積価額の決定｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/02/04.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b9aebbf9331dfaaa6ef7c00d573bd27b1370d6ad8c466fafe912f0c32f92414.html",
+      "sha256": "0b9aebbf9331dfaaa6ef7c00d573bd27b1370d6ad8c466fafe912f0c32f92414",
+      "status": "初回",
+      "title": "第2章　第5節　見積価額の変更｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/02/05.htm"
+    },
+    {
+      "file": "archive/objects/67/67776803a55596f9419262783484732e0843e0c4531bb65ab28dfb3a815e90bb.html",
+      "sha256": "67776803a55596f9419262783484732e0843e0c4531bb65ab28dfb3a815e90bb",
+      "status": "初回",
+      "title": "第3章　第1節　総則｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/03/01.htm"
+    },
+    {
+      "file": "archive/objects/70/7070d0dfbc4a2f34f7c3335a8d296d852b71d06a738bc147244f529bb3061e81.html",
+      "sha256": "7070d0dfbc4a2f34f7c3335a8d296d852b71d06a738bc147244f529bb3061e81",
+      "status": "初回",
+      "title": "第3章　第2節　宅地の評価 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/03/02.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac4b07dada83c81ed900e9a8a2cb7909ed4b1794a33549ae0f041249165d582d.html",
+      "sha256": "ac4b07dada83c81ed900e9a8a2cb7909ed4b1794a33549ae0f041249165d582d",
+      "status": "初回",
+      "title": "第3章　第3節　農地及び林地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/03/03.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e1c86fb934efc416228dd889db7b0aaf2eefa35d8befd11d34277a032c34f9e.html",
+      "sha256": "3e1c86fb934efc416228dd889db7b0aaf2eefa35d8befd11d34277a032c34f9e",
+      "status": "初回",
+      "title": "第3章　第4節　見込地の評価 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/03/04.htm"
+    },
+    {
+      "file": "archive/objects/4a/4a955aa1545cf058e1ed1742a933eb85f2a85c3d6933a6d6ab6294d0caa2665f.html",
+      "sha256": "4a955aa1545cf058e1ed1742a933eb85f2a85c3d6933a6d6ab6294d0caa2665f",
+      "status": "初回",
+      "title": "第4章　第1節　総則 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/04/01.htm"
+    },
+    {
+      "file": "archive/objects/67/67eb36f612ea54bfe00a0a114ce51f09482ee61a31aa8446f3e3ccdede3faeb4.html",
+      "sha256": "67eb36f612ea54bfe00a0a114ce51f09482ee61a31aa8446f3e3ccdede3faeb4",
+      "status": "初回",
+      "title": "第4章　第2節　建物の類型ごとの評価 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/04/02.htm"
+    },
+    {
+      "file": "archive/objects/6a/6ac2a93b7c6aae3bf7249a71bf78c8c838aead705a01d014e87b9291fb20f004.html",
+      "sha256": "6ac2a93b7c6aae3bf7249a71bf78c8c838aead705a01d014e87b9291fb20f004",
+      "status": "初回",
+      "title": "第4章　第3節　建物の評価に当たっての留意事項 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/04/03.htm"
+    },
+    {
+      "file": "archive/objects/da/dacf2a329bca21813f04c1884198c72e69334fc39035d1a99dd5d9842360fb1e.html",
+      "sha256": "dacf2a329bca21813f04c1884198c72e69334fc39035d1a99dd5d9842360fb1e",
+      "status": "初回",
+      "title": "第5章　第1節　一般動産の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/05/01.htm"
+    },
+    {
+      "file": "archive/objects/cd/cd91124dc6f5ffae039021eed10cc61941c8ec9bfc143461ccf82e2534e25aa1.html",
+      "sha256": "cd91124dc6f5ffae039021eed10cc61941c8ec9bfc143461ccf82e2534e25aa1",
+      "status": "初回",
+      "title": "第5章　第2節　商品等の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/05/02.htm"
+    },
+    {
+      "file": "archive/objects/2b/2bc6792b19d02a1c499063797842c2514be10f44e4f9aa7f8fcf8b6632473cb4.html",
+      "sha256": "2bc6792b19d02a1c499063797842c2514be10f44e4f9aa7f8fcf8b6632473cb4",
+      "status": "初回",
+      "title": "第5章　第3節　美術品等の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/05/03.htm"
+    },
+    {
+      "file": "archive/objects/9f/9f1c80a1aabe524b48351f839f78dbdeab69ff4879f244fa8f1e14c7bd33b29c.html",
+      "sha256": "9f1c80a1aabe524b48351f839f78dbdeab69ff4879f244fa8f1e14c7bd33b29c",
+      "status": "初回",
+      "title": "第6章　その他の財産の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140627/06/01.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c8d3a367d48124dab254bd7fddff063a40043f1403e43931ff32dcd3edd91b6.html",
+      "sha256": "2c8d3a367d48124dab254bd7fddff063a40043f1403e43931ff32dcd3edd91b6",
+      "status": "初回",
+      "title": "換価事務提要の制定について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/140924/02.htm"
+    }
+  ],
+  "total": 7403
+}

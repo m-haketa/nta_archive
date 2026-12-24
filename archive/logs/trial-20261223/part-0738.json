@@ -1,0 +1,113 @@
+{
+  "pending": 2194,
+  "results": [
+    {
+      "file": "archive/objects/13/132def385e11ccf6813dd2caf0e65a371aadad17259fb377e890fc826d9bbfea.pdf",
+      "sha256": "132def385e11ccf6813dd2caf0e65a371aadad17259fb377e890fc826d9bbfea",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/050704/02.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bc01aa1d2f1a27e89f25f98672af8916bb504034a781e27a3c199aae9f27655b.pdf",
+      "sha256": "bc01aa1d2f1a27e89f25f98672af8916bb504034a781e27a3c199aae9f27655b",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/260830/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/260830/pdf/02.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2606xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/251200/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/5b/5b0e6a77ab5ceae8a62fe2bc7102fe65176ce283e8a458666b28c33b5899f70a.pdf",
+      "sha256": "5b0e6a77ab5ceae8a62fe2bc7102fe65176ce283e8a458666b28c33b5899f70a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/250700/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b48dbc3e67d46110b1da01f3e93bd08e3ca48a6b401775799e0eb19ff6444e2c.pdf",
+      "sha256": "b48dbc3e67d46110b1da01f3e93bd08e3ca48a6b401775799e0eb19ff6444e2c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2412xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2406xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f4/f46bbcf4531db907f37eff186929f62ac34999db7735db96f4d7bb7c47754a50.pdf",
+      "sha256": "f46bbcf4531db907f37eff186929f62ac34999db7735db96f4d7bb7c47754a50",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2312xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2307xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2212xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2206xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2112xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2106xx/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/210401/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/201222/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/200626/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/1a/1a4db4acbac3b3bf631c5061f353b35d840f9dd8f6acf9d808f35209a940392b.pdf",
+      "sha256": "1a4db4acbac3b3bf631c5061f353b35d840f9dd8f6acf9d808f35209a940392b",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/191223/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/190624/pdf/01.pdf"
+    }
+  ],
+  "total": 16928
+}

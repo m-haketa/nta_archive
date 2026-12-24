@@ -1,0 +1,144 @@
+{
+  "pending": 3910,
+  "results": [
+    {
+      "file": "archive/objects/a9/a9b620993a056264306a2c76493f70d854c0ad9cf8f9c79bad4e50c42404b42d.pdf",
+      "sha256": "a9b620993a056264306a2c76493f70d854c0ad9cf8f9c79bad4e50c42404b42d",
+      "status": "初回",
+      "title": "4-3.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/170626/pdf/4-3.pdf"
+    },
+    {
+      "file": "archive/objects/59/5955999a879b083b5d91579e5417db4ca15ab367e965546a7dc80702c675513a.pdf",
+      "sha256": "5955999a879b083b5d91579e5417db4ca15ab367e965546a7dc80702c675513a",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/170626/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/46/46b1a01793802d66ac6f32c8fdad8d80de63a1db39d92b481491e9b797aa613a.html",
+      "sha256": "46b1a01793802d66ac6f32c8fdad8d80de63a1db39d92b481491e9b797aa613a",
+      "status": "初回",
+      "title": "特定調停スキーム（廃業支援型）に基づき債権放棄が行われた場合の税務上の取扱いについて（照会）≪案≫｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/besshi.htm"
+    },
+    {
+      "file": "archive/objects/85/85623df4d377d8b63f730163c55ff0bf94b851a1ca2cc6737cc05fdc0d35e5aa.pdf",
+      "sha256": "85623df4d377d8b63f730163c55ff0bf94b851a1ca2cc6737cc05fdc0d35e5aa",
+      "status": "初回",
+      "title": "001.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/pdf/001.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0bd6824106fd067fdca0ca94e73cd96e6669bd33d7bb682bb998b214b4cf1df4.pdf",
+      "sha256": "0bd6824106fd067fdca0ca94e73cd96e6669bd33d7bb682bb998b214b4cf1df4",
+      "status": "初回",
+      "title": "002.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/pdf/002.pdf"
+    },
+    {
+      "file": "archive/objects/d4/d4e54460f3948acb2c388e65538377a12b2071ff1dbbbef0c310152eca0e1a5b.pdf",
+      "sha256": "d4e54460f3948acb2c388e65538377a12b2071ff1dbbbef0c310152eca0e1a5b",
+      "status": "初回",
+      "title": "003.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/pdf/003.pdf"
+    },
+    {
+      "file": "archive/objects/f5/f529e4b0e46a909ddd27963732c9faf89a1145ecf38f079c10a84d1a513a19a9.pdf",
+      "sha256": "f529e4b0e46a909ddd27963732c9faf89a1145ecf38f079c10a84d1a513a19a9",
+      "status": "初回",
+      "title": "004.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/pdf/004.pdf"
+    },
+    {
+      "file": "archive/objects/ca/ca160da985cab5d2bacae94d0385e32d54a7620876a5ead1abd19ae952136837.pdf",
+      "sha256": "ca160da985cab5d2bacae94d0385e32d54a7620876a5ead1abd19ae952136837",
+      "status": "初回",
+      "title": "005.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/pdf/005.pdf"
+    },
+    {
+      "reason": "HTTP 302 https://www.nta.go.jp/error/404.htm",
+      "status": "削除候補",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/08.htm"
+    },
+    {
+      "file": "archive/objects/60/603238178e764e5e7d1d61e1da67ec95e10a3fc7bc9ece201fbf746c7ca5ed97.html",
+      "sha256": "603238178e764e5e7d1d61e1da67ec95e10a3fc7bc9ece201fbf746c7ca5ed97",
+      "status": "初回",
+      "title": "別紙　試験研究費税額控除制度におけるリサーチ・アドミニストレーター（URA）の人件費の取扱いについて",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/190710/besshi.htm"
+    },
+    {
+      "file": "archive/objects/00/00f412bd6968336c2bb51ef271acf7f11bf5a9eaa4ca6c7b19e3606f70143b20.html",
+      "sha256": "00f412bd6968336c2bb51ef271acf7f11bf5a9eaa4ca6c7b19e3606f70143b20",
+      "status": "初回",
+      "title": "緊急需給調整事業における野菜の無償提供に係る費用の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202006/besshi.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea9b38dbbfc862be61048082d5661fa878379bc706cd25d80563e439c85bc8c1.html",
+      "sha256": "ea9b38dbbfc862be61048082d5661fa878379bc706cd25d80563e439c85bc8c1",
+      "status": "初回",
+      "title": "金属鉱業における環境社会影響評価に要する費用の新鉱床探鉱費該当性について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202006_1/besshi.htm"
+    },
+    {
+      "file": "archive/objects/b4/b431e8a1342d190ea62c3a4715a4c7da6ed0f0c4da21abebd5d6e0ce4a78d4aa.html",
+      "sha256": "b431e8a1342d190ea62c3a4715a4c7da6ed0f0c4da21abebd5d6e0ce4a78d4aa",
+      "status": "初回",
+      "title": "「自然災害による被災者の債務整理に関するガイドライン」に基づき作成された調停条項に従い債権放棄が行われた場合の課税関係について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/besshi.htm"
+    },
+    {
+      "file": "archive/objects/f2/f21b65d9f0b98d59af0455c7e22592648f462b776072a24f5780ab4c4af641d6.pdf",
+      "sha256": "f21b65d9f0b98d59af0455c7e22592648f462b776072a24f5780ab4c4af641d6",
+      "status": "初回",
+      "title": "202011_2.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/pdf/202011_2.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0d94e51ed5f9862a05b45e364ffd5a0a64a5cc75c7158f54f569694a4dea72a8.pdf",
+      "sha256": "0d94e51ed5f9862a05b45e364ffd5a0a64a5cc75c7158f54f569694a4dea72a8",
+      "status": "初回",
+      "title": "202011_3.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/pdf/202011_3.pdf"
+    },
+    {
+      "file": "archive/objects/f0/f04d6d594a3fc0868a31ac7d1fa8cc75236566c2597acd52b0a99b07ded2353d.pdf",
+      "sha256": "f04d6d594a3fc0868a31ac7d1fa8cc75236566c2597acd52b0a99b07ded2353d",
+      "status": "初回",
+      "title": "202011_4.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/pdf/202011_4.pdf"
+    },
+    {
+      "file": "archive/objects/5e/5e4e6f17a2f40aa456cce766787571c0dcaff6514f16a9be59078d4d3a6e70bd.pdf",
+      "sha256": "5e4e6f17a2f40aa456cce766787571c0dcaff6514f16a9be59078d4d3a6e70bd",
+      "status": "初回",
+      "title": "202011_5.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/pdf/202011_5.pdf"
+    },
+    {
+      "file": "archive/objects/a5/a56d422ed761ecb97a2bac3df9fba7155090abc2c1831f959f4a0506c3afa35b.pdf",
+      "sha256": "a56d422ed761ecb97a2bac3df9fba7155090abc2c1831f959f4a0506c3afa35b",
+      "status": "初回",
+      "title": "202011_6.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/pdf/202011_6.pdf"
+    },
+    {
+      "file": "archive/objects/25/25f0232ae29c8a529503beee0ce9333aef9ebbf4fc66e6e6503068c0814cb58c.pdf",
+      "sha256": "25f0232ae29c8a529503beee0ce9333aef9ebbf4fc66e6e6503068c0814cb58c",
+      "status": "初回",
+      "title": "202011_7.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/pdf/202011_7.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0e1efa1646a739be91f1720e176fea996808bef556920539fb7546072ba059f7.html",
+      "sha256": "0e1efa1646a739be91f1720e176fea996808bef556920539fb7546072ba059f7",
+      "status": "初回",
+      "title": "LIBORを参照する金融商品の金利置換に伴う税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/210225/besshi.htm"
+    }
+  ],
+  "total": 7097
+}

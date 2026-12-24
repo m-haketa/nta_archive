@@ -1,0 +1,146 @@
+{
+  "pending": 4291,
+  "results": [
+    {
+      "file": "archive/objects/bb/bb6ec7043377b9aacac8387e8e2876c6ba7c2ee8b173b2dd010e75f10d52b4af.pdf",
+      "sha256": "bb6ec7043377b9aacac8387e8e2876c6ba7c2ee8b173b2dd010e75f10d52b4af",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/fc/fc66cec4583e4400443d477e6d124793f28b8fc0ae6f2df83cc5085253b1b514.pdf",
+      "sha256": "fc66cec4583e4400443d477e6d124793f28b8fc0ae6f2df83cc5085253b1b514",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/5c/5c0c70911a2810991da76009f3cd8fe729f7354b81ced2b0b5d45f8ac75ab175.pdf",
+      "sha256": "5c0c70911a2810991da76009f3cd8fe729f7354b81ced2b0b5d45f8ac75ab175",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/7b/7bcd5f992d7f47b00e0725b2a6b5490a77785c4322db08345b18e1af9c2a4019.pdf",
+      "sha256": "7bcd5f992d7f47b00e0725b2a6b5490a77785c4322db08345b18e1af9c2a4019",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/df/dfb8ff1c6aba0021b941f782e52686109d0eb551f69ff085bd27551715c2ce42.pdf",
+      "sha256": "dfb8ff1c6aba0021b941f782e52686109d0eb551f69ff085bd27551715c2ce42",
+      "status": "初回",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/10.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3b1a8c27826920f7b45ccee57a6ca29007dbefc7f78ca81f59bae1e4b44c0d85.pdf",
+      "sha256": "3b1a8c27826920f7b45ccee57a6ca29007dbefc7f78ca81f59bae1e4b44c0d85",
+      "status": "初回",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/11.pdf"
+    },
+    {
+      "file": "archive/objects/f3/f3d49036306b593778833f723ac2e89898d4d5dccda968e13fef1c9ce3b182bd.pdf",
+      "sha256": "f3d49036306b593778833f723ac2e89898d4d5dccda968e13fef1c9ce3b182bd",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/12.pdf"
+    },
+    {
+      "file": "archive/objects/70/7019367510d07fdf8c995112885334cb5f5df37a490c939188d8191bc23535a1.pdf",
+      "sha256": "7019367510d07fdf8c995112885334cb5f5df37a490c939188d8191bc23535a1",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/13.pdf"
+    },
+    {
+      "file": "archive/objects/29/294dd2b9cb8896612a91b7cd21da71ad9cfcf2928e33127bb70f6943033624f9.pdf",
+      "sha256": "294dd2b9cb8896612a91b7cd21da71ad9cfcf2928e33127bb70f6943033624f9",
+      "status": "初回",
+      "title": "14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/kaisei/pdf/14.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8c302f425c1c7bb0104329287d4510341b5501692bf35f0e37f80b843d2687b0.html",
+      "sha256": "8c302f425c1c7bb0104329287d4510341b5501692bf35f0e37f80b843d2687b0",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（平成31年1・2月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/1906xx/list1.htm"
+    },
+    {
+      "file": "archive/objects/75/75df8fa5189f834dad7952c1ff98bb18c188121072758c0d85f6a1c2c312dca1.html",
+      "sha256": "75df8fa5189f834dad7952c1ff98bb18c188121072758c0d85f6a1c2c312dca1",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（平成31年3・4月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/1906xx/list2.htm"
+    },
+    {
+      "file": "archive/objects/a5/a559125a0453700ce58595df4a5828dfe681b26527e673e535df8fc8019ef59d.html",
+      "sha256": "a559125a0453700ce58595df4a5828dfe681b26527e673e535df8fc8019ef59d",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和元年5・6月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/1908/list.htm"
+    },
+    {
+      "file": "archive/objects/70/70b6ea13dc994ae0df95651381363363fac99c4e7852b45eeebff894a13169c2.html",
+      "sha256": "70b6ea13dc994ae0df95651381363363fac99c4e7852b45eeebff894a13169c2",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和元年7・8月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/1910/list.htm"
+    },
+    {
+      "file": "archive/objects/93/93dd4c22a17e51215d94cda2038425480cb9fe46d34d9d5a91e06dcfaea3f28b.html",
+      "sha256": "93dd4c22a17e51215d94cda2038425480cb9fe46d34d9d5a91e06dcfaea3f28b",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和元年9・10月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/1911/list.htm"
+    },
+    {
+      "file": "archive/objects/a4/a4d7a1637b0fac2f449b5da06d37fdb21e7f8ab231021f73473f5adb0a981319.html",
+      "sha256": "a4d7a1637b0fac2f449b5da06d37fdb21e7f8ab231021f73473f5adb0a981319",
+      "status": "初回",
+      "title": "（参考）業種目別株価等一覧表（令和元年11・12月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/2001/list.htm"
+    },
+    {
+      "file": "archive/objects/dd/dd838023228abd84e96ec3aa2b9501459a58b1205bd9f6b23cebe0f3d57271d0.html",
+      "sha256": "dd838023228abd84e96ec3aa2b9501459a58b1205bd9f6b23cebe0f3d57271d0",
+      "status": "初回",
+      "title": "「令和元年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r01/1906/01.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f228179404a8e25d21957d8ba704f792c9b118772fb4bfc42c1599dcaf7d153.html",
+      "sha256": "0f228179404a8e25d21957d8ba704f792c9b118772fb4bfc42c1599dcaf7d153",
+      "status": "初回",
+      "title": "「令和元年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r01/1908/01.htm"
+    },
+    {
+      "file": "archive/objects/75/75798015d08cf487136bcdb682b3a14e6eaa4f4efa3a1b742c8cf99a2b83e03f.html",
+      "sha256": "75798015d08cf487136bcdb682b3a14e6eaa4f4efa3a1b742c8cf99a2b83e03f",
+      "status": "初回",
+      "title": "「令和元年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r01/190823/01.htm"
+    },
+    {
+      "file": "archive/objects/3c/3cc2ee1e0266d18c537f3f0f86fed03906095563ec78aa0193132f7cbfb85b3e.html",
+      "sha256": "3cc2ee1e0266d18c537f3f0f86fed03906095563ec78aa0193132f7cbfb85b3e",
+      "status": "初回",
+      "title": "「令和元年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r01/1910/01.htm"
+    },
+    {
+      "file": "archive/objects/98/9894b07f77ceef1ce92abd9603c8548f0fa148780140f580c193ae616f137c01.html",
+      "sha256": "9894b07f77ceef1ce92abd9603c8548f0fa148780140f580c193ae616f137c01",
+      "status": "初回",
+      "title": "「令和元年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r01/1911/01.htm"
+    }
+  ],
+  "total": 13987
+}

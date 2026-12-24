@@ -1,0 +1,146 @@
+{
+  "pending": 3170,
+  "results": [
+    {
+      "file": "archive/objects/54/54cdc2208fffe37edb8c3271e8bbe687aa3ff97600e5986898176d864213f401.html",
+      "sha256": "54cdc2208fffe37edb8c3271e8bbe687aa3ff97600e5986898176d864213f401",
+      "status": "初回",
+      "title": "〔給与等に係る経済的利益〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/03.htm"
+    },
+    {
+      "file": "archive/objects/53/5307cd271226af2253c6c65f665d83b653fe670d12891086b9a40c5ebc53d74b.html",
+      "sha256": "5307cd271226af2253c6c65f665d83b653fe670d12891086b9a40c5ebc53d74b",
+      "status": "初回",
+      "title": "〔給与等とされる経済的利益の評価〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/04.htm"
+    },
+    {
+      "file": "archive/objects/2f/2f6b79a20ed69b03165e8b47331badf3f5245057e3ddeddb55a5f38491f633d3.html",
+      "sha256": "2f6b79a20ed69b03165e8b47331badf3f5245057e3ddeddb55a5f38491f633d3",
+      "status": "初回",
+      "title": "〔債務が確定している費用〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/05.htm"
+    },
+    {
+      "file": "archive/objects/57/57db9561dc7c3070f5ffd19e4a18fe9ab397696b19ae3855615fd26bbadd4421.html",
+      "sha256": "57db9561dc7c3070f5ffd19e4a18fe9ab397696b19ae3855615fd26bbadd4421",
+      "status": "初回",
+      "title": "〔租税公課〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/06.htm"
+    },
+    {
+      "file": "archive/objects/32/32d364312d5d6bbfc6e5e22717e311bc4d59747e7390451af8a7d26d1d9cb569.html",
+      "sha256": "32d364312d5d6bbfc6e5e22717e311bc4d59747e7390451af8a7d26d1d9cb569",
+      "status": "初回",
+      "title": "〔資本的支出と修繕費等〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/07.htm"
+    },
+    {
+      "file": "archive/objects/cb/cba2912abaeb93dba4050f592a2a952ab2e05b69370aa371d92398e9c320d121.html",
+      "sha256": "cba2912abaeb93dba4050f592a2a952ab2e05b69370aa371d92398e9c320d121",
+      "status": "初回",
+      "title": "〔海外渡航費〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/08.htm"
+    },
+    {
+      "file": "archive/objects/86/869ca82b63fa4a847c93d392d0692db61aa097ce2d8feb32efae679d85baab71.html",
+      "sha256": "869ca82b63fa4a847c93d392d0692db61aa097ce2d8feb32efae679d85baab71",
+      "status": "初回",
+      "title": "〔その他の共通費用〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/09.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9e1a46338b0033263f420282e48fda0ca6781a51d800f9c2810ac6973c80e3f.html",
+      "sha256": "e9e1a46338b0033263f420282e48fda0ca6781a51d800f9c2810ac6973c80e3f",
+      "status": "初回",
+      "title": "〔山林に係る費用〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/10.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c421d2c19fcc29e7e86783cbed3f68d17832c27563a6d34bb45c5d24a83d26a.html",
+      "sha256": "4c421d2c19fcc29e7e86783cbed3f68d17832c27563a6d34bb45c5d24a83d26a",
+      "status": "初回",
+      "title": "〔販売代金の額が未確定の場合の所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/11.htm"
+    },
+    {
+      "file": "archive/objects/88/88704ebefa93624dcdfddd3bb98363ace68ae751bfa82cc26aa53cef7538f046.html",
+      "sha256": "88704ebefa93624dcdfddd3bb98363ace68ae751bfa82cc26aa53cef7538f046",
+      "status": "初回",
+      "title": "〔造成団地の分譲による所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/12.htm"
+    },
+    {
+      "file": "archive/objects/f6/f6d9a65f53995a8aad2e28cc4dd45e3ae93b62e0d3698d7682f1c0643ad90710.html",
+      "sha256": "f6d9a65f53995a8aad2e28cc4dd45e3ae93b62e0d3698d7682f1c0643ad90710",
+      "status": "初回",
+      "title": "〔災害損失特別勘定〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/19.htm"
+    },
+    {
+      "file": "archive/objects/93/93c8f98d5d61958fcbd14c0aa92694c7fd4e40e88eea0827a39a33af38d4f6e4.html",
+      "sha256": "93c8f98d5d61958fcbd14c0aa92694c7fd4e40e88eea0827a39a33af38d4f6e4",
+      "status": "初回",
+      "title": "〔売上割戻し〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/13.htm"
+    },
+    {
+      "file": "archive/objects/7f/7f54581ebd5acaeb91bd338a5e2a13fcc4fe40e4fb3ba6f6340f0635a3f2e28e.html",
+      "sha256": "7f54581ebd5acaeb91bd338a5e2a13fcc4fe40e4fb3ba6f6340f0635a3f2e28e",
+      "status": "初回",
+      "title": "〔商品引換券等の発行に係る所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/14.htm"
+    },
+    {
+      "file": "archive/objects/87/87d67fb3402e28ca2b09333ba08e28f23a3669bdbcc611f556f07b6203536f2b.html",
+      "sha256": "87d67fb3402e28ca2b09333ba08e28f23a3669bdbcc611f556f07b6203536f2b",
+      "status": "初回",
+      "title": "〔長期の損害保険契約に係る支払保険料等〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/15.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbfd369783573c198a522d32311c7dc831bb7cc9f764921c4dcdacc670fa09d3.html",
+      "sha256": "fbfd369783573c198a522d32311c7dc831bb7cc9f764921c4dcdacc670fa09d3",
+      "status": "初回",
+      "title": "〔組合の所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/16.htm"
+    },
+    {
+      "file": "archive/objects/91/915bda6126fd9eaaccec8fea05a778a551d0a823e268c723960c54334b1d301d.html",
+      "sha256": "915bda6126fd9eaaccec8fea05a778a551d0a823e268c723960c54334b1d301d",
+      "status": "初回",
+      "title": "法第38条《譲渡所得の金額の計算上控除する取得費》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/18.htm"
+    },
+    {
+      "file": "archive/objects/a1/a187fd5fffba917a3566434f82943bc4d7b2af5cbb3f13910c8dfae6894e1fab.html",
+      "sha256": "a187fd5fffba917a3566434f82943bc4d7b2af5cbb3f13910c8dfae6894e1fab",
+      "status": "初回",
+      "title": "法第39条《たな卸資産等の自家消費の場合の総収入金額算入》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/06/01.htm"
+    },
+    {
+      "file": "archive/objects/66/66b11a01ef0a9caac3c699e38cb7ec7c16362ea630650653b3f7c3ac94b7578a.html",
+      "sha256": "66b11a01ef0a9caac3c699e38cb7ec7c16362ea630650653b3f7c3ac94b7578a",
+      "status": "初回",
+      "title": "〔家事関連費（第1号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/07/01.htm"
+    },
+    {
+      "file": "archive/objects/9e/9e05e4c32069824f790ed9a0f4bdc5fd5e20eb6dd94e4721b2b36eb534fbefff.html",
+      "sha256": "9e05e4c32069824f790ed9a0f4bdc5fd5e20eb6dd94e4721b2b36eb534fbefff",
+      "status": "初回",
+      "title": "〔棚卸資産の評価の方法（令第99条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/01.htm"
+    },
+    {
+      "file": "archive/objects/c9/c93e35924706c6ba49e104bcfe8dd87ecec8ed5e45b2c3c8b9a2b4ee59b40a8f.html",
+      "sha256": "c93e35924706c6ba49e104bcfe8dd87ecec8ed5e45b2c3c8b9a2b4ee59b40a8f",
+      "status": "初回",
+      "title": "〔棚卸資産の評価の方法の選定（令第100条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/02.htm"
+    }
+  ],
+  "total": 8289
+}

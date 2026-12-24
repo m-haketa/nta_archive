@@ -1,0 +1,146 @@
+{
+  "pending": 3130,
+  "results": [
+    {
+      "file": "archive/objects/42/42e83f02b6e341cf796c4675af00c4676238a47af3a8f47c14bd77a72b235d53.html",
+      "sha256": "42e83f02b6e341cf796c4675af00c4676238a47af3a8f47c14bd77a72b235d53",
+      "status": "初回",
+      "title": "法第57条の4《株式交換等に係る譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/11a/02.htm"
+    },
+    {
+      "file": "archive/objects/10/106d4e6304cace5e1afb5f98a6a70d06f23574fc55b434fda89d540a7d3ae90d.html",
+      "sha256": "106d4e6304cace5e1afb5f98a6a70d06f23574fc55b434fda89d540a7d3ae90d",
+      "status": "初回",
+      "title": "法第58条《固定資産の交換の場合の譲渡所得の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/01.htm"
+    },
+    {
+      "file": "archive/objects/49/4906d73dd8f12f747047719ac1ac86d38e7a3fe6540bfd0e0a4de2552b3e3905.html",
+      "sha256": "4906d73dd8f12f747047719ac1ac86d38e7a3fe6540bfd0e0a4de2552b3e3905",
+      "status": "初回",
+      "title": "法第59条《贈与等の場合の譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/02.htm"
+    },
+    {
+      "file": "archive/objects/82/82edbd103ea582625880b2a45e2c970c7934abc4477930555a6f0826189c7a79.html",
+      "sha256": "82edbd103ea582625880b2a45e2c970c7934abc4477930555a6f0826189c7a79",
+      "status": "初回",
+      "title": "法第60条《贈与等により取得した資産の取得費等》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a9b93e08e1552f0b119e837b8a03709ea44265963bbf5ef4306ab08a832efc4.html",
+      "sha256": "5a9b93e08e1552f0b119e837b8a03709ea44265963bbf5ef4306ab08a832efc4",
+      "status": "初回",
+      "title": "法第60条の2《国外転出をする場合の譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03-2.htm"
+    },
+    {
+      "file": "archive/objects/cd/cd1aec09c44877389293e2890fcb7e29304d23e88d0a652167907deffba6e21f.html",
+      "sha256": "cd1aec09c44877389293e2890fcb7e29304d23e88d0a652167907deffba6e21f",
+      "status": "初回",
+      "title": "法第60条の3《贈与等により非居住者に資産が移転した場合の譲渡所得等の特例》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03-3.htm"
+    },
+    {
+      "file": "archive/objects/f7/f774a3c0762442f8e734bcf2d68d364b99669237ccd780080ad63cfcdcbef303.html",
+      "sha256": "f774a3c0762442f8e734bcf2d68d364b99669237ccd780080ad63cfcdcbef303",
+      "status": "初回",
+      "title": "法第60条の4《外国転出時課税の規定の適用を受けた場合の譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03-4.htm"
+    },
+    {
+      "file": "archive/objects/44/447203945bda9aaf105e7572a81c1c3035bdd0df36657c74e524b288be6fbff3.html",
+      "sha256": "447203945bda9aaf105e7572a81c1c3035bdd0df36657c74e524b288be6fbff3",
+      "status": "初回",
+      "title": "法第62条《生活に通常必要でない資産の災害による損失》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/04.htm"
+    },
+    {
+      "file": "archive/objects/32/329de508632334040d268a2d2055057b70e0a21389bb16a26e286c529c33cbe6.html",
+      "sha256": "329de508632334040d268a2d2055057b70e0a21389bb16a26e286c529c33cbe6",
+      "status": "初回",
+      "title": "法第63条《事業を廃止した場合の必要経費の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/13/01.htm"
+    },
+    {
+      "file": "archive/objects/48/4852d0a64b63aaf67c0c93b3e8d6bd5a263a5f6288c21c6643c69a859225df3d.html",
+      "sha256": "4852d0a64b63aaf67c0c93b3e8d6bd5a263a5f6288c21c6643c69a859225df3d",
+      "status": "初回",
+      "title": "法第66条《工事の請負に係る収入及び費用の帰属時期》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/14/02.htm"
+    },
+    {
+      "file": "archive/objects/ea/ead14cdf750a95909c51baf48fe751982f2df09ad83c908fc20f5f5503e26349.html",
+      "sha256": "ead14cdf750a95909c51baf48fe751982f2df09ad83c908fc20f5f5503e26349",
+      "status": "初回",
+      "title": "〔被災事業用資産の損失の金額の計算等〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/15/01.htm"
+    },
+    {
+      "file": "archive/objects/c0/c00969ebe1eb83e0528faf332c93d90326196e27a0631c7547c712e38c485b96.html",
+      "sha256": "c00969ebe1eb83e0528faf332c93d90326196e27a0631c7547c712e38c485b96",
+      "status": "初回",
+      "title": "法第72条《雑損控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/01.htm"
+    },
+    {
+      "file": "archive/objects/c2/c2f88d72b969cb95eeac12376cf6e31d0b2e16b4d694c0a9ed9e7d233ae81d71.html",
+      "sha256": "c2f88d72b969cb95eeac12376cf6e31d0b2e16b4d694c0a9ed9e7d233ae81d71",
+      "status": "初回",
+      "title": "法第74条《社会保険料控除》及び第75条《小規模企業共済等掛金控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/02.htm"
+    },
+    {
+      "file": "archive/objects/c2/c26562a874bbead4ad368fbbd31c38d95604b75f4d76ce84ab30f85cd407e2e5.html",
+      "sha256": "c26562a874bbead4ad368fbbd31c38d95604b75f4d76ce84ab30f85cd407e2e5",
+      "status": "初回",
+      "title": "法第76条《生命保険料控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/03.htm"
+    },
+    {
+      "file": "archive/objects/77/771948518a01900481ffbd43a3bafdad42d7d1e6b1adfe59e804f91fda6ec9e6.html",
+      "sha256": "771948518a01900481ffbd43a3bafdad42d7d1e6b1adfe59e804f91fda6ec9e6",
+      "status": "初回",
+      "title": "法第77条《地震保険料控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/04.htm"
+    },
+    {
+      "file": "archive/objects/50/50f0070469597674fd8abbb1eaf13a6c421abf80719f574d75079c17d14fb3cf.html",
+      "sha256": "50f0070469597674fd8abbb1eaf13a6c421abf80719f574d75079c17d14fb3cf",
+      "status": "初回",
+      "title": "法第78条《寄附金控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/05.htm"
+    },
+    {
+      "file": "archive/objects/73/73c6009edd9c2ed350eab73aca71530dc58a45807da74a34539cd959f604f023.html",
+      "sha256": "73c6009edd9c2ed350eab73aca71530dc58a45807da74a34539cd959f604f023",
+      "status": "初回",
+      "title": "法第79条《障害者控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/06.htm"
+    },
+    {
+      "file": "archive/objects/79/799a577c120a0f6dad09e6311bfbbb8193fcda812bb7914060663b4c4886fa54.html",
+      "sha256": "799a577c120a0f6dad09e6311bfbbb8193fcda812bb7914060663b4c4886fa54",
+      "status": "初回",
+      "title": "法第90条《変動所得及び臨時所得の平均課税》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/01.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c56d462efb1e2b1de0f2c74413e90895c7c74ff18118cda0cd3906eb9d0090a.html",
+      "sha256": "1c56d462efb1e2b1de0f2c74413e90895c7c74ff18118cda0cd3906eb9d0090a",
+      "status": "初回",
+      "title": "法第93条《分配時調整外国税相当額控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/03.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c58b16b3c5507a43af923e5e4de258004402e30a08b97ced950913684db6407.html",
+      "sha256": "1c58b16b3c5507a43af923e5e4de258004402e30a08b97ced950913684db6407",
+      "status": "初回",
+      "title": "法第95条《外国税額控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/02.htm"
+    }
+  ],
+  "total": 8289
+}

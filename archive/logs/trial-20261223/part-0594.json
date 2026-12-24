@@ -1,0 +1,146 @@
+{
+  "pending": 4959,
+  "results": [
+    {
+      "file": "archive/objects/d4/d44048ce7e7fb328793cb202ddb6e0f850b8fa1ae52a6ee4f7b0f510ca5d0a7c.pdf",
+      "sha256": "d44048ce7e7fb328793cb202ddb6e0f850b8fa1ae52a6ee4f7b0f510ca5d0a7c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/23/23caa33b2596fdeb6955e3bdd3fb0a783e388dd566f229e886a74e524bc18e1f.pdf",
+      "sha256": "23caa33b2596fdeb6955e3bdd3fb0a783e388dd566f229e886a74e524bc18e1f",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/73/73d609505cfc914d514244a473239d18507336807728ef5f180618974ff6a210.pdf",
+      "sha256": "73d609505cfc914d514244a473239d18507336807728ef5f180618974ff6a210",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/96/9613bfc2d96ff6b2e18602c16086ae38fdb241ad5ccefa4d95507218b64cebf4.pdf",
+      "sha256": "9613bfc2d96ff6b2e18602c16086ae38fdb241ad5ccefa4d95507218b64cebf4",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/b7/b7b20a1b45e3c69bd1ae0aed42072dae3e81ae0baae0d7ba7d320eea3c0f5137.pdf",
+      "sha256": "b7b20a1b45e3c69bd1ae0aed42072dae3e81ae0baae0d7ba7d320eea3c0f5137",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/16/1601d5db110e07bbc15f35a8632455d5dc965e1f7e1fb818d0b690b9637688bc.pdf",
+      "sha256": "1601d5db110e07bbc15f35a8632455d5dc965e1f7e1fb818d0b690b9637688bc",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/a9/a9da739b1f6c33cf8cb14daddf6e1e050c2dc438d1784c6a3f580b9580cfa0ef.pdf",
+      "sha256": "a9da739b1f6c33cf8cb14daddf6e1e050c2dc438d1784c6a3f580b9580cfa0ef",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/3a/3a983068bf5b5848871bc8b413e5eb544f7a40e83fc57e05fa09f04de9e02f47.pdf",
+      "sha256": "3a983068bf5b5848871bc8b413e5eb544f7a40e83fc57e05fa09f04de9e02f47",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/57/57e7f11aab4262c7fcdcc5a9c0fb7467cff8c427b49c4c4023cb1cbee23f6076.pdf",
+      "sha256": "57e7f11aab4262c7fcdcc5a9c0fb7467cff8c427b49c4c4023cb1cbee23f6076",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/74/749c84fe82cc29cd3f5023f30d3236240abf059f05c3e6fa3304e1aa65feec02.pdf",
+      "sha256": "749c84fe82cc29cd3f5023f30d3236240abf059f05c3e6fa3304e1aa65feec02",
+      "status": "初回",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/10.pdf"
+    },
+    {
+      "file": "archive/objects/93/932e75307ec8a879cc50ceffd48ff71338e0f470a02f94888be286dda636978e.pdf",
+      "sha256": "932e75307ec8a879cc50ceffd48ff71338e0f470a02f94888be286dda636978e",
+      "status": "初回",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/11.pdf"
+    },
+    {
+      "file": "archive/objects/29/29e1d90906d3bf327b4b7130e3a3d13b3eb72cdfb622c3f3b4bf06931290e9f8.pdf",
+      "sha256": "29e1d90906d3bf327b4b7130e3a3d13b3eb72cdfb622c3f3b4bf06931290e9f8",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/12.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b3c623364d43a8d73282b5deff3a2ec2678a306f65e993d909e3a56c19639698.pdf",
+      "sha256": "b3c623364d43a8d73282b5deff3a2ec2678a306f65e993d909e3a56c19639698",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/13.pdf"
+    },
+    {
+      "file": "archive/objects/43/43b96784d0aba6660b4547d479b9216d748d7e23cb219d7bd8c1550cdecba950.pdf",
+      "sha256": "43b96784d0aba6660b4547d479b9216d748d7e23cb219d7bd8c1550cdecba950",
+      "status": "初回",
+      "title": "14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/14.pdf"
+    },
+    {
+      "file": "archive/objects/ca/ca170b8bd9647bc3fe7ba360a818b08ceb0a36b2d2b697540965a950e6baa971.pdf",
+      "sha256": "ca170b8bd9647bc3fe7ba360a818b08ceb0a36b2d2b697540965a950e6baa971",
+      "status": "初回",
+      "title": "15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/15.pdf"
+    },
+    {
+      "file": "archive/objects/24/2409119f3f67563750390bc3c16942e58c0981f307b6b0d4677960c626d3b8b1.pdf",
+      "sha256": "2409119f3f67563750390bc3c16942e58c0981f307b6b0d4677960c626d3b8b1",
+      "status": "初回",
+      "title": "16.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/16.pdf"
+    },
+    {
+      "file": "archive/objects/38/3832cc9c6c74b58590d720eae3ced9b25069819ae258dfc657b13c19dfb2d156.pdf",
+      "sha256": "3832cc9c6c74b58590d720eae3ced9b25069819ae258dfc657b13c19dfb2d156",
+      "status": "初回",
+      "title": "17.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/17.pdf"
+    },
+    {
+      "file": "archive/objects/48/4814b3c426daee2becdd3da9518f202aeb3e67083cfddf08362a8673101fc0fc.pdf",
+      "sha256": "4814b3c426daee2becdd3da9518f202aeb3e67083cfddf08362a8673101fc0fc",
+      "status": "初回",
+      "title": "18.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/18.pdf"
+    },
+    {
+      "file": "archive/objects/f6/f63a571fbd8c5624312a4c6f01d481feafdd03fc4e3d4894ebcd863721d80b4a.pdf",
+      "sha256": "f63a571fbd8c5624312a4c6f01d481feafdd03fc4e3d4894ebcd863721d80b4a",
+      "status": "初回",
+      "title": "19.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/19.pdf"
+    },
+    {
+      "file": "archive/objects/a8/a8af08c9fa922e5b8316d38ed3835f8ca7ff9a0b6b78066d2aa124cb4ac83c60.pdf",
+      "sha256": "a8af08c9fa922e5b8316d38ed3835f8ca7ff9a0b6b78066d2aa124cb4ac83c60",
+      "status": "初回",
+      "title": "20.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/20.pdf"
+    }
+  ],
+  "total": 16814
+}

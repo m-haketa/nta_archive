@@ -1,0 +1,146 @@
+{
+  "pending": 2464,
+  "results": [
+    {
+      "file": "archive/objects/4d/4db0adb43b64edccc82c64b18c33bc7a8dcee7104be5a5e4822ef482ebec7b1e.html",
+      "sha256": "4db0adb43b64edccc82c64b18c33bc7a8dcee7104be5a5e4822ef482ebec7b1e",
+      "status": "初回",
+      "title": "被振込人が作成する受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/43.htm"
+    },
+    {
+      "file": "archive/objects/15/157b247d4aa8aff7ca3d747c6d333cc1ea552b88d4905cefeeda279ea519b0c5.html",
+      "sha256": "157b247d4aa8aff7ca3d747c6d333cc1ea552b88d4905cefeeda279ea519b0c5",
+      "status": "初回",
+      "title": "再発行した受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/44.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e81b7488f218bd37bdd1aa62afd3e01552e5334480b33638bad8f7d7ad43178.html",
+      "sha256": "8e81b7488f218bd37bdd1aa62afd3e01552e5334480b33638bad8f7d7ad43178",
+      "status": "初回",
+      "title": "遺失物法の規定に基づき交付する書面の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/45.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b351e339fe3ca67e8c829e7ffd6ddfe88852c6a49744e381a314461362577c0.html",
+      "sha256": "7b351e339fe3ca67e8c829e7ffd6ddfe88852c6a49744e381a314461362577c0",
+      "status": "初回",
+      "title": "公益社団法人等が作成する受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/46.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a0d841a0ce54d19acb3df9f36e3ad99b25be401901811e443717ac485f19e56.html",
+      "sha256": "3a0d841a0ce54d19acb3df9f36e3ad99b25be401901811e443717ac485f19e56",
+      "status": "初回",
+      "title": "電子記録債権の受領に関する受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/47.htm"
+    },
+    {
+      "file": "archive/objects/cf/cfed1673c3e6e84be8fc6172f2ea08882375cf4ed6994e0a28e87d2eb14fb9b0.html",
+      "sha256": "cfed1673c3e6e84be8fc6172f2ea08882375cf4ed6994e0a28e87d2eb14fb9b0",
+      "status": "初回",
+      "title": "地方公共団体の公金に関し、指定納付受託者から納付事務の委託を受けた者が作成する受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/48.htm"
+    },
+    {
+      "file": "archive/objects/42/42aeeee2628c7a0452ff51bdf2dff23111f283785395f6f2951887b6ae65e353.html",
+      "sha256": "42aeeee2628c7a0452ff51bdf2dff23111f283785395f6f2951887b6ae65e353",
+      "status": "初回",
+      "title": "消費税及び地方消費税の金額が区分表示されている受取書（3）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/49.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdedba740e1e7b2011906b57cf40c5e81ce771bbdb8ccf8eb47ab41570bba7b6.html",
+      "sha256": "fdedba740e1e7b2011906b57cf40c5e81ce771bbdb8ccf8eb47ab41570bba7b6",
+      "status": "初回",
+      "title": "コード決済サービスを利用して決済を行った者に交付する領収書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/50.htm"
+    },
+    {
+      "file": "archive/objects/a6/a62a68bbb9f991ca13c791fba06a55e4f308f83f21ed8f8681be3740c06d9364.html",
+      "sha256": "a62a68bbb9f991ca13c791fba06a55e4f308f83f21ed8f8681be3740c06d9364",
+      "status": "初回",
+      "title": "政治団体が作成する受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/51.htm"
+    },
+    {
+      "file": "archive/objects/78/78b62633dfc7b2fe560584bd30d0b46eab3e67c4c586e9d7254489b86b9b4f51.html",
+      "sha256": "78b62633dfc7b2fe560584bd30d0b46eab3e67c4c586e9d7254489b86b9b4f51",
+      "status": "初回",
+      "title": "消費生活協同組合が作成する受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/19/52.htm"
+    },
+    {
+      "file": "archive/objects/24/244274fc686227ac4821e45bfc858595fd12b8f0e3674a7c432aa6c86753bb66.html",
+      "sha256": "244274fc686227ac4821e45bfc858595fd12b8f0e3674a7c432aa6c86753bb66",
+      "status": "初回",
+      "title": "付込みによる金銭消費貸借契約書等のみなし作成｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/20/01.htm"
+    },
+    {
+      "file": "archive/objects/56/56106a04c1fafbbaf3298ccca858ce930c4b4f4cddc40509b51ad20c851dc284.html",
+      "sha256": "56106a04c1fafbbaf3298ccca858ce930c4b4f4cddc40509b51ad20c851dc284",
+      "status": "初回",
+      "title": "授業料納入袋（月謝袋）の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/20/02.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c092c307dd1507e43cf3fa9e9d48f121edff12b141abfbff6d35dd18a6241a6.html",
+      "sha256": "1c092c307dd1507e43cf3fa9e9d48f121edff12b141abfbff6d35dd18a6241a6",
+      "status": "初回",
+      "title": "第19号文書の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/20/03.htm"
+    },
+    {
+      "file": "archive/objects/60/60cd16d76ee3899b2ac8b3507d2a6b0e4770bdd502a953ff1ad285ac04281b16.html",
+      "sha256": "60cd16d76ee3899b2ac8b3507d2a6b0e4770bdd502a953ff1ad285ac04281b16",
+      "status": "初回",
+      "title": "5万円未満又は営業に関しない金銭又は有価証券の受取通帳｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/20/04.htm"
+    },
+    {
+      "file": "archive/objects/51/51f89ec080e2b4a7bfe98074993967a89ddf010a7d6499ba55aa080459e0da3f.html",
+      "sha256": "51f89ec080e2b4a7bfe98074993967a89ddf010a7d6499ba55aa080459e0da3f",
+      "status": "初回",
+      "title": "判取帳への付込みによる受取書のみなし作成｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/21/01.htm"
+    },
+    {
+      "file": "archive/objects/30/306a89abee2351ed04214132a5d7d2433e9666c151acce79094faba51cf94114.html",
+      "sha256": "306a89abee2351ed04214132a5d7d2433e9666c151acce79094faba51cf94114",
+      "status": "初回",
+      "title": "諸給与一覧表等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/21/02.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf82e5db015167fdae0ece916fa729438cd30766e23a3a76fb559196be2f8fdc.html",
+      "sha256": "cf82e5db015167fdae0ece916fa729438cd30766e23a3a76fb559196be2f8fdc",
+      "status": "初回",
+      "title": "判取帳の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/21/03.htm"
+    },
+    {
+      "file": "archive/objects/6a/6acef1844016e6ef2bddad1ef3ec277a2798b1fa3dc3432ae143bcefe925bf67.html",
+      "sha256": "6acef1844016e6ef2bddad1ef3ec277a2798b1fa3dc3432ae143bcefe925bf67",
+      "status": "初回",
+      "title": "「○○返金伝票」と題する伝票綴り｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/21/04.htm"
+    },
+    {
+      "file": "archive/objects/81/81e5eb0751df42105d0caa0b776a8766332b2da93e63525194d1b2a23b9515fe.html",
+      "sha256": "81e5eb0751df42105d0caa0b776a8766332b2da93e63525194d1b2a23b9515fe",
+      "status": "初回",
+      "title": "課税対象となる文書の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/22/01.htm"
+    },
+    {
+      "file": "archive/objects/c3/c35d816e8133281aeffa166190b95c6f7098c178685d85231bfc5ca840de0a47.html",
+      "sha256": "c35d816e8133281aeffa166190b95c6f7098c178685d85231bfc5ca840de0a47",
+      "status": "初回",
+      "title": "課税文書に該当するかどうかの判断｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/22/02.htm"
+    }
+  ],
+  "total": 4151
+}

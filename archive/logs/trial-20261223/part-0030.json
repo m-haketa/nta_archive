@@ -1,0 +1,146 @@
+{
+  "pending": 3516,
+  "results": [
+    {
+      "file": "archive/objects/2a/2a0e9bc7996606a81cfef6896bdcf836865d9759741459d506dadd3727c8d16f.pdf",
+      "sha256": "2a0e9bc7996606a81cfef6896bdcf836865d9759741459d506dadd3727c8d16f",
+      "status": "初回",
+      "title": "0021012-008.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0021012-008.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e704b2c77a1b23054cda48308c069f7a3370ca95c698f833474530d1442d9746.pdf",
+      "sha256": "e704b2c77a1b23054cda48308c069f7a3370ca95c698f833474530d1442d9746",
+      "status": "初回",
+      "title": "0021012-106.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0021012-106.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d3933e38d5936e62dfada25bcd3718bbcee193592e5f5e2b7c17d4e6a0d10e20.pdf",
+      "sha256": "d3933e38d5936e62dfada25bcd3718bbcee193592e5f5e2b7c17d4e6a0d10e20",
+      "status": "初回",
+      "title": "0022003-087.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0022003-087.pdf"
+    },
+    {
+      "file": "archive/objects/83/83108f11b0f72de7a79abe063697fdf1c7dd7cf9dfc94d62159bbec04fb5ebad.pdf",
+      "sha256": "83108f11b0f72de7a79abe063697fdf1c7dd7cf9dfc94d62159bbec04fb5ebad",
+      "status": "初回",
+      "title": "0022003-153.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0022003-153.pdf"
+    },
+    {
+      "file": "archive/objects/bd/bd1421e9c340d185f39620b9509b2dc0d729a318944dca1219b38f09168c764f.pdf",
+      "sha256": "bd1421e9c340d185f39620b9509b2dc0d729a318944dca1219b38f09168c764f",
+      "status": "初回",
+      "title": "0023001-022.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023001-022.pdf"
+    },
+    {
+      "file": "archive/objects/47/471c9b6860c0958958981854e882d8ff8b8cd66e231f78852895beaf2a12381d.pdf",
+      "sha256": "471c9b6860c0958958981854e882d8ff8b8cd66e231f78852895beaf2a12381d",
+      "status": "初回",
+      "title": "0023001-029.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023001-029.pdf"
+    },
+    {
+      "file": "archive/objects/54/545175d17cdc7c9fe1e32314cf70f839871ecebc5ed62678f6d459e979be2cd9.pdf",
+      "sha256": "545175d17cdc7c9fe1e32314cf70f839871ecebc5ed62678f6d459e979be2cd9",
+      "status": "初回",
+      "title": "0023003-093.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023003-093.pdf"
+    },
+    {
+      "file": "archive/objects/93/9304e1f12fcb4c6ab8e17449cef9964a5ce06e8521ec1c222ba5071466666612.pdf",
+      "sha256": "9304e1f12fcb4c6ab8e17449cef9964a5ce06e8521ec1c222ba5071466666612",
+      "status": "初回",
+      "title": "0023003-121.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023003-121.pdf"
+    },
+    {
+      "file": "archive/objects/9b/9bc3d806e686471597d3667a9827b752cd685f2e143fc3dfe362330ff90d3093.pdf",
+      "sha256": "9bc3d806e686471597d3667a9827b752cd685f2e143fc3dfe362330ff90d3093",
+      "status": "初回",
+      "title": "0023004-043.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023004-043.pdf"
+    },
+    {
+      "file": "archive/objects/ad/ada22b1beda3c541813a8bc8af8b3c37c178b50a87006aff6507588062240763.pdf",
+      "sha256": "ada22b1beda3c541813a8bc8af8b3c37c178b50a87006aff6507588062240763",
+      "status": "初回",
+      "title": "0023008-135_3.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023008-135_3.pdf"
+    },
+    {
+      "file": "archive/objects/1b/1b9103cc116bc5994236b7aead84606a80efc1f11396615d19c19b285117936e.pdf",
+      "sha256": "1b9103cc116bc5994236b7aead84606a80efc1f11396615d19c19b285117936e",
+      "status": "初回",
+      "title": "0023008-135_4.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0023008-135_4.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4b019e089e3d5e4e6069223f5bdcfb425ecc20f1dc92a6e5877d887dae9c0bd8.pdf",
+      "sha256": "4b019e089e3d5e4e6069223f5bdcfb425ecc20f1dc92a6e5877d887dae9c0bd8",
+      "status": "初回",
+      "title": "0024003-158.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0024003-158.pdf"
+    },
+    {
+      "file": "archive/objects/16/1669709700b076b8cab5489fcdfd3c2d860c2323bfdc9ce519abc6c977ae5feb.pdf",
+      "sha256": "1669709700b076b8cab5489fcdfd3c2d860c2323bfdc9ce519abc6c977ae5feb",
+      "status": "初回",
+      "title": "0024005-107.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0024005-107.pdf"
+    },
+    {
+      "file": "archive/objects/ee/eee5803285bd5b1f445228a25a0e8c959b0e998c89fa58d4c0c384ce15e1f2c5.pdf",
+      "sha256": "eee5803285bd5b1f445228a25a0e8c959b0e998c89fa58d4c0c384ce15e1f2c5",
+      "status": "初回",
+      "title": "0024005-162.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0024005-162.pdf"
+    },
+    {
+      "file": "archive/objects/c2/c29657c72a02560c9dcec4e0396ecdbcc64f9825d5bbadd85ace308d78152fb7.pdf",
+      "sha256": "c29657c72a02560c9dcec4e0396ecdbcc64f9825d5bbadd85ace308d78152fb7",
+      "status": "初回",
+      "title": "0024006-014.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0024006-014.pdf"
+    },
+    {
+      "file": "archive/objects/9a/9a46d4e01b3cf3d213b711f4ccbb76845c816135e868b2f489064398722f81ed.pdf",
+      "sha256": "9a46d4e01b3cf3d213b711f4ccbb76845c816135e868b2f489064398722f81ed",
+      "status": "初回",
+      "title": "0024010-132.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0024010-132.pdf"
+    },
+    {
+      "file": "archive/objects/4f/4f28a549a47eb987ff36ca8326dff0380e37c7c6366266786f8ba0ac256ea0e8.pdf",
+      "sha256": "4f28a549a47eb987ff36ca8326dff0380e37c7c6366266786f8ba0ac256ea0e8",
+      "status": "初回",
+      "title": "0024011-090.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0024011-090.pdf"
+    },
+    {
+      "file": "archive/objects/4e/4e98dddbbb10a8313e1103f09a51eec24d914e7889f35cd7f11ba637a18ff947.pdf",
+      "sha256": "4e98dddbbb10a8313e1103f09a51eec24d914e7889f35cd7f11ba637a18ff947",
+      "status": "初回",
+      "title": "0025006-139.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0025006-139.pdf"
+    },
+    {
+      "file": "archive/objects/e9/e98cb7207314dcd656b1f700278f6ef916f8d3a82d31684f71a8a211b4a3269a.pdf",
+      "sha256": "e98cb7207314dcd656b1f700278f6ef916f8d3a82d31684f71a8a211b4a3269a",
+      "status": "初回",
+      "title": "0025009-004.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0025009-004.pdf"
+    },
+    {
+      "file": "archive/objects/dd/dde1dfdb06252e4afe7a61ef2699f397ac313352242e185a687430b454c62ebd.pdf",
+      "sha256": "dde1dfdb06252e4afe7a61ef2699f397ac313352242e185a687430b454c62ebd",
+      "status": "初回",
+      "title": "0025010-125.pdf",
+      "url": "https://www.nta.go.jp/law/kokuji/pdf/0025010-125.pdf"
+    }
+  ],
+  "total": 4143
+}

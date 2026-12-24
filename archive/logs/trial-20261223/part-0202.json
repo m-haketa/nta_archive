@@ -1,0 +1,146 @@
+{
+  "pending": 3337,
+  "results": [
+    {
+      "file": "archive/objects/23/23deb41d4e89165fb71904b3ff37590fb7bb5276dd48131b24b28dadce104cb2.html",
+      "sha256": "23deb41d4e89165fb71904b3ff37590fb7bb5276dd48131b24b28dadce104cb2",
+      "status": "初回",
+      "title": "第2章　第3節　納税の猶予の効果｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/02/03.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d1244885602870623292067633c75fa049473d3b897bd259a43a6b8c1844d8c.html",
+      "sha256": "2d1244885602870623292067633c75fa049473d3b897bd259a43a6b8c1844d8c",
+      "status": "初回",
+      "title": "第3章　第1節　職権による換価の猶予の要件等｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/03/01.htm"
+    },
+    {
+      "file": "archive/objects/59/59663070026db89e75d42cca696d98cba821dff0aa7bdabb9153e6ab8197c59a.html",
+      "sha256": "59663070026db89e75d42cca696d98cba821dff0aa7bdabb9153e6ab8197c59a",
+      "status": "初回",
+      "title": "第3章　第2節　申請による換価の猶予の要件等｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/03/02.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c561ba1ddae78f6d3060289d765ba741ce0053594507f57ac981474c7bbf7a8.html",
+      "sha256": "2c561ba1ddae78f6d3060289d765ba741ce0053594507f57ac981474c7bbf7a8",
+      "status": "初回",
+      "title": "第3章　第3節　換価の猶予の効果｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/03/03.htm"
+    },
+    {
+      "file": "archive/objects/fa/fadc7754d73baf0184f29806f8e844342d0788b1a2ad45d87a6338d25f448f3c.html",
+      "sha256": "fadc7754d73baf0184f29806f8e844342d0788b1a2ad45d87a6338d25f448f3c",
+      "status": "初回",
+      "title": "第4章　第1節　猶予の許可等に関する手続｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/04/01.htm"
+    },
+    {
+      "file": "archive/objects/80/8071f40f815dc9b57fb58ad7a7148d53e862aff3569147a22f7ae8a70db893a9.html",
+      "sha256": "8071f40f815dc9b57fb58ad7a7148d53e862aff3569147a22f7ae8a70db893a9",
+      "status": "初回",
+      "title": "第4章　第2節　担保｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/04/02.htm"
+    },
+    {
+      "file": "archive/objects/25/25de3586b1f54c5c903ad6c4d15fa8cb801a3bfcbb12799e012e03af17a949b9.html",
+      "sha256": "25de3586b1f54c5c903ad6c4d15fa8cb801a3bfcbb12799e012e03af17a949b9",
+      "status": "初回",
+      "title": "第5章　第1節　猶予の取消し又は猶予期間の短縮｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/05/01.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb5abeab4bc4359dc7e2525a41cfe1ddd13a3f7a3897beb7206773debce8d48f.html",
+      "sha256": "bb5abeab4bc4359dc7e2525a41cfe1ddd13a3f7a3897beb7206773debce8d48f",
+      "status": "初回",
+      "title": "第5章　第2節　分割納付計画の変更｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/05/02.htm"
+    },
+    {
+      "file": "archive/objects/54/549365c3b56c3f87fb92c17a006ea487ff5b8a3dee030cd3046afce1bd85e585.html",
+      "sha256": "549365c3b56c3f87fb92c17a006ea487ff5b8a3dee030cd3046afce1bd85e585",
+      "status": "初回",
+      "title": "第5章　第3節　猶予期間の延長｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/05/03.htm"
+    },
+    {
+      "file": "archive/objects/7d/7d13ef9259b8e6ebdda9339ca948dd131b90537713b119c6cd7b5e97423f36a5.html",
+      "sha256": "7d13ef9259b8e6ebdda9339ca948dd131b90537713b119c6cd7b5e97423f36a5",
+      "status": "初回",
+      "title": "第6章　第1節　納付委託の要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/06/01.htm"
+    },
+    {
+      "file": "archive/objects/18/184f31d1108a59f996b63cb997b4c4694892480cb510b4041320d4361b68e230.html",
+      "sha256": "184f31d1108a59f996b63cb997b4c4694892480cb510b4041320d4361b68e230",
+      "status": "初回",
+      "title": "第6章　第2節　納付委託の手続｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/06/02.htm"
+    },
+    {
+      "file": "archive/objects/35/3514776aa9729f666b0f462800c94ca5cc04dcaaaacb5279ad218b544d72cc08.html",
+      "sha256": "3514776aa9729f666b0f462800c94ca5cc04dcaaaacb5279ad218b544d72cc08",
+      "status": "初回",
+      "title": "第6章　第3節　納付委託を受けた場合の滞納処分との関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/06/03.htm"
+    },
+    {
+      "file": "archive/objects/3c/3c6e82a72f7ac4c0466d20c0bdad226ff9ff5bd5970433591fc0e8cd52d1e8e4.html",
+      "sha256": "3c6e82a72f7ac4c0466d20c0bdad226ff9ff5bd5970433591fc0e8cd52d1e8e4",
+      "status": "初回",
+      "title": "第7章　第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/07/01.htm"
+    },
+    {
+      "file": "archive/objects/82/828718cdcea2f1b4014ff00269825ebc7d1922907d62bb24ad6f3f8738d6d180.html",
+      "sha256": "828718cdcea2f1b4014ff00269825ebc7d1922907d62bb24ad6f3f8738d6d180",
+      "status": "初回",
+      "title": "第7章　第2節　現在納付能力調査｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/07/02.htm"
+    },
+    {
+      "file": "archive/objects/81/815cfcde5bace188efc9795c0148d972f2da84f730a3ba9c0bf988881f668d59.html",
+      "sha256": "815cfcde5bace188efc9795c0148d972f2da84f730a3ba9c0bf988881f668d59",
+      "status": "初回",
+      "title": "第7章　第3節　見込納付能力調査｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/07/03.htm"
+    },
+    {
+      "file": "archive/objects/da/da22f929ab96eb46d7ffd5056405a2e56b7835967737a0df7d1b46f1c96e78b2.html",
+      "sha256": "da22f929ab96eb46d7ffd5056405a2e56b7835967737a0df7d1b46f1c96e78b2",
+      "status": "初回",
+      "title": "第7章　第4節　事後調査｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/07/04.htm"
+    },
+    {
+      "file": "archive/objects/e0/e0439fa1492a2f37431821842c90ca1d3f979cbbc45358b6cc5d2cb3bc18c97b.html",
+      "sha256": "e0439fa1492a2f37431821842c90ca1d3f979cbbc45358b6cc5d2cb3bc18c97b",
+      "status": "初回",
+      "title": "第8章　第1節　猶予をした場合における延滞税の免除｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/08/01.htm"
+    },
+    {
+      "file": "archive/objects/2a/2ad531eb16c6728d8afa8b1562f636dd71d978db04e44e4567d187ac20aa5169.html",
+      "sha256": "2ad531eb16c6728d8afa8b1562f636dd71d978db04e44e4567d187ac20aa5169",
+      "status": "初回",
+      "title": "第8章　第2節　延滞税の納付が困難な場合の免除｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/08/02.htm"
+    },
+    {
+      "file": "archive/objects/2b/2bf87fac21e1cc66d47bf479b15ea9f2988e0f3e2a302a84ec2d0e4f8d581f6d.html",
+      "sha256": "2bf87fac21e1cc66d47bf479b15ea9f2988e0f3e2a302a84ec2d0e4f8d581f6d",
+      "status": "初回",
+      "title": "第8章　第3節　免除の時期及び手続｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/150302/08/03.htm"
+    },
+    {
+      "file": "archive/objects/3a/3ab9c62967f7364ad1b2616f664c8c226ed8544e6a41f969e6123d8aa72c1134.pdf",
+      "sha256": "3ab9c62967f7364ad1b2616f664c8c226ed8544e6a41f969e6123d8aa72c1134",
+      "status": "初回",
+      "title": "all.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/tyousyu/170324/pdf/all.pdf"
+    }
+  ],
+  "total": 7404
+}

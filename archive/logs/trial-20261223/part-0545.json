@@ -1,0 +1,146 @@
+{
+  "pending": 4679,
+  "results": [
+    {
+      "file": "archive/objects/0e/0e94a4cf66f43d2990f71b52adee508f71206f3bc51cf826631faf0c76190a25.html",
+      "sha256": "0e94a4cf66f43d2990f71b52adee508f71206f3bc51cf826631faf0c76190a25",
+      "status": "初回",
+      "title": "「事業者が消費者に対して価格を表示する場合の取扱い及び課税標準額に対する消費税額の計算に関する経過措置の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/140331/index.htm"
+    },
+    {
+      "file": "archive/objects/79/795959e0c53a86f9cd63eb0a59af54da3fcf404460b84cd6e0d45fff19dcef41.pdf",
+      "sha256": "795959e0c53a86f9cd63eb0a59af54da3fcf404460b84cd6e0d45fff19dcef41",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/01.pdf"
+    },
+    {
+      "file": "archive/objects/69/69aae8a788c12d6850c74ce0588951fe222f3472c6a8def57a1bd7869f300827.pdf",
+      "sha256": "69aae8a788c12d6850c74ce0588951fe222f3472c6a8def57a1bd7869f300827",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/02.pdf"
+    },
+    {
+      "file": "archive/objects/9f/9fa4f2bdb078a3811f43ac883879e52afb0e2b5b9d22bbfd990946bf55a169fb.pdf",
+      "sha256": "9fa4f2bdb078a3811f43ac883879e52afb0e2b5b9d22bbfd990946bf55a169fb",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/03.pdf"
+    },
+    {
+      "file": "archive/objects/52/520085890e30f8541eb52d7debf853da8c7c1bc56d19966f9ce8f6ea10c9afdb.pdf",
+      "sha256": "520085890e30f8541eb52d7debf853da8c7c1bc56d19966f9ce8f6ea10c9afdb",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/04.pdf"
+    },
+    {
+      "file": "archive/objects/60/60e7ca5faf0372508d3614f7be91fefcc5a2283e35111c710867cd7bf6bf1f21.pdf",
+      "sha256": "60e7ca5faf0372508d3614f7be91fefcc5a2283e35111c710867cd7bf6bf1f21",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/05.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b872003f71dde95acdec87116721dd7e8423f37cfcd1bfe233d29ec7c8dedae4.pdf",
+      "sha256": "b872003f71dde95acdec87116721dd7e8423f37cfcd1bfe233d29ec7c8dedae4",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/06.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c0d08d024bf8e5a64f2be95ffc9c52bd1ebd5d0477e4999a75deb72e3a654fed.pdf",
+      "sha256": "c0d08d024bf8e5a64f2be95ffc9c52bd1ebd5d0477e4999a75deb72e3a654fed",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/07.pdf"
+    },
+    {
+      "file": "archive/objects/54/54b6ae8ba413aa94020f18c2457ab409b6ed73457e79983796ade799af458085.pdf",
+      "sha256": "54b6ae8ba413aa94020f18c2457ab409b6ed73457e79983796ade799af458085",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/08.pdf"
+    },
+    {
+      "file": "archive/objects/65/6556f5b7ed6066e81ac7eda95a86fabb4533fda7022485e7106dd7f066721fcc.pdf",
+      "sha256": "6556f5b7ed6066e81ac7eda95a86fabb4533fda7022485e7106dd7f066721fcc",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/09.pdf"
+    },
+    {
+      "file": "archive/objects/63/63ef6938b3212b95f8dc0b444b2af952438e82fc195c8703d9ec8a27f946f6d0.pdf",
+      "sha256": "63ef6938b3212b95f8dc0b444b2af952438e82fc195c8703d9ec8a27f946f6d0",
+      "status": "初回",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/10.pdf"
+    },
+    {
+      "file": "archive/objects/d7/d77647934b0e397557d549f1b633a9ea308bb7c797d6730ed21a28cb2e3971f6.pdf",
+      "sha256": "d77647934b0e397557d549f1b633a9ea308bb7c797d6730ed21a28cb2e3971f6",
+      "status": "初回",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/11.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d856045188c4ae5cba075313fbd99463b3ac0331b8c54dfde28d3725d3ad395.pdf",
+      "sha256": "2d856045188c4ae5cba075313fbd99463b3ac0331b8c54dfde28d3725d3ad395",
+      "status": "初回",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/12.pdf"
+    },
+    {
+      "file": "archive/objects/50/5076f44bd65bcf8754a506a4d747d46eefb16e7a42147a59262b0dee7ce41965.pdf",
+      "sha256": "5076f44bd65bcf8754a506a4d747d46eefb16e7a42147a59262b0dee7ce41965",
+      "status": "初回",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/13.pdf"
+    },
+    {
+      "file": "archive/objects/cd/cd99e64753a94d0ba9d9dbb1a167679c5f74a7abeed68bcdf9e4ab24a1e92579.pdf",
+      "sha256": "cd99e64753a94d0ba9d9dbb1a167679c5f74a7abeed68bcdf9e4ab24a1e92579",
+      "status": "初回",
+      "title": "14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/981028/14.pdf"
+    },
+    {
+      "file": "archive/objects/15/15b8c92f8202e207fa7b2f9d56c9fa9300425414a91d7244cd8b33eb96df89d1.pdf",
+      "sha256": "15b8c92f8202e207fa7b2f9d56c9fa9300425414a91d7244cd8b33eb96df89d1",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/970423-2/01.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d1990b58d95d8c709bd6d150c59faffb4c11bf51b753eaa680e6f55718b7ee8.html",
+      "sha256": "2d1990b58d95d8c709bd6d150c59faffb4c11bf51b753eaa680e6f55718b7ee8",
+      "status": "初回",
+      "title": "「『酒類保存のため酒類に混和することができる物品』の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/240829/01.htm"
+    },
+    {
+      "file": "archive/objects/14/1428628dbe2d6b4e93dd61309e0041b7c295483d392dad2c6c6f58a6f56e5607.html",
+      "sha256": "1428628dbe2d6b4e93dd61309e0041b7c295483d392dad2c6c6f58a6f56e5607",
+      "status": "初回",
+      "title": "「『酒類保存のため酒類に混和することができる物品』の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/240206/01.htm"
+    },
+    {
+      "file": "archive/objects/17/179800fb69ae4a6ec0e96f5f2da776c45f4d358ba0a559ad61f525544fc8f39d.html",
+      "sha256": "179800fb69ae4a6ec0e96f5f2da776c45f4d358ba0a559ad61f525544fc8f39d",
+      "status": "初回",
+      "title": "「『酒類保存のため酒類に混和することができる物品』の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/230531/01.htm"
+    },
+    {
+      "file": "archive/objects/75/75429131f415ded1ebd00587f694fb75110c92790925088e95a8a05741f183b2.html",
+      "sha256": "75429131f415ded1ebd00587f694fb75110c92790925088e95a8a05741f183b2",
+      "status": "初回",
+      "title": "「『酒類保存のため酒類に混和することができる物品』の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/230110/01.htm"
+    }
+  ],
+  "total": 15554
+}

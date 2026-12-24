@@ -1,0 +1,146 @@
+{
+  "pending": 4894,
+  "results": [
+    {
+      "file": "archive/objects/d1/d1a7a07a0a32a41d96f46a3c95e81e6c0d91c96b03ce16568264b11c47076714.html",
+      "sha256": "d1a7a07a0a32a41d96f46a3c95e81e6c0d91c96b03ce16568264b11c47076714",
+      "status": "初回",
+      "title": "第1節　建物｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_01.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0238ce8683f0dff8ffb645df476ffce77ecc04538521952cb2c0c8eb616351c.html",
+      "sha256": "c0238ce8683f0dff8ffb645df476ffce77ecc04538521952cb2c0c8eb616351c",
+      "status": "初回",
+      "title": "第2節　建物附属設備｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_02.htm"
+    },
+    {
+      "file": "archive/objects/4f/4fefe4e752e845933ddb0b9fe08d26b88969b62f8556c2c4f09c53028d93dcfe.html",
+      "sha256": "4fefe4e752e845933ddb0b9fe08d26b88969b62f8556c2c4f09c53028d93dcfe",
+      "status": "初回",
+      "title": "第3節 構築物｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_03.htm"
+    },
+    {
+      "file": "archive/objects/e4/e46007dd8b6ce2830fdb5a097c81950616b31c7c5dd83e031c29956a80f18015.html",
+      "sha256": "e46007dd8b6ce2830fdb5a097c81950616b31c7c5dd83e031c29956a80f18015",
+      "status": "初回",
+      "title": "第4節　船舶｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_04.htm"
+    },
+    {
+      "file": "archive/objects/3a/3abfb38a8da96dbb474b66fa26c31e224d104e9f49c019dce6c235198c10b09a.html",
+      "sha256": "3abfb38a8da96dbb474b66fa26c31e224d104e9f49c019dce6c235198c10b09a",
+      "status": "初回",
+      "title": "第5節　車両及び運搬具｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_05.htm"
+    },
+    {
+      "file": "archive/objects/00/009e1420e86a9d8290c4cbe712a6c197cab6a665739311e67b3c6e81ba6d723c.html",
+      "sha256": "009e1420e86a9d8290c4cbe712a6c197cab6a665739311e67b3c6e81ba6d723c",
+      "status": "初回",
+      "title": "第6節　工具｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_06.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2f814ec3691ac7945fd17aea78bea0989e166db69cf580363970aa4576ec7fe.html",
+      "sha256": "e2f814ec3691ac7945fd17aea78bea0989e166db69cf580363970aa4576ec7fe",
+      "status": "初回",
+      "title": "第7節　器具及び備品｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_07.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a1ee9bf9095e0b7c5eeb99a14486fa00407933db6b1d60cb133f49ffcee4c97.html",
+      "sha256": "7a1ee9bf9095e0b7c5eeb99a14486fa00407933db6b1d60cb133f49ffcee4c97",
+      "status": "初回",
+      "title": "第8節　機械及び装置｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_08.htm"
+    },
+    {
+      "file": "archive/objects/23/239283245ae718a0f94acd6e77e1b57ffec77abef8953633eb604dcc29a257ad.html",
+      "sha256": "239283245ae718a0f94acd6e77e1b57ffec77abef8953633eb604dcc29a257ad",
+      "status": "初回",
+      "title": "第9節　公害防止用減価償却資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_09.htm"
+    },
+    {
+      "file": "archive/objects/79/7995be574653a21bb041d3d40de8c8a7ac5610a257a22076d3cec117a6ded047.html",
+      "sha256": "7995be574653a21bb041d3d40de8c8a7ac5610a257a22076d3cec117a6ded047",
+      "status": "初回",
+      "title": "第10節　開発研究用減価償却資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_10.htm"
+    },
+    {
+      "file": "archive/objects/da/daa21a0fb4cdf9dd7e27d446dbdb27b1eec250f4fa9856b5fbdbe7e1d7a4d881.html",
+      "sha256": "daa21a0fb4cdf9dd7e27d446dbdb27b1eec250f4fa9856b5fbdbe7e1d7a4d881",
+      "status": "初回",
+      "title": "第3章　増加償却｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/03/03_01.htm"
+    },
+    {
+      "file": "archive/objects/06/06093b06630b8cd2c92b574e7c630190e85511f13d299fd993f85fd43273a44f.html",
+      "sha256": "06093b06630b8cd2c92b574e7c630190e85511f13d299fd993f85fd43273a44f",
+      "status": "初回",
+      "title": "第1節　対象資産の範囲、残存価額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/04/04_01.htm"
+    },
+    {
+      "file": "archive/objects/81/819571dba58c251644f65493df66029e09b185214439a5b96ad393e79bbac805.html",
+      "sha256": "819571dba58c251644f65493df66029e09b185214439a5b96ad393e79bbac805",
+      "status": "初回",
+      "title": "第2節　特別な償却率の算定式｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/04/04_02.htm"
+    },
+    {
+      "file": "archive/objects/35/352da85a61484cf9fa2765729aa3987246ee0a591f865d3bef73a81305a67be4.html",
+      "sha256": "352da85a61484cf9fa2765729aa3987246ee0a591f865d3bef73a81305a67be4",
+      "status": "初回",
+      "title": "第3節　特別な償却率の認定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/04/04_03.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f669c834a0e37440d762e7a6b8a400941ed6d83b2e6309752ff84447cf588c7.html",
+      "sha256": "8f669c834a0e37440d762e7a6b8a400941ed6d83b2e6309752ff84447cf588c7",
+      "status": "初回",
+      "title": "第5章　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/05/05_01.htm"
+    },
+    {
+      "file": "archive/objects/64/64a0104a3563f75555a12bffc48861d39acd550c817693adbdeb0de0370bfb56.html",
+      "sha256": "64a0104a3563f75555a12bffc48861d39acd550c817693adbdeb0de0370bfb56",
+      "status": "初回",
+      "title": "附則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fusoku/01.htm"
+    },
+    {
+      "file": "archive/objects/6e/6e33d4f7e558e4444aa65523d571812a62f89d708cd2ba540de634f95e6ec1bd.html",
+      "sha256": "6e33d4f7e558e4444aa65523d571812a62f89d708cd2ba540de634f95e6ec1bd",
+      "status": "初回",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/01.htm"
+    },
+    {
+      "file": "archive/objects/25/25f8e0950053dad5629ee987b420d917fdacf5b20872a4fcdd99f4da6ed099b9.html",
+      "sha256": "25f8e0950053dad5629ee987b420d917fdacf5b20872a4fcdd99f4da6ed099b9",
+      "status": "初回",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/02.htm"
+    },
+    {
+      "file": "archive/objects/a0/a05c513270da0776cb72bd1ab993e8c8064380b69f76617ddfc07f6aad31d6b4.html",
+      "sha256": "a05c513270da0776cb72bd1ab993e8c8064380b69f76617ddfc07f6aad31d6b4",
+      "status": "初回",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/03.htm"
+    },
+    {
+      "file": "archive/objects/72/72a0cf20678a7cc78b9f17823d7c7aeb2a664942595e075ab68647de22b07e25.html",
+      "sha256": "72a0cf20678a7cc78b9f17823d7c7aeb2a664942595e075ab68647de22b07e25",
+      "status": "初回",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/04.htm"
+    }
+  ],
+  "total": 16829
+}

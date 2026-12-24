@@ -1,0 +1,146 @@
+{
+  "pending": 2005,
+  "results": [
+    {
+      "file": "archive/objects/ef/ef6f27fc9efbfd96f0dd784d07ea3d65bbbb482017380e1075241cd935e5bd78.html",
+      "sha256": "ef6f27fc9efbfd96f0dd784d07ea3d65bbbb482017380e1075241cd935e5bd78",
+      "status": "初回",
+      "title": "インターネットを通じて取引を行った場合の仕入税額控除の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/18/11.htm"
+    },
+    {
+      "file": "archive/objects/13/1342e4b1b8ccff45d9d822856e32f6263f4ce420c4bf9824d072a937023d66c0.html",
+      "sha256": "1342e4b1b8ccff45d9d822856e32f6263f4ce420c4bf9824d072a937023d66c0",
+      "status": "初回",
+      "title": "スキャナで読み取った電磁的記録の保存による仕入税額控除の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/18/12.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf7cae185d4e3e3a9cb901897f63271584bab86ccc6c023140c362d38003398e.html",
+      "sha256": "cf7cae185d4e3e3a9cb901897f63271584bab86ccc6c023140c362d38003398e",
+      "status": "初回",
+      "title": "債券・株式の課税仕入区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/01.htm"
+    },
+    {
+      "file": "archive/objects/50/505455e8b3fc960ca55da473c4d786ccb1076ea9140fdaf703a4fe7059804fc6.html",
+      "sha256": "505455e8b3fc960ca55da473c4d786ccb1076ea9140fdaf703a4fe7059804fc6",
+      "status": "初回",
+      "title": "商品券の印刷費に係る仕入税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/02.htm"
+    },
+    {
+      "file": "archive/objects/a7/a74a880f730899cc57863fd5aa57805689c465146e884a7b07240975d85da1ae.html",
+      "sha256": "a74a880f730899cc57863fd5aa57805689c465146e884a7b07240975d85da1ae",
+      "status": "初回",
+      "title": "カタログの印刷や企業イメージ広告の課税仕入れ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/03.htm"
+    },
+    {
+      "file": "archive/objects/ad/add605e770d7b241e133dce97c9601863626a975a7260530560c933a88750f06.html",
+      "sha256": "add605e770d7b241e133dce97c9601863626a975a7260530560c933a88750f06",
+      "status": "初回",
+      "title": "薬品の仕入れについての仕入税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/04.htm"
+    },
+    {
+      "file": "archive/objects/39/3949a0c8fe8a6ac8bbc8484adaff3b71f679a0fc25a66d90076a0091b61a05e0.html",
+      "sha256": "3949a0c8fe8a6ac8bbc8484adaff3b71f679a0fc25a66d90076a0091b61a05e0",
+      "status": "初回",
+      "title": "建設現場で支出する交際費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/05.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0707b995e8d57cfbebd0d0658cb1010ff8d1e4d6910c45ccfe6940e1277f442.html",
+      "sha256": "c0707b995e8d57cfbebd0d0658cb1010ff8d1e4d6910c45ccfe6940e1277f442",
+      "status": "初回",
+      "title": "株式の売買に伴う課税仕入れ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/06.htm"
+    },
+    {
+      "file": "archive/objects/4b/4bbee9b49dde8eb93bc46dbde76ff0b8e26ce2ff9515ae49c2e0cda6e3dd7069.html",
+      "sha256": "4bbee9b49dde8eb93bc46dbde76ff0b8e26ce2ff9515ae49c2e0cda6e3dd7069",
+      "status": "初回",
+      "title": "貸ビルを建設する土地の造成費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/07.htm"
+    },
+    {
+      "file": "archive/objects/4a/4a33d456dd7a39d1bccf4212a83957305afbad3640032c10f5af7ad8668cba28.html",
+      "sha256": "4a33d456dd7a39d1bccf4212a83957305afbad3640032c10f5af7ad8668cba28",
+      "status": "初回",
+      "title": "貸ビル建設予定地上の建物の撤去費用等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/08.htm"
+    },
+    {
+      "file": "archive/objects/06/06bdd8a79f4f0e20775c1dbf5d0f6cbe647e4cb2671b63d529796a272eef0df3.html",
+      "sha256": "06bdd8a79f4f0e20775c1dbf5d0f6cbe647e4cb2671b63d529796a272eef0df3",
+      "status": "初回",
+      "title": "販売目的で取得した土地を資材置場として利用している場合の造成費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/09.htm"
+    },
+    {
+      "file": "archive/objects/d6/d670c0f3233d116304ae729f7211974675cc01bc6a87f9e8b09da34aaa5eb95c.html",
+      "sha256": "d670c0f3233d116304ae729f7211974675cc01bc6a87f9e8b09da34aaa5eb95c",
+      "status": "初回",
+      "title": "社宅に係る仕入税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/10.htm"
+    },
+    {
+      "file": "archive/objects/c7/c700a10a67d2a98a415e094be449577c2a34e698f56b935fc9822f575484c311.html",
+      "sha256": "c700a10a67d2a98a415e094be449577c2a34e698f56b935fc9822f575484c311",
+      "status": "初回",
+      "title": "副次的に発生する非課税売上げがある場合の課税仕入れの区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/11.htm"
+    },
+    {
+      "file": "archive/objects/27/2777eb75437e745134c3053dc92ab4eaae526dee37ca005cdc8a231a717f4910.html",
+      "sha256": "2777eb75437e745134c3053dc92ab4eaae526dee37ca005cdc8a231a717f4910",
+      "status": "初回",
+      "title": "資産の譲渡等に該当しない取引のために要する課税仕入れの税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/12.htm"
+    },
+    {
+      "file": "archive/objects/5b/5b6e109c8601c505748cb4fe57e0e66afa41942f84bec5956cff6409380b1485.html",
+      "sha256": "5b6e109c8601c505748cb4fe57e0e66afa41942f84bec5956cff6409380b1485",
+      "status": "初回",
+      "title": "被災者に対する自社製品等の提供｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/13.htm"
+    },
+    {
+      "file": "archive/objects/df/dfb9eae6ed20df8f23a1a011e75396288cdcf4ebf00fb5d6af092d2b37dcb314.html",
+      "sha256": "dfb9eae6ed20df8f23a1a011e75396288cdcf4ebf00fb5d6af092d2b37dcb314",
+      "status": "初回",
+      "title": "国外で行う土地の譲渡のために国内で要した費用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/14.htm"
+    },
+    {
+      "file": "archive/objects/37/37df70a091800b4597e7a71c49b2312681691caaf3e2d83d594ab3b6b580e600.html",
+      "sha256": "37df70a091800b4597e7a71c49b2312681691caaf3e2d83d594ab3b6b580e600",
+      "status": "初回",
+      "title": "国外工事に要する課税仕入れ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/15.htm"
+    },
+    {
+      "file": "archive/objects/54/54f984099984781d52ae3e2e16e88d23a6965876addbb89fc5763343a96df7f8.html",
+      "sha256": "54f984099984781d52ae3e2e16e88d23a6965876addbb89fc5763343a96df7f8",
+      "status": "初回",
+      "title": "加工せずに再輸出した場合の輸入機械に係る消費税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/16.htm"
+    },
+    {
+      "file": "archive/objects/93/93773411838e0d27312e88693c3ff732959e7945f50f826b4fdda7048d99c035.html",
+      "sha256": "93773411838e0d27312e88693c3ff732959e7945f50f826b4fdda7048d99c035",
+      "status": "初回",
+      "title": "外債運用をしている投資信託の信託報酬、投資顧問料の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/17.htm"
+    },
+    {
+      "file": "archive/objects/95/95297a5dd50d07ee84b6c44fba7a83f1c9669b43112d9b7dcc24c419f97af483.html",
+      "sha256": "95297a5dd50d07ee84b6c44fba7a83f1c9669b43112d9b7dcc24c419f97af483",
+      "status": "初回",
+      "title": "土地付建物の仲介手数料の仕入税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/19/18.htm"
+    }
+  ],
+  "total": 4152
+}

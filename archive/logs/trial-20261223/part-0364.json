@@ -1,0 +1,146 @@
+{
+  "pending": 4851,
+  "results": [
+    {
+      "file": "archive/objects/25/253db96580f2aeecb859013963e58e8e77d629aee24393cdb8167b39bba8ac01.pdf",
+      "sha256": "253db96580f2aeecb859013963e58e8e77d629aee24393cdb8167b39bba8ac01",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/061225/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0ef6dc96d4f0f5f9ff17c903137ff2a9fedc868adcef4e9a7b84fe2a47e3023.pdf",
+      "sha256": "b0ef6dc96d4f0f5f9ff17c903137ff2a9fedc868adcef4e9a7b84fe2a47e3023",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/261218/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f1/f18743ab0849e65a68ef4e4cbcb330fa07dafd8bc308ad8cfff9ae4231f8fb3a.pdf",
+      "sha256": "f18743ab0849e65a68ef4e4cbcb330fa07dafd8bc308ad8cfff9ae4231f8fb3a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/23006-013/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f1/f1ace11d09df3688b55d123c1ab6d07297d5791f872b097ebf65eb5a7a3a8e97.pdf",
+      "sha256": "f1ace11d09df3688b55d123c1ab6d07297d5791f872b097ebf65eb5a7a3a8e97",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/171127-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a3/a3b6c0361fe5bda6202619796192c56990a9352fec9d20a48c673ef28eeb36fe.pdf",
+      "sha256": "a3b6c0361fe5bda6202619796192c56990a9352fec9d20a48c673ef28eeb36fe",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/161201/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/23/23a229c052fe5a09f2bb607f464aeb3f1f1275aca8904711bec7be54a4d82f03.pdf",
+      "sha256": "23a229c052fe5a09f2bb607f464aeb3f1f1275aca8904711bec7be54a4d82f03",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/241221/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a6/a6af910b193d1188b33229e77019f63b0cf8ee6910ac726019b52f69c32255cf.pdf",
+      "sha256": "a6af910b193d1188b33229e77019f63b0cf8ee6910ac726019b52f69c32255cf",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/260924/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b5/b570fba760b6b3d1841dd00d3e991860a9d2081ae60580272876cb5f6ee5f786.pdf",
+      "sha256": "b570fba760b6b3d1841dd00d3e991860a9d2081ae60580272876cb5f6ee5f786",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/240322/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8c6540bead9996a0e7e3386dbb2396e91d6269092153726cde114dd04285f462.pdf",
+      "sha256": "8c6540bead9996a0e7e3386dbb2396e91d6269092153726cde114dd04285f462",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/121219/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/73/73d07de7a4c63fab027a647120a9e406fed0b0200e014b44f88097d055629b57.pdf",
+      "sha256": "73d07de7a4c63fab027a647120a9e406fed0b0200e014b44f88097d055629b57",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/100611/01.pdf"
+    },
+    {
+      "file": "archive/objects/3e/3e36de5980771fb3916fe27311ade22472d441c90f9ec29e313c56dd3597314f.pdf",
+      "sha256": "3e36de5980771fb3916fe27311ade22472d441c90f9ec29e313c56dd3597314f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/230630/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/63/63551e6c2668decc1d7567de11881c5c62ad9940980485fe2a9ba75617d556a2.pdf",
+      "sha256": "63551e6c2668decc1d7567de11881c5c62ad9940980485fe2a9ba75617d556a2",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/161201/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/77/77a13fa87428d92f0a11011947ee435b97620cfb53a259def38c715a9987a221.pdf",
+      "sha256": "77a13fa87428d92f0a11011947ee435b97620cfb53a259def38c715a9987a221",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/121019/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4b111a87816b699dd9c6ada5a13aa76ae3538a158d466453c505a4f062a14974.pdf",
+      "sha256": "4b111a87816b699dd9c6ada5a13aa76ae3538a158d466453c505a4f062a14974",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/230630-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/85/858aa3244ba89dc3ad947a58877ffc303520c3c5859e22cb608c3cf4afb2db62.pdf",
+      "sha256": "858aa3244ba89dc3ad947a58877ffc303520c3c5859e22cb608c3cf4afb2db62",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/221007/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/2a/2a082b53b6f91ad84a183408caac2de91f13ecf3baa0bc82edf5ef5ff842676d.pdf",
+      "sha256": "2a082b53b6f91ad84a183408caac2de91f13ecf3baa0bc82edf5ef5ff842676d",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/161201-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/cf/cf5544f77c396c91a9891a568d6a8ceefefcb402a79176bd6aa85590b3a9282f.pdf",
+      "sha256": "cf5544f77c396c91a9891a568d6a8ceefefcb402a79176bd6aa85590b3a9282f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/121019-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/92/928083f035788ee48149ad2ebc911ca4e7e147e5df7d8a84a1108536296b6c4a.pdf",
+      "sha256": "928083f035788ee48149ad2ebc911ca4e7e147e5df7d8a84a1108536296b6c4a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/shinkoku/kaisei/2112xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d3455e14b24a1b1475eda2c44add132b366910f385000369944aa9d907131905.pdf",
+      "sha256": "d3455e14b24a1b1475eda2c44add132b366910f385000369944aa9d907131905",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/260629/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/2c/2c8bc947dd535f9ae784b784e8b8c82a17d809a9f1a9c562bc361bcfbdbc3d1f.pdf",
+      "sha256": "2c8bc947dd535f9ae784b784e8b8c82a17d809a9f1a9c562bc361bcfbdbc3d1f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/230630_1/pdf/01.pdf"
+    }
+  ],
+  "total": 12107
+}

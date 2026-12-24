@@ -1,0 +1,146 @@
+{
+  "pending": 44,
+  "results": [
+    {
+      "file": "archive/objects/59/59f282704c07ef843ce63ac965dddb4d9d08d54acedad3b7d81b60ba07837152.pdf",
+      "sha256": "59f282704c07ef843ce63ac965dddb4d9d08d54acedad3b7d81b60ba07837152",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/010605/01.pdf"
+    },
+    {
+      "file": "archive/objects/f4/f446fccfdaf4afbc832a16b2bbb6819b7f2b5461665f67d3a63250aaaf4a55fc.pdf",
+      "sha256": "f446fccfdaf4afbc832a16b2bbb6819b7f2b5461665f67d3a63250aaaf4a55fc",
+      "status": "初回",
+      "title": "bessi1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_01/pdf/bessi1.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1015ca775b9f3b9d66d6db1e3dc7f601037eb53f1ef9368a9d5c4426866590b.pdf",
+      "sha256": "a1015ca775b9f3b9d66d6db1e3dc7f601037eb53f1ef9368a9d5c4426866590b",
+      "status": "初回",
+      "title": "bessi2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_01/pdf/bessi2.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c30ea52ab6f575c05a1fb5c99bde94e07fce1b8137eb5175dc94117dfbd6e26a.pdf",
+      "sha256": "c30ea52ab6f575c05a1fb5c99bde94e07fce1b8137eb5175dc94117dfbd6e26a",
+      "status": "初回",
+      "title": "bessi3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_01/pdf/bessi3.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0297e97ca90d9587be0913ee23c8dd42498d0a866beefcd0a48a34eddf4957b.pdf",
+      "sha256": "b0297e97ca90d9587be0913ee23c8dd42498d0a866beefcd0a48a34eddf4957b",
+      "status": "初回",
+      "title": "bessi4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_01/pdf/bessi4.pdf"
+    },
+    {
+      "file": "archive/objects/f4/f446fccfdaf4afbc832a16b2bbb6819b7f2b5461665f67d3a63250aaaf4a55fc.pdf",
+      "sha256": "f446fccfdaf4afbc832a16b2bbb6819b7f2b5461665f67d3a63250aaaf4a55fc",
+      "status": "初回",
+      "title": "bessi1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_02/pdf/bessi1.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1015ca775b9f3b9d66d6db1e3dc7f601037eb53f1ef9368a9d5c4426866590b.pdf",
+      "sha256": "a1015ca775b9f3b9d66d6db1e3dc7f601037eb53f1ef9368a9d5c4426866590b",
+      "status": "初回",
+      "title": "bessi2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_02/pdf/bessi2.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c30ea52ab6f575c05a1fb5c99bde94e07fce1b8137eb5175dc94117dfbd6e26a.pdf",
+      "sha256": "c30ea52ab6f575c05a1fb5c99bde94e07fce1b8137eb5175dc94117dfbd6e26a",
+      "status": "初回",
+      "title": "bessi3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_02/pdf/bessi3.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0297e97ca90d9587be0913ee23c8dd42498d0a866beefcd0a48a34eddf4957b.pdf",
+      "sha256": "b0297e97ca90d9587be0913ee23c8dd42498d0a866beefcd0a48a34eddf4957b",
+      "status": "初回",
+      "title": "bessi4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/160624_02/pdf/bessi4.pdf"
+    },
+    {
+      "file": "archive/objects/f3/f3555e9db632e6f13c30d19a0e58a5c4c3d3c963d06f9bb3201a1e9a6c5daa79.pdf",
+      "sha256": "f3555e9db632e6f13c30d19a0e58a5c4c3d3c963d06f9bb3201a1e9a6c5daa79",
+      "status": "初回",
+      "title": "01-01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2103xx/pdf/01-01.pdf"
+    },
+    {
+      "file": "archive/objects/82/823c75cf8edbc6edc4186053114e0912d1c21cae9958e1b786a0ad322093bef7.pdf",
+      "sha256": "823c75cf8edbc6edc4186053114e0912d1c21cae9958e1b786a0ad322093bef7",
+      "status": "初回",
+      "title": "taishouhyou.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/150213/pdf/taishouhyou.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6fd9761ae1e98b625fff18c623e782cfa2824928e83eaae62b2574a1b5bbe692.html",
+      "sha256": "6fd9761ae1e98b625fff18c623e782cfa2824928e83eaae62b2574a1b5bbe692",
+      "status": "初回",
+      "title": "「教育用財産に対する相続税の非課税制度における幼稚園事業経営者に係る家事充当金限度額の認定基準等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/001221/02.htm"
+    },
+    {
+      "file": "archive/objects/ba/bac2122618b26027ae93e927cfd4184111a861ac8d1adcbb8e250bba1d42a301.html",
+      "sha256": "bac2122618b26027ae93e927cfd4184111a861ac8d1adcbb8e250bba1d42a301",
+      "status": "初回",
+      "title": "「教育用財産に対する相続税の非課税制度における幼稚園事業経営者に係る家事充当金限度額の認定基準等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/kaisei/991203/02.htm"
+    },
+    {
+      "file": "archive/objects/76/76cb6b4179abc3f0ef11ff8300bc2d699b748edc8ec8c5ec7fd074dd527ad4a8.pdf",
+      "sha256": "76cb6b4179abc3f0ef11ff8300bc2d699b748edc8ec8c5ec7fd074dd527ad4a8",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/260831/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/7f/7ff387a6688ff5c06d3b866e5bdf8210236bb4d1b7d01790eacd0de984ae7e77.pdf",
+      "sha256": "7ff387a6688ff5c06d3b866e5bdf8210236bb4d1b7d01790eacd0de984ae7e77",
+      "status": "初回",
+      "title": "02-01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/2103xx/pdf/02-01.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7e52bf5e3d21890ef4d607c14f4e888c24d9331cef7d34a99ae1e4afd233d119.pdf",
+      "sha256": "7e52bf5e3d21890ef4d607c14f4e888c24d9331cef7d34a99ae1e4afd233d119",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/080708/01.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7c489ffffa623353494f40b91acf02d48af6d988102bf18ee41c9907524ba916.pdf",
+      "sha256": "7c489ffffa623353494f40b91acf02d48af6d988102bf18ee41c9907524ba916",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/zeimuchosa/kaisei/2310/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/79/797f128be3e4832b8533d1aafe10359addc81316e3a051f2b4662388c7af1241.pdf",
+      "sha256": "797f128be3e4832b8533d1aafe10359addc81316e3a051f2b4662388c7af1241",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/zeimuchosa/kaisei/2206/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/96/96286b49600d1a67e7771b62b246dedf1bc3a25ee96bc7ad9bb33ed6f7a07b6e.pdf",
+      "sha256": "96286b49600d1a67e7771b62b246dedf1bc3a25ee96bc7ad9bb33ed6f7a07b6e",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/zeimuchosa/kaisei/2106/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8e11eed2bc1feb74ebeeba08a9fb880c3eea1806d112d393d14c966789d0ab07.pdf",
+      "sha256": "8e11eed2bc1feb74ebeeba08a9fb880c3eea1806d112d393d14c966789d0ab07",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/zeimuchosa/kaisei/2011/pdf/01.pdf"
+    }
+  ],
+  "total": 16929
+}

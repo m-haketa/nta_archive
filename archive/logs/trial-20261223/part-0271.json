@@ -1,0 +1,125 @@
+{
+  "pending": 3042,
+  "results": [
+    {
+      "file": "archive/objects/6b/6b69afbebf1511e435e0cc81f7e89289775371c87eb2abe79f2d5463ee938d3e.html",
+      "sha256": "6b69afbebf1511e435e0cc81f7e89289775371c87eb2abe79f2d5463ee938d3e",
+      "status": "初回",
+      "title": "第5条《贈与により取得したものとみなす場合》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/01/05.htm"
+    },
+    {
+      "file": "archive/objects/c8/c80ef02905d91321ab315bfeff65f2db4ecb092d96265a62a52103b6086cf9f7.html",
+      "sha256": "c80ef02905d91321ab315bfeff65f2db4ecb092d96265a62a52103b6086cf9f7",
+      "status": "初回",
+      "title": "第9条《その他の利益の享受》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/01/06.htm"
+    },
+    {
+      "file": "archive/objects/8a/8a9f1139d2a6cdc1634e9f1365e8abdacca44b08c02432f2159ffb8b63e3a1f7.html",
+      "sha256": "8a9f1139d2a6cdc1634e9f1365e8abdacca44b08c02432f2159ffb8b63e3a1f7",
+      "status": "初回",
+      "title": "第9条の2《贈与又は遺贈により取得したものとみなす信託に関する権利》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/01/07.htm"
+    },
+    {
+      "file": "archive/objects/83/83663503811bc2531d2f6995e57505e1353693c26a4194ace176020e5623f380.html",
+      "sha256": "83663503811bc2531d2f6995e57505e1353693c26a4194ace176020e5623f380",
+      "status": "初回",
+      "title": "第9条の3《受益者連続型信託の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/01/08.htm"
+    },
+    {
+      "file": "archive/objects/47/472230d26505bb2f23b0f6e6520dd9cd2cbd707696588e74b0a31a206a88f659.html",
+      "sha256": "472230d26505bb2f23b0f6e6520dd9cd2cbd707696588e74b0a31a206a88f659",
+      "status": "初回",
+      "title": "第9条の4《受益者等が存しない信託等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/01/09.htm"
+    },
+    {
+      "file": "archive/objects/71/7106059aa27c48f23828a4c484f4202ec6017d20cf39070e852c7aa75f2054ed.html",
+      "sha256": "7106059aa27c48f23828a4c484f4202ec6017d20cf39070e852c7aa75f2054ed",
+      "status": "初回",
+      "title": "第10条関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/01/10.htm"
+    },
+    {
+      "file": "archive/objects/04/049516217795643af2acb47c304863c714f0e8a7b4ef487104c232e960abf6f3.html",
+      "sha256": "049516217795643af2acb47c304863c714f0e8a7b4ef487104c232e960abf6f3",
+      "status": "初回",
+      "title": "第11条の2《相続税の課税価格》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/01.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf45df5da02c67a76a31fadc77fe4ad6084afd9142960f6a5e42311c261a6431.html",
+      "sha256": "cf45df5da02c67a76a31fadc77fe4ad6084afd9142960f6a5e42311c261a6431",
+      "status": "初回",
+      "title": "〔墓所、霊びょう、祭具等関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/02.htm"
+    },
+    {
+      "file": "archive/objects/da/da208dead291573e06fb8e3ea99559a9d301ba13cb05bc3ecf23bbd48449356b.html",
+      "sha256": "da208dead291573e06fb8e3ea99559a9d301ba13cb05bc3ecf23bbd48449356b",
+      "status": "初回",
+      "title": "第13条《債務控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/03.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1ab77be9062339a0f8cf37b0ab8ae9438b37c3d8e02705f80e322ea0326cdab.html",
+      "sha256": "d1ab77be9062339a0f8cf37b0ab8ae9438b37c3d8e02705f80e322ea0326cdab",
+      "status": "初回",
+      "title": "第15条《遺産に係る基礎控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/04.htm"
+    },
+    {
+      "file": "archive/objects/b3/b39ace6337dfc2f2e355c9f2ddebd1e98faf028e4153a24fe51f6b9ef10b6b4c.html",
+      "sha256": "b39ace6337dfc2f2e355c9f2ddebd1e98faf028e4153a24fe51f6b9ef10b6b4c",
+      "status": "初回",
+      "title": "第16条《相続税の総額》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/05.htm"
+    },
+    {
+      "file": "archive/objects/1a/1afcc8facd3e5e522ee5ce0307ce1f01ae8021690995d1fcef1264c8744c67ad.html",
+      "sha256": "1afcc8facd3e5e522ee5ce0307ce1f01ae8021690995d1fcef1264c8744c67ad",
+      "status": "初回",
+      "title": "第19条の2《配偶者に対する相続税額の軽減》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/06.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8de5a5ac9bcd76f7947ef5b02f03a09f82fd4be0be99b32b582da1961fb750c.html",
+      "sha256": "e8de5a5ac9bcd76f7947ef5b02f03a09f82fd4be0be99b32b582da1961fb750c",
+      "status": "初回",
+      "title": "（判決の確定の日）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/07.htm"
+    },
+    {
+      "file": "archive/objects/f2/f2b305612fc99918072aa64f0046de4363eedd36d383d6997be636402a2bf4a4.html",
+      "sha256": "f2b305612fc99918072aa64f0046de4363eedd36d383d6997be636402a2bf4a4",
+      "status": "初回",
+      "title": "第19条の3《未成年者控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/08.htm"
+    },
+    {
+      "file": "archive/objects/32/3261a3f033f7d23faa040f8e2b06caeafeeeb3c6c19b9ae21ef5e23a7cc2e2e6.html",
+      "sha256": "3261a3f033f7d23faa040f8e2b06caeafeeeb3c6c19b9ae21ef5e23a7cc2e2e6",
+      "status": "初回",
+      "title": "第20条　《相次相続控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/09.htm"
+    },
+    {
+      "file": "archive/objects/e3/e33cc2c53ce5fc59249b7c256b15aed4aed2a74debac9191f5b377e156c91050.html",
+      "sha256": "e33cc2c53ce5fc59249b7c256b15aed4aed2a74debac9191f5b377e156c91050",
+      "status": "初回",
+      "title": "第21条の2　《贈与税の課税価格》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/10.htm"
+    },
+    {
+      "file": "archive/objects/d1/d18a26166d694b2af7d8e8f28d4bd73773fd9cedf020dda036e9211a7674751f.html",
+      "sha256": "d18a26166d694b2af7d8e8f28d4bd73773fd9cedf020dda036e9211a7674751f",
+      "status": "初回",
+      "title": "第21条の6《贈与税の配偶者控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku2/02/11.htm"
+    }
+  ],
+  "total": 8472
+}

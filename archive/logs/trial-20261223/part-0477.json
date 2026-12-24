@@ -1,0 +1,146 @@
+{
+  "pending": 3498,
+  "results": [
+    {
+      "file": "archive/objects/67/67eb6bdca20a4d0869dd0b17bbf12f114609e3ce458b52f401d90130ad462985.pdf",
+      "sha256": "67eb6bdca20a4d0869dd0b17bbf12f114609e3ce458b52f401d90130ad462985",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2507xx/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/33/33665886791064cd6ba83cf5e060b7a932d93eb832d2f0fb0d4c471b6d9c2216.pdf",
+      "sha256": "33665886791064cd6ba83cf5e060b7a932d93eb832d2f0fb0d4c471b6d9c2216",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2601xx/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/a3/a3cae31e455ee084d84417dd22cf8c67e8f5f3d4ad873e85166ddfeb882ff65f.pdf",
+      "sha256": "a3cae31e455ee084d84417dd22cf8c67e8f5f3d4ad873e85166ddfeb882ff65f",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2601xx/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/be/be52502456f9e7219e25972cbc3a79d43ba805167410ea1a872b6853870be022.html",
+      "sha256": "be52502456f9e7219e25972cbc3a79d43ba805167410ea1a872b6853870be022",
+      "status": "初回",
+      "title": "「令和7年分の基準年利率について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2507xx/index.htm"
+    },
+    {
+      "file": "archive/objects/c7/c78fd7ccfeae8db7261cfd248cbd6986e36795c4f3189abec83cfb13ce73cdca.html",
+      "sha256": "c78fd7ccfeae8db7261cfd248cbd6986e36795c4f3189abec83cfb13ce73cdca",
+      "status": "初回",
+      "title": "「令和7年分の基準年利率について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2510xx/index.htm"
+    },
+    {
+      "file": "archive/objects/fc/fcd42c7feeeb7a4aa082bc9cc250de1df02548e4efdea8f3734b4ab36ab085ce.html",
+      "sha256": "fcd42c7feeeb7a4aa082bc9cc250de1df02548e4efdea8f3734b4ab36ab085ce",
+      "status": "初回",
+      "title": "「令和7年分の基準年利率について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2601xx/index.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f3b69a762173a24346cf8be7d1d71140c8847f3a50741b55e2377df658ab7d8.pdf",
+      "sha256": "0f3b69a762173a24346cf8be7d1d71140c8847f3a50741b55e2377df658ab7d8",
+      "status": "初回",
+      "title": "list_all.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_all.pdf"
+    },
+    {
+      "file": "archive/objects/20/20e1a83af9b775ae8a70190c1d3b238a37fe63cbf261aced64ca534c753564d5.pdf",
+      "sha256": "20e1a83af9b775ae8a70190c1d3b238a37fe63cbf261aced64ca534c753564d5",
+      "status": "初回",
+      "title": "list_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_01.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c0f4adfb7a041261d6c5a8e2cb4ef6be5e0f09a95a74ee46f162d4cd65e1b351.pdf",
+      "sha256": "c0f4adfb7a041261d6c5a8e2cb4ef6be5e0f09a95a74ee46f162d4cd65e1b351",
+      "status": "初回",
+      "title": "list_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_02.pdf"
+    },
+    {
+      "file": "archive/objects/63/637f325506bfcfc3c171ce66082940055dec42aa34a6f8f1334a229dd306e865.pdf",
+      "sha256": "637f325506bfcfc3c171ce66082940055dec42aa34a6f8f1334a229dd306e865",
+      "status": "初回",
+      "title": "list_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_03.pdf"
+    },
+    {
+      "file": "archive/objects/15/157a40340196401cb38c72edf1ae988cf71a2546fecc9c64789108ba88cc5dee.pdf",
+      "sha256": "157a40340196401cb38c72edf1ae988cf71a2546fecc9c64789108ba88cc5dee",
+      "status": "初回",
+      "title": "list_04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_04.pdf"
+    },
+    {
+      "file": "archive/objects/f8/f8945e33d578fd22a6652757273b4b27ddeffccb7a4413859c2a8ba2488930dc.pdf",
+      "sha256": "f8945e33d578fd22a6652757273b4b27ddeffccb7a4413859c2a8ba2488930dc",
+      "status": "初回",
+      "title": "list_05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_05.pdf"
+    },
+    {
+      "file": "archive/objects/05/054fbee2f43791b773fc46104926292ac7739a327103866fd6dc28b75069c47f.pdf",
+      "sha256": "054fbee2f43791b773fc46104926292ac7739a327103866fd6dc28b75069c47f",
+      "status": "初回",
+      "title": "list_06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_06.pdf"
+    },
+    {
+      "file": "archive/objects/fd/fd109d5250c3c14eaa868f4360154863906fbe40b88fc6ee04209ccf98d8feb4.pdf",
+      "sha256": "fd109d5250c3c14eaa868f4360154863906fbe40b88fc6ee04209ccf98d8feb4",
+      "status": "初回",
+      "title": "list_07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_07.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f2544826f7034ec0710b5ed132b1663def28fc75d207b713b8e04e10d8068a6f.pdf",
+      "sha256": "f2544826f7034ec0710b5ed132b1663def28fc75d207b713b8e04e10d8068a6f",
+      "status": "初回",
+      "title": "list_08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_08.pdf"
+    },
+    {
+      "file": "archive/objects/37/37664cc4443f4230bccdd547c5b0a1b0a3b4c75b979c0a060eb6ea03214471e6.pdf",
+      "sha256": "37664cc4443f4230bccdd547c5b0a1b0a3b4c75b979c0a060eb6ea03214471e6",
+      "status": "初回",
+      "title": "list_09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_09.pdf"
+    },
+    {
+      "file": "archive/objects/d5/d5831ad7f96ec8035d3ea794a7b21d4774e14c9e6714bedf254060375b1d26d7.pdf",
+      "sha256": "d5831ad7f96ec8035d3ea794a7b21d4774e14c9e6714bedf254060375b1d26d7",
+      "status": "初回",
+      "title": "list_10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_10.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d060aa7701437dcd8bb870a2986b39cd95792583a23a62f6fa00ed7e0d925621.pdf",
+      "sha256": "d060aa7701437dcd8bb870a2986b39cd95792583a23a62f6fa00ed7e0d925621",
+      "status": "初回",
+      "title": "list_11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_11.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0e7bbb9be6a93c9f2e681a5e736c9aeb52237ad477ae7110cde3696181822669.pdf",
+      "sha256": "0e7bbb9be6a93c9f2e681a5e736c9aeb52237ad477ae7110cde3696181822669",
+      "status": "初回",
+      "title": "list_12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_12.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bcee2180855bfb9485da74b7b911dc4d6723006a75f0223e5853405e3e427595.pdf",
+      "sha256": "bcee2180855bfb9485da74b7b911dc4d6723006a75f0223e5853405e3e427595",
+      "status": "初回",
+      "title": "list_13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r06/2406/pdf/01-12/list_13.pdf"
+    }
+  ],
+  "total": 13014
+}

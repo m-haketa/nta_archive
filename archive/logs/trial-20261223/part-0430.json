@@ -1,0 +1,146 @@
+{
+  "pending": 3957,
+  "results": [
+    {
+      "file": "archive/objects/a6/a6b1c039e4a01d15d9308308ff02503a3e0d087d318af59b9d6eeb799833a7aa.pdf",
+      "sha256": "a6b1c039e4a01d15d9308308ff02503a3e0d087d318af59b9d6eeb799833a7aa",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/zeirishi/kaisei/201223/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/6d/6da65dd555836162dae1a948e5a79b309ba0b46f0422436be535e041dd2c24c4.pdf",
+      "sha256": "6da65dd555836162dae1a948e5a79b309ba0b46f0422436be535e041dd2c24c4",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/zeirishi/kaisei/160401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c2/c250609262f89d6e5b2e263645fb12c7e8cf01c21e71a631f2d3414c6e4f7961.pdf",
+      "sha256": "c250609262f89d6e5b2e263645fb12c7e8cf01c21e71a631f2d3414c6e4f7961",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/zeirishi/kaisei/140630/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/99/99ed5500aea463dbe5d7097329288f797ccef3bbe96ba38d65e425d5f18fde21.pdf",
+      "sha256": "99ed5500aea463dbe5d7097329288f797ccef3bbe96ba38d65e425d5f18fde21",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/zeirishi/kaisei/140401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f8/f8f147052632fb1f79897b0cb6ee2bcab58992700215664af03ecd3fbf161fb6.pdf",
+      "sha256": "f8f147052632fb1f79897b0cb6ee2bcab58992700215664af03ecd3fbf161fb6",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/200428/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8f/8f4e27210e05e0bff4cad593bb7b4236c91e0c37fc9c038b2f12c99d1c50ce5a.pdf",
+      "sha256": "8f4e27210e05e0bff4cad593bb7b4236c91e0c37fc9c038b2f12c99d1c50ce5a",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/f8/f8332ee7d2bc17ea76677334bbc9d77fd10bc7352bda922ee3d5a834222e8e22.pdf",
+      "sha256": "f8332ee7d2bc17ea76677334bbc9d77fd10bc7352bda922ee3d5a834222e8e22",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/1b/1bcf6e49f65356b1e7ce46ef48491dd5b16894f940b5ee7137170b6cdd22017d.pdf",
+      "sha256": "1bcf6e49f65356b1e7ce46ef48491dd5b16894f940b5ee7137170b6cdd22017d",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/f7/f79fcdea915595ca158374790af7da007bcdea5ad660b80a6d62f2d749f4559c.pdf",
+      "sha256": "f79fcdea915595ca158374790af7da007bcdea5ad660b80a6d62f2d749f4559c",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/92/92bbedf4cf35926a5e5174f8087bc9a11884716f0d862781f4db420abaeabf62.pdf",
+      "sha256": "92bbedf4cf35926a5e5174f8087bc9a11884716f0d862781f4db420abaeabf62",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d0a604ccff11a20a65998333499c41515d8f4c6d107afaedd2ca3ff527cfb93c.pdf",
+      "sha256": "d0a604ccff11a20a65998333499c41515d8f4c6d107afaedd2ca3ff527cfb93c",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/e2/e2f6958348962fc39605b589bf3bbe71eef81cf39ff786b8e1449ec5c6e46dbe.pdf",
+      "sha256": "e2f6958348962fc39605b589bf3bbe71eef81cf39ff786b8e1449ec5c6e46dbe",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/60/60ae81feeee7051a3b9c76f5979e87352e52b0d5d2534898bee80ccea6cb77af.pdf",
+      "sha256": "60ae81feeee7051a3b9c76f5979e87352e52b0d5d2534898bee80ccea6cb77af",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/020523/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/80/80ab5eff602345c4bed09a5f8f955dc857c38fdc63376d8b9e16701d8f4e959a.html",
+      "sha256": "80ab5eff602345c4bed09a5f8f955dc857c38fdc63376d8b9e16701d8f4e959a",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/260521/01.htm"
+    },
+    {
+      "file": "archive/objects/6c/6ca6e24d98e94ab67f4224ce76374277dd1c18da7a481b455192e4ad5d4e7426.html",
+      "sha256": "6ca6e24d98e94ab67f4224ce76374277dd1c18da7a481b455192e4ad5d4e7426",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/250327/01.htm"
+    },
+    {
+      "file": "archive/objects/12/1286b664694fffea501321143470e3346d51771c8c8a59f368100648d595e7a2.html",
+      "sha256": "1286b664694fffea501321143470e3346d51771c8c8a59f368100648d595e7a2",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/240701/01.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b32ac409f760ca0677855843e2743e095184b9d7806d6b862850e12d0995b3f.html",
+      "sha256": "8b32ac409f760ca0677855843e2743e095184b9d7806d6b862850e12d0995b3f",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/210330/01.htm"
+    },
+    {
+      "file": "archive/objects/23/2378328bab54ee5d1b1a94d65b43cc8822866b5b64073cc12bf3959fa74b58cf.html",
+      "sha256": "2378328bab54ee5d1b1a94d65b43cc8822866b5b64073cc12bf3959fa74b58cf",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/151210/01.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d9b38241f2b28e2c3239001f1bf1893b2f14e8b0ea54f4d9c1a74184adeb1c0.html",
+      "sha256": "3d9b38241f2b28e2c3239001f1bf1893b2f14e8b0ea54f4d9c1a74184adeb1c0",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/130624/01.htm"
+    },
+    {
+      "file": "archive/objects/a4/a4816df6f2220395fd8bf4f44f3c20ce9275c376db6b55e4e8b5a3060e393216.html",
+      "sha256": "a4816df6f2220395fd8bf4f44f3c20ce9275c376db6b55e4e8b5a3060e393216",
+      "status": "初回",
+      "title": "「納税証明に係る交付請求書及び証明書様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/chosyu/kaisei/090917/01.htm"
+    }
+  ],
+  "total": 12533
+}

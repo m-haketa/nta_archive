@@ -1,0 +1,146 @@
+{
+  "pending": 3669,
+  "results": [
+    {
+      "file": "archive/objects/be/be74c6e432164929868262e625424756c37234899192bffd493b09a3cc342813.pdf",
+      "sha256": "be74c6e432164929868262e625424756c37234899192bffd493b09a3cc342813",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/92/92474c929f8e95d053ee9e2fbd68bff060309d34b69a94c2ca3f672ec69c90db.pdf",
+      "sha256": "92474c929f8e95d053ee9e2fbd68bff060309d34b69a94c2ca3f672ec69c90db",
+      "status": "初回",
+      "title": "0026009-029-01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/0026009-029-01.pdf"
+    },
+    {
+      "file": "archive/objects/ab/ab89aba3532cc88460e883daa04bc33886247cea0d2410243d2bfe9153b196da.html",
+      "sha256": "ab89aba3532cc88460e883daa04bc33886247cea0d2410243d2bfe9153b196da",
+      "status": "初回",
+      "title": "納付書の記載のしかた（給与所得・退職所得等の所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/03.htm"
+    },
+    {
+      "file": "archive/objects/97/974ac7ccb1cd89fb1cbb84a626499906a6335dbe3d8b3041e343d9a1e5ece1d8.pdf",
+      "sha256": "974ac7ccb1cd89fb1cbb84a626499906a6335dbe3d8b3041e343d9a1e5ece1d8",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/ea/ea46785718f57f4b6b7ad78672d09463b1501e4186137206df3cb234fd70abeb.pdf",
+      "sha256": "ea46785718f57f4b6b7ad78672d09463b1501e4186137206df3cb234fd70abeb",
+      "status": "初回",
+      "title": "0026009-029-02.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/0026009-029-02.pdf"
+    },
+    {
+      "file": "archive/objects/ca/ca8774a7494fd2a21949c569b1cff9cc65ef6a5db98cb989b9286f76387b09a5.pdf",
+      "sha256": "ca8774a7494fd2a21949c569b1cff9cc65ef6a5db98cb989b9286f76387b09a5",
+      "status": "初回",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/34/340b22f0a096a12ef93eb7852ac04b432a8e2e2e079ec6f37fbdbeda2b2f004f.html",
+      "sha256": "340b22f0a096a12ef93eb7852ac04b432a8e2e2e079ec6f37fbdbeda2b2f004f",
+      "status": "初回",
+      "title": "納付書の記載のしかた（非居住者・外国法人の所得についての所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/05_02.htm"
+    },
+    {
+      "file": "archive/objects/29/29d0d4ad07349a10d6b2e0434dcfb85029bbe6dd51e47e44759d357ca7867e59.pdf",
+      "sha256": "29d0d4ad07349a10d6b2e0434dcfb85029bbe6dd51e47e44759d357ca7867e59",
+      "status": "初回",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/db/db6fa12781a16b5a3de9967a32efdee9f9b5b8c9d266d855c03760e01a8b874a.html",
+      "sha256": "db6fa12781a16b5a3de9967a32efdee9f9b5b8c9d266d855c03760e01a8b874a",
+      "status": "初回",
+      "title": "納付書の記載のしかた（報酬・料金等の所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/06.htm"
+    },
+    {
+      "file": "archive/objects/90/90b0ac7b33d92dcced84088bc4b63fb8b6f1d2a352b2478a1756c85dbfd6cc42.pdf",
+      "sha256": "90b0ac7b33d92dcced84088bc4b63fb8b6f1d2a352b2478a1756c85dbfd6cc42",
+      "status": "初回",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/38/38413b4d7d6cc35142273b3d9a82355a5e8012df3fd91a56d1e8406f693bb00c.html",
+      "sha256": "38413b4d7d6cc35142273b3d9a82355a5e8012df3fd91a56d1e8406f693bb00c",
+      "status": "初回",
+      "title": "納付書の記載のしかた（定期積金の給付補てん金等の所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/07_02.htm"
+    },
+    {
+      "file": "archive/objects/4e/4e159212e7b9c787f92bb271b01c2a20fb392c8007a532c4540601b49db03620.pdf",
+      "sha256": "4e159212e7b9c787f92bb271b01c2a20fb392c8007a532c4540601b49db03620",
+      "status": "初回",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/00/00ed4950148772c21d14eb46a5da585db49a19b12576c1eea516018308f38f6b.html",
+      "sha256": "00ed4950148772c21d14eb46a5da585db49a19b12576c1eea516018308f38f6b",
+      "status": "初回",
+      "title": "納付書の記載のしかた（上場株式等の源泉徴収選択口座内調整所得金額及び源泉徴収選択口座内配当等の所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/08_02.htm"
+    },
+    {
+      "file": "archive/objects/b3/b38e99f14a928867f8a020d29c79343b7c94e5dfd5714b2ec54824d3c6b80c02.pdf",
+      "sha256": "b38e99f14a928867f8a020d29c79343b7c94e5dfd5714b2ec54824d3c6b80c02",
+      "status": "初回",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/68/6865168a0892676311caacef099a6263af3705ae40b4dc1d5cbe788d26f91c79.html",
+      "sha256": "6865168a0892676311caacef099a6263af3705ae40b4dc1d5cbe788d26f91c79",
+      "status": "初回",
+      "title": "納付書の記載のしかた（償還差益の所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/09_02.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdfde4469e27b646dfcec38afcc5b8c7574b2f563794fa2ea2a21b956e2d8dd6.pdf",
+      "sha256": "fdfde4469e27b646dfcec38afcc5b8c7574b2f563794fa2ea2a21b956e2d8dd6",
+      "status": "初回",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/pdf/10.pdf"
+    },
+    {
+      "file": "archive/objects/df/df5ea1d1472ca2e120f820c49c4a4c29f5d7835cda5545896590ebe3eb30d41a.html",
+      "sha256": "df5ea1d1472ca2e120f820c49c4a4c29f5d7835cda5545896590ebe3eb30d41a",
+      "status": "初回",
+      "title": "納付書の記載のしかた（割引債の償還金に係る差益金額の所得税徴収高計算書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/080623/10.htm"
+    },
+    {
+      "file": "archive/objects/a4/a4b6c3871b75467f61a0c3210c87f1610556d61cd1ad3fd55b1430dc09f8cd68.html",
+      "sha256": "a4b6c3871b75467f61a0c3210c87f1610556d61cd1ad3fd55b1430dc09f8cd68",
+      "status": "初回",
+      "title": "「源泉所得税及び復興特別所得税の不納付加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/261218-2/index.htm"
+    },
+    {
+      "file": "archive/objects/02/02c23574f4bd60ebe626cff579310a22b91e38cb33cee57116a83c0e052365c5.html",
+      "sha256": "02c23574f4bd60ebe626cff579310a22b91e38cb33cee57116a83c0e052365c5",
+      "status": "初回",
+      "title": "「源泉所得税及び復興特別所得税の不納付加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/171127/index.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbe0db29b73dd9cd76a08d71e875c571bcfbf1d58fe123d7a59985e343c4aed8.html",
+      "sha256": "fbe0db29b73dd9cd76a08d71e875c571bcfbf1d58fe123d7a59985e343c4aed8",
+      "status": "初回",
+      "title": "「源泉所得税の不納付加算税の取扱いについて」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/shotoku/gensen/kaisei/121221/index.htm"
+    }
+  ],
+  "total": 7236
+}

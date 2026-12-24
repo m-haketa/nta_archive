@@ -1,0 +1,146 @@
+{
+  "pending": 3990,
+  "results": [
+    {
+      "file": "archive/objects/2b/2b81385c691f63e679b5a2af85f2035d9a15560bde2ec23120034bc4c8fb0b61.html",
+      "sha256": "2b81385c691f63e679b5a2af85f2035d9a15560bde2ec23120034bc4c8fb0b61",
+      "status": "初回",
+      "title": "第47条関係　猶予の許可等の通知｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/01/47.htm"
+    },
+    {
+      "file": "archive/objects/53/53d3c0f7566b67bc396a6eb0c4649051b73d26fd546b5117cb02f4fd754a3eb5.html",
+      "sha256": "53d3c0f7566b67bc396a6eb0c4649051b73d26fd546b5117cb02f4fd754a3eb5",
+      "status": "初回",
+      "title": "第48条関係　納税の猶予の効果｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/01/48.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c55c7405121d1b773e897f2c18d140bc1e91044259e1e7e392019654db86f56.html",
+      "sha256": "4c55c7405121d1b773e897f2c18d140bc1e91044259e1e7e392019654db86f56",
+      "status": "初回",
+      "title": "第49条関係　納税の猶予の取消し｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/01/49.htm"
+    },
+    {
+      "file": "archive/objects/2f/2feed682d72231fb038c7cf54169bae7f5043d644e2c6ab470b56284f122c7fa.html",
+      "sha256": "2feed682d72231fb038c7cf54169bae7f5043d644e2c6ab470b56284f122c7fa",
+      "status": "初回",
+      "title": "第50関係　担保の種類｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/02/50.htm"
+    },
+    {
+      "file": "archive/objects/ed/edbfd1e98fc6fad158720dd2919f2611956013374d340d8ebb6d296c42e9358f.html",
+      "sha256": "edbfd1e98fc6fad158720dd2919f2611956013374d340d8ebb6d296c42e9358f",
+      "status": "初回",
+      "title": "第51条関係　担保の変更等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/02/51.htm"
+    },
+    {
+      "file": "archive/objects/73/738a462f798ce8b1a6338eb413260c13ddd6ec56d10a0fe4ad7e273a6c27769b.html",
+      "sha256": "738a462f798ce8b1a6338eb413260c13ddd6ec56d10a0fe4ad7e273a6c27769b",
+      "status": "初回",
+      "title": "第52条関係　担保の処分｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/02/52.htm"
+    },
+    {
+      "file": "archive/objects/12/12918efac07012b04da941896a1e72241cdcbab232d7f9751f5cee4481efb997.html",
+      "sha256": "12918efac07012b04da941896a1e72241cdcbab232d7f9751f5cee4481efb997",
+      "status": "初回",
+      "title": "第54条関係　担保の提供等に関する細目｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/02/54.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f8d238d8eb11ee29b2c6b79a89a48c3d882612d7b89b244a6b88f6d69488cfd.html",
+      "sha256": "3f8d238d8eb11ee29b2c6b79a89a48c3d882612d7b89b244a6b88f6d69488cfd",
+      "status": "初回",
+      "title": "第55条関係　納付委託｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/04/02/55.htm"
+    },
+    {
+      "file": "archive/objects/77/77605f061c5d6ff7b3d919fc7f113eb87da0dc98ee660ee7788c2254e945c3b1.html",
+      "sha256": "77605f061c5d6ff7b3d919fc7f113eb87da0dc98ee660ee7788c2254e945c3b1",
+      "status": "初回",
+      "title": "第56条関係　還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/05/01/56.htm"
+    },
+    {
+      "file": "archive/objects/20/201dabe6e00290316122d6a3d8df8c74bbea8a00ca8a05f06b5aabf68cd71fb7.html",
+      "sha256": "201dabe6e00290316122d6a3d8df8c74bbea8a00ca8a05f06b5aabf68cd71fb7",
+      "status": "初回",
+      "title": "第57条関係　充当｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/05/01/57.htm"
+    },
+    {
+      "file": "archive/objects/17/172749eb40bf4c5a6f7a405b2b938cdd13c27d28ba003b73b53686f761be1f61.html",
+      "sha256": "172749eb40bf4c5a6f7a405b2b938cdd13c27d28ba003b73b53686f761be1f61",
+      "status": "初回",
+      "title": "第58条関係　還付加算金｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/05/01/58.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d597cf450e596b2b50f16d2951502653d9511fcc6d63a8ebbe3cedaffc8c3b7.html",
+      "sha256": "1d597cf450e596b2b50f16d2951502653d9511fcc6d63a8ebbe3cedaffc8c3b7",
+      "status": "初回",
+      "title": "第59条関係　国税の予納額の還付の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/05/01/59.htm"
+    },
+    {
+      "file": "archive/objects/9d/9d433e9a99152d7e7819f38ac0167f4d6e2ab0856c2923a4cb0069dbb8094b2f.html",
+      "sha256": "9d433e9a99152d7e7819f38ac0167f4d6e2ab0856c2923a4cb0069dbb8094b2f",
+      "status": "初回",
+      "title": "第60条関係　延滞税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/06/01/60.htm"
+    },
+    {
+      "file": "archive/objects/d5/d595ebaca77398bfa98d0bc580fabf5c09d5db8589646ae206f0fb097a444c46.html",
+      "sha256": "d595ebaca77398bfa98d0bc580fabf5c09d5db8589646ae206f0fb097a444c46",
+      "status": "初回",
+      "title": "第62条関係　一部納付が行われた場合の延滞税の額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/06/01/62.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e9bb039a3de699b4121aebbdbbc8e15bfa4d88e307fef2f8b1ccb90eff9c968.html",
+      "sha256": "8e9bb039a3de699b4121aebbdbbc8e15bfa4d88e307fef2f8b1ccb90eff9c968",
+      "status": "初回",
+      "title": "第63条関係　納税の猶予等の場合の延滞税の免除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/06/01/63.htm"
+    },
+    {
+      "file": "archive/objects/12/12df1fbba42b222692d31fb10673a84da6c49ad6ba21ae72dfee1a90126fc2f7.html",
+      "sha256": "12df1fbba42b222692d31fb10673a84da6c49ad6ba21ae72dfee1a90126fc2f7",
+      "status": "初回",
+      "title": "第64条関係　利子税｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/06/01/64.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed1339759354f824092c9b52dc24e884737d8421e274f9ca5c0e16835ccebce6.html",
+      "sha256": "ed1339759354f824092c9b52dc24e884737d8421e274f9ca5c0e16835ccebce6",
+      "status": "初回",
+      "title": "第72条関係　国税の徴収権の消滅時効｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/07/02/72.htm"
+    },
+    {
+      "file": "archive/objects/05/057c8b9a60ebfb479d12d76004515d01673cb817b3472af642a2d89c3d9d348e.html",
+      "sha256": "057c8b9a60ebfb479d12d76004515d01673cb817b3472af642a2d89c3d9d348e",
+      "status": "初回",
+      "title": "第73条関係　時効の完成猶予及び更新｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/07/02/73.htm"
+    },
+    {
+      "file": "archive/objects/14/142211533be53ca4e1584ebd3989de30a2ceab75d89fd0389fd10ab9c6492b29.html",
+      "sha256": "142211533be53ca4e1584ebd3989de30a2ceab75d89fd0389fd10ab9c6492b29",
+      "status": "初回",
+      "title": "第117条関係　納税管理人｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/09/01/117.htm"
+    },
+    {
+      "file": "archive/objects/bc/bc7f4b5a760ac218b7beddb6e4e58505b643bac47b36bb0f2d070d3d7574d0b3.html",
+      "sha256": "bc7f4b5a760ac218b7beddb6e4e58505b643bac47b36bb0f2d070d3d7574d0b3",
+      "status": "初回",
+      "title": "第119条関係　国税の確定金額の端数計算等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tsusoku/09/01/119.htm"
+    }
+  ],
+  "total": 12526
+}

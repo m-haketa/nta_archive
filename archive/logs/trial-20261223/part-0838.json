@@ -1,0 +1,146 @@
+{
+  "pending": 204,
+  "results": [
+    {
+      "file": "archive/objects/57/57ba1d7745a9c857df37b23db4478cd3f53a94c47379afc1c9be531dc13a1ad7.pdf",
+      "sha256": "57ba1d7745a9c857df37b23db4478cd3f53a94c47379afc1c9be531dc13a1ad7",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/010413/01.pdf"
+    },
+    {
+      "file": "archive/objects/51/51b1b8d582edad5bfc27b4101a6b440d2006034fb6b176e26eda7a459bfd9bab.pdf",
+      "sha256": "51b1b8d582edad5bfc27b4101a6b440d2006034fb6b176e26eda7a459bfd9bab",
+      "status": "初回",
+      "title": "tutatu.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/990423/tutatu.pdf"
+    },
+    {
+      "file": "archive/objects/4f/4f33a946916d2898e2dede190265f34a81efbc1a0e1dd93c442e4e3d8299dc87.html",
+      "sha256": "4f33a946916d2898e2dede190265f34a81efbc1a0e1dd93c442e4e3d8299dc87",
+      "status": "初回",
+      "title": "新旧対照表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/990126/02.htm"
+    },
+    {
+      "file": "archive/objects/c9/c9b3685e811807863aed948115748b7c718f5140321b7bbda9da330d3a1d3e8c.html",
+      "sha256": "c9b3685e811807863aed948115748b7c718f5140321b7bbda9da330d3a1d3e8c",
+      "status": "初回",
+      "title": "租税特別措置法(株式等に係る譲渡所得等関係)の取扱いについて（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/c8/c824de0312946bdc415a4f74f0607251ba9c42c698f8ecd84ee4d697d488543c.html",
+      "sha256": "c824de0312946bdc415a4f74f0607251ba9c42c698f8ecd84ee4d697d488543c",
+      "status": "初回",
+      "title": "措置法第37条の10《株式等に係る譲渡所得等の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_10/01.htm"
+    },
+    {
+      "file": "archive/objects/fa/fadb0ec694d85f88e8cd527a833c6898dd93090d3b8cde56c284fbda01db8bd9.html",
+      "sha256": "fadb0ec694d85f88e8cd527a833c6898dd93090d3b8cde56c284fbda01db8bd9",
+      "status": "初回",
+      "title": "措置法第37条の11《上場株式等を譲渡した場合の株式等に係る譲渡所得等の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_11/01.htm"
+    },
+    {
+      "file": "archive/objects/e0/e099f2ff71c101c666adbd2f016dc90fe6f7c10d25e40f5955b62c6e4a7ab97b.html",
+      "sha256": "e099f2ff71c101c666adbd2f016dc90fe6f7c10d25e40f5955b62c6e4a7ab97b",
+      "status": "初回",
+      "title": "措置法第37条の11の2《平成13年9月30日以前に取得した上場株式等の取得費の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_11_2/01.htm"
+    },
+    {
+      "file": "archive/objects/f8/f8b3dedf1c06f36aad7cfa96d4d38c7fd8030175fa4243191c07e321ea77ae96.html",
+      "sha256": "f8b3dedf1c06f36aad7cfa96d4d38c7fd8030175fa4243191c07e321ea77ae96",
+      "status": "初回",
+      "title": "措置法第37条の11の3《特定口座内保管上場株式等の譲渡等に係る所得計算等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_11_3/01.htm"
+    },
+    {
+      "file": "archive/objects/38/380c846625ef57b5c8f6ceb4210576283fd7fbbba4f1f15b5a4f552a0228b8f2.html",
+      "sha256": "380c846625ef57b5c8f6ceb4210576283fd7fbbba4f1f15b5a4f552a0228b8f2",
+      "status": "初回",
+      "title": "措置法第37条の11の4《特定口座内保管上場株式等の譲渡による所得等に係る源泉徴収等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_11_4/01.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecc2b53e46ad522b47b359b7f7d00de85fb58ed97de51286403f002596a83ae6.html",
+      "sha256": "ecc2b53e46ad522b47b359b7f7d00de85fb58ed97de51286403f002596a83ae6",
+      "status": "初回",
+      "title": "措置法第37条の11の5《確定申告を要しない上場株式等の譲渡による所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_11_5/01.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b77caec0fb30cd4e102c50e51bf9faec36d7bfc692a8867483aee159cb6b287.html",
+      "sha256": "2b77caec0fb30cd4e102c50e51bf9faec36d7bfc692a8867483aee159cb6b287",
+      "status": "初回",
+      "title": "措置法第37条の12《恒久的施設を有しない非居住者の株式等の譲渡に係る国内源泉所得に対する課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_12/01.htm"
+    },
+    {
+      "file": "archive/objects/af/afad8510a7f2942a72331343f9da0ca86ce64bee281abd82097aa2fab2fc26cf.html",
+      "sha256": "afad8510a7f2942a72331343f9da0ca86ce64bee281abd82097aa2fab2fc26cf",
+      "status": "初回",
+      "title": "措置法第37条の12の2《上場株式等に係る譲渡損失の繰越控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_12_2/01.htm"
+    },
+    {
+      "file": "archive/objects/0c/0ce3ce490cdcaa7911795cc390d89c33b91b7cf6d30ce80d4b0fdc2ec610847a.html",
+      "sha256": "0ce3ce490cdcaa7911795cc390d89c33b91b7cf6d30ce80d4b0fdc2ec610847a",
+      "status": "初回",
+      "title": "措置法第37条の13《特定中小会社が発行した株式に係る譲渡損失の繰越控除等及び譲渡所得等の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_13/01.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1d34bed6070ad8f8fdfe4289f7ee62a760b5dd39d82afc89eec5b88a3afe6b3.html",
+      "sha256": "d1d34bed6070ad8f8fdfe4289f7ee62a760b5dd39d82afc89eec5b88a3afe6b3",
+      "status": "初回",
+      "title": "措置法第37条の14《株式交換又は株式移転に係る課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_14/01.htm"
+    },
+    {
+      "file": "archive/objects/82/82ea0be2a9176865fd5a6d0e737e95f5b114aee58f5907c1e6d27aa0a76f09a2.html",
+      "sha256": "82ea0be2a9176865fd5a6d0e737e95f5b114aee58f5907c1e6d27aa0a76f09a2",
+      "status": "初回",
+      "title": "措置法第37条の14の2《特定上場株式等に係る譲渡所得等の非課税》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_14_2/01.htm"
+    },
+    {
+      "file": "archive/objects/58/58affd07e842b12a388b26a60b311df38f976d3a47f7ed4d137440a1441e2073.html",
+      "sha256": "58affd07e842b12a388b26a60b311df38f976d3a47f7ed4d137440a1441e2073",
+      "status": "初回",
+      "title": "措置法第37条の16《割引の方法により発行される公社債の譲渡による所得の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/37_16/01.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecf76f03e143759c7ef7b16c170947a94888cbbe1558331530ee6e09af4d5e0f.pdf",
+      "sha256": "ecf76f03e143759c7ef7b16c170947a94888cbbe1558331530ee6e09af4d5e0f",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2007xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/71/71a7d77add0100a519bd3152f19bf845d2cbe5a41d091aa745c210b3ee2e7585.pdf",
+      "sha256": "71a7d77add0100a519bd3152f19bf845d2cbe5a41d091aa745c210b3ee2e7585",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2007xx/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/24/247465d98e3e3718c1f2f722082c40a929217e61ba0e728d046a507ba4229ca9.pdf",
+      "sha256": "247465d98e3e3718c1f2f722082c40a929217e61ba0e728d046a507ba4229ca9",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2007xx/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/43/434b15728f02007919b2d7058e5b30e11548ae515b20a590ce125a98bf2298f6.pdf",
+      "sha256": "434b15728f02007919b2d7058e5b30e11548ae515b20a590ce125a98bf2298f6",
+      "status": "初回",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2007xx/pdf/04.pdf"
+    }
+  ],
+  "total": 16929
+}

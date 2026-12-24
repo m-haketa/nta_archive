@@ -1,0 +1,146 @@
+{
+  "pending": 3308,
+  "results": [
+    {
+      "file": "archive/objects/a1/a1523662eb28df352e3f66c30a79e9d2b5e81d4f3b6e8738d7222f844b84ec92.html",
+      "sha256": "a1523662eb28df352e3f66c30a79e9d2b5e81d4f3b6e8738d7222f844b84ec92",
+      "status": "初回",
+      "title": "第10節　税額控除等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu04/10.htm"
+    },
+    {
+      "file": "archive/objects/0d/0d07e63fb82018e6dcbc9b272ace0d5a91dbc004d689a5c117ab3997976ea141.html",
+      "sha256": "0d07e63fb82018e6dcbc9b272ace0d5a91dbc004d689a5c117ab3997976ea141",
+      "status": "初回",
+      "title": "第5章　雑則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu05/01.htm"
+    },
+    {
+      "file": "archive/objects/f8/f87b18ec4a2a320533280813edad8ac2a650cdbc372324adb1c5f676732de84d.html",
+      "sha256": "f87b18ec4a2a320533280813edad8ac2a650cdbc372324adb1c5f676732de84d",
+      "status": "初回",
+      "title": "第6章　沖縄県における特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kihatu06/01.htm"
+    },
+    {
+      "file": "archive/objects/2f/2fd289b5e9fd1425e40e281e906e46aae50325fe6b99d18729ee3c221ef873ec.html",
+      "sha256": "2fd289b5e9fd1425e40e281e906e46aae50325fe6b99d18729ee3c221ef873ec",
+      "status": "初回",
+      "title": "「日米相互防衛援助協定の規定に基づく揮発油税及び地方揮発油税の免除の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20260924/index.htm"
+    },
+    {
+      "file": "archive/objects/26/269639f6dac375af57797973f8e7d97e6fa37ebe947323c82f9fb48ef081427e.html",
+      "sha256": "269639f6dac375af57797973f8e7d97e6fa37ebe947323c82f9fb48ef081427e",
+      "status": "初回",
+      "title": "「たばこ税法取扱通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/20240401/01.htm"
+    },
+    {
+      "file": "archive/objects/21/21551b9dcb045343c179ca68aa1af1e80c77eebd1e0e5d9b5bcb133460f29482.html",
+      "sha256": "21551b9dcb045343c179ca68aa1af1e80c77eebd1e0e5d9b5bcb133460f29482",
+      "status": "初回",
+      "title": "「租税特別措置法（間接諸税関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0019006-117/index.htm"
+    },
+    {
+      "file": "archive/objects/32/32b333264af7448ed4d59718a27a57a45e065340bcdfdcaead893409775eca98.html",
+      "sha256": "32b333264af7448ed4d59718a27a57a45e065340bcdfdcaead893409775eca98",
+      "status": "初回",
+      "title": "「たばこ税法取扱通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/tabako/kaisei/121012/01.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf998414d597d31818782866b206ee18f8e775ce1a570e085b7e7631be27ccfe.html",
+      "sha256": "cf998414d597d31818782866b206ee18f8e775ce1a570e085b7e7631be27ccfe",
+      "status": "初回",
+      "title": "「揮発油税法基本通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kaisei/090331/index.htm"
+    },
+    {
+      "file": "archive/objects/a4/a4a0983483cc3b8a9f245ba9c5c80d0c75178cc4d7ee4e6223047c5652e9c89d.html",
+      "sha256": "a4a0983483cc3b8a9f245ba9c5c80d0c75178cc4d7ee4e6223047c5652e9c89d",
+      "status": "初回",
+      "title": "「揮発油税法基本通達」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kaisei/080501/indexKihatsu.htm"
+    },
+    {
+      "file": "archive/objects/a3/a34da198fb051b7ea24a8bd52e8637aa820eca609ac03845922951151428566a.html",
+      "sha256": "a34da198fb051b7ea24a8bd52e8637aa820eca609ac03845922951151428566a",
+      "status": "初回",
+      "title": "「印紙税法基本通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kaisei/060428/indexKihatu.htm"
+    },
+    {
+      "file": "archive/objects/18/18c19ef0c09652a290fe2d82467838c52f0f06f94288faeeaf131eb0ebb2b2e8.html",
+      "sha256": "18c19ef0c09652a290fe2d82467838c52f0f06f94288faeeaf131eb0ebb2b2e8",
+      "status": "初回",
+      "title": "消費税法基本通達等の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kaisei/060301/060301kihatu.htm"
+    },
+    {
+      "file": "archive/objects/33/339cd731230b73d7bbdf129002b2343238252f096eb276d7d0c3d68241481947.html",
+      "sha256": "339cd731230b73d7bbdf129002b2343238252f096eb276d7d0c3d68241481947",
+      "status": "初回",
+      "title": "「租税特別措置法（間接諸税関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kaisei/020331/01.htm"
+    },
+    {
+      "file": "archive/objects/a5/a574f0db585ad0edc31e67e3992a497052ebc5020563259c4ade3f67b6fd7aa4.html",
+      "sha256": "a574f0db585ad0edc31e67e3992a497052ebc5020563259c4ade3f67b6fd7aa4",
+      "status": "初回",
+      "title": "「たばこ税法取扱通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kihatsu/kaisei/010330/01.htm"
+    },
+    {
+      "file": "archive/objects/07/073d9b919547b753f64851e3c120a69d08e4fb5b3b9aa1f93742c282318317c6.html",
+      "sha256": "073d9b919547b753f64851e3c120a69d08e4fb5b3b9aa1f93742c282318317c6",
+      "status": "初回",
+      "title": "1 第1条《趣旨》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kokuki/03.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c76618b3420026abfc5f0b047beb18aecf25217b5f1299f9bcda15780635d45.html",
+      "sha256": "4c76618b3420026abfc5f0b047beb18aecf25217b5f1299f9bcda15780635d45",
+      "status": "初回",
+      "title": "4　第5条《納税義務者》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kokuki/04.htm"
+    },
+    {
+      "file": "archive/objects/25/254b963f3bdae0fd2d78ed1b3a70236fe739bc9b3f2d5e82add9e0f81fe1c804.html",
+      "sha256": "254b963f3bdae0fd2d78ed1b3a70236fe739bc9b3f2d5e82add9e0f81fe1c804",
+      "status": "初回",
+      "title": "7　第9条《納税地》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kokuki/05.htm"
+    },
+    {
+      "file": "archive/objects/a7/a750560ad1c7f8f2503197fab9a99990cdf73f8c21dbdd68a69f252121f1bcbe.html",
+      "sha256": "a750560ad1c7f8f2503197fab9a99990cdf73f8c21dbdd68a69f252121f1bcbe",
+      "status": "初回",
+      "title": "9 第12条《取卸しの場合の航空機燃料税の控除等》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kokuki/06.htm"
+    },
+    {
+      "file": "archive/objects/98/98b5d350873ed30e11a287b5203ce3c06e37345de9aefc1f68e648e4a381b138.html",
+      "sha256": "98b5d350873ed30e11a287b5203ce3c06e37345de9aefc1f68e648e4a381b138",
+      "status": "初回",
+      "title": "12　附則第3条《暫定的非課税等》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/kokuki/07.htm"
+    },
+    {
+      "file": "archive/objects/5d/5dda48b8847fd6c99133beb78fc919bd3ddff0f27128b8c6086981de8e2fcba9.pdf",
+      "sha256": "5dda48b8847fd6c99133beb78fc919bd3ddff0f27128b8c6086981de8e2fcba9",
+      "status": "初回",
+      "title": "L.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2206xx/pdf/L.pdf"
+    },
+    {
+      "file": "archive/objects/81/81b66c24b9538c9325e419f067ed6e0891f4bdb46b2118d75b1a14ede28c4df6.html",
+      "sha256": "81b66c24b9538c9325e419f067ed6e0891f4bdb46b2118d75b1a14ede28c4df6",
+      "status": "初回",
+      "title": "連結納税基本通達の制定について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/renketsu/zenbun/01.htm"
+    }
+  ],
+  "total": 7909
+}

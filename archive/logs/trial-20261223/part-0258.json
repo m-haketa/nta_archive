@@ -1,0 +1,146 @@
+{
+  "pending": 3110,
+  "results": [
+    {
+      "file": "archive/objects/b8/b8eb12fccdf5e29d83434b1e0f3a474c220337f027ced3520d6bf2c4a357ad9b.html",
+      "sha256": "b8eb12fccdf5e29d83434b1e0f3a474c220337f027ced3520d6bf2c4a357ad9b",
+      "status": "初回",
+      "title": "法第95条の2《国外転出をする場合の譲渡所得等の特例に係る外国税額控除の特例》関係　/　所得税基本通達｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/02-2.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d05b86c824cf4701de42bf8984ea97b87f3c50603e2620a3eb289c5599410cb.html",
+      "sha256": "2d05b86c824cf4701de42bf8984ea97b87f3c50603e2620a3eb289c5599410cb",
+      "status": "初回",
+      "title": "法第104条《予定納税額の納付》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/18/01.htm"
+    },
+    {
+      "file": "archive/objects/82/821775b26aea497aa15deae4a51b6dbfcc69571ecd0de74bcb4d7f36d7b6d293.html",
+      "sha256": "821775b26aea497aa15deae4a51b6dbfcc69571ecd0de74bcb4d7f36d7b6d293",
+      "status": "初回",
+      "title": "法第111条《予定納税額の減額の承認の申請》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/18/02.htm"
+    },
+    {
+      "file": "archive/objects/9e/9e7dbd6d0d4d691416185063a37bf2e016439a7d4af45d68c00fc0a7861f14e2.html",
+      "sha256": "9e7dbd6d0d4d691416185063a37bf2e016439a7d4af45d68c00fc0a7861f14e2",
+      "status": "初回",
+      "title": "法第120条《確定所得申告》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/01.htm"
+    },
+    {
+      "file": "archive/objects/a9/a9a3b2a8f9de88eb0c5c89d3e7d89307d9ff02b5473a543a919058adfda715a4.html",
+      "sha256": "a9a3b2a8f9de88eb0c5c89d3e7d89307d9ff02b5473a543a919058adfda715a4",
+      "status": "初回",
+      "title": "法第122条《還付等を受けるための申告》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/02.htm"
+    },
+    {
+      "file": "archive/objects/c6/c69de89e6485808497abdf79307a94c80962a1e04e835e840b08404f538cdad2.html",
+      "sha256": "c69de89e6485808497abdf79307a94c80962a1e04e835e840b08404f538cdad2",
+      "status": "初回",
+      "title": "法第137条の2《国外転出をする場合の譲渡所得等の特例の適用がある場合の納税猶予》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/02-2.htm"
+    },
+    {
+      "file": "archive/objects/22/2216cf2898a955692b8cf355f5dc0b1a38dc84d7cbf0ae8358bf7c2937bb845d.html",
+      "sha256": "2216cf2898a955692b8cf355f5dc0b1a38dc84d7cbf0ae8358bf7c2937bb845d",
+      "status": "初回",
+      "title": "法第137条の3《贈与等により非居住者に資産が移転した場合の譲渡所得等の特例の適用がある場合の納税猶予》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/02-3.htm"
+    },
+    {
+      "file": "archive/objects/09/096ae07ac0983fe33c0561f2ce6bdd1431cb2395f145b24c36b77c34aae95656.html",
+      "sha256": "096ae07ac0983fe33c0561f2ce6bdd1431cb2395f145b24c36b77c34aae95656",
+      "status": "初回",
+      "title": "法第143条《青色申告》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/20/01.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecc2eb5da4af5a0ae5bf93933d79ae412884647e37d084aaa5606155e4b9f84e.html",
+      "sha256": "ecc2eb5da4af5a0ae5bf93933d79ae412884647e37d084aaa5606155e4b9f84e",
+      "status": "初回",
+      "title": "法第151条の6《遺産分割等があった場合の修正申告の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/20/02.htm"
+    },
+    {
+      "file": "archive/objects/00/00af37ec6eb243ccf7e53e4fa294fe91dcae216beac2db1c30b75a198cedd591.html",
+      "sha256": "00af37ec6eb243ccf7e53e4fa294fe91dcae216beac2db1c30b75a198cedd591",
+      "status": "初回",
+      "title": "法第152条《各種所得の金額に異動を生じた場合の更正の請求の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/21/01.htm"
+    },
+    {
+      "file": "archive/objects/63/632428da60c7d9070c716c9c8e2705e6bdfe1abbd70a5e645af72f104253b293.html",
+      "sha256": "632428da60c7d9070c716c9c8e2705e6bdfe1abbd70a5e645af72f104253b293",
+      "status": "初回",
+      "title": "法第153条の6《国外転出をした者が外国所得税を納付する場合の更正の請求の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/21/02.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbf2e3416fa82df9554d6d9622838dde1a204ea1510d3f2ed17c47d84e68c83d.html",
+      "sha256": "fbf2e3416fa82df9554d6d9622838dde1a204ea1510d3f2ed17c47d84e68c83d",
+      "status": "初回",
+      "title": "〔恒久的施設〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/01.htm"
+    },
+    {
+      "file": "archive/objects/e7/e736e6d44931a69dca6823594b11eb2ad9d61742fba26150e6f2e02bd1e48846.html",
+      "sha256": "e736e6d44931a69dca6823594b11eb2ad9d61742fba26150e6f2e02bd1e48846",
+      "status": "初回",
+      "title": "〔人的役務の提供事業の対価（第6号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/02.htm"
+    },
+    {
+      "file": "archive/objects/d4/d41cda3c93ace63e9938532d13763edb38c4b3585f2f4e2beac1dc1fa321f5ec.html",
+      "sha256": "d41cda3c93ace63e9938532d13763edb38c4b3585f2f4e2beac1dc1fa321f5ec",
+      "status": "初回",
+      "title": "〔不動産の賃貸料等（第7号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/03.htm"
+    },
+    {
+      "file": "archive/objects/99/99bbfca836c4d36ec6b628f21e1a0ccca44a8404536b248a61c0b28d159945c9.html",
+      "sha256": "99bbfca836c4d36ec6b628f21e1a0ccca44a8404536b248a61c0b28d159945c9",
+      "status": "初回",
+      "title": "〔使用料等の所得（第11号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/04.htm"
+    },
+    {
+      "file": "archive/objects/85/857742738069f7baf35e82e7b4fbf0f0208d588c9ccc569673365dda018350ba.html",
+      "sha256": "857742738069f7baf35e82e7b4fbf0f0208d588c9ccc569673365dda018350ba",
+      "status": "初回",
+      "title": "〔給与、報酬又は年金（第12号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/05.htm"
+    },
+    {
+      "file": "archive/objects/98/98b0b2d18f5ffce4e1fd9bb58dcbd66377ace43eaf355feb7abda3fdad3644bc.html",
+      "sha256": "98b0b2d18f5ffce4e1fd9bb58dcbd66377ace43eaf355feb7abda3fdad3644bc",
+      "status": "初回",
+      "title": "法第164条《非居住者に対する課税の方法》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/23/01.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7082384a0572f3766920c5f455d996118454a7ee6e08dac7913fc893c047d09.html",
+      "sha256": "d7082384a0572f3766920c5f455d996118454a7ee6e08dac7913fc893c047d09",
+      "status": "初回",
+      "title": "法第165条《総合課税に係る所得税の課税標準、税額等の計算》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/24/01.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8b64dfdc6edb528abaa799c26aa80a6cb9e388e823b9cfcb58eb2d8beac5a63.html",
+      "sha256": "e8b64dfdc6edb528abaa799c26aa80a6cb9e388e823b9cfcb58eb2d8beac5a63",
+      "status": "初回",
+      "title": "法第174条《内国法人に係る所得税の課税標準》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/26/01.htm"
+    },
+    {
+      "file": "archive/objects/e9/e98ca02ddd9ac5e6212359a0f632a9f99e56a0964bd06473b0b985523081d370.html",
+      "sha256": "e98ca02ddd9ac5e6212359a0f632a9f99e56a0964bd06473b0b985523081d370",
+      "status": "初回",
+      "title": "法第178条《外国法人に係る所得税の課税標準》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/27/01.htm"
+    }
+  ],
+  "total": 8289
+}

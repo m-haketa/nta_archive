@@ -1,0 +1,146 @@
+{
+  "pending": 3086,
+  "results": [
+    {
+      "file": "archive/objects/19/19e44ba6208718f7475c97f4a0c571e4b85d55a10d00eeed76e195f10a48d88c.html",
+      "sha256": "19e44ba6208718f7475c97f4a0c571e4b85d55a10d00eeed76e195f10a48d88c",
+      "status": "初回",
+      "title": "第10款　倉庫業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_10.htm"
+    },
+    {
+      "file": "archive/objects/0d/0dcae0b0c01328a3220f9b382d87682dcec21bb5c150bb9edc38af1642c5aadc.html",
+      "sha256": "0dcae0b0c01328a3220f9b382d87682dcec21bb5c150bb9edc38af1642c5aadc",
+      "status": "初回",
+      "title": "第11款　請負業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_11.htm"
+    },
+    {
+      "file": "archive/objects/38/384eb2b9cecbb799b8eb5fc57dd667afa976a557be5b5aba7cd0e535782bd901.html",
+      "sha256": "384eb2b9cecbb799b8eb5fc57dd667afa976a557be5b5aba7cd0e535782bd901",
+      "status": "初回",
+      "title": "第12款　印刷業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_12.htm"
+    },
+    {
+      "file": "archive/objects/f7/f7d20b3fa92e56db0db32d5fb125607fdbdeab3bc4a319c57ed280df3d929ea6.html",
+      "sha256": "f7d20b3fa92e56db0db32d5fb125607fdbdeab3bc4a319c57ed280df3d929ea6",
+      "status": "初回",
+      "title": "第13款　出版業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_13.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4011e971d2145473c499aeb48492728c50bffdbaefef29bfd199aa05e83adbe.html",
+      "sha256": "c4011e971d2145473c499aeb48492728c50bffdbaefef29bfd199aa05e83adbe",
+      "status": "初回",
+      "title": "第14款　写真業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_14.htm"
+    },
+    {
+      "file": "archive/objects/f7/f77f72c32b2edc45c06f0943f445fe3446616c9169a3519095431c9680d5d97c.html",
+      "sha256": "f77f72c32b2edc45c06f0943f445fe3446616c9169a3519095431c9680d5d97c",
+      "status": "初回",
+      "title": "第15款　席貸業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_15.htm"
+    },
+    {
+      "file": "archive/objects/25/25715253d15d87381b4e47d65ae8fbd5fc1e541c41c7b90d4b1c9ff10461116b.html",
+      "sha256": "25715253d15d87381b4e47d65ae8fbd5fc1e541c41c7b90d4b1c9ff10461116b",
+      "status": "初回",
+      "title": "第16款　旅館業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_16.htm"
+    },
+    {
+      "file": "archive/objects/50/507de67fcad54125b5b45039c1dc0f1d10cd1f3b79eea49646466dbbfd4887d5.html",
+      "sha256": "507de67fcad54125b5b45039c1dc0f1d10cd1f3b79eea49646466dbbfd4887d5",
+      "status": "初回",
+      "title": "第17款　飲食店業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_17.htm"
+    },
+    {
+      "file": "archive/objects/74/74cc7641a34df9aa37fec2ab1e0b6a4322335677565027ee2114cea5ec8ba0c2.html",
+      "sha256": "74cc7641a34df9aa37fec2ab1e0b6a4322335677565027ee2114cea5ec8ba0c2",
+      "status": "初回",
+      "title": "第18款　周旋業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_18.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b324c67761e52ce4080ef8c6dbf304466b6a1dddbc1f175a1ddc5cdac24d737.html",
+      "sha256": "0b324c67761e52ce4080ef8c6dbf304466b6a1dddbc1f175a1ddc5cdac24d737",
+      "status": "初回",
+      "title": "第19款　代理業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_19.htm"
+    },
+    {
+      "file": "archive/objects/29/29a265175f9f0b3014be8fcb1a9b27a09200e9b46eb299a00ac2d17ef1edd674.html",
+      "sha256": "29a265175f9f0b3014be8fcb1a9b27a09200e9b46eb299a00ac2d17ef1edd674",
+      "status": "初回",
+      "title": "第20款　仲立業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_20.htm"
+    },
+    {
+      "file": "archive/objects/a6/a6491edbc139d16acc0816b65d0aef58214a4cd9939bb0a6945097738ea7d91e.html",
+      "sha256": "a6491edbc139d16acc0816b65d0aef58214a4cd9939bb0a6945097738ea7d91e",
+      "status": "初回",
+      "title": "第21款　問屋業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_21.htm"
+    },
+    {
+      "file": "archive/objects/1b/1be78c9a951a62ce7665021f69bcc782c10cd37466e6479fe291064fa15cab68.html",
+      "sha256": "1be78c9a951a62ce7665021f69bcc782c10cd37466e6479fe291064fa15cab68",
+      "status": "初回",
+      "title": "第22款　鉱業及び土石採取業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_22.htm"
+    },
+    {
+      "file": "archive/objects/f7/f70873cc4e31fcbe51c2bbafd572f0bd940641163cf86018e9075102fc97acde.html",
+      "sha256": "f70873cc4e31fcbe51c2bbafd572f0bd940641163cf86018e9075102fc97acde",
+      "status": "初回",
+      "title": "第23款　浴場業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_23.htm"
+    },
+    {
+      "file": "archive/objects/83/83f29505c4dedd6a322ef5193f141721052eeda4eabd75566b0e61a43f8c7e83.html",
+      "sha256": "83f29505c4dedd6a322ef5193f141721052eeda4eabd75566b0e61a43f8c7e83",
+      "status": "初回",
+      "title": "第24款　理容業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_24.htm"
+    },
+    {
+      "file": "archive/objects/e4/e40781fd6e2839fc96ae4e57e794ff67f6441f3fe6fd81cc5d8d0b35a81b4cde.html",
+      "sha256": "e40781fd6e2839fc96ae4e57e794ff67f6441f3fe6fd81cc5d8d0b35a81b4cde",
+      "status": "初回",
+      "title": "第25款　美容業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_25.htm"
+    },
+    {
+      "file": "archive/objects/d8/d8d8b85f79e33d889f64e2707bfce24adf3a1f69c5047edccf23f60930143cee.html",
+      "sha256": "d8d8b85f79e33d889f64e2707bfce24adf3a1f69c5047edccf23f60930143cee",
+      "status": "初回",
+      "title": "第26款　興行業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_26.htm"
+    },
+    {
+      "file": "archive/objects/4a/4a64c6e14d6e139a929290bbcd6cf034bfe77b03b2d1cf01bc31fbb7c0c165b8.html",
+      "sha256": "4a64c6e14d6e139a929290bbcd6cf034bfe77b03b2d1cf01bc31fbb7c0c165b8",
+      "status": "初回",
+      "title": "第27款　遊技所業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_27.htm"
+    },
+    {
+      "file": "archive/objects/60/6017553308822fb2366b6417271c0794747134de8a299a5fd0a7327828ac0ddc.html",
+      "sha256": "6017553308822fb2366b6417271c0794747134de8a299a5fd0a7327828ac0ddc",
+      "status": "初回",
+      "title": "第28款　遊覧所業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_28.htm"
+    },
+    {
+      "file": "archive/objects/c8/c81ac0bc21c1594440f2e45352d50dd332462a733e3a0dacf63a8390aa9fdf26.html",
+      "sha256": "c81ac0bc21c1594440f2e45352d50dd332462a733e3a0dacf63a8390aa9fdf26",
+      "status": "初回",
+      "title": "第29款　医療保健業｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/15/15_01_29.htm"
+    }
+  ],
+  "total": 7450
+}

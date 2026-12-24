@@ -1,0 +1,146 @@
+{
+  "pending": 2842,
+  "results": [
+    {
+      "file": "archive/objects/bf/bf18b4faec9b30404d5f076ac6fef7b61d4ecc419e58fffdccefb1ae58dc4f5e.html",
+      "sha256": "bf18b4faec9b30404d5f076ac6fef7b61d4ecc419e58fffdccefb1ae58dc4f5e",
+      "status": "初回",
+      "title": "宅地の評価単位｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/01.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba5db1067e9061dc5bf7c281377f124bf74b03b6ce9d6e832bd126e02fa25aa4.html",
+      "sha256": "ba5db1067e9061dc5bf7c281377f124bf74b03b6ce9d6e832bd126e02fa25aa4",
+      "status": "初回",
+      "title": "宅地の評価単位−自用地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/02.htm"
+    },
+    {
+      "file": "archive/objects/18/189459912a996a887b6d48f17c1baa8d8797ef35c85b8857bf34b5e2d02336ba.html",
+      "sha256": "189459912a996a887b6d48f17c1baa8d8797ef35c85b8857bf34b5e2d02336ba",
+      "status": "初回",
+      "title": "宅地の評価単位−自用地と自用地以外の宅地が連接している場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/03.htm"
+    },
+    {
+      "file": "archive/objects/a2/a247a361d4ade5c66736b6e7978b020977c80c7a2f5161708bb204556a6b87ef.html",
+      "sha256": "a247a361d4ade5c66736b6e7978b020977c80c7a2f5161708bb204556a6b87ef",
+      "status": "初回",
+      "title": "宅地の評価単位−使用貸借｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/04.htm"
+    },
+    {
+      "file": "archive/objects/a7/a794c4384a4855d97f4b50dbf5e9b6bec762fa60f8d8c642329fa9bd81aec8be.html",
+      "sha256": "a794c4384a4855d97f4b50dbf5e9b6bec762fa60f8d8c642329fa9bd81aec8be",
+      "status": "初回",
+      "title": "宅地の評価単位−貸宅地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/05.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a1c4b663e975bce991d05e1342ee07ab87cfcb46822fe52c0e95fe6da9a0e79.html",
+      "sha256": "6a1c4b663e975bce991d05e1342ee07ab87cfcb46822fe52c0e95fe6da9a0e79",
+      "status": "初回",
+      "title": "宅地の評価単位−借地権｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/06.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c5f2ad39a18f903fc902d558e79ffca70587d902110fc14b4bd396d5712b649.html",
+      "sha256": "9c5f2ad39a18f903fc902d558e79ffca70587d902110fc14b4bd396d5712b649",
+      "status": "初回",
+      "title": "宅地の評価単位−地目の異なる土地が一体として利用されている場合(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/07.htm"
+    },
+    {
+      "file": "archive/objects/a2/a28f2845b53e7a194db63c78649c26bab7182815edad03b3d3a46c326a606a5a.html",
+      "sha256": "a28f2845b53e7a194db63c78649c26bab7182815edad03b3d3a46c326a606a5a",
+      "status": "初回",
+      "title": "宅地の評価単位−自用地と借地権｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/08.htm"
+    },
+    {
+      "file": "archive/objects/2a/2a7e83d8e170a6ff20beb5298d6fb6620bd737eee201591013209729db018461.html",
+      "sha256": "2a7e83d8e170a6ff20beb5298d6fb6620bd737eee201591013209729db018461",
+      "status": "初回",
+      "title": "宅地の評価単位−地目の異なる土地が一体として利用されている場合(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/09.htm"
+    },
+    {
+      "file": "archive/objects/a7/a75e5e1d9ca30d971c05947bb1d45caae4e101b9d2f74fc225f9151e60a177bd.html",
+      "sha256": "a75e5e1d9ca30d971c05947bb1d45caae4e101b9d2f74fc225f9151e60a177bd",
+      "status": "初回",
+      "title": "宅地の評価単位−不合理分割(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/10.htm"
+    },
+    {
+      "file": "archive/objects/1a/1a40db21f61fa7310d6fc1e7da46d0da4e1741aae80dc9520ec03845e8119331.html",
+      "sha256": "1a40db21f61fa7310d6fc1e7da46d0da4e1741aae80dc9520ec03845e8119331",
+      "status": "初回",
+      "title": "宅地の評価単位−不合理分割(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/11.htm"
+    },
+    {
+      "file": "archive/objects/09/098d621c6da13abfd722cf0566ace9c3937187ff4990a4af1d7b846137e56907.html",
+      "sha256": "098d621c6da13abfd722cf0566ace9c3937187ff4990a4af1d7b846137e56907",
+      "status": "初回",
+      "title": "宅地の評価単位−貸宅地と貸家建付地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/12.htm"
+    },
+    {
+      "file": "archive/objects/59/59069a675cf0e4319d8d03a020e371f1f6e763eb3ad00cbe0a853a40278d28e1.html",
+      "sha256": "59069a675cf0e4319d8d03a020e371f1f6e763eb3ad00cbe0a853a40278d28e1",
+      "status": "初回",
+      "title": "宅地の評価単位−共同ビルの敷地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/13.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb218e360086ed83e7dd438e9aca9894a55bdd873ab5cdd6470caa4f985a0d3e.html",
+      "sha256": "bb218e360086ed83e7dd438e9aca9894a55bdd873ab5cdd6470caa4f985a0d3e",
+      "status": "初回",
+      "title": "正面路線の判定(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/01.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad2051bd6a3e0c523995be9f88cf5413c0db46d6347c76d63ab6e6cd3f8779fb.html",
+      "sha256": "ad2051bd6a3e0c523995be9f88cf5413c0db46d6347c76d63ab6e6cd3f8779fb",
+      "status": "初回",
+      "title": "正面路線の判定(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/02.htm"
+    },
+    {
+      "file": "archive/objects/69/69e5aa8e597cf4682e688d082b78ff5fb169c1c7e694db465a94130c41f74e8c.html",
+      "sha256": "69e5aa8e597cf4682e688d082b78ff5fb169c1c7e694db465a94130c41f74e8c",
+      "status": "初回",
+      "title": "地区の異なる2以上の路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/03.htm"
+    },
+    {
+      "file": "archive/objects/81/81222bf51e0d4fe6da64f4c99459de843f893c2ba0b87102ea7ced8cb9d82164.html",
+      "sha256": "81222bf51e0d4fe6da64f4c99459de843f893c2ba0b87102ea7ced8cb9d82164",
+      "status": "初回",
+      "title": "側方路線影響加算又は二方路線影響加算と間口狭小補正との関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/04.htm"
+    },
+    {
+      "file": "archive/objects/e4/e4ede44bff93ac5f8d3c6abe7ec37e5d277feab620d62befee4ef58e0ca3e553.html",
+      "sha256": "e4ede44bff93ac5f8d3c6abe7ec37e5d277feab620d62befee4ef58e0ca3e553",
+      "status": "初回",
+      "title": "側方路線に宅地の一部が接している場合の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/05.htm"
+    },
+    {
+      "file": "archive/objects/5b/5bb40adfb0c5ad1d70c779d50221800c3cd7812ae1fa6d618c3b59b6b330baa2.html",
+      "sha256": "5bb40adfb0c5ad1d70c779d50221800c3cd7812ae1fa6d618c3b59b6b330baa2",
+      "status": "初回",
+      "title": "三方又は四方が路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/06.htm"
+    },
+    {
+      "file": "archive/objects/c7/c7a0cf94910cf00da9b842ad1a79302b887223aa1d4cbd00abd93ca3e3b5ea8f.html",
+      "sha256": "c7a0cf94910cf00da9b842ad1a79302b887223aa1d4cbd00abd93ca3e3b5ea8f",
+      "status": "初回",
+      "title": "路線価の高い路線の影響を受ける度合いが著しく少ない場合の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/07.htm"
+    }
+  ],
+  "total": 4149
+}

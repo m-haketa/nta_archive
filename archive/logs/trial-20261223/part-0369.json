@@ -1,0 +1,146 @@
+{
+  "pending": 4751,
+  "results": [
+    {
+      "file": "archive/objects/06/06dd03ed439c6d45f3c081ddc5ef4b40a4390c119cbb3fe23e8b5d9551d71cf7.pdf",
+      "sha256": "06dd03ed439c6d45f3c081ddc5ef4b40a4390c119cbb3fe23e8b5d9551d71cf7",
+      "status": "初回",
+      "title": "0_1.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/070913/pdf/0_1.pdf"
+    },
+    {
+      "file": "archive/objects/98/988f1739f202960b18aeb660060392470f9b065e8a1cc996311a8784cecc9d73.pdf",
+      "sha256": "988f1739f202960b18aeb660060392470f9b065e8a1cc996311a8784cecc9d73",
+      "status": "初回",
+      "title": "0_2.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/070913/pdf/0_2.pdf"
+    },
+    {
+      "file": "archive/objects/40/40e634744e57d112b73446583d128f42417a805d5248bac821b7b2f96cb7d629.pdf",
+      "sha256": "40e634744e57d112b73446583d128f42417a805d5248bac821b7b2f96cb7d629",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/060331/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/59/59d6c9e3d27670a4354444ceda300efafe7480546684e0be0c7d20b18f196910.pdf",
+      "sha256": "59d6c9e3d27670a4354444ceda300efafe7480546684e0be0c7d20b18f196910",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/060331/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/76/76934c1d2bbbca74b78711d549cdb91547fcf03a9d690cd6ca161688e940902d.pdf",
+      "sha256": "76934c1d2bbbca74b78711d549cdb91547fcf03a9d690cd6ca161688e940902d",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/010124/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a2/a2a5ddfe06e52b47c827624a748aa1d04aaa69a4f16061c2189c8bcd7b9f28eb.pdf",
+      "sha256": "a2a5ddfe06e52b47c827624a748aa1d04aaa69a4f16061c2189c8bcd7b9f28eb",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/20260626/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f4/f449a55a1d10f789d76fb4f914455be7f7e2007cc95c947b690988e4da762e8e.pdf",
+      "sha256": "f449a55a1d10f789d76fb4f914455be7f7e2007cc95c947b690988e4da762e8e",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/230627/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/03/03f5d03c7a499f737dbe06af9e2d93bd2a5afdb4673d0336f76240f662a8163a.pdf",
+      "sha256": "03f5d03c7a499f737dbe06af9e2d93bd2a5afdb4673d0336f76240f662a8163a",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/210624/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/1a/1ab1586f2c78cb1c4636560ded85b41d12bd3b5367a92409f76b9a7c751c701c.pdf",
+      "sha256": "1ab1586f2c78cb1c4636560ded85b41d12bd3b5367a92409f76b9a7c751c701c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/190627/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/78/78efa9c5bf57a08c98b0e698b8ae4484b68f97a034ac6defbf48f4807212bb6e.pdf",
+      "sha256": "78efa9c5bf57a08c98b0e698b8ae4484b68f97a034ac6defbf48f4807212bb6e",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/180712/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d6/d650bd993fbf6202927be4e1a279adf6364cdf16acc2a86cd2990876fa128856.pdf",
+      "sha256": "d650bd993fbf6202927be4e1a279adf6364cdf16acc2a86cd2990876fa128856",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/170703_2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c0b440952bdf8fed41d373479f92e191c1e75cb40eb60b6c000c3328924f8741.pdf",
+      "sha256": "c0b440952bdf8fed41d373479f92e191c1e75cb40eb60b6c000c3328924f8741",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/160701/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e1ffea84f8887c141c51b90ee5fa74842106a7c5e8be6b1163dbd351615be4e1.pdf",
+      "sha256": "e1ffea84f8887c141c51b90ee5fa74842106a7c5e8be6b1163dbd351615be4e1",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/150703/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f6/f6058214c4169aa3b417f74fc22530f3967f7259b4e55bfe844b5362bff71a50.pdf",
+      "sha256": "f6058214c4169aa3b417f74fc22530f3967f7259b4e55bfe844b5362bff71a50",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/130701_1/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a2/a2c16a14f305b6395dc1421956bfffef868166a14d21a822d9c598f53912b8e6.pdf",
+      "sha256": "a2c16a14f305b6395dc1421956bfffef868166a14d21a822d9c598f53912b8e6",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/100623/01.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d0c7096b8144fc8fecbf5b0e2f71d35be8dbafc6602ca7cfd172dc3bbb3c28c3.pdf",
+      "sha256": "d0c7096b8144fc8fecbf5b0e2f71d35be8dbafc6602ca7cfd172dc3bbb3c28c3",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/260629_1/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/44/44b3a4f8131a08d8b82079d1275deb2ce1414a1dd52c5607ca18fbcace296b3c.pdf",
+      "sha256": "44b3a4f8131a08d8b82079d1275deb2ce1414a1dd52c5607ca18fbcace296b3c",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/230630_2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b2/b2a6388db05de8abcbfcd3c479fa3e6b9acd1a637827fb970a9a44345893bee6.pdf",
+      "sha256": "b2a6388db05de8abcbfcd3c479fa3e6b9acd1a637827fb970a9a44345893bee6",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/2106xx_2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/46/46abac3beed16e1181e2a8bf8ac857c73e500eba8d22d16b035518a621c081e7.pdf",
+      "sha256": "46abac3beed16e1181e2a8bf8ac857c73e500eba8d22d16b035518a621c081e7",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/201019_2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/51/51eaf27490de1a291ac8425ccba5b8379e9c3e494cc20576b894058f80f529a3.pdf",
+      "sha256": "51eaf27490de1a291ac8425ccba5b8379e9c3e494cc20576b894058f80f529a3",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/190331_2/pdf/01.pdf"
+    }
+  ],
+  "total": 12107
+}

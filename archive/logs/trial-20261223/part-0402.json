@@ -1,0 +1,146 @@
+{
+  "pending": 4510,
+  "results": [
+    {
+      "file": "archive/objects/40/40df9b1a612501462a321d2ea13f6b9b5461ab3876bcd7c016443a23a7b6a665.pdf",
+      "sha256": "40df9b1a612501462a321d2ea13f6b9b5461ab3876bcd7c016443a23a7b6a665",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/180206/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/82/82d4b56dd9a96cfe2a6d9d64cec9809ac6fc9c6367dc30f2f10f5eea5982ee26.pdf",
+      "sha256": "82d4b56dd9a96cfe2a6d9d64cec9809ac6fc9c6367dc30f2f10f5eea5982ee26",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/171222/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/83/83f73409242abe12844b85b43764680ab7c69748ef173e2947b4833eca495131.pdf",
+      "sha256": "83f73409242abe12844b85b43764680ab7c69748ef173e2947b4833eca495131",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/171222/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5acd4907b0c15c10b8d6231cda3308fcfec4f3b175e56aec66cd10f97064aa67.pdf",
+      "sha256": "5acd4907b0c15c10b8d6231cda3308fcfec4f3b175e56aec66cd10f97064aa67",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/170929/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/99/993711065c2c0ab611ba9a10aad03b9e0dcf0fe41e2d92e7ef15f5690a6f9624.pdf",
+      "sha256": "993711065c2c0ab611ba9a10aad03b9e0dcf0fe41e2d92e7ef15f5690a6f9624",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/170929/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/67/67f2d8d495140f0dcae6656500e2f25c9a0bef1eb21c376f5f726f1419b0f6c7.pdf",
+      "sha256": "67f2d8d495140f0dcae6656500e2f25c9a0bef1eb21c376f5f726f1419b0f6c7",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/170922/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/6d/6db2296ffee2c05ef3361357dc090d8298f37d83dfe9555111bccc5205e08b00.pdf",
+      "sha256": "6db2296ffee2c05ef3361357dc090d8298f37d83dfe9555111bccc5205e08b00",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/170922/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/5d/5d9930ec9b36f827f3fb73611cd59a8d38d4eb964a8d95a58e72ca2a57e4a672.pdf",
+      "sha256": "5d9930ec9b36f827f3fb73611cd59a8d38d4eb964a8d95a58e72ca2a57e4a672",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/170401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/2e/2ef30de1631aee3127d3a92c6003e392f8489df8b6616e2581a4ef6c1aa6116c.pdf",
+      "sha256": "2ef30de1631aee3127d3a92c6003e392f8489df8b6616e2581a4ef6c1aa6116c",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/170401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/90/90e2d2f23f8983bc994a96528af65f892927ee0ca4a8a596e715f6f5f1f3af08.pdf",
+      "sha256": "90e2d2f23f8983bc994a96528af65f892927ee0ca4a8a596e715f6f5f1f3af08",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/160816/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/67/67006b704a2820bc476a8100d3672b3f860b9766124f629db2e15c0370351502.pdf",
+      "sha256": "67006b704a2820bc476a8100d3672b3f860b9766124f629db2e15c0370351502",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/160816/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/6e/6e903492fffbd0ba567d48f001dbf09406005542a1f4560b98045280093c98b2.pdf",
+      "sha256": "6e903492fffbd0ba567d48f001dbf09406005542a1f4560b98045280093c98b2",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/160401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f947f8e602e2572f361fc74d60e583c8e2c2a717b7fcc9a6b30d5303a5fe493c.pdf",
+      "sha256": "f947f8e602e2572f361fc74d60e583c8e2c2a717b7fcc9a6b30d5303a5fe493c",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/160401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/89/8926bf7669cc5e2ef8cb892db7948d29ef9dfcd65448a8e2e62264393bbec2d8.pdf",
+      "sha256": "8926bf7669cc5e2ef8cb892db7948d29ef9dfcd65448a8e2e62264393bbec2d8",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/151030_2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/99/99deff42f2caa845dc3fc033c3006ce77045005414146e421381079686ce48ec.pdf",
+      "sha256": "99deff42f2caa845dc3fc033c3006ce77045005414146e421381079686ce48ec",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/151030_2/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/01/017c886d0e9343805737b2788ea72b7f393cea7eab27ac60c0ebc7d8146f54ae.pdf",
+      "sha256": "017c886d0e9343805737b2788ea72b7f393cea7eab27ac60c0ebc7d8146f54ae",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/151030/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/41/415883f140867b6268e581ec65b5768337f0d66753eb218b36d92f8c10cb3339.pdf",
+      "sha256": "415883f140867b6268e581ec65b5768337f0d66753eb218b36d92f8c10cb3339",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/151030/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/cd/cde85edfa25e2eed53d1ec33ba281c66b9e10464f4faab55a3f77da1cc4b9c21.pdf",
+      "sha256": "cde85edfa25e2eed53d1ec33ba281c66b9e10464f4faab55a3f77da1cc4b9c21",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/150622/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/75/75ed4ab0f3f3d2a6f70dd303de29ccd4573ff626d9f35824b73b64a99496d1ed.pdf",
+      "sha256": "75ed4ab0f3f3d2a6f70dd303de29ccd4573ff626d9f35824b73b64a99496d1ed",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/150622/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0e85adc66dac748ea4de277b434b53dc7aeec5878221e0a1b37e29a3c76bdbe7.pdf",
+      "sha256": "0e85adc66dac748ea4de277b434b53dc7aeec5878221e0a1b37e29a3c76bdbe7",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sake/kaisei/150130/pdf/01.pdf"
+    }
+  ],
+  "total": 12526
+}
