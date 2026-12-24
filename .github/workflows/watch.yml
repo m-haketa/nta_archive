@@ -1,0 +1,42 @@
+name: 国税庁の更新確認
+on:
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: nta-watch
+  cancel-in-progress: false
+
+jobs:
+  part1:
+    if: github.ref_name == github.event.repository.default_branch && vars.NTA_DAILY_ENABLED == 'true'
+    uses: ./.github/workflows/segment.yml
+    with:
+      last: false
+  part2:
+    needs: part1
+    if: needs.part1.outputs.pending == 'true'
+    uses: ./.github/workflows/segment.yml
+    with:
+      last: false
+  part3:
+    needs: part2
+    if: needs.part2.outputs.pending == 'true'
+    uses: ./.github/workflows/segment.yml
+    with:
+      last: false
+  part4:
+    needs: part3
+    if: needs.part3.outputs.pending == 'true'
+    uses: ./.github/workflows/segment.yml
+    with:
+      last: false
+  part5:
+    needs: part4
+    if: needs.part4.outputs.pending == 'true'
+    uses: ./.github/workflows/segment.yml
+    with:
+      last: true

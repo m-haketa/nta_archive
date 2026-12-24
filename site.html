@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国税庁資料アーカイブ｜非公式</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#182e45;font:14px/1.65 "Noto Sans CJK JP","Yu Gothic",sans-serif}header{background:#112f48;color:white}main,header div,footer{max-width:1216px;padding:0 32px;margin:auto}header div,nav,.line,.filter,.pages{display:flex;align-items:center;gap:14px}header div{height:72px}header b{font-size:19px;letter-spacing:.06em}header span{font-size:11px;border:1px solid #92a6b8;border-radius:4px;padding:1px 6px}a{color:#12665f;text-decoration:none}header a{margin-left:auto;color:white;font-size:13px}a:hover{text-decoration:underline}h1{font-size:29px;letter-spacing:.05em;margin:0}.line{justify-content:space-between;margin:32px 0 20px}small,.sub,footer{color:#556b7b;font-size:13px}section,aside,.card{background:white;border:1px solid #dce3e8;border-radius:10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:20px 0;margin-bottom:28px}.stats div{padding-left:28px;border-left:1px solid #e3e8eb}.stats div:first-child{border:0}.stats b{display:block;font:600 31px/1.25 Arial;margin-top:6px;letter-spacing:.01em}.stats b:after{content:'件';font:13px sans-serif;margin-left:7px}.stats div:nth-child(2){color:#087667}.stats div:last-child{color:#ab5424}.layout{display:grid;grid-template-columns:238px 1fr;align-items:start;gap:22px}aside{padding:17px 12px}h2{font-size:15px;margin:0 10px 12px}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #d7e0e6;border-radius:6px;padding:8px 12px;cursor:pointer}button:hover{background:#eef5f6}button:disabled{opacity:.4;cursor:default}aside button{border:none;display:flex;width:100%;justify-content:space-between;margin:2px 0;padding:10px}aside button.active{background:#e2f2ef;color:#07645a;font-weight:bold}aside span{font:13px/23px Arial}aside p{border-top:1px solid #e2e8ed;margin:14px 8px 0;padding-top:16px;font-size:12px;color:#587083}.filter{gap:9px;padding:20px 20px 14px}.filter label{flex:1;position:relative}.filter svg{position:absolute;left:12px;top:12px}input{cursor:text;width:100%;padding-left:39px;min-width:0}nav{padding:0 20px 15px;justify-content:space-between}nav button{font-size:12px;border:none;color:#096e65;padding:4px}.card{overflow:hidden;min-width:0}.row{display:grid;grid-template-columns:minmax(0,1fr) 76px 100px 63px;gap:10px;align-items:center;padding:15px 20px;border-top:1px solid #e5eaef}.head{background:#f1f5f8;font-size:12px;color:#536779;padding-block:9px}.name{border:0;text-align:left;padding:0;font-weight:600;font-size:14px;overflow-wrap:anywhere}.name:hover{background:none;color:#087667;text-decoration:underline}.path{font:12px/1.5 monospace;color:#647787;overflow-wrap:anywhere;margin-top:4px}.badge{font:bold 11px Arial;border-radius:4px;background:#e9f0fa;color:#35618c;padding:5px 8px;justify-self:start}.pdf{background:#fff0eb;color:#aa4a32}.status{font-size:12px}.status:before{content:"";display:inline-block;width:7px;height:7px;background:#219780;border-radius:50%;margin-right:6px}.bad:before{background:#ce702f}.row a{font-size:13px}.pages{justify-content:center;padding:17px;border-top:1px solid #e4e9ee}.pages button{font-size:12px}footer{margin:26px auto 50px}dialog{max-width:min(570px,94vw);border:0;border-radius:10px;padding:27px;color:inherit;overflow-wrap:anywhere}dialog::backdrop{background:#0e253969}dialog button{float:right}dialog h2{margin:12px 0}dialog code{font-size:12px}#empty{padding:30px;text-align:center}
+@media(max-width:800px){main,header div,footer{padding:0 14px}header b{font-size:15px}header div{gap:7px;height:60px}header a{font-size:11px}.line{display:block;margin:20px 0 12px}h1{font-size:23px}.stats{grid-template-columns:1fr 1fr;gap:14px 0;padding:15px 0;margin-bottom:14px}.stats div{padding-left:18px}.stats b{font-size:24px}.layout{display:block}aside{margin-bottom:12px;display:flex;overflow:auto;padding:6px}aside h2,aside p{display:none}aside button{width:auto;flex-shrink:0;gap:6px;padding:6px 9px;font-size:12px}.filter{flex-wrap:wrap;padding:12px}.filter label{flex-basis:100%}.filter select{flex:1;font-size:13px}.row{grid-template-columns:60px 1fr 58px;gap:7px;padding:12px}.row>div:first-child{grid-column:1/-1}.head{display:none}nav{padding:0 12px 9px}.pages{gap:8px}header svg{width:23px}header span{font-size:10px}}
+</style>
+<header><div><svg width="32" height="34" viewBox="0 0 32 34" fill="none" stroke="#64d6bf" stroke-width="2.4" stroke-linejoin="round"><path d="M2 10 16 3l14 7-14 7zM2 17l14 7 14-7M2 24l14 7 14-7"/></svg><b>国税庁資料アーカイブ</b><span>非公式</span><a href="https://www.nta.go.jp/law/index.htm" target="_blank" rel="noopener">国税庁サイト ↗</a></div></header>
+<main><div class="line"><h1>資料検索・変更履歴</h1><small id="date"></small></div>
+<section class="stats" id="stats"></section>
+<div class="layout"><aside id="groups"><h2>資料の分野</h2></aside>
+<div class="card"><div class="filter"><label><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#536779" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" aria-label="資料検索" placeholder="資料名・URLで検索"></label>
+<select id="type" aria-label="形式"><option value="">すべての形式</option><option>HTML</option><option>PDF</option></select>
+<select id="state" aria-label="状態"><option value="">すべての状態</option><option>初回</option><option>変更</option><option>変更なし</option><option>失敗</option><option>削除候補</option><option>除外</option></select></div>
+<nav><b id="total"></b><button id="clear">条件をクリア</button></nav>
+<div class="row head"><div>資料名・URL</div><div>形式</div><div>状態</div><div>出典</div></div>
+<div id="list"></div><div class="pages"><button id="prev">← 前へ</button><span id="page"></span><button id="next">次へ →</button></div></div></div></main>
+<footer>出典　<a href="https://www.nta.go.jp/">国税庁ホームページ</a>　｜　資料名から取得履歴を確認できます。初回は最初に取得した時点を示します。<br>当サイトは国税庁の公開情報を機械的に整理した非公式の記録です。最新の内容は原文をご確認ください。</footer>
+<dialog id="detail"><button onclick="this.parentElement.close()">閉じる</button><div id="info"></div></dialog>
+<script>
+const [updated,data]=__PAYLOAD__;
+const $=id=>document.getElementById(id),num=n=>n.toLocaleString('ja-JP'),esc=v=>v.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const rows=Object.entries(data).map(([u,[name,g,h,s]])=>({u,name,g,h,s,t:/\.pdf$/i.test(u)?'PDF':'HTML'}));
+const groups=['すべて','法令解釈通達','事務運営指針','告示','文書回答事例','質疑応答事例','その他'];
+const count=s=>rows.filter(r=>r.s===s).length;
+$('date').textContent='最終集計　'+updated.slice(0,16).replace('T',' ').replaceAll('-','/')+' JST';
+$('stats').innerHTML=['対象資料','取得成功','取得失敗','削除候補'].map((v,i)=>'<div>'+v+'<b>'+num([rows.length,rows.length-count('失敗')-count('削除候補')-count('除外'),count('失敗'),count('削除候補')][i])+'</b></div>').join('');
+let group=0,page=0,filtered=[];
+$('groups').insertAdjacentHTML('beforeend',groups.map((g,i)=>'<button onclick="group='+i+';search()">'+g+'<span>'+num(i?rows.filter(r=>r.g===g).length:rows.length)+'</span></button>').join('')+'<p>国税庁の法令等に関する資料を収録しています。原文は国税庁サイトで開きます。</p>');
+function search(){
+ page=0;let words=$('q').value.toLowerCase().trim().split(/\s+/);
+ filtered=rows.filter(r=>(!group||groups[group]===r.g)&&(!$('type').value||r.t===$('type').value)&&(!$('state').value||r.s===$('state').value)&&words.every(w=>(r.name+r.u).toLowerCase().includes(w)));
+ document.querySelectorAll('aside button').forEach((b,i)=>b.classList.toggle('active',i===group));render()
+}
+function render(){
+ let last=Math.max(1,Math.ceil(filtered.length/20));$('prev').disabled=!page;$('next').disabled=page>=last-1;$('page').textContent=(page+1)+' / '+last+' ページ';
+ $('total').textContent=num(filtered.length)+' 件の資料';
+ $('list').innerHTML=filtered.slice(page*20,page*20+20).map((r,i)=>'<div class="row"><div><button class="name" onclick="details('+(page*20+i)+')">'+esc(r.name)+'</button><div class="path">'+esc(new URL(r.u).pathname)+'</div></div><span class="badge '+(r.t==='PDF'?'pdf':'')+'">'+r.t+'</span><span class="status '+(['失敗','削除候補','除外'].includes(r.s)?'bad':'')+'">'+esc(r.s)+'</span><a target="_blank" rel="noopener" href="'+esc(r.u)+'">原文 ↗</a></div>').join('')||'<div id="empty">条件に一致する資料がありません。</div>';
+}
+function details(i){let r=filtered[i];$('info').innerHTML='<small>'+esc(r.g)+'</small><h2>'+esc(r.name)+'</h2><a target="_blank" rel="noopener" href="'+esc(r.u)+'">'+esc(r.u)+' ↗</a><h3>取得・変更履歴</h3>'+r.h.slice().reverse().map(([date,s,reason,sha])=>'<p>'+date+'　'+esc(s)+'　'+esc(reason)+'</p>'+(sha?'<code>SHA-256　'+esc(sha)+'</code>':'')).join('');$('detail').showModal()}
+$('clear').onclick=()=>{group=0;$('q').value=$('type').value=$('state').value='';search()};
+for(const id of ['q','type','state'])$(id).oninput=search;
+function turn(n){page+=n;render();document.querySelector('.card').scrollIntoView()}
+$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);search();
+</script></html>

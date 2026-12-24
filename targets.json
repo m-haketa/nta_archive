@@ -1,0 +1,33 @@
+{
+  "pages": [
+    "https://www.nta.go.jp/law/bunshokaito/shotoku/02.htm",
+    "https://www.nta.go.jp/law/bunshokaito/gensen/03.htm",
+    "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/04.htm",
+    "https://www.nta.go.jp/law/bunshokaito/sozoku/05.htm",
+    "https://www.nta.go.jp/law/bunshokaito/zoyo/06.htm",
+    "https://www.nta.go.jp/law/bunshokaito/hyoka/07.htm",
+    "https://www.nta.go.jp/law/bunshokaito/hojin/08.htm",
+    "https://www.nta.go.jp/law/bunshokaito/shohi/09.htm",
+    "https://www.nta.go.jp/law/bunshokaito/shozei/10.htm",
+    "https://www.nta.go.jp/law/bunshokaito/sonota/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/shotoku/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/gensen/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/joto/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/sozoku/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/hyoka/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/hojin/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/shohi/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/inshi/01.htm",
+    "https://www.nta.go.jp/taxes/sake/qa/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/hotei/01.htm",
+    "https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa.htm"
+  ],
+  "directories": [
+    "https://www.nta.go.jp/law/tsutatsu/menu.htm",
+    "https://www.nta.go.jp/law/jimu-unei/jimu.htm",
+    "https://www.nta.go.jp/law/kokuji/kokuji.htm",
+    "https://www.nta.go.jp/law/bunshokaito/01.htm",
+    "https://www.nta.go.jp/law/shitsugi/01.htm"
+  ],
+  "interval_seconds": 3
+}

@@ -1,0 +1,65 @@
+name: 巡回と保存
+on:
+  workflow_call:
+    inputs:
+      last:
+        required: true
+        type: boolean
+    outputs:
+      pending:
+        value: ${{ jobs.monitor.outputs.pending }}
+permissions:
+  contents: write
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 285
+    outputs:
+      pending: ${{ steps.crawl.outputs.pending }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - id: crawl
+        env:
+          WATCH_RUN: ${{ github.run_id }}-${{ github.run_attempt }}
+          GH_TOKEN: ${{ github.token }}
+          LAST: ${{ inputs.last }}
+        shell: bash
+        run: |
+          export WATCH_DEADLINE=$(( $(date +%s) + 265 * 60 ))
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          while true; do
+            status=0
+            env -u GH_TOKEN python watch.py || status=$?
+            if [[ -f "archive/logs/$WATCH_RUN/summary.json" ]]; then
+              if [[ $status == 0 || $status == 1 ]] && python -c 'import json,sys; sys.exit(json.load(open(sys.argv[1]))["pending"] != 0)' "archive/logs/$WATCH_RUN/summary.json"; then
+                python build_site.py
+                git add docs/index.html
+              fi
+              git add archive
+              if ! git diff --cached --quiet; then
+                git commit -qm "国税庁の巡回記録 $(TZ=Asia/Tokyo date +%F)"
+                git pull --rebase origin "$GITHUB_REF_NAME"
+                git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+              fi
+              cat "archive/logs/$WATCH_RUN/summary.json" >> "$GITHUB_STEP_SUMMARY"
+            fi
+            if [[ $status != 2 ]]; then exit "$status"; fi
+            if (( $(date +%s) >= WATCH_DEADLINE )); then
+              echo "pending=true" >> "$GITHUB_OUTPUT"
+              if [[ $LAST == true ]]; then
+                echo "::error::未確認URLが残っています"
+                exit 1
+              fi
+              break
+            fi
+          done
