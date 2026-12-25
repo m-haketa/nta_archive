@@ -1,0 +1,1413 @@
+{
+  "pending": 7449,
+  "results": [
+    {
+      "file": "archive/objects/7e/7eca4a1aa59ac11f3970c95d7fe65d7fd101529e2c37e2c23b5fbd0207ed76a9.html",
+      "sha256": "7eca4a1aa59ac11f3970c95d7fe65d7fd101529e2c37e2c23b5fbd0207ed76a9",
+      "status": "変更なし",
+      "title": "「法定資料を光ディスク及び磁気ディスクにより提出する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/080618/index.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b21d8222f1ec2e60d71c4f924cd20702b2adcf5111d0ae5e64f941916d25b14.html",
+      "sha256": "0b21d8222f1ec2e60d71c4f924cd20702b2adcf5111d0ae5e64f941916d25b14",
+      "status": "変更なし",
+      "title": "「法定資料を光ディスク及び磁気ディスクにより提出する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/070612/070612.htm"
+    },
+    {
+      "file": "archive/objects/36/362b7c1c742275f03588f7b24dfdde9c75b0f8b4796f925de1750b7fed5b84f3.html",
+      "sha256": "362b7c1c742275f03588f7b24dfdde9c75b0f8b4796f925de1750b7fed5b84f3",
+      "status": "変更なし",
+      "title": "「法定資料を光ディスク及び磁気ディスクにより提出する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/060426/index.htm"
+    },
+    {
+      "file": "archive/objects/22/22ee06db61357b8a5c246566ace1b853e0f2749bc2ad9f0206cd0b84bdf61ca9.pdf",
+      "sha256": "22ee06db61357b8a5c246566ace1b853e0f2749bc2ad9f0206cd0b84bdf61ca9",
+      "status": "変更なし",
+      "title": "goukei01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei01.pdf"
+    },
+    {
+      "file": "archive/objects/f8/f85ba9e5521b17961c74ad66bc704807252dab89b7cfbc59dc8d64519b9d5d2d.pdf",
+      "sha256": "f85ba9e5521b17961c74ad66bc704807252dab89b7cfbc59dc8d64519b9d5d2d",
+      "status": "変更なし",
+      "title": "kisai01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai01.pdf"
+    },
+    {
+      "file": "archive/objects/be/be122958b5bdcf347e53424683f5a40c9bb465e84e613b2d1f5ffceec0a106e0.pdf",
+      "sha256": "be122958b5bdcf347e53424683f5a40c9bb465e84e613b2d1f5ffceec0a106e0",
+      "status": "変更なし",
+      "title": "goukei02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei02.pdf"
+    },
+    {
+      "file": "archive/objects/e3/e3e9e20b6834f5a00deb395eea4744855815cae3cba856e045f419c737073a35.pdf",
+      "sha256": "e3e9e20b6834f5a00deb395eea4744855815cae3cba856e045f419c737073a35",
+      "status": "変更なし",
+      "title": "kisai02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai02.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e1249bb741b891d4dfda23b01c81635ac4e2c795adeddff2adccbde4c0316d13.pdf",
+      "sha256": "e1249bb741b891d4dfda23b01c81635ac4e2c795adeddff2adccbde4c0316d13",
+      "status": "変更なし",
+      "title": "goukei03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei03.pdf"
+    },
+    {
+      "file": "archive/objects/35/35763c57fcf808328dd7a9b4954023586c54ca30d6bdf8d1ac081f2d8aa86849.pdf",
+      "sha256": "35763c57fcf808328dd7a9b4954023586c54ca30d6bdf8d1ac081f2d8aa86849",
+      "status": "変更なし",
+      "title": "kisai03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai03.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2f3f2bb3f80762e1185e5e723b71e88b3c4ba7c6892b3b6518bf14c68e5f4645.pdf",
+      "sha256": "2f3f2bb3f80762e1185e5e723b71e88b3c4ba7c6892b3b6518bf14c68e5f4645",
+      "status": "変更なし",
+      "title": "goukei04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei04.pdf"
+    },
+    {
+      "file": "archive/objects/82/82bbbf8a85f0cd5a0a58ee2481eb332f21c50286fb2d4ed0210c970d381d2178.pdf",
+      "sha256": "82bbbf8a85f0cd5a0a58ee2481eb332f21c50286fb2d4ed0210c970d381d2178",
+      "status": "変更なし",
+      "title": "kisai04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai04.pdf"
+    },
+    {
+      "file": "archive/objects/94/949d45e33761fa327dc1a81d86429c2d5432c91de2eb854d473355a8058eeb06.pdf",
+      "sha256": "949d45e33761fa327dc1a81d86429c2d5432c91de2eb854d473355a8058eeb06",
+      "status": "変更なし",
+      "title": "goukei05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei05.pdf"
+    },
+    {
+      "file": "archive/objects/c6/c6f84ff627db6ecfc0dd9bb6b8de944396375bf46bdf80813f328769518a2d49.pdf",
+      "sha256": "c6f84ff627db6ecfc0dd9bb6b8de944396375bf46bdf80813f328769518a2d49",
+      "status": "変更なし",
+      "title": "kisai05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai05.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8c9c8241323bc385eecbfbb04956c9a0d3addf52bd24fb00a2d8ff054c5cc9ac.pdf",
+      "sha256": "8c9c8241323bc385eecbfbb04956c9a0d3addf52bd24fb00a2d8ff054c5cc9ac",
+      "status": "変更なし",
+      "title": "goukei06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei06.pdf"
+    },
+    {
+      "file": "archive/objects/16/16982a1b86487a8f4ac1b33962b12a313ba77f29dd9afb2252bb61af35ab25f1.pdf",
+      "sha256": "16982a1b86487a8f4ac1b33962b12a313ba77f29dd9afb2252bb61af35ab25f1",
+      "status": "変更なし",
+      "title": "kisai06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai06.pdf"
+    },
+    {
+      "file": "archive/objects/df/dfe93afeec4e0a0f794bbb00e1b0e8473ac78934165cacd6ee5d77b71266d26d.pdf",
+      "sha256": "dfe93afeec4e0a0f794bbb00e1b0e8473ac78934165cacd6ee5d77b71266d26d",
+      "status": "変更なし",
+      "title": "goukei07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei07.pdf"
+    },
+    {
+      "file": "archive/objects/81/81288ac2d883c5226a0edf218ae14ffe386aa9f09470da22dba69622298c79d1.pdf",
+      "sha256": "81288ac2d883c5226a0edf218ae14ffe386aa9f09470da22dba69622298c79d1",
+      "status": "変更なし",
+      "title": "kisai07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai07.pdf"
+    },
+    {
+      "file": "archive/objects/e5/e56af4963b381a3a3ebd40f01b8f48c2cad3293c1f04d48f437777f00c5f366e.pdf",
+      "sha256": "e56af4963b381a3a3ebd40f01b8f48c2cad3293c1f04d48f437777f00c5f366e",
+      "status": "変更なし",
+      "title": "goukei08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei08.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d3fefe50836445a93068e8f4c07566185ecd8fc0a83e8a6f727c236f4703f4a2.pdf",
+      "sha256": "d3fefe50836445a93068e8f4c07566185ecd8fc0a83e8a6f727c236f4703f4a2",
+      "status": "変更なし",
+      "title": "kisai08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai08.pdf"
+    },
+    {
+      "file": "archive/objects/c5/c521fa0598068dbeb4dbb4f7024f9d587f5e592192293cd37948efec6bf8f19d.pdf",
+      "sha256": "c521fa0598068dbeb4dbb4f7024f9d587f5e592192293cd37948efec6bf8f19d",
+      "status": "変更なし",
+      "title": "goukei09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei09.pdf"
+    },
+    {
+      "file": "archive/objects/65/65bbaff30eade079a93f80399324591c9efb2ef0d3b5028e9fea48d4db907954.pdf",
+      "sha256": "65bbaff30eade079a93f80399324591c9efb2ef0d3b5028e9fea48d4db907954",
+      "status": "変更なし",
+      "title": "kisai09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai09.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7af2ea5bd1a331fb216ec0f39875840ec4852417ad6d0531a81513096523f843.pdf",
+      "sha256": "7af2ea5bd1a331fb216ec0f39875840ec4852417ad6d0531a81513096523f843",
+      "status": "変更なし",
+      "title": "goukei10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei10.pdf"
+    },
+    {
+      "file": "archive/objects/59/59430d178a10f5a060868f8dea92a0433a8de0b5c5969a0ebe053841f800f872.pdf",
+      "sha256": "59430d178a10f5a060868f8dea92a0433a8de0b5c5969a0ebe053841f800f872",
+      "status": "変更なし",
+      "title": "kisai10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai10.pdf"
+    },
+    {
+      "file": "archive/objects/38/381aa264130255d37f49f5fdbef18365dc209db26475796e476cc28961d6244b.pdf",
+      "sha256": "381aa264130255d37f49f5fdbef18365dc209db26475796e476cc28961d6244b",
+      "status": "変更なし",
+      "title": "goukei11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei11.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c04894c3f0286a403abd4760f3a4dc144d6852bbf66bff124d0c50aed128a566.pdf",
+      "sha256": "c04894c3f0286a403abd4760f3a4dc144d6852bbf66bff124d0c50aed128a566",
+      "status": "変更なし",
+      "title": "kisai11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai11.pdf"
+    },
+    {
+      "file": "archive/objects/f3/f3a40f37be0e955cb044eb1613c41eaf912eee50dd069c1fd47ea07118cc0da2.pdf",
+      "sha256": "f3a40f37be0e955cb044eb1613c41eaf912eee50dd069c1fd47ea07118cc0da2",
+      "status": "変更なし",
+      "title": "goukei12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei12.pdf"
+    },
+    {
+      "file": "archive/objects/18/1897fa3f47d0069bbc549a7943da0b639d0ddec76030db879b7856e7c5038670.pdf",
+      "sha256": "1897fa3f47d0069bbc549a7943da0b639d0ddec76030db879b7856e7c5038670",
+      "status": "変更なし",
+      "title": "kisai12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai12.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8afe837c6e031d19ecadd51204d58d098b593a74d44abde0cdb2d7f86cf75f5f.pdf",
+      "sha256": "8afe837c6e031d19ecadd51204d58d098b593a74d44abde0cdb2d7f86cf75f5f",
+      "status": "変更なし",
+      "title": "goukei13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei13.pdf"
+    },
+    {
+      "file": "archive/objects/36/369c9bc78d1b20081b382eb304fe1dffd728f43aaf474b579b5a0161ec518c26.pdf",
+      "sha256": "369c9bc78d1b20081b382eb304fe1dffd728f43aaf474b579b5a0161ec518c26",
+      "status": "変更なし",
+      "title": "kisai13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai13.pdf"
+    },
+    {
+      "file": "archive/objects/e5/e5eb91fca33aef14edb9acd5cca8334739026569cb1b090049e64e30a96e58b9.pdf",
+      "sha256": "e5eb91fca33aef14edb9acd5cca8334739026569cb1b090049e64e30a96e58b9",
+      "status": "変更なし",
+      "title": "goukei14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei14.pdf"
+    },
+    {
+      "file": "archive/objects/c5/c5d9dc7510a45d3a6df8ab716e94fea65caa41dec37cad926b58f14611f9d87a.pdf",
+      "sha256": "c5d9dc7510a45d3a6df8ab716e94fea65caa41dec37cad926b58f14611f9d87a",
+      "status": "変更なし",
+      "title": "kisai14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai14.pdf"
+    },
+    {
+      "file": "archive/objects/94/94083e238b3f7a44da79129434df19e54291e695b3a6605e1de79888f3a0a012.pdf",
+      "sha256": "94083e238b3f7a44da79129434df19e54291e695b3a6605e1de79888f3a0a012",
+      "status": "変更なし",
+      "title": "goukei15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei15.pdf"
+    },
+    {
+      "file": "archive/objects/81/81a7c3535724d0c4a23c473fa336d4b4ebdab2f6525655794fa70781fabe0291.pdf",
+      "sha256": "81a7c3535724d0c4a23c473fa336d4b4ebdab2f6525655794fa70781fabe0291",
+      "status": "変更なし",
+      "title": "kisai15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai15.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8a9f2b85febe400c0e2c9b1571e7350dd41c80f2e42ed34846eb5f2abaab3b21.pdf",
+      "sha256": "8a9f2b85febe400c0e2c9b1571e7350dd41c80f2e42ed34846eb5f2abaab3b21",
+      "status": "変更なし",
+      "title": "goukei16.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei16.pdf"
+    },
+    {
+      "file": "archive/objects/a9/a91753e41a2dc8bbf57869933e17f0ad4a7cf0aa7a5222d4304009abcef9e84f.pdf",
+      "sha256": "a91753e41a2dc8bbf57869933e17f0ad4a7cf0aa7a5222d4304009abcef9e84f",
+      "status": "変更なし",
+      "title": "kisai16.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai16.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0d27e62b97bd650fa79b78c3918ca49bc4c0f0fb76b4520ee3169c4c1aa24cb8.pdf",
+      "sha256": "0d27e62b97bd650fa79b78c3918ca49bc4c0f0fb76b4520ee3169c4c1aa24cb8",
+      "status": "変更なし",
+      "title": "goukei17.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei17.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7e3364baba2e984e4b8e8e64f8dbe0e64ac0324947143141a3c70bcbb70afa31.pdf",
+      "sha256": "7e3364baba2e984e4b8e8e64f8dbe0e64ac0324947143141a3c70bcbb70afa31",
+      "status": "変更なし",
+      "title": "kisai17.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai17.pdf"
+    },
+    {
+      "file": "archive/objects/df/dfef91f5468e9e9fb019070c711fa8df8ce74a367181bb3a5c37f867a77d0468.pdf",
+      "sha256": "dfef91f5468e9e9fb019070c711fa8df8ce74a367181bb3a5c37f867a77d0468",
+      "status": "変更なし",
+      "title": "goukei18.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei18.pdf"
+    },
+    {
+      "file": "archive/objects/3c/3cdee33ec95b82e234ee1e231433d9d98cb8604290cce5626b508ccfd55245b6.pdf",
+      "sha256": "3cdee33ec95b82e234ee1e231433d9d98cb8604290cce5626b508ccfd55245b6",
+      "status": "変更なし",
+      "title": "kisai18.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai18.pdf"
+    },
+    {
+      "file": "archive/objects/02/02b08b839a2c19fe565e09d617a22e85f26dd3f74391a5aed8074a41c863ccf6.pdf",
+      "sha256": "02b08b839a2c19fe565e09d617a22e85f26dd3f74391a5aed8074a41c863ccf6",
+      "status": "変更なし",
+      "title": "goukei19.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei19.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0b6634a39f0904f5e5bef0b065cef4558f7d8aa61e764a21e230238eeba07c63.pdf",
+      "sha256": "0b6634a39f0904f5e5bef0b065cef4558f7d8aa61e764a21e230238eeba07c63",
+      "status": "変更なし",
+      "title": "kisai19.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai19.pdf"
+    },
+    {
+      "file": "archive/objects/c9/c9aec6db385aa1e98c123e799b4d7370dfaf80d804a342012dc994e5eb67d752.pdf",
+      "sha256": "c9aec6db385aa1e98c123e799b4d7370dfaf80d804a342012dc994e5eb67d752",
+      "status": "変更なし",
+      "title": "goukei20.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei20.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3b2f5ac8cbbdfdfb6bb4183ab20b6d60e17e362e73a7b64f5f489fa35c92629c.pdf",
+      "sha256": "3b2f5ac8cbbdfdfb6bb4183ab20b6d60e17e362e73a7b64f5f489fa35c92629c",
+      "status": "変更なし",
+      "title": "kisai20.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai20.pdf"
+    },
+    {
+      "file": "archive/objects/6c/6c165ebbc7f5bd2495afea56844e6d859330260af96dec1daec67ca9dd1c0641.pdf",
+      "sha256": "6c165ebbc7f5bd2495afea56844e6d859330260af96dec1daec67ca9dd1c0641",
+      "status": "変更なし",
+      "title": "goukei21.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei21.pdf"
+    },
+    {
+      "file": "archive/objects/d6/d63a2b125132d0a72019fa500bc6b848edba2482a95f94e953932d34345a92dd.pdf",
+      "sha256": "d63a2b125132d0a72019fa500bc6b848edba2482a95f94e953932d34345a92dd",
+      "status": "変更なし",
+      "title": "kisai21.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai21.pdf"
+    },
+    {
+      "file": "archive/objects/c2/c26a024ac8713a73dcd2fc13e3871a8553d01e7f782e2f79d2665963dd07c309.pdf",
+      "sha256": "c26a024ac8713a73dcd2fc13e3871a8553d01e7f782e2f79d2665963dd07c309",
+      "status": "変更なし",
+      "title": "goukei22.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei22.pdf"
+    },
+    {
+      "file": "archive/objects/25/25d82664956e929c897fbcd266e92bd2fba965e120d4da98312a9ef738340d7e.pdf",
+      "sha256": "25d82664956e929c897fbcd266e92bd2fba965e120d4da98312a9ef738340d7e",
+      "status": "変更なし",
+      "title": "kisai22.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai22.pdf"
+    },
+    {
+      "file": "archive/objects/6a/6a318588b3ead3b43b0fba0566a975f72237275197e64edbc2870413ef60cd97.pdf",
+      "sha256": "6a318588b3ead3b43b0fba0566a975f72237275197e64edbc2870413ef60cd97",
+      "status": "変更なし",
+      "title": "goukei23.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei23.pdf"
+    },
+    {
+      "file": "archive/objects/ba/bab3284956720ad0f639a41c224e184f653258dcbfb75915badef6d7f276f404.pdf",
+      "sha256": "bab3284956720ad0f639a41c224e184f653258dcbfb75915badef6d7f276f404",
+      "status": "変更なし",
+      "title": "kisai23.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai23.pdf"
+    },
+    {
+      "file": "archive/objects/11/111eab2f8fab4cc884a4ca6cbef0187a08178e08af48fc665c1dfe94769d1de0.pdf",
+      "sha256": "111eab2f8fab4cc884a4ca6cbef0187a08178e08af48fc665c1dfe94769d1de0",
+      "status": "変更なし",
+      "title": "goukei24.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei24.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2f34bbfffefe9180bc80e49b46853b4ccee9694e9a9db9a2998dc7c2c4dc64c6.pdf",
+      "sha256": "2f34bbfffefe9180bc80e49b46853b4ccee9694e9a9db9a2998dc7c2c4dc64c6",
+      "status": "変更なし",
+      "title": "kisai24.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai24.pdf"
+    },
+    {
+      "file": "archive/objects/fa/faec3043bc61ae2930a802de8ad0f69ee453a80a6f82d6ceba5fd50cab22b3be.pdf",
+      "sha256": "faec3043bc61ae2930a802de8ad0f69ee453a80a6f82d6ceba5fd50cab22b3be",
+      "status": "変更なし",
+      "title": "goukei25.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei25.pdf"
+    },
+    {
+      "file": "archive/objects/c7/c70b22e62a0d05439f5196bc8bb107912e4c16c90d0d05aee974c7ef45b380ca.pdf",
+      "sha256": "c70b22e62a0d05439f5196bc8bb107912e4c16c90d0d05aee974c7ef45b380ca",
+      "status": "変更なし",
+      "title": "kisai25.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai25.pdf"
+    },
+    {
+      "file": "archive/objects/db/db49a87f58d464223f28ecf79e6ed6e1658bb4670bac84da80bb4453f31f54d7.pdf",
+      "sha256": "db49a87f58d464223f28ecf79e6ed6e1658bb4670bac84da80bb4453f31f54d7",
+      "status": "変更なし",
+      "title": "goukei26.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei26.pdf"
+    },
+    {
+      "file": "archive/objects/1d/1d58a79532ca653eceaa2992085764815501d3fee938b58c96170331f779a633.pdf",
+      "sha256": "1d58a79532ca653eceaa2992085764815501d3fee938b58c96170331f779a633",
+      "status": "変更なし",
+      "title": "kisai26.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai26.pdf"
+    },
+    {
+      "file": "archive/objects/c7/c77a31d64a0e4d4f18f125f31798d13b4136dce2583673c5f25268f2827a4b70.pdf",
+      "sha256": "c77a31d64a0e4d4f18f125f31798d13b4136dce2583673c5f25268f2827a4b70",
+      "status": "変更なし",
+      "title": "goukei27.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei27.pdf"
+    },
+    {
+      "file": "archive/objects/db/db60eb2831a80d2002c2b1db85a90612f3233d6345c85aca15f922ed17cb55b9.pdf",
+      "sha256": "db60eb2831a80d2002c2b1db85a90612f3233d6345c85aca15f922ed17cb55b9",
+      "status": "変更なし",
+      "title": "kisai27.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai27.pdf"
+    },
+    {
+      "file": "archive/objects/34/34953cfc2d441c54d934c1d76682dd071ebbb3c544760dc3651009b1256409f4.pdf",
+      "sha256": "34953cfc2d441c54d934c1d76682dd071ebbb3c544760dc3651009b1256409f4",
+      "status": "変更なし",
+      "title": "goukei28.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei28.pdf"
+    },
+    {
+      "file": "archive/objects/e4/e48e674db23554d1ce28b4786b664d68df784c9f89a61183365263872b78bdb5.pdf",
+      "sha256": "e48e674db23554d1ce28b4786b664d68df784c9f89a61183365263872b78bdb5",
+      "status": "変更なし",
+      "title": "kisai28.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai28.pdf"
+    },
+    {
+      "file": "archive/objects/17/170c2caa74c0c82939d8bf94e4bc0ba9a0cca81770c7ea7d78376310d5ffc0e3.pdf",
+      "sha256": "170c2caa74c0c82939d8bf94e4bc0ba9a0cca81770c7ea7d78376310d5ffc0e3",
+      "status": "変更なし",
+      "title": "goukei29.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei29.pdf"
+    },
+    {
+      "file": "archive/objects/50/509c757fc2d75af74091049d509d641ec09378d56a6e0ddc3e276fa38abbec25.pdf",
+      "sha256": "509c757fc2d75af74091049d509d641ec09378d56a6e0ddc3e276fa38abbec25",
+      "status": "変更なし",
+      "title": "kisai29.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai29.pdf"
+    },
+    {
+      "file": "archive/objects/3c/3cfb9b7e1aa2d835c528c9da7aa9d6775505cf9d14630ef741b34f370ef14143.pdf",
+      "sha256": "3cfb9b7e1aa2d835c528c9da7aa9d6775505cf9d14630ef741b34f370ef14143",
+      "status": "変更なし",
+      "title": "goukei30.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei30.pdf"
+    },
+    {
+      "file": "archive/objects/82/825b625b39c62ab237e27b5a6407c289c103cb9c7fc475aa4670b27949646e68.pdf",
+      "sha256": "825b625b39c62ab237e27b5a6407c289c103cb9c7fc475aa4670b27949646e68",
+      "status": "変更なし",
+      "title": "kisai30.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai30.pdf"
+    },
+    {
+      "file": "archive/objects/5b/5bc01ce47e759356598845f3501795c6a713c4483d2d54162108233c5306f3e9.pdf",
+      "sha256": "5bc01ce47e759356598845f3501795c6a713c4483d2d54162108233c5306f3e9",
+      "status": "変更なし",
+      "title": "goukei31.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei31.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0820c956f4cf909c56400bdf11866a09622669dde5b8bc2bc439b78d77a0c42.pdf",
+      "sha256": "b0820c956f4cf909c56400bdf11866a09622669dde5b8bc2bc439b78d77a0c42",
+      "status": "変更なし",
+      "title": "kisai31.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai31.pdf"
+    },
+    {
+      "file": "archive/objects/71/71054bdb490b677d3f530c38ebbb2be0343a53a5dbd317eaf324ba7064322d63.pdf",
+      "sha256": "71054bdb490b677d3f530c38ebbb2be0343a53a5dbd317eaf324ba7064322d63",
+      "status": "変更なし",
+      "title": "goukei32.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei32.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8ab8376fcd9599aa8b42f47f407d163bc753aba45195232bc3acc2e6b20ac811.pdf",
+      "sha256": "8ab8376fcd9599aa8b42f47f407d163bc753aba45195232bc3acc2e6b20ac811",
+      "status": "変更なし",
+      "title": "kisai32.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai32.pdf"
+    },
+    {
+      "file": "archive/objects/c6/c67e0c15a50a8cb5435faadf629c7cf1d4e2c408da5bc94abfba9d0fa985b9d8.pdf",
+      "sha256": "c67e0c15a50a8cb5435faadf629c7cf1d4e2c408da5bc94abfba9d0fa985b9d8",
+      "status": "変更なし",
+      "title": "goukei33.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei33.pdf"
+    },
+    {
+      "file": "archive/objects/ca/ca37818255480ba8805840ff59835110ef38e4ee3532e403d38f81695209558f.pdf",
+      "sha256": "ca37818255480ba8805840ff59835110ef38e4ee3532e403d38f81695209558f",
+      "status": "変更なし",
+      "title": "kisai33.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai33.pdf"
+    },
+    {
+      "file": "archive/objects/51/5172a76e2b708a653f74c528dad83b163cb5b55d165db8f9086e5eab430ec57f.pdf",
+      "sha256": "5172a76e2b708a653f74c528dad83b163cb5b55d165db8f9086e5eab430ec57f",
+      "status": "変更なし",
+      "title": "goukei34.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei34.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7e8875994b6e3ca43e5b8b9353883b4524b4e05bc423fa7c966ccb1f79ab8198.pdf",
+      "sha256": "7e8875994b6e3ca43e5b8b9353883b4524b4e05bc423fa7c966ccb1f79ab8198",
+      "status": "変更なし",
+      "title": "kisai34.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai34.pdf"
+    },
+    {
+      "file": "archive/objects/df/dfe61845395676329d696a4184b21f46d3ffb73b3aba5463152c03d31c3e1260.pdf",
+      "sha256": "dfe61845395676329d696a4184b21f46d3ffb73b3aba5463152c03d31c3e1260",
+      "status": "変更なし",
+      "title": "goukei35.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei35.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4dfae7e64269207012f983fc51a49f6ccdf15dc5cecf0226e00ca39d9b2020c8.pdf",
+      "sha256": "4dfae7e64269207012f983fc51a49f6ccdf15dc5cecf0226e00ca39d9b2020c8",
+      "status": "変更なし",
+      "title": "kisai35.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai35.pdf"
+    },
+    {
+      "file": "archive/objects/05/05dee30c738fd34eb4e9ec5f6da6eeb02122cd17c12b74b2e8a154cc1ca81594.pdf",
+      "sha256": "05dee30c738fd34eb4e9ec5f6da6eeb02122cd17c12b74b2e8a154cc1ca81594",
+      "status": "変更なし",
+      "title": "goukei36.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei36.pdf"
+    },
+    {
+      "file": "archive/objects/26/26a1855cbc5dc32f529b5e5a8a211e548bc88cdf75fd7e5cec975afc641528a0.pdf",
+      "sha256": "26a1855cbc5dc32f529b5e5a8a211e548bc88cdf75fd7e5cec975afc641528a0",
+      "status": "変更なし",
+      "title": "kisai36.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai36.pdf"
+    },
+    {
+      "file": "archive/objects/81/810df4521cdb7bb38484b191872c9dd2781ad34968e8a69abce5e81f7336c745.pdf",
+      "sha256": "810df4521cdb7bb38484b191872c9dd2781ad34968e8a69abce5e81f7336c745",
+      "status": "変更なし",
+      "title": "goukei37.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei37.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f2b257f15e6f2b1c2ddc792ed75d4d4c5a778298d071243bf3e8fab173c456a8.pdf",
+      "sha256": "f2b257f15e6f2b1c2ddc792ed75d4d4c5a778298d071243bf3e8fab173c456a8",
+      "status": "変更なし",
+      "title": "kisai37.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai37.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6fcad52145179bb4df5ee6ad49fde9f2f4b228e47b26752f638efef75dc3f39a.pdf",
+      "sha256": "6fcad52145179bb4df5ee6ad49fde9f2f4b228e47b26752f638efef75dc3f39a",
+      "status": "変更なし",
+      "title": "goukei38.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei38.pdf"
+    },
+    {
+      "file": "archive/objects/1a/1add30b7a56013750fb4e5af4ceb2d5ccbfd0604ab12904ec7f99b1f198fc5b0.pdf",
+      "sha256": "1add30b7a56013750fb4e5af4ceb2d5ccbfd0604ab12904ec7f99b1f198fc5b0",
+      "status": "変更なし",
+      "title": "kisai38.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai38.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4d877fb4ef6560f7a9bd26ad25c7707f03ef7467355621533a03f4f27b62a20.pdf",
+      "sha256": "b4d877fb4ef6560f7a9bd26ad25c7707f03ef7467355621533a03f4f27b62a20",
+      "status": "変更なし",
+      "title": "goukei39.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei39.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5a3d6b3b4505eabbe8d1283f05848048e13fe2c1f9e45e055822f26f7ce4f7d0.pdf",
+      "sha256": "5a3d6b3b4505eabbe8d1283f05848048e13fe2c1f9e45e055822f26f7ce4f7d0",
+      "status": "変更なし",
+      "title": "kisai39.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai39.pdf"
+    },
+    {
+      "file": "archive/objects/61/61ae7015b2859cbc66ce29284d771c86c54b76543b6a1495eb80fd09aad7b575.pdf",
+      "sha256": "61ae7015b2859cbc66ce29284d771c86c54b76543b6a1495eb80fd09aad7b575",
+      "status": "変更なし",
+      "title": "goukei40.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei40.pdf"
+    },
+    {
+      "file": "archive/objects/fe/fe6025271cc087db2d6e5af5983cddbd805fab1218627789cffe7dbd6cc9f813.pdf",
+      "sha256": "fe6025271cc087db2d6e5af5983cddbd805fab1218627789cffe7dbd6cc9f813",
+      "status": "変更なし",
+      "title": "kisai40.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai40.pdf"
+    },
+    {
+      "file": "archive/objects/52/52ab9218d7b7bdf6d52538fb9dde05482f5dc1b00754bf21e2848bc2b8270c51.pdf",
+      "sha256": "52ab9218d7b7bdf6d52538fb9dde05482f5dc1b00754bf21e2848bc2b8270c51",
+      "status": "変更なし",
+      "title": "goukei41.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei41.pdf"
+    },
+    {
+      "file": "archive/objects/a4/a4c616a3641312935bbe51f8f0e430a41b010e04215270d3c3d6aae34db53b20.pdf",
+      "sha256": "a4c616a3641312935bbe51f8f0e430a41b010e04215270d3c3d6aae34db53b20",
+      "status": "変更なし",
+      "title": "kisai41.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai41.pdf"
+    },
+    {
+      "file": "archive/objects/e2/e2cb88bfc9f9c854b766a4373666d5a966c95e1e4afdbfe6b549126c7be7feb8.pdf",
+      "sha256": "e2cb88bfc9f9c854b766a4373666d5a966c95e1e4afdbfe6b549126c7be7feb8",
+      "status": "変更なし",
+      "title": "goukei42.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei42.pdf"
+    },
+    {
+      "file": "archive/objects/b2/b22790d0618a8529c0849ea8e706c5ab496f41bc1006e617a061691392a4dfa7.pdf",
+      "sha256": "b22790d0618a8529c0849ea8e706c5ab496f41bc1006e617a061691392a4dfa7",
+      "status": "変更なし",
+      "title": "kisai42.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai42.pdf"
+    },
+    {
+      "file": "archive/objects/ab/abb37a422634e5f906533124a0d9471e4debc8f1a1722b2f0cad8e8951b44a85.pdf",
+      "sha256": "abb37a422634e5f906533124a0d9471e4debc8f1a1722b2f0cad8e8951b44a85",
+      "status": "変更なし",
+      "title": "goukei43.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei43.pdf"
+    },
+    {
+      "file": "archive/objects/79/7996d3696da3c4e6f15462896de8404ad9f5bd359ab6d5ed4458fc554ca97b33.pdf",
+      "sha256": "7996d3696da3c4e6f15462896de8404ad9f5bd359ab6d5ed4458fc554ca97b33",
+      "status": "変更なし",
+      "title": "kisai43.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai43.pdf"
+    },
+    {
+      "file": "archive/objects/91/9150c8aec8c2d1fe337fc264c59eb0887286f62d64b4865a0803dba4a666cdd1.pdf",
+      "sha256": "9150c8aec8c2d1fe337fc264c59eb0887286f62d64b4865a0803dba4a666cdd1",
+      "status": "変更なし",
+      "title": "goukei44.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei44.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8a395d97756313b16c2976c89804b9a670b96ed15d8279d3ec4fa8d5df8a1235.pdf",
+      "sha256": "8a395d97756313b16c2976c89804b9a670b96ed15d8279d3ec4fa8d5df8a1235",
+      "status": "変更なし",
+      "title": "kisai44.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai44.pdf"
+    },
+    {
+      "file": "archive/objects/59/59c6c20cdb68996de70198cff58a5a7ae0bef1d79b5353a751d42ce10db681b1.pdf",
+      "sha256": "59c6c20cdb68996de70198cff58a5a7ae0bef1d79b5353a751d42ce10db681b1",
+      "status": "変更なし",
+      "title": "goukei45.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei45.pdf"
+    },
+    {
+      "file": "archive/objects/67/678c0dd99d3b47d44164c3d9e6ea962a4e0abfe5fbab424a4493f0360034cc79.pdf",
+      "sha256": "678c0dd99d3b47d44164c3d9e6ea962a4e0abfe5fbab424a4493f0360034cc79",
+      "status": "変更なし",
+      "title": "kisai45.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai45.pdf"
+    },
+    {
+      "file": "archive/objects/11/111c567b379c3ace21c86dae94df3f6b615e05b7d3710ee55159da92c980ef2f.pdf",
+      "sha256": "111c567b379c3ace21c86dae94df3f6b615e05b7d3710ee55159da92c980ef2f",
+      "status": "変更なし",
+      "title": "goukei46.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei46.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f227ac4a23222dc3484c7ceb98891ca274297e066209eb47d73b705ed4abf425.pdf",
+      "sha256": "f227ac4a23222dc3484c7ceb98891ca274297e066209eb47d73b705ed4abf425",
+      "status": "変更なし",
+      "title": "kisai46.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai46.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0d3a045d413a7f5b087e819249777fa81c14ae26b1cc9f2d29caefe0f260f4e4.pdf",
+      "sha256": "0d3a045d413a7f5b087e819249777fa81c14ae26b1cc9f2d29caefe0f260f4e4",
+      "status": "変更なし",
+      "title": "goukei47.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei47.pdf"
+    },
+    {
+      "file": "archive/objects/e5/e55773c86c0663041b75234d770fadb87b3be1fc3c1ebd96fc2912cc6e80f011.pdf",
+      "sha256": "e55773c86c0663041b75234d770fadb87b3be1fc3c1ebd96fc2912cc6e80f011",
+      "status": "変更なし",
+      "title": "kisai47.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai47.pdf"
+    },
+    {
+      "file": "archive/objects/ce/ce7f1695b784cc09a8f682d5bfa8f581cc2f1ba9b8c14afe017b0ddfb8a092e1.pdf",
+      "sha256": "ce7f1695b784cc09a8f682d5bfa8f581cc2f1ba9b8c14afe017b0ddfb8a092e1",
+      "status": "変更なし",
+      "title": "goukei48.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei48.pdf"
+    },
+    {
+      "file": "archive/objects/67/67965ff479e6a105bb9cecb9ea9472bf4b2ad62681bb6ebebd57039770d7002e.pdf",
+      "sha256": "67965ff479e6a105bb9cecb9ea9472bf4b2ad62681bb6ebebd57039770d7002e",
+      "status": "変更なし",
+      "title": "kisai48.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai48.pdf"
+    },
+    {
+      "file": "archive/objects/30/30c6b8d0be815be2800d2f90819b2a78bbb5a4c9026a2a6336bd2b3dd4c4d095.pdf",
+      "sha256": "30c6b8d0be815be2800d2f90819b2a78bbb5a4c9026a2a6336bd2b3dd4c4d095",
+      "status": "変更なし",
+      "title": "goukei49.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei49.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0d9f6d0b3954c66bc2ade8f2248de4998c19e0925a85939d7b9bfd3003e89f54.pdf",
+      "sha256": "0d9f6d0b3954c66bc2ade8f2248de4998c19e0925a85939d7b9bfd3003e89f54",
+      "status": "変更なし",
+      "title": "kisai49.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai49.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c07c93afb92f588538b830eae6ca31f071ad913d5e4ce6a893691ec1c4380812.pdf",
+      "sha256": "c07c93afb92f588538b830eae6ca31f071ad913d5e4ce6a893691ec1c4380812",
+      "status": "変更なし",
+      "title": "goukei50.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei50.pdf"
+    },
+    {
+      "file": "archive/objects/10/10f543752e586e01d1051c4b97efd1d5880a0266124714e803448b2f17e0569b.pdf",
+      "sha256": "10f543752e586e01d1051c4b97efd1d5880a0266124714e803448b2f17e0569b",
+      "status": "変更なし",
+      "title": "kisai50.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai50.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c3bbacb2662ee40dcc7be2c0d2c9884f42869c99ddd05955774d2d7f2f0b82c6.pdf",
+      "sha256": "c3bbacb2662ee40dcc7be2c0d2c9884f42869c99ddd05955774d2d7f2f0b82c6",
+      "status": "変更なし",
+      "title": "goukei51.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei51.pdf"
+    },
+    {
+      "file": "archive/objects/c4/c48bc72f63868ca075aef7918b43b2d31e62dfd11df8b35d821ee7d638820ceb.pdf",
+      "sha256": "c48bc72f63868ca075aef7918b43b2d31e62dfd11df8b35d821ee7d638820ceb",
+      "status": "変更なし",
+      "title": "kisai51.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai51.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e7659972e00c536f133ae6b69e048351189e3289e34858171b378f708349b29e.pdf",
+      "sha256": "e7659972e00c536f133ae6b69e048351189e3289e34858171b378f708349b29e",
+      "status": "変更なし",
+      "title": "goukei52.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei52.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2dafe717549f1eb40e30eed43cf53eb97d13bfe320a750108fbc1c78ee939fe1.pdf",
+      "sha256": "2dafe717549f1eb40e30eed43cf53eb97d13bfe320a750108fbc1c78ee939fe1",
+      "status": "変更なし",
+      "title": "kisai52.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai52.pdf"
+    },
+    {
+      "file": "archive/objects/06/06b0c193dac57fac8f1856a1242ffe2a06ce9b31f7f742caa529100f0265cc25.pdf",
+      "sha256": "06b0c193dac57fac8f1856a1242ffe2a06ce9b31f7f742caa529100f0265cc25",
+      "status": "変更なし",
+      "title": "goukei53.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei53.pdf"
+    },
+    {
+      "file": "archive/objects/02/022196e89abf3e6b67ce41be10a747a5c19d954887f17026299607bf6cc062e6.pdf",
+      "sha256": "022196e89abf3e6b67ce41be10a747a5c19d954887f17026299607bf6cc062e6",
+      "status": "変更なし",
+      "title": "kisai53.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai53.pdf"
+    },
+    {
+      "file": "archive/objects/79/792f555b3ef0f5a7674b6dd07e4742a558affa844e2ef1b8a0fcbdae1064fd22.pdf",
+      "sha256": "792f555b3ef0f5a7674b6dd07e4742a558affa844e2ef1b8a0fcbdae1064fd22",
+      "status": "変更なし",
+      "title": "goukei54.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/goukei54.pdf"
+    },
+    {
+      "file": "archive/objects/96/96701df61f49bb6fd0ceb431086308284351d4b36eff2730c2ef60467256ab3f.pdf",
+      "sha256": "96701df61f49bb6fd0ceb431086308284351d4b36eff2730c2ef60467256ab3f",
+      "status": "変更なし",
+      "title": "kisai54.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/000601/pdf/kisai54.pdf"
+    },
+    {
+      "file": "archive/objects/da/da2512a704c0b43ca856bce126bdfd972957b5ac065bd80536bd6590e15ed348.html",
+      "sha256": "da2512a704c0b43ca856bce126bdfd972957b5ac065bd80536bd6590e15ed348",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/060426-2/01.htm"
+    },
+    {
+      "file": "archive/objects/59/59ec3c550a7db00100016c0140a033666a77f739a56e66107f75a3f9de8aa980.html",
+      "sha256": "59ec3c550a7db00100016c0140a033666a77f739a56e66107f75a3f9de8aa980",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/0809-1/index.htm"
+    },
+    {
+      "file": "archive/objects/d1/d170dddb0780c9327998e24ca9ccd67490d781c75ba6717edd5eab7a6d303c1d.html",
+      "sha256": "d170dddb0780c9327998e24ca9ccd67490d781c75ba6717edd5eab7a6d303c1d",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2406xx/index.htm"
+    },
+    {
+      "file": "archive/objects/4e/4efa849bc0f805958c2cf01d16dbdf1ca069ee29c973ec5fc1ab0874ec793875.html",
+      "sha256": "4efa849bc0f805958c2cf01d16dbdf1ca069ee29c973ec5fc1ab0874ec793875",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2312xx/index.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba484cc4878fd1a4044332d5637bb2382682efc85ac4389947d5d5129d22d878.html",
+      "sha256": "ba484cc4878fd1a4044332d5637bb2382682efc85ac4389947d5d5129d22d878",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2306xx/index.htm"
+    },
+    {
+      "file": "archive/objects/08/083b204715010ca76612c19d625c35ce6f1985f7db2b5b4f7c3b8c1ea6abe88e.html",
+      "sha256": "083b204715010ca76612c19d625c35ce6f1985f7db2b5b4f7c3b8c1ea6abe88e",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2206xx/index.htm"
+    },
+    {
+      "file": "archive/objects/14/144e51a28af59023f7b04441e5d366af24d19ff96006f52e984f594e46e3008a.html",
+      "sha256": "144e51a28af59023f7b04441e5d366af24d19ff96006f52e984f594e46e3008a",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/2106xx/index.htm"
+    },
+    {
+      "file": "archive/objects/64/64bcf31c2c2ab8b967f822f60a3ddc9e3539f4fba74690adf6b6a70cbd0f8449.html",
+      "sha256": "64bcf31c2c2ab8b967f822f60a3ddc9e3539f4fba74690adf6b6a70cbd0f8449",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/190627/index.htm"
+    },
+    {
+      "file": "archive/objects/f5/f5025463318c5e737f4696296d6921b989fe1e2cebdafbfd1ef3fec90e74fd99.html",
+      "sha256": "f5025463318c5e737f4696296d6921b989fe1e2cebdafbfd1ef3fec90e74fd99",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/170628_2/index.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf51fdd5e3659a0522e85e60ef2656fb3ba1e2a5b77bcfc12f66238488606e44.html",
+      "sha256": "bf51fdd5e3659a0522e85e60ef2656fb3ba1e2a5b77bcfc12f66238488606e44",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/160601/index.htm"
+    },
+    {
+      "file": "archive/objects/2c/2cad97a6361b592d65fcdc2038388648e35d71f241c90508a7350854a9efd925.html",
+      "sha256": "2cad97a6361b592d65fcdc2038388648e35d71f241c90508a7350854a9efd925",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/150702/index.htm"
+    },
+    {
+      "file": "archive/objects/37/37af46e40553f8665fab76aad0e581087fe6bb2d1ac4db6552e0f37f78fc34b8.html",
+      "sha256": "37af46e40553f8665fab76aad0e581087fe6bb2d1ac4db6552e0f37f78fc34b8",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/140704-2/index.htm"
+    },
+    {
+      "file": "archive/objects/e4/e456a89caa66c32fd1e8490de2c76407207c6c05ff1648c925f13b2b13f55264.html",
+      "sha256": "e456a89caa66c32fd1e8490de2c76407207c6c05ff1648c925f13b2b13f55264",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/130626/index.htm"
+    },
+    {
+      "file": "archive/objects/a8/a83b4fbeaf58eb609e0b65ec29d36711c601074f32797fc0f5bd4965419c6a51.html",
+      "sha256": "a83b4fbeaf58eb609e0b65ec29d36711c601074f32797fc0f5bd4965419c6a51",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/121031/index.htm"
+    },
+    {
+      "file": "archive/objects/47/4779d010bad1613e90bb2f5288ac5fdce0fb1e96314c9560a6cdf5f711ce8edb.html",
+      "sha256": "4779d010bad1613e90bb2f5288ac5fdce0fb1e96314c9560a6cdf5f711ce8edb",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/120710/index.htm"
+    },
+    {
+      "file": "archive/objects/06/062805529a348b4f4ade62e580c07d4e4fa8c604a657f0de36a229aff1e67c02.html",
+      "sha256": "062805529a348b4f4ade62e580c07d4e4fa8c604a657f0de36a229aff1e67c02",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/111007/index.htm"
+    },
+    {
+      "file": "archive/objects/90/909864c5cbfd2e0af18b15bf33f780b6c4c10547b7694072d6bba8f616df8fc3.html",
+      "sha256": "909864c5cbfd2e0af18b15bf33f780b6c4c10547b7694072d6bba8f616df8fc3",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/100623/index.htm"
+    },
+    {
+      "file": "archive/objects/33/33dc381b647502af99365fe3a424dbcd22538707bd3f250f34666c7656278ea0.html",
+      "sha256": "33dc381b647502af99365fe3a424dbcd22538707bd3f250f34666c7656278ea0",
+      "status": "変更なし",
+      "title": "「法定資料の合計表の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/090618/index.htm"
+    },
+    {
+      "file": "archive/objects/80/80b6f1a573ad6ae6c522e6c5ed548bdcff4c7cb9526c5dd3b41cfaa423300ef9.html",
+      "sha256": "80b6f1a573ad6ae6c522e6c5ed548bdcff4c7cb9526c5dd3b41cfaa423300ef9",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/080618/index.htm"
+    },
+    {
+      "file": "archive/objects/e3/e3e117e2d9047f47707c917f69da9cf026a85d0d44d169a5ffef026af39d72cc.html",
+      "sha256": "e3e117e2d9047f47707c917f69da9cf026a85d0d44d169a5ffef026af39d72cc",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/070612-2/01.htm"
+    },
+    {
+      "file": "archive/objects/cb/cbab352345eb9919d7bbad09e40a9e0f90796b590fc812f32159e6d4008d5e9b.html",
+      "sha256": "cbab352345eb9919d7bbad09e40a9e0f90796b590fc812f32159e6d4008d5e9b",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/050617/01.htm"
+    },
+    {
+      "file": "archive/objects/1e/1efb1107bc15fdba8dd7d8da97a8cd3962e9d7bbcd35dc21494a6d5338edcd66.html",
+      "sha256": "1efb1107bc15fdba8dd7d8da97a8cd3962e9d7bbcd35dc21494a6d5338edcd66",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/041022/01.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4f2e1b38c0ba63826029833f18e2a0ba79128ef7d2afbac66cf222d2f86d1a7.html",
+      "sha256": "c4f2e1b38c0ba63826029833f18e2a0ba79128ef7d2afbac66cf222d2f86d1a7",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/031017/01.htm"
+    },
+    {
+      "file": "archive/objects/6a/6ac4e452b184c105d0f2a7dc38602871635ada7d4fb99862559d01b8761d61bc.html",
+      "sha256": "6ac4e452b184c105d0f2a7dc38602871635ada7d4fb99862559d01b8761d61bc",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/030221/01.htm"
+    },
+    {
+      "file": "archive/objects/13/132da9f914ce1f9a3a69867814a3a0e8e37a8d779f6c4c2d93090dbeaa30ca95.html",
+      "sha256": "132da9f914ce1f9a3a69867814a3a0e8e37a8d779f6c4c2d93090dbeaa30ca95",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/020628/00.htm"
+    },
+    {
+      "file": "archive/objects/35/357ac17b7a8ac628aa7e3a7f2ccbfad3a25aa526e89ebf869600c13bdc5adba5.html",
+      "sha256": "357ac17b7a8ac628aa7e3a7f2ccbfad3a25aa526e89ebf869600c13bdc5adba5",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/011227/00.htm"
+    },
+    {
+      "file": "archive/objects/b4/b499ab505f420e1cabe1c1f701e2bbb5a1ab225a5801424d111c611388602f66.html",
+      "sha256": "b499ab505f420e1cabe1c1f701e2bbb5a1ab225a5801424d111c611388602f66",
+      "status": "変更なし",
+      "title": "法定資料の合計表の様式の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/010516-3/00.htm"
+    },
+    {
+      "file": "archive/objects/73/73ed277e2fd997246cf50a1839e2541a27a49a4ba2d0fc4440b7d7a8673e4431.pdf",
+      "sha256": "73ed277e2fd997246cf50a1839e2541a27a49a4ba2d0fc4440b7d7a8673e4431",
+      "status": "変更なし",
+      "title": "chousyo01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/980216/pdf/chousyo01.pdf"
+    },
+    {
+      "file": "archive/objects/13/132d81a1245e8debe1546a38d77be6b99d615483e6bbc6c5b23148a561916eaa.pdf",
+      "sha256": "132d81a1245e8debe1546a38d77be6b99d615483e6bbc6c5b23148a561916eaa",
+      "status": "変更なし",
+      "title": "kisai01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/980216/pdf/kisai01.pdf"
+    },
+    {
+      "file": "archive/objects/9c/9cad696b0bccc645dbcf328b33ad0cc948a3e84e116e8656333f55f8bbd1762b.pdf",
+      "sha256": "9cad696b0bccc645dbcf328b33ad0cc948a3e84e116e8656333f55f8bbd1762b",
+      "status": "変更なし",
+      "title": "chousyo02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/980216/pdf/chousyo02.pdf"
+    },
+    {
+      "file": "archive/objects/71/716f88d20c21ca68e5f9f6cd7f08f9565ad72445ef28747eb87423b66b5a42c2.pdf",
+      "sha256": "716f88d20c21ca68e5f9f6cd7f08f9565ad72445ef28747eb87423b66b5a42c2",
+      "status": "変更なし",
+      "title": "kisai02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/980216/pdf/kisai02.pdf"
+    },
+    {
+      "file": "archive/objects/c8/c8c9607de7f1c4cf24fbe26ba420e1fe85cc66454dc1853608fb4bfdeb376d40.pdf",
+      "sha256": "c8c9607de7f1c4cf24fbe26ba420e1fe85cc66454dc1853608fb4bfdeb376d40",
+      "status": "変更なし",
+      "title": "chousyo03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/980216/pdf/chousyo03.pdf"
+    },
+    {
+      "file": "archive/objects/81/815e5ca7adf632d8402aafd3b9c91d60ca1fbac7f6d803e0bfc2911b06ff1b4f.pdf",
+      "sha256": "815e5ca7adf632d8402aafd3b9c91d60ca1fbac7f6d803e0bfc2911b06ff1b4f",
+      "status": "変更なし",
+      "title": "kisai03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/980216/pdf/kisai03.pdf"
+    },
+    {
+      "file": "archive/objects/68/685cd041101d1359fcc6185058992f536af64633e405b549844cbfd80bdbf735.html",
+      "sha256": "685cd041101d1359fcc6185058992f536af64633e405b549844cbfd80bdbf735",
+      "status": "変更なし",
+      "title": "「『内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律』に係る調書の標準様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/0809-2/index.htm"
+    },
+    {
+      "file": "archive/objects/08/08b0019e47629f997ba3fe335ab943bc7d20ccf5b989e855569c4a55942eb2a6.html",
+      "sha256": "08b0019e47629f997ba3fe335ab943bc7d20ccf5b989e855569c4a55942eb2a6",
+      "status": "変更なし",
+      "title": "「『内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律』に係る調書の標準様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/070601/index.htm"
+    },
+    {
+      "file": "archive/objects/a0/a0dc3d1117690da561752403ec66f2cb0bf21417939b613a8acc81bde8f9bf0d.html",
+      "sha256": "a0dc3d1117690da561752403ec66f2cb0bf21417939b613a8acc81bde8f9bf0d",
+      "status": "変更なし",
+      "title": "「『内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律』に係る調書の標準様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/150701/index.htm"
+    },
+    {
+      "file": "archive/objects/e5/e54b0021413f373cb6cb7ee5ecf78ae9be2481060ee306a2280a6563e4710009.html",
+      "sha256": "e54b0021413f373cb6cb7ee5ecf78ae9be2481060ee306a2280a6563e4710009",
+      "status": "変更なし",
+      "title": "「『内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律』に係る調書の標準様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/140704/index.htm"
+    },
+    {
+      "file": "archive/objects/04/0469632e67bd62ce0982d0fcb840484ec1f0329feade364e38c8604373c3cd4b.html",
+      "sha256": "0469632e67bd62ce0982d0fcb840484ec1f0329feade364e38c8604373c3cd4b",
+      "status": "変更なし",
+      "title": "「消費税法の施行に伴う法定調書の記載方法について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/970311/index.htm"
+    },
+    {
+      "file": "archive/objects/06/06a6f935caa524bd6992076cc0f824584606929d7d906b23b840456505faf99f.html",
+      "sha256": "06a6f935caa524bd6992076cc0f824584606929d7d906b23b840456505faf99f",
+      "status": "変更なし",
+      "title": "「消費税法等の施行に伴う法定調書の記載方法について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hotei/kaisei/260701/index.htm"
+    },
+    {
+      "file": "archive/objects/9f/9ff1da1bce3426110ca9904795e5d6c8a1009c25500f8e2d26e50219853bda91.pdf",
+      "sha256": "9ff1da1bce3426110ca9904795e5d6c8a1009c25500f8e2d26e50219853bda91",
+      "status": "変更なし",
+      "title": "list_all.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_all.pdf"
+    },
+    {
+      "file": "archive/objects/38/38003ef8735cd1a4ceb54df4a6a2a63b93180559d2b3a7633efd974ad14d1613.pdf",
+      "sha256": "38003ef8735cd1a4ceb54df4a6a2a63b93180559d2b3a7633efd974ad14d1613",
+      "status": "変更なし",
+      "title": "list_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_01.pdf"
+    },
+    {
+      "file": "archive/objects/e5/e5ae023cb6ce3d5298275db926d516b6b0ed9b119bbdb8f881981bad7f4f19a9.pdf",
+      "sha256": "e5ae023cb6ce3d5298275db926d516b6b0ed9b119bbdb8f881981bad7f4f19a9",
+      "status": "変更なし",
+      "title": "list_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_02.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5a64a76f6e65852d2171ce6f61c5a446a10eb85909dd72bab78881242bfa4009.pdf",
+      "sha256": "5a64a76f6e65852d2171ce6f61c5a446a10eb85909dd72bab78881242bfa4009",
+      "status": "変更なし",
+      "title": "list_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_03.pdf"
+    },
+    {
+      "file": "archive/objects/2a/2a9eec6cd47ee173c8b51b7ff9f34660d8d8750099a0b463c48ea80b25b1af0b.pdf",
+      "sha256": "2a9eec6cd47ee173c8b51b7ff9f34660d8d8750099a0b463c48ea80b25b1af0b",
+      "status": "変更なし",
+      "title": "list_04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_04.pdf"
+    },
+    {
+      "file": "archive/objects/3d/3d61a5c3a89db8d31cb63ab3f0212e3bd932010c1f00e5b83b05b89bb587aad6.pdf",
+      "sha256": "3d61a5c3a89db8d31cb63ab3f0212e3bd932010c1f00e5b83b05b89bb587aad6",
+      "status": "変更なし",
+      "title": "list_05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_05.pdf"
+    },
+    {
+      "file": "archive/objects/15/1505d5aeecbab5763fd6d6fb3cbafe422c8dc15c61f6a9d04afb485ca049620d.pdf",
+      "sha256": "1505d5aeecbab5763fd6d6fb3cbafe422c8dc15c61f6a9d04afb485ca049620d",
+      "status": "変更なし",
+      "title": "list_06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_06.pdf"
+    },
+    {
+      "file": "archive/objects/56/568eedcab794b4508f784df7c934ba55cee3b369f0ef15132675447519609f35.pdf",
+      "sha256": "568eedcab794b4508f784df7c934ba55cee3b369f0ef15132675447519609f35",
+      "status": "変更なし",
+      "title": "list_07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_07.pdf"
+    },
+    {
+      "file": "archive/objects/7b/7bb74003bfb069f59b94df13e42e57e274271282f94de8ca8bf81759ca76233d.pdf",
+      "sha256": "7bb74003bfb069f59b94df13e42e57e274271282f94de8ca8bf81759ca76233d",
+      "status": "変更なし",
+      "title": "list_08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_08.pdf"
+    },
+    {
+      "file": "archive/objects/ed/ed76c383214b20afed7c3c824d2efa9b4aaf5e2fd96db0fa58042fb385960d6c.pdf",
+      "sha256": "ed76c383214b20afed7c3c824d2efa9b4aaf5e2fd96db0fa58042fb385960d6c",
+      "status": "変更なし",
+      "title": "list_09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_09.pdf"
+    },
+    {
+      "file": "archive/objects/4e/4e8dd3e5455d65528d5012e43108f679eea3ef3868f13e16e7eab186b676c8a8.pdf",
+      "sha256": "4e8dd3e5455d65528d5012e43108f679eea3ef3868f13e16e7eab186b676c8a8",
+      "status": "変更なし",
+      "title": "list_10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_10.pdf"
+    },
+    {
+      "file": "archive/objects/07/07499155edadc79e99865d29698820aa00dd9ef4b87f8c228716f97e395481fe.pdf",
+      "sha256": "07499155edadc79e99865d29698820aa00dd9ef4b87f8c228716f97e395481fe",
+      "status": "変更なし",
+      "title": "list_11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_11.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7d0fb220ebf2ca5071f884dc15f153b0ce9a16d2c6d45e8190e83a08548dddb9.pdf",
+      "sha256": "7d0fb220ebf2ca5071f884dc15f153b0ce9a16d2c6d45e8190e83a08548dddb9",
+      "status": "変更なし",
+      "title": "list_12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_12.pdf"
+    },
+    {
+      "file": "archive/objects/57/57b5e797579e2b699cf6f1508c9610e80709148304cff3a20a7399c37611a207.pdf",
+      "sha256": "57b5e797579e2b699cf6f1508c9610e80709148304cff3a20a7399c37611a207",
+      "status": "変更なし",
+      "title": "list_13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_13.pdf"
+    },
+    {
+      "file": "archive/objects/41/4141d8fb458bbe113b8052d8a898bfc29a2aac8a2859b7ba0d6a508940d523ff.pdf",
+      "sha256": "4141d8fb458bbe113b8052d8a898bfc29a2aac8a2859b7ba0d6a508940d523ff",
+      "status": "変更なし",
+      "title": "list_14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_14.pdf"
+    },
+    {
+      "file": "archive/objects/9d/9d3b202651c464f24d8c4527163ca0a302ba79f7709cc46a7511cc03c02831d2.pdf",
+      "sha256": "9d3b202651c464f24d8c4527163ca0a302ba79f7709cc46a7511cc03c02831d2",
+      "status": "変更なし",
+      "title": "list_15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606/pdf/list_15.pdf"
+    },
+    {
+      "file": "archive/objects/87/8773eea9c41def3db26245f390a7ab695348185b7d9616533f603555ebdd0664.html",
+      "sha256": "8773eea9c41def3db26245f390a7ab695348185b7d9616533f603555ebdd0664",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和8年1・2月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list1.htm"
+    },
+    {
+      "file": "archive/objects/c3/c3947a93a3daf4fd14a4bb014732b8c949fbd0cd8b119d19160f013121da218b.html",
+      "sha256": "c3947a93a3daf4fd14a4bb014732b8c949fbd0cd8b119d19160f013121da218b",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和8年3・4月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list2.htm"
+    },
+    {
+      "file": "archive/objects/ac/acfc452a2d2476cbf6e037f3a80604a6843bba48b3cb2d61b510a532f63e8443.html",
+      "sha256": "acfc452a2d2476cbf6e037f3a80604a6843bba48b3cb2d61b510a532f63e8443",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和8年5・6月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list3.htm"
+    },
+    {
+      "file": "archive/objects/e6/e60bdbddada4c97765ee9a7924627ac9651fae01c62dc22ef61512f2fadfd420.html",
+      "sha256": "e60bdbddada4c97765ee9a7924627ac9651fae01c62dc22ef61512f2fadfd420",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和8年7・8月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list4.htm"
+    },
+    {
+      "file": "archive/objects/11/110a555f17ae73992f92e30d0d80878b086eafdc314cfaf61061053958fb17dd.html",
+      "sha256": "110a555f17ae73992f92e30d0d80878b086eafdc314cfaf61061053958fb17dd",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和8年9・10月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260600/list5.htm"
+    },
+    {
+      "file": "archive/objects/b0/b015fe03d0b36a83f81515708436be48cb93e4158ddc10ceecb4354c50dbd654.html",
+      "sha256": "b015fe03d0b36a83f81515708436be48cb93e4158ddc10ceecb4354c50dbd654",
+      "status": "変更なし",
+      "title": "「令和8年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2606_01/index.htm"
+    },
+    {
+      "file": "archive/objects/42/4263f95f8b32bf56e8e65e6f0100a8144357e8b36298c7646388fe53c51a60ed.html",
+      "sha256": "4263f95f8b32bf56e8e65e6f0100a8144357e8b36298c7646388fe53c51a60ed",
+      "status": "変更なし",
+      "title": "「令和8年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2607_01/index.htm"
+    },
+    {
+      "file": "archive/objects/92/92395d7b214c3f9f52ebba39e3409858389bc81062b53bdd2b707798bc1a4664.html",
+      "sha256": "92395d7b214c3f9f52ebba39e3409858389bc81062b53bdd2b707798bc1a4664",
+      "status": "変更なし",
+      "title": "「令和8年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2608_01/index.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd9756862fc609324b008155c108ec3422644ab88b3b6cf3ccb32a8dd6d10ad3.html",
+      "sha256": "bd9756862fc609324b008155c108ec3422644ab88b3b6cf3ccb32a8dd6d10ad3",
+      "status": "変更なし",
+      "title": "「令和8年分の類似業種比準価額計算上の業種目及び業種目別株価等について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r08/2612_01/index.htm"
+    },
+    {
+      "file": "archive/objects/32/32e2c138eb7d6f514f6451caa20ecaa72194ad4002ae9b14ce8e469d77758ac5.pdf",
+      "sha256": "32e2c138eb7d6f514f6451caa20ecaa72194ad4002ae9b14ce8e469d77758ac5",
+      "status": "変更なし",
+      "title": "sankou1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260500/pdf/sankou1.pdf"
+    },
+    {
+      "file": "archive/objects/b7/b7be720367f731c1ab3847a89eb38b82af55bdad74f1e93f864124a3740d7e97.pdf",
+      "sha256": "b7be720367f731c1ab3847a89eb38b82af55bdad74f1e93f864124a3740d7e97",
+      "status": "変更なし",
+      "title": "sankou2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260500/pdf/sankou2.pdf"
+    },
+    {
+      "file": "archive/objects/55/55d34ee9e9afe002a494e58df8758903595acb680a64712af3f3da66b18f848c.pdf",
+      "sha256": "55d34ee9e9afe002a494e58df8758903595acb680a64712af3f3da66b18f848c",
+      "status": "変更なし",
+      "title": "sankou3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260500/pdf/sankou3.pdf"
+    },
+    {
+      "file": "archive/objects/96/96b25663cc0f9a79af2c7cd9c21aad8df7c47f7f781920bcca995b4320b46bce.pdf",
+      "sha256": "96b25663cc0f9a79af2c7cd9c21aad8df7c47f7f781920bcca995b4320b46bce",
+      "status": "変更なし",
+      "title": "sankou4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/260500/pdf/sankou4.pdf"
+    },
+    {
+      "file": "archive/objects/ab/ab49bb29b6bf96559248182207ece28a7e24397bde1e2883842481869ec430a4.html",
+      "sha256": "ab49bb29b6bf96559248182207ece28a7e24397bde1e2883842481869ec430a4",
+      "status": "変更なし",
+      "title": "「令和8年分の基準年利率について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2607xx/index.htm"
+    },
+    {
+      "file": "archive/objects/62/626ab9518247bf846663b95757ead8877285dd109105fa47a525ee753183f864.html",
+      "sha256": "626ab9518247bf846663b95757ead8877285dd109105fa47a525ee753183f864",
+      "status": "変更なし",
+      "title": "「令和8年分の基準年利率について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/2610xx/index.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1816792f25d375cea8c627e202f326964347b9846b941a89e180cdf685b7990.pdf",
+      "sha256": "d1816792f25d375cea8c627e202f326964347b9846b941a89e180cdf685b7990",
+      "status": "変更なし",
+      "title": "list_all.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_all.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1be70e9ab4a50a0fc3e7fb3f870bf67d836823b389574d2d164d6e6feccf608.pdf",
+      "sha256": "a1be70e9ab4a50a0fc3e7fb3f870bf67d836823b389574d2d164d6e6feccf608",
+      "status": "変更なし",
+      "title": "list_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_01.pdf"
+    },
+    {
+      "file": "archive/objects/42/424ffea54c7931872951f2c2c99301df029951658ba50ee323bdcfe7944145ee.pdf",
+      "sha256": "424ffea54c7931872951f2c2c99301df029951658ba50ee323bdcfe7944145ee",
+      "status": "変更なし",
+      "title": "list_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_02.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9e75ab71b41a556fefd377ab0eb3787a1c695a7c091f670af7407f6396442d9c.pdf",
+      "sha256": "9e75ab71b41a556fefd377ab0eb3787a1c695a7c091f670af7407f6396442d9c",
+      "status": "変更なし",
+      "title": "list_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_03.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c372d7d4fa7b2cdd921fa77691b137f39e7112c824db43b0e24e2d6a8c1dc6fb.pdf",
+      "sha256": "c372d7d4fa7b2cdd921fa77691b137f39e7112c824db43b0e24e2d6a8c1dc6fb",
+      "status": "変更なし",
+      "title": "list_04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_04.pdf"
+    },
+    {
+      "file": "archive/objects/95/95b0dbd23b6bc5b046ac5a0ab2ffa3f6c5bdc99023f7c40677732f89e4b54aac.pdf",
+      "sha256": "95b0dbd23b6bc5b046ac5a0ab2ffa3f6c5bdc99023f7c40677732f89e4b54aac",
+      "status": "変更なし",
+      "title": "list_05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_05.pdf"
+    },
+    {
+      "file": "archive/objects/d5/d5cfe36daf9186c1e7222854b3e3c82b66bd2c255461b6f7c26fce8d91d92e15.pdf",
+      "sha256": "d5cfe36daf9186c1e7222854b3e3c82b66bd2c255461b6f7c26fce8d91d92e15",
+      "status": "変更なし",
+      "title": "list_06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_06.pdf"
+    },
+    {
+      "file": "archive/objects/e4/e4a937ed7702dd432a854f612ced1749e9a39442dcb70d63150a1315b6806e31.pdf",
+      "sha256": "e4a937ed7702dd432a854f612ced1749e9a39442dcb70d63150a1315b6806e31",
+      "status": "変更なし",
+      "title": "list_07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_07.pdf"
+    },
+    {
+      "file": "archive/objects/6c/6c3c5020f02ecad730801b13b417009ccf1e86ff90d827b5833860a278b9dcc4.pdf",
+      "sha256": "6c3c5020f02ecad730801b13b417009ccf1e86ff90d827b5833860a278b9dcc4",
+      "status": "変更なし",
+      "title": "list_08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_08.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7d3293dae74be7d8f65fda9c28c8578552c1e855d3b0845b843dd03b04c27c94.pdf",
+      "sha256": "7d3293dae74be7d8f65fda9c28c8578552c1e855d3b0845b843dd03b04c27c94",
+      "status": "変更なし",
+      "title": "list_09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_09.pdf"
+    },
+    {
+      "file": "archive/objects/37/37688b8ac67e38c74af942f2ee02c6f81dcc7f7a8f860408731c45fdca2713c9.pdf",
+      "sha256": "37688b8ac67e38c74af942f2ee02c6f81dcc7f7a8f860408731c45fdca2713c9",
+      "status": "変更なし",
+      "title": "list_10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_10.pdf"
+    },
+    {
+      "file": "archive/objects/7f/7f8b316d2f5a789541e4637e3b70d9b988439976c38daf36f21274e1a41dcf3b.pdf",
+      "sha256": "7f8b316d2f5a789541e4637e3b70d9b988439976c38daf36f21274e1a41dcf3b",
+      "status": "変更なし",
+      "title": "list_11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_11.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7d941e289afe4083d7bd24297963a20f1a362a0ee6bcbcb876755616f4b0776a.pdf",
+      "sha256": "7d941e289afe4083d7bd24297963a20f1a362a0ee6bcbcb876755616f4b0776a",
+      "status": "変更なし",
+      "title": "list_12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_12.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4b0ffff4ff35a79fa7573fee4fa43fc620a506df45ad8811cbb12d0398e65bff.pdf",
+      "sha256": "4b0ffff4ff35a79fa7573fee4fa43fc620a506df45ad8811cbb12d0398e65bff",
+      "status": "変更なし",
+      "title": "list_13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_13.pdf"
+    },
+    {
+      "file": "archive/objects/02/02f176648a275b1f62d48cbd98fffb8e617917c6104475c33debb222b5ed1a0d.pdf",
+      "sha256": "02f176648a275b1f62d48cbd98fffb8e617917c6104475c33debb222b5ed1a0d",
+      "status": "変更なし",
+      "title": "list_14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_14.pdf"
+    },
+    {
+      "file": "archive/objects/26/26e07d9722ad9c5167091e0a64f9233c75cac5a6780153fef0580b6b5517cbcc.pdf",
+      "sha256": "26e07d9722ad9c5167091e0a64f9233c75cac5a6780153fef0580b6b5517cbcc",
+      "status": "変更なし",
+      "title": "list_15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/r07/2506/pdf/list_15.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b06396d759122379a7cd88b9934c7953ac3422d2036e5ffffddef11b6e3a5aaa.html",
+      "sha256": "b06396d759122379a7cd88b9934c7953ac3422d2036e5ffffddef11b6e3a5aaa",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和7年1・2月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/250600/list1.htm"
+    },
+    {
+      "file": "archive/objects/01/015388b9da462c86f69582b7bf27ae31e84bcd3fc28369d0d88d259de621a83e.html",
+      "sha256": "015388b9da462c86f69582b7bf27ae31e84bcd3fc28369d0d88d259de621a83e",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和7年3・4月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/250600/list2.htm"
+    },
+    {
+      "file": "archive/objects/f7/f7950631dc8f8ed501f0cd229ffa2faab3846b6221932c7d27bf3f2887f21cb9.html",
+      "sha256": "f7950631dc8f8ed501f0cd229ffa2faab3846b6221932c7d27bf3f2887f21cb9",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和7年5・6月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/250600/list3.htm"
+    },
+    {
+      "file": "archive/objects/6b/6b6e2eee09a66779d029217100aba1d1a406ae04adc11a579e95a911242ce3f5.html",
+      "sha256": "6b6e2eee09a66779d029217100aba1d1a406ae04adc11a579e95a911242ce3f5",
+      "status": "変更なし",
+      "title": "（参考）業種目別株価等一覧表（令和7年7・8月分）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/250600/list4.htm"
+    }
+  ],
+  "total": 16936
+}

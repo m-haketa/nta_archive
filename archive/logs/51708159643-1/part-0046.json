@@ -1,0 +1,1413 @@
+{
+  "pending": 7851,
+  "results": [
+    {
+      "file": "archive/objects/74/7489a4100a6c68a93a1821ccd280d98fde29525230a4924069b0d2ea50b48044.pdf",
+      "sha256": "7489a4100a6c68a93a1821ccd280d98fde29525230a4924069b0d2ea50b48044",
+      "status": "変更なし",
+      "title": "a_066.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_066.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c3b5f72efef93fbb83b405884bd4f72d3ee494014aef0c6b433b128435ef08d5.pdf",
+      "sha256": "c3b5f72efef93fbb83b405884bd4f72d3ee494014aef0c6b433b128435ef08d5",
+      "status": "変更なし",
+      "title": "a_067.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_067.pdf"
+    },
+    {
+      "file": "archive/objects/af/aff22011cddc695af86d4a36e77a4fbb1e1e6a20adb0536eaafb1d741264e37a.pdf",
+      "sha256": "aff22011cddc695af86d4a36e77a4fbb1e1e6a20adb0536eaafb1d741264e37a",
+      "status": "変更なし",
+      "title": "a_068.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_068.pdf"
+    },
+    {
+      "file": "archive/objects/68/6808c237a5819c835b43a65e8cee94813b567b08749dd7c4b252bb585d99cf5f.pdf",
+      "sha256": "6808c237a5819c835b43a65e8cee94813b567b08749dd7c4b252bb585d99cf5f",
+      "status": "変更なし",
+      "title": "a_069.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_069.pdf"
+    },
+    {
+      "file": "archive/objects/1d/1d4131126836d947a40c70ce809b75fb74676e51ed462c9dfdb9f6a8e76aa094.pdf",
+      "sha256": "1d4131126836d947a40c70ce809b75fb74676e51ed462c9dfdb9f6a8e76aa094",
+      "status": "変更なし",
+      "title": "a_070.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_070.pdf"
+    },
+    {
+      "file": "archive/objects/71/71ee377c13b5922de0c77ccb7d8c93d8a60cd173f9b34361c92a050bb20feda5.pdf",
+      "sha256": "71ee377c13b5922de0c77ccb7d8c93d8a60cd173f9b34361c92a050bb20feda5",
+      "status": "変更なし",
+      "title": "a_071.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_071.pdf"
+    },
+    {
+      "file": "archive/objects/c6/c6c900f1e4ec665cd73373273ca0837a6db66c7d7a2b7ef003f9fd9891c6b3fb.pdf",
+      "sha256": "c6c900f1e4ec665cd73373273ca0837a6db66c7d7a2b7ef003f9fd9891c6b3fb",
+      "status": "変更なし",
+      "title": "a_072.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_072.pdf"
+    },
+    {
+      "file": "archive/objects/11/11f3403aa0ec712fd7e42fffda08345d2f3129e951116e76dd35cb02faa7dad9.pdf",
+      "sha256": "11f3403aa0ec712fd7e42fffda08345d2f3129e951116e76dd35cb02faa7dad9",
+      "status": "変更なし",
+      "title": "a_073.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_073.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0ee93649d9f048168970784a9ed060fd42333c0e4b109818e22502140979b710.pdf",
+      "sha256": "0ee93649d9f048168970784a9ed060fd42333c0e4b109818e22502140979b710",
+      "status": "変更なし",
+      "title": "a_074.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_074.pdf"
+    },
+    {
+      "file": "archive/objects/1a/1ac3d34613f3529de830aacd1e25c16150d12470ed8e263b3752c8db187cb635.pdf",
+      "sha256": "1ac3d34613f3529de830aacd1e25c16150d12470ed8e263b3752c8db187cb635",
+      "status": "変更なし",
+      "title": "a_075.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_075.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1a1451737bb25cee1aa1eeaa149208c4370f4c221599f6eb9a7766f94dda576.pdf",
+      "sha256": "a1a1451737bb25cee1aa1eeaa149208c4370f4c221599f6eb9a7766f94dda576",
+      "status": "変更なし",
+      "title": "a_076.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_076.pdf"
+    },
+    {
+      "file": "archive/objects/ef/ef14bd3f43f49e56e58ae570be410978f89fe776762b75ed4fd8fbd537e5ab88.pdf",
+      "sha256": "ef14bd3f43f49e56e58ae570be410978f89fe776762b75ed4fd8fbd537e5ab88",
+      "status": "変更なし",
+      "title": "a_077.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_077.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f2163065ef0e73b9e360fe25f611fe88b5548f371a5d2e3a01fdf2e8eb85699a.pdf",
+      "sha256": "f2163065ef0e73b9e360fe25f611fe88b5548f371a5d2e3a01fdf2e8eb85699a",
+      "status": "変更なし",
+      "title": "a_078.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_078.pdf"
+    },
+    {
+      "file": "archive/objects/45/45b71fc767d1256b700c7d00970a5ef1c6b42600dedf950580140f7143f19031.pdf",
+      "sha256": "45b71fc767d1256b700c7d00970a5ef1c6b42600dedf950580140f7143f19031",
+      "status": "変更なし",
+      "title": "a_079.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_079.pdf"
+    },
+    {
+      "file": "archive/objects/66/6655ffa9bb754a5b48c149168d5eb5abb68bcea463d6aefe6f05e4c647d00109.pdf",
+      "sha256": "6655ffa9bb754a5b48c149168d5eb5abb68bcea463d6aefe6f05e4c647d00109",
+      "status": "変更なし",
+      "title": "a_080.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_080.pdf"
+    },
+    {
+      "file": "archive/objects/83/83132abffeeeae617de9d26437633782cbff3d22a6bc5c16bbc9294854dee969.pdf",
+      "sha256": "83132abffeeeae617de9d26437633782cbff3d22a6bc5c16bbc9294854dee969",
+      "status": "変更なし",
+      "title": "a_081.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_081.pdf"
+    },
+    {
+      "file": "archive/objects/19/1963ee818b4406be4d5722c5e7f241b96eceda7ee15355b08e3e000d74400ced.pdf",
+      "sha256": "1963ee818b4406be4d5722c5e7f241b96eceda7ee15355b08e3e000d74400ced",
+      "status": "変更なし",
+      "title": "a_082.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_082.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6f3851cdc9eeb96eb300334a5e5bdbefa5ff35b29cb52fab19a6d4eb284a794a.pdf",
+      "sha256": "6f3851cdc9eeb96eb300334a5e5bdbefa5ff35b29cb52fab19a6d4eb284a794a",
+      "status": "変更なし",
+      "title": "a_083.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_083.pdf"
+    },
+    {
+      "file": "archive/objects/8b/8b22e0426619dd09f8295af50d1b12ba77e10774154aae5d5fc69ddcaf0c3449.pdf",
+      "sha256": "8b22e0426619dd09f8295af50d1b12ba77e10774154aae5d5fc69ddcaf0c3449",
+      "status": "変更なし",
+      "title": "a_084.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_084.pdf"
+    },
+    {
+      "file": "archive/objects/70/700b11fd608848b81acefab5628e250e6387e41fd6892ecc575608528d1a2848.pdf",
+      "sha256": "700b11fd608848b81acefab5628e250e6387e41fd6892ecc575608528d1a2848",
+      "status": "変更なし",
+      "title": "a_085.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_085.pdf"
+    },
+    {
+      "file": "archive/objects/01/0100877a762e59f5246091fa41f81c03d42ab47e473f29078452c832ea07ca8b.pdf",
+      "sha256": "0100877a762e59f5246091fa41f81c03d42ab47e473f29078452c832ea07ca8b",
+      "status": "変更なし",
+      "title": "a_086.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_086.pdf"
+    },
+    {
+      "file": "archive/objects/6d/6d1e401cf5c4855b3ed43b20d2384a79b31b2e011494f25556495e3f7e5f3edf.pdf",
+      "sha256": "6d1e401cf5c4855b3ed43b20d2384a79b31b2e011494f25556495e3f7e5f3edf",
+      "status": "変更なし",
+      "title": "a_087.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_087.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b06e668414901e8c6005986802506ba25a459d6e346e44a72d578402f4f5eec8.pdf",
+      "sha256": "b06e668414901e8c6005986802506ba25a459d6e346e44a72d578402f4f5eec8",
+      "status": "変更なし",
+      "title": "a_088.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_088.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c3d13a8aae76d76a91a481b477eb338c50400f61d436c8d639fcdb116fc36743.pdf",
+      "sha256": "c3d13a8aae76d76a91a481b477eb338c50400f61d436c8d639fcdb116fc36743",
+      "status": "変更なし",
+      "title": "a_089.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_089.pdf"
+    },
+    {
+      "file": "archive/objects/a2/a2575f8f3262021f457520c83e3a68274383da8d3afe9c810b9dca162dcf4c31.pdf",
+      "sha256": "a2575f8f3262021f457520c83e3a68274383da8d3afe9c810b9dca162dcf4c31",
+      "status": "変更なし",
+      "title": "a_089-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_089-1.pdf"
+    },
+    {
+      "file": "archive/objects/af/af84a698fe9a1921ded50eeda9e695324d5157943744ad23c7d978a822c57440.pdf",
+      "sha256": "af84a698fe9a1921ded50eeda9e695324d5157943744ad23c7d978a822c57440",
+      "status": "変更なし",
+      "title": "a_091.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_091.pdf"
+    },
+    {
+      "file": "archive/objects/d5/d51502ffcec1698d30df569eb1b16456745712c805b9439f665cc457a32bf88f.pdf",
+      "sha256": "d51502ffcec1698d30df569eb1b16456745712c805b9439f665cc457a32bf88f",
+      "status": "変更なし",
+      "title": "a_092.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_092.pdf"
+    },
+    {
+      "file": "archive/objects/f3/f33d3cfe6d3a9370d2c38fe5ace342878b53765ea9dd857c7bfc409689057b04.pdf",
+      "sha256": "f33d3cfe6d3a9370d2c38fe5ace342878b53765ea9dd857c7bfc409689057b04",
+      "status": "変更なし",
+      "title": "a_093.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_093.pdf"
+    },
+    {
+      "file": "archive/objects/97/97db98a8d415d52871b14d4a481fff44c31a74a90b70c7bc9157b32d51b2868e.pdf",
+      "sha256": "97db98a8d415d52871b14d4a481fff44c31a74a90b70c7bc9157b32d51b2868e",
+      "status": "変更なし",
+      "title": "a_094.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_094.pdf"
+    },
+    {
+      "file": "archive/objects/27/27897ad3a7c3625be3c1d5ba34000be07b46b18cc4234112309b833a860d7a12.pdf",
+      "sha256": "27897ad3a7c3625be3c1d5ba34000be07b46b18cc4234112309b833a860d7a12",
+      "status": "変更なし",
+      "title": "a_095.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_095.pdf"
+    },
+    {
+      "file": "archive/objects/ef/ef7c19231deaed095ee1da34947d001fea720887872f7848c6d1fbdb509e3626.pdf",
+      "sha256": "ef7c19231deaed095ee1da34947d001fea720887872f7848c6d1fbdb509e3626",
+      "status": "変更なし",
+      "title": "a_096.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_096.pdf"
+    },
+    {
+      "file": "archive/objects/34/3437d294d7660ca736f4b8cdb5ed5cf7d6e7bc755bf8e1f2cb921218e194870b.pdf",
+      "sha256": "3437d294d7660ca736f4b8cdb5ed5cf7d6e7bc755bf8e1f2cb921218e194870b",
+      "status": "変更なし",
+      "title": "a_097.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_097.pdf"
+    },
+    {
+      "file": "archive/objects/80/802725640300783cbf943363e26d1ab0dcd8c4fec071bdd84f40806f69574899.pdf",
+      "sha256": "802725640300783cbf943363e26d1ab0dcd8c4fec071bdd84f40806f69574899",
+      "status": "変更なし",
+      "title": "a_097-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_097-1.pdf"
+    },
+    {
+      "file": "archive/objects/ad/adfd6d2794c055a41e7e8da2a8484c473da666797a12a6119f6a3cd24b2e9cd1.pdf",
+      "sha256": "adfd6d2794c055a41e7e8da2a8484c473da666797a12a6119f6a3cd24b2e9cd1",
+      "status": "変更なし",
+      "title": "a_097-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_097-2.pdf"
+    },
+    {
+      "file": "archive/objects/a2/a2595ce574092e54d51ce212d7264e270284c42218d497ebb9c80f9e1bb73828.pdf",
+      "sha256": "a2595ce574092e54d51ce212d7264e270284c42218d497ebb9c80f9e1bb73828",
+      "status": "変更なし",
+      "title": "a_097-3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_097-3.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d0a4cd9e71310eeec3c36a340d9d2bca3a7ba7cd024e74c20c9668fcf311d78d.pdf",
+      "sha256": "d0a4cd9e71310eeec3c36a340d9d2bca3a7ba7cd024e74c20c9668fcf311d78d",
+      "status": "変更なし",
+      "title": "a_101.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_101.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6fbb15ca89e5a4dd1c1e61a9edc8351c7090c861280d7cd3f73dd0fea9441f30.pdf",
+      "sha256": "6fbb15ca89e5a4dd1c1e61a9edc8351c7090c861280d7cd3f73dd0fea9441f30",
+      "status": "変更なし",
+      "title": "a_102.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_102.pdf"
+    },
+    {
+      "file": "archive/objects/a3/a397e8b17ff96e53d9c445fb295c2b410528afb0677c87da8bdd665e39e7c4d4.pdf",
+      "sha256": "a397e8b17ff96e53d9c445fb295c2b410528afb0677c87da8bdd665e39e7c4d4",
+      "status": "変更なし",
+      "title": "a_103.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_103.pdf"
+    },
+    {
+      "file": "archive/objects/52/520413319953da45cecfaf7a2ae1ef5b41435f62f977010ee0dce26af83986c9.pdf",
+      "sha256": "520413319953da45cecfaf7a2ae1ef5b41435f62f977010ee0dce26af83986c9",
+      "status": "変更なし",
+      "title": "a_104.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_104.pdf"
+    },
+    {
+      "file": "archive/objects/9a/9a1a77257222fd7776d99fd172f4903d5927a5c944a3c3afff066499cccfb66c.pdf",
+      "sha256": "9a1a77257222fd7776d99fd172f4903d5927a5c944a3c3afff066499cccfb66c",
+      "status": "変更なし",
+      "title": "a_105.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_105.pdf"
+    },
+    {
+      "file": "archive/objects/f1/f1c3d77beae80f8e3494d3928fc4d89f73b9a5b34626833fa524fdb3ed03398b.pdf",
+      "sha256": "f1c3d77beae80f8e3494d3928fc4d89f73b9a5b34626833fa524fdb3ed03398b",
+      "status": "変更なし",
+      "title": "a_106.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_106.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7ec6f2cc24ea1631525c5cdd860330302432411256a2bfdaa359f7562b0891ed.pdf",
+      "sha256": "7ec6f2cc24ea1631525c5cdd860330302432411256a2bfdaa359f7562b0891ed",
+      "status": "変更なし",
+      "title": "a_107.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_107.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d715823541ad0b150401605754f1ec432ae7c7ce5d3481947fc36e6c6c4ab58.pdf",
+      "sha256": "2d715823541ad0b150401605754f1ec432ae7c7ce5d3481947fc36e6c6c4ab58",
+      "status": "変更なし",
+      "title": "a_108.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_108.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7c3a28f8d6356d3cbd1c53961726a6838ae8d1e34f24f5c79dbe398a87956fb9.pdf",
+      "sha256": "7c3a28f8d6356d3cbd1c53961726a6838ae8d1e34f24f5c79dbe398a87956fb9",
+      "status": "変更なし",
+      "title": "a_109.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_109.pdf"
+    },
+    {
+      "file": "archive/objects/06/0659377cf9c0cf3bea4b17f0a0a4ee72234096c95927198f544b7a14c89b178d.pdf",
+      "sha256": "0659377cf9c0cf3bea4b17f0a0a4ee72234096c95927198f544b7a14c89b178d",
+      "status": "変更なし",
+      "title": "a_110.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_110.pdf"
+    },
+    {
+      "file": "archive/objects/80/80764ede5d9dc03f5336ee33a0b373109da9cacbc9a75d3c1e8b9e727792465e.pdf",
+      "sha256": "80764ede5d9dc03f5336ee33a0b373109da9cacbc9a75d3c1e8b9e727792465e",
+      "status": "変更なし",
+      "title": "a_111.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_111.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f9b23905c5a44afecd062023eaa0b93ff23da74e2de5db5ee2228ad8ff523fe3.pdf",
+      "sha256": "f9b23905c5a44afecd062023eaa0b93ff23da74e2de5db5ee2228ad8ff523fe3",
+      "status": "変更なし",
+      "title": "a_112.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_112.pdf"
+    },
+    {
+      "file": "archive/objects/f0/f06c2bb8ecea1fa017c2b54e8727e2238032271066c36c974c5bb35f7996a13f.pdf",
+      "sha256": "f06c2bb8ecea1fa017c2b54e8727e2238032271066c36c974c5bb35f7996a13f",
+      "status": "変更なし",
+      "title": "a_113.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_113.pdf"
+    },
+    {
+      "file": "archive/objects/da/da7e4a5e87450f8d9d50b5fb8c73d0a7cff2acfefbf14b16e62ac1bbf98dbe34.pdf",
+      "sha256": "da7e4a5e87450f8d9d50b5fb8c73d0a7cff2acfefbf14b16e62ac1bbf98dbe34",
+      "status": "変更なし",
+      "title": "a_114.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_114.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b840a29e487221374404756a013f950dfd5bf5b57ed9f8540462887059f4ab86.pdf",
+      "sha256": "b840a29e487221374404756a013f950dfd5bf5b57ed9f8540462887059f4ab86",
+      "status": "変更なし",
+      "title": "a_115.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_115.pdf"
+    },
+    {
+      "file": "archive/objects/60/608d2a9a01ed806622771dd5197b6ffa14539dcb565324c0c8d9542a95d6781a.pdf",
+      "sha256": "608d2a9a01ed806622771dd5197b6ffa14539dcb565324c0c8d9542a95d6781a",
+      "status": "変更なし",
+      "title": "a_116.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_116.pdf"
+    },
+    {
+      "file": "archive/objects/7f/7fb80066b19380b181450c66f65dedfd61befeb146d2ea8e3513e502b87f1bb1.pdf",
+      "sha256": "7fb80066b19380b181450c66f65dedfd61befeb146d2ea8e3513e502b87f1bb1",
+      "status": "変更なし",
+      "title": "a_117.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_117.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0ebf169fad7d9417bbda532f8f859d75d0849ca75320616b75caca7099b1f006.pdf",
+      "sha256": "0ebf169fad7d9417bbda532f8f859d75d0849ca75320616b75caca7099b1f006",
+      "status": "変更なし",
+      "title": "a_118.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_118.pdf"
+    },
+    {
+      "file": "archive/objects/d7/d72afc9fbd9efc6a8b3432d2c63cf3787ca11a5661010664f2afbb30ac0fbd92.pdf",
+      "sha256": "d72afc9fbd9efc6a8b3432d2c63cf3787ca11a5661010664f2afbb30ac0fbd92",
+      "status": "変更なし",
+      "title": "a_119.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_119.pdf"
+    },
+    {
+      "file": "archive/objects/3e/3ed91f2e907b069d9b472d970a79ef9f68139632d7b38c51042d5ef3754bd0bc.pdf",
+      "sha256": "3ed91f2e907b069d9b472d970a79ef9f68139632d7b38c51042d5ef3754bd0bc",
+      "status": "変更なし",
+      "title": "a_120.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_120.pdf"
+    },
+    {
+      "file": "archive/objects/ee/ee473f57c0ded12db9ece26df8ac7dea2dd9f525ef5a49e62e1b207095bc36dc.pdf",
+      "sha256": "ee473f57c0ded12db9ece26df8ac7dea2dd9f525ef5a49e62e1b207095bc36dc",
+      "status": "変更なし",
+      "title": "a_121.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_121.pdf"
+    },
+    {
+      "file": "archive/objects/10/108b0bfc6dc940ed684c29039636ff31a4ca1177b38a004234a79d1194ab4b63.pdf",
+      "sha256": "108b0bfc6dc940ed684c29039636ff31a4ca1177b38a004234a79d1194ab4b63",
+      "status": "変更なし",
+      "title": "a_122.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_122.pdf"
+    },
+    {
+      "file": "archive/objects/be/beafa2da9582663120abd44a45e717633a56bec58d2f88e20ae5793285072467.pdf",
+      "sha256": "beafa2da9582663120abd44a45e717633a56bec58d2f88e20ae5793285072467",
+      "status": "変更なし",
+      "title": "a_123.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_123.pdf"
+    },
+    {
+      "file": "archive/objects/14/14b3a18fd47c6b92dd4d813efdc388d5fd328612f72948f03966011337ef01a5.pdf",
+      "sha256": "14b3a18fd47c6b92dd4d813efdc388d5fd328612f72948f03966011337ef01a5",
+      "status": "変更なし",
+      "title": "a_124.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_124.pdf"
+    },
+    {
+      "file": "archive/objects/46/466656382b4e33f367e6636bb9251644976e4f4cc4faacc4ca3633824449e69f.pdf",
+      "sha256": "466656382b4e33f367e6636bb9251644976e4f4cc4faacc4ca3633824449e69f",
+      "status": "変更なし",
+      "title": "a_125.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_125.pdf"
+    },
+    {
+      "file": "archive/objects/4d/4ddb5ae226ba22d796b8764104fac1476b87c5c4931aba3f41f07f5ec23ef250.pdf",
+      "sha256": "4ddb5ae226ba22d796b8764104fac1476b87c5c4931aba3f41f07f5ec23ef250",
+      "status": "変更なし",
+      "title": "a_126.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_126.pdf"
+    },
+    {
+      "file": "archive/objects/d2/d260bd4f825f0c1ca8153dcc17d0469def7decfe052387c70292691c0237c579.pdf",
+      "sha256": "d260bd4f825f0c1ca8153dcc17d0469def7decfe052387c70292691c0237c579",
+      "status": "変更なし",
+      "title": "a_127.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_127.pdf"
+    },
+    {
+      "file": "archive/objects/cd/cd83222863a425d227662aeb96b604f43940ca34dae6c7174d37411c56faebae.pdf",
+      "sha256": "cd83222863a425d227662aeb96b604f43940ca34dae6c7174d37411c56faebae",
+      "status": "変更なし",
+      "title": "a_128.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_128.pdf"
+    },
+    {
+      "file": "archive/objects/ae/ae5b36ba21084c47847094489521acd63231cec295f9c24aba4e7eed0a1f89c2.pdf",
+      "sha256": "ae5b36ba21084c47847094489521acd63231cec295f9c24aba4e7eed0a1f89c2",
+      "status": "変更なし",
+      "title": "a_129.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_129.pdf"
+    },
+    {
+      "file": "archive/objects/97/97ffc480934115cefe6266f5a38445de7c321e5aca12517b5c1b6135e6178d8c.pdf",
+      "sha256": "97ffc480934115cefe6266f5a38445de7c321e5aca12517b5c1b6135e6178d8c",
+      "status": "変更なし",
+      "title": "a_130.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_130.pdf"
+    },
+    {
+      "file": "archive/objects/9f/9f96021eaa20e4d123e723531fee3e46c791f7905af71ccfca7a459df9d92b83.pdf",
+      "sha256": "9f96021eaa20e4d123e723531fee3e46c791f7905af71ccfca7a459df9d92b83",
+      "status": "変更なし",
+      "title": "a_131.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_131.pdf"
+    },
+    {
+      "file": "archive/objects/be/be0355626933fb841db812fd233bed6e39ac952c7f557b15c763329358bb804c.pdf",
+      "sha256": "be0355626933fb841db812fd233bed6e39ac952c7f557b15c763329358bb804c",
+      "status": "変更なし",
+      "title": "a_132.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/a_132.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7d0af9d15c811e064a82273460af29c25208dd189c687e6b306f35653a51428b.pdf",
+      "sha256": "7d0af9d15c811e064a82273460af29c25208dd189c687e6b306f35653a51428b",
+      "status": "変更なし",
+      "title": "b_001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_001.pdf"
+    },
+    {
+      "file": "archive/objects/30/30a78153a803e94baa4b4c8d5ae5ee3cedd13b3c5326cfcc67ff927ffc9735d1.pdf",
+      "sha256": "30a78153a803e94baa4b4c8d5ae5ee3cedd13b3c5326cfcc67ff927ffc9735d1",
+      "status": "変更なし",
+      "title": "b_002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_002.pdf"
+    },
+    {
+      "file": "archive/objects/be/be8299e25c594dc0d960bcf00e7fd9e64d1c534d4bb8527ef230a8bcb85fb23b.pdf",
+      "sha256": "be8299e25c594dc0d960bcf00e7fd9e64d1c534d4bb8527ef230a8bcb85fb23b",
+      "status": "変更なし",
+      "title": "b_003.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_003.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e179d14762f90830ea1b993dfa1678bab1fcf56b0584f135042d5fd678d2086d.pdf",
+      "sha256": "e179d14762f90830ea1b993dfa1678bab1fcf56b0584f135042d5fd678d2086d",
+      "status": "変更なし",
+      "title": "b_004.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_004.pdf"
+    },
+    {
+      "file": "archive/objects/06/06d5ead71006e22b2303bf504192c3f4533bdec06c4c72e10ae646217f8cd8b2.pdf",
+      "sha256": "06d5ead71006e22b2303bf504192c3f4533bdec06c4c72e10ae646217f8cd8b2",
+      "status": "変更なし",
+      "title": "b_005.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_005.pdf"
+    },
+    {
+      "file": "archive/objects/d1/d18462c6ed6896f1dd3d5a79048a26ae923dac02b1a6acd131420b4f862b07f9.pdf",
+      "sha256": "d18462c6ed6896f1dd3d5a79048a26ae923dac02b1a6acd131420b4f862b07f9",
+      "status": "変更なし",
+      "title": "b_006.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_006.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f2fc1939408f05ff3ce34284544d4c9b9a7971d87a92444edbb3cdd18121124a.pdf",
+      "sha256": "f2fc1939408f05ff3ce34284544d4c9b9a7971d87a92444edbb3cdd18121124a",
+      "status": "変更なし",
+      "title": "b_007.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_007.pdf"
+    },
+    {
+      "file": "archive/objects/83/834a91caee897a3e8c3a7f6754c83075890db08df97f231ed077312e6877e708.pdf",
+      "sha256": "834a91caee897a3e8c3a7f6754c83075890db08df97f231ed077312e6877e708",
+      "status": "変更なし",
+      "title": "b_008.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_008.pdf"
+    },
+    {
+      "file": "archive/objects/61/618565c40cd9146e7fbd94c4b5adf3d6dcdf25635a3a11331174e2ca73b5ec54.pdf",
+      "sha256": "618565c40cd9146e7fbd94c4b5adf3d6dcdf25635a3a11331174e2ca73b5ec54",
+      "status": "変更なし",
+      "title": "b_009.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_009.pdf"
+    },
+    {
+      "file": "archive/objects/cd/cd421fcdaa58d4facc1f474911318e4371ed07452f9d6292ee8d31febc16a2fc.pdf",
+      "sha256": "cd421fcdaa58d4facc1f474911318e4371ed07452f9d6292ee8d31febc16a2fc",
+      "status": "変更なし",
+      "title": "b_010.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_010.pdf"
+    },
+    {
+      "file": "archive/objects/98/981b2454968b98bab9f6739704d3a98cdc8d3f1efdf81b782f9db9130d4fd6ee.pdf",
+      "sha256": "981b2454968b98bab9f6739704d3a98cdc8d3f1efdf81b782f9db9130d4fd6ee",
+      "status": "変更なし",
+      "title": "b_011.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_011.pdf"
+    },
+    {
+      "file": "archive/objects/08/08dfa315152ffa4e3c3cfb3f757f2eb46d3246137f26c93d85270255559dfa72.pdf",
+      "sha256": "08dfa315152ffa4e3c3cfb3f757f2eb46d3246137f26c93d85270255559dfa72",
+      "status": "変更なし",
+      "title": "b_012.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_012.pdf"
+    },
+    {
+      "file": "archive/objects/23/2344d61872aa6f7e9aae6a1eb86e003bcdb80162ea827ec7b959c1b250038658.pdf",
+      "sha256": "2344d61872aa6f7e9aae6a1eb86e003bcdb80162ea827ec7b959c1b250038658",
+      "status": "変更なし",
+      "title": "b_013.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_013.pdf"
+    },
+    {
+      "file": "archive/objects/c4/c45f97003b3d44c995423d8dec66bf02d1bc2d9029f3d3fc92d5a7f0b63dec13.pdf",
+      "sha256": "c45f97003b3d44c995423d8dec66bf02d1bc2d9029f3d3fc92d5a7f0b63dec13",
+      "status": "変更なし",
+      "title": "b_014.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/030701/pdf/b_014.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8eddbb0b930c723aa68a32dd8fb46f434a6a2f06a5533428425fdf03c311e340.pdf",
+      "sha256": "8eddbb0b930c723aa68a32dd8fb46f434a6a2f06a5533428425fdf03c311e340",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/020911/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/11/11929fd42229d0f32c45035137e5b3eacf2ed95d1dfac93c41225b1780288ea5.pdf",
+      "sha256": "11929fd42229d0f32c45035137e5b3eacf2ed95d1dfac93c41225b1780288ea5",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/020911/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/79/79dcad90bf0e9af48cc1f49f3b96599dfb28b717aec1915e71064b7fcde73804.pdf",
+      "sha256": "79dcad90bf0e9af48cc1f49f3b96599dfb28b717aec1915e71064b7fcde73804",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/020911/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/a8/a8300eaf0d37a4c6bcf3b09134b177e95000356e7ddd1ff1b9a1488c11744098.pdf",
+      "sha256": "a8300eaf0d37a4c6bcf3b09134b177e95000356e7ddd1ff1b9a1488c11744098",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/020704/01.pdf"
+    },
+    {
+      "file": "archive/objects/5d/5df81d6c213f48fa002ab80ad8c316753a3487ae70e46004367ccf3e8dd3f710.pdf",
+      "sha256": "5df81d6c213f48fa002ab80ad8c316753a3487ae70e46004367ccf3e8dd3f710",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/231215/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/5b/5b4c5f3e031becd0fa3027b2d32992d58d37fb9c5a34733360be081e660178ba.pdf",
+      "sha256": "5b4c5f3e031becd0fa3027b2d32992d58d37fb9c5a34733360be081e660178ba",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/231215/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/e2/e2ec54f4684ccd9121384beb88ceaf98f12c1d8fff5927146b29f182f41f7cf1.pdf",
+      "sha256": "e2ec54f4684ccd9121384beb88ceaf98f12c1d8fff5927146b29f182f41f7cf1",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/2103xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8e11b28182a8f80e23a2b161565dd8311b721f50e2397f5101ced834151c728b.pdf",
+      "sha256": "8e11b28182a8f80e23a2b161565dd8311b721f50e2397f5101ced834151c728b",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/140313/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/47/47f483c032e9dcde8b3716e082cbd84e1216d59aaccf94da26dea82cf4bd8b9c.pdf",
+      "sha256": "47f483c032e9dcde8b3716e082cbd84e1216d59aaccf94da26dea82cf4bd8b9c",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/101130/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/2a/2a3f5f409db0f46387cb6e5b06ec97d48a3d460e9e6047879330597b0988e25f.html",
+      "sha256": "2a3f5f409db0f46387cb6e5b06ec97d48a3d460e9e6047879330597b0988e25f",
+      "status": "変更なし",
+      "title": "第1　租税特別措置法関係通達（法人税編）関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/101130/01.htm"
+    },
+    {
+      "file": "archive/objects/12/12740b3c3e1ef4bdb6edcfae2b5eb13259a43ffe7f9e8bab5cda3eea4d3d462e.html",
+      "sha256": "12740b3c3e1ef4bdb6edcfae2b5eb13259a43ffe7f9e8bab5cda3eea4d3d462e",
+      "status": "変更なし",
+      "title": "第2　租税特別措置法関係通達（連結納税編）関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/101130/02.htm"
+    },
+    {
+      "file": "archive/objects/a1/a1b0af01f96f7969e855102f765ff13b5dd5802e1346bfdece1733ceec20bca7.pdf",
+      "sha256": "a1b0af01f96f7969e855102f765ff13b5dd5802e1346bfdece1733ceec20bca7",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/101130/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/fd/fd0e89e1407fa8f17ea82281d3ccd55d568f946ddba110331b3625f740297556.pdf",
+      "sha256": "fd0e89e1407fa8f17ea82281d3ccd55d568f946ddba110331b3625f740297556",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/040623/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/82/825a9be59c66133fe0c9f08fc7aee5c4e09f4904eab9cd51bb5be56b1026aa93.html",
+      "sha256": "825a9be59c66133fe0c9f08fc7aee5c4e09f4904eab9cd51bb5be56b1026aa93",
+      "status": "変更なし",
+      "title": "租税特別措置法関係通達（法人税編）の制定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e30587eb9fc41bd5aa8d3f8bd65770e69b2ccef944e60600092242aaa57a658.html",
+      "sha256": "3e30587eb9fc41bd5aa8d3f8bd65770e69b2ccef944e60600092242aaa57a658",
+      "status": "変更なし",
+      "title": "第42条の3の2 《中小企業者等の法人税率の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_03.htm"
+    },
+    {
+      "file": "archive/objects/22/221550658efab2ef81e950b9aaf4adcbbbc15f21deb823396ee85c921220d973.html",
+      "sha256": "221550658efab2ef81e950b9aaf4adcbbbc15f21deb823396ee85c921220d973",
+      "status": "変更なし",
+      "title": "第1款　試験研究の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04a.htm"
+    },
+    {
+      "file": "archive/objects/c0/c069f80d8d23586aeb243ddab6a7787357a5e89d993de013117bd54495ac87ad.html",
+      "sha256": "c069f80d8d23586aeb243ddab6a7787357a5e89d993de013117bd54495ac87ad",
+      "status": "変更なし",
+      "title": "第2款　試験研究費の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04b.htm"
+    },
+    {
+      "file": "archive/objects/10/108ba15aac67529a3b969751293b9665f52e7733a681f11ac164436cc4840b74.html",
+      "sha256": "108ba15aac67529a3b969751293b9665f52e7733a681f11ac164436cc4840b74",
+      "status": "変更なし",
+      "title": "第3款　中小企業者｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04c.htm"
+    },
+    {
+      "file": "archive/objects/f1/f156f18c06464f1815713f8c72083e9d921ad1f7d30748ac097c1f976b4cb94e.html",
+      "sha256": "f156f18c06464f1815713f8c72083e9d921ad1f7d30748ac097c1f976b4cb94e",
+      "status": "変更なし",
+      "title": "第4款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_04d.htm"
+    },
+    {
+      "file": "archive/objects/97/970725ffbd9810ab2a975fe046f2186ee1e75db6ff02b89d4570bcacfda5cb8a.html",
+      "sha256": "970725ffbd9810ab2a975fe046f2186ee1e75db6ff02b89d4570bcacfda5cb8a",
+      "status": "変更なし",
+      "title": "第42条の6〜第47条《共通事項》 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_05_1.htm"
+    },
+    {
+      "file": "archive/objects/f8/f838577e19b8983e951e36344e0aceec59b34796f89dbb587380ecda176f0664.html",
+      "sha256": "f838577e19b8983e951e36344e0aceec59b34796f89dbb587380ecda176f0664",
+      "status": "変更なし",
+      "title": "第42条の6《中小企業者等が機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_06.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd0b1cea03bde2cacb37d79e4c707bbac5526d5a9c315d7803c015fe203dd5f6.html",
+      "sha256": "bd0b1cea03bde2cacb37d79e4c707bbac5526d5a9c315d7803c015fe203dd5f6",
+      "status": "変更なし",
+      "title": "第42条の9《沖縄の特定地域において工業用機械等を取得した場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_09.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a3c18bfe7e3f1dc50bf3cc4f24cde9b75f5058d2faf7e72b82569a3d1c74f48.html",
+      "sha256": "3a3c18bfe7e3f1dc50bf3cc4f24cde9b75f5058d2faf7e72b82569a3d1c74f48",
+      "status": "変更なし",
+      "title": "第42条の10《国家戦略特別区域において機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_10.htm"
+    },
+    {
+      "file": "archive/objects/86/862cf800b7634016c93e58b0d73d23940a765a0d3fbe2fdfdae7cc7756de3464.html",
+      "sha256": "862cf800b7634016c93e58b0d73d23940a765a0d3fbe2fdfdae7cc7756de3464",
+      "status": "変更なし",
+      "title": "第42条の11《国際戦略総合特別区域において機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_11.htm"
+    },
+    {
+      "file": "archive/objects/5c/5c7ccbce7fd1a887aaff313ada88312d41e54dca7f75451cf60bfef66eb4b8c3.html",
+      "sha256": "5c7ccbce7fd1a887aaff313ada88312d41e54dca7f75451cf60bfef66eb4b8c3",
+      "status": "変更なし",
+      "title": "第42条の11の2《地域経済牽引事業の促進区域内において特定事業用機械等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_11_2.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a0891b29ebbd0dab65b9e062f6869ae4aa1e9e3be993325e8c652dac13daa83.html",
+      "sha256": "9a0891b29ebbd0dab65b9e062f6869ae4aa1e9e3be993325e8c652dac13daa83",
+      "status": "変更なし",
+      "title": "第42条の12《地方活力向上地域等において特定建物等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_11_3.htm"
+    },
+    {
+      "file": "archive/objects/95/95a02579d47c5b37541dc543fc2a4b148c76339dca87998a91f6ab30d0b36e07.html",
+      "sha256": "95a02579d47c5b37541dc543fc2a4b148c76339dca87998a91f6ab30d0b36e07",
+      "status": "変更なし",
+      "title": "第42条の12の2　《認定地方公共団体の寄附活用事業に関連する寄附をした場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_2.htm"
+    },
+    {
+      "file": "archive/objects/19/190789305bfcd506886d5278b1d0c5577d197557f6f6fe063ea9e559cfd0a51c.html",
+      "sha256": "190789305bfcd506886d5278b1d0c5577d197557f6f6fe063ea9e559cfd0a51c",
+      "status": "変更なし",
+      "title": "第42条の12の4《中小企業者等が特定経営力向上設備等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_4.htm"
+    },
+    {
+      "file": "archive/objects/d6/d67b4792526a56cb8c24988c0e66183996b27d4e1e03ade6162e0576274ac77f.html",
+      "sha256": "d67b4792526a56cb8c24988c0e66183996b27d4e1e03ade6162e0576274ac77f",
+      "status": "変更なし",
+      "title": "第42条の12の5《給与等の支給額が増加した場合の法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_5.htm"
+    },
+    {
+      "file": "archive/objects/35/35081702909209ebb3c1c8d6180a55406dfdf226190b730a00f8962b928c3619.html",
+      "sha256": "35081702909209ebb3c1c8d6180a55406dfdf226190b730a00f8962b928c3619",
+      "status": "変更なし",
+      "title": "第42条の12の6《生産工程効率化等設備を取得した場合等の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_7.htm"
+    },
+    {
+      "file": "archive/objects/43/431e7c2f33c9a46a7330447e074dab37957782f72ffd57365d00ac952161358c.html",
+      "sha256": "431e7c2f33c9a46a7330447e074dab37957782f72ffd57365d00ac952161358c",
+      "status": "変更なし",
+      "title": "第42条の12の７《特定生産性向上設備等を取得した場合の特別償却又は法人税額の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_12_8.htm"
+    },
+    {
+      "file": "archive/objects/31/31a5f660260681bb9738c94e5023f466126f5ea2aca2957857808fe1691aca23.html",
+      "sha256": "31a5f660260681bb9738c94e5023f466126f5ea2aca2957857808fe1691aca23",
+      "status": "変更なし",
+      "title": "第42条の13《法人税の額から控除される特別控除額の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_42_13.htm"
+    },
+    {
+      "file": "archive/objects/7f/7f385395f39ab6ddcf566858fd4361c81aba1229c37d30eb644eebbc7fc22d22.html",
+      "sha256": "7f385395f39ab6ddcf566858fd4361c81aba1229c37d30eb644eebbc7fc22d22",
+      "status": "変更なし",
+      "title": "第1款　共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_43a.htm"
+    },
+    {
+      "file": "archive/objects/28/280f27169165f1b77ef35d9fb64f5f914722b0628549b978301cb9182cca2700.html",
+      "sha256": "280f27169165f1b77ef35d9fb64f5f914722b0628549b978301cb9182cca2700",
+      "status": "変更なし",
+      "title": "第43条の２《被災代替資産等の特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_43_3.htm"
+    },
+    {
+      "file": "archive/objects/36/364203a7f4fe4cc2ac82957c1f663e056bf0930c62fd6329a72b26bb1a9e1c51.html",
+      "sha256": "364203a7f4fe4cc2ac82957c1f663e056bf0930c62fd6329a72b26bb1a9e1c51",
+      "status": "変更なし",
+      "title": "第44条《関西文化学術研究都市の文化学術研究地区における文化学術研究施設の特別償却》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_44.htm"
+    },
+    {
+      "file": "archive/objects/82/829e54a66f7c247b2cbe5b2a7c20bdfbafae2d50d61b2f6761ac162cd6412384.html",
+      "sha256": "829e54a66f7c247b2cbe5b2a7c20bdfbafae2d50d61b2f6761ac162cd6412384",
+      "status": "変更なし",
+      "title": "第44条の2《特定事業継続力強化設備等の特別償却》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_44_02.htm"
+    },
+    {
+      "file": "archive/objects/60/60969ecfe0bc4a7c9ba503f92d94205a7d21619ab6a1bf3b3e12dcd8e403c446.html",
+      "sha256": "60969ecfe0bc4a7c9ba503f92d94205a7d21619ab6a1bf3b3e12dcd8e403c446",
+      "status": "変更なし",
+      "title": "第44条の3《共同利用施設の特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_44_03.htm"
+    },
+    {
+      "file": "archive/objects/38/3800055fdefdfa95addf345d925f4aa2d844e0f020fc4d49ea9db284a2d0af59.html",
+      "sha256": "3800055fdefdfa95addf345d925f4aa2d844e0f020fc4d49ea9db284a2d0af59",
+      "status": "変更なし",
+      "title": "第44条の4《環境負荷低減事業活動用資産等の特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_44_04.htm"
+    },
+    {
+      "file": "archive/objects/43/4302f8d5c7293cc061783319064db0cdc1ecb5db2da9a4928c4a8207e23f383c.html",
+      "sha256": "4302f8d5c7293cc061783319064db0cdc1ecb5db2da9a4928c4a8207e23f383c",
+      "status": "変更なし",
+      "title": "第44条の5《生産方式革新事業活動用資産等の特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_44_05.htm"
+    },
+    {
+      "file": "archive/objects/08/08519f736079285fd346ef61bc0e6c504c8fb2f8fabeabfcbb4b70ec02e28da8.html",
+      "sha256": "08519f736079285fd346ef61bc0e6c504c8fb2f8fabeabfcbb4b70ec02e28da8",
+      "status": "変更なし",
+      "title": "第44条の6《再資源化事業等高度化設備の特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_44_06.htm"
+    },
+    {
+      "file": "archive/objects/28/28a44ba08f13d43d7f5ace3b9ee7492def73ca073a792f77512945209e176158.html",
+      "sha256": "28a44ba08f13d43d7f5ace3b9ee7492def73ca073a792f77512945209e176158",
+      "status": "変更なし",
+      "title": "第45条《特定地域における工業用機械等の特別償却》 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_45.htm"
+    },
+    {
+      "file": "archive/objects/56/56f47b8820f4a8ed3511c2e0d13a12cf428555d2bc773609ef0821b050e2d13d.html",
+      "sha256": "56f47b8820f4a8ed3511c2e0d13a12cf428555d2bc773609ef0821b050e2d13d",
+      "status": "変更なし",
+      "title": "第45条の2《医療用機器等の特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_45_2.htm"
+    },
+    {
+      "file": "archive/objects/22/2214b953acfb4ea6c5fe16d955eda94a8b2873654dd9d79bc275f8142a6fd741.html",
+      "sha256": "2214b953acfb4ea6c5fe16d955eda94a8b2873654dd9d79bc275f8142a6fd741",
+      "status": "変更なし",
+      "title": "第46条　《輸出事業用資産の割増償却》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_46_2_2.htm"
+    },
+    {
+      "file": "archive/objects/cc/ccc9056a08c3c7e0c2a3d104e048c33c06791b6c702963139460d21c5266fee4.html",
+      "sha256": "ccc9056a08c3c7e0c2a3d104e048c33c06791b6c702963139460d21c5266fee4",
+      "status": "変更なし",
+      "title": "第47条　《特定都市再生建築物の割増償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_47_2.htm"
+    },
+    {
+      "file": "archive/objects/de/de5a53177274e507594aed51d7a8503742f9566b10f8fd2a9096e6f658cf15b6.html",
+      "sha256": "de5a53177274e507594aed51d7a8503742f9566b10f8fd2a9096e6f658cf15b6",
+      "status": "変更なし",
+      "title": "第52条の3《準備金方式による特別償却》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/01/01_52_3.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c5fb985134074962fc77ed87c29dff4b4e9ff55b940c994b7ab00885bedc2d9.html",
+      "sha256": "6c5fb985134074962fc77ed87c29dff4b4e9ff55b940c994b7ab00885bedc2d9",
+      "status": "変更なし",
+      "title": "第55条〜第57条の8　《共通事項》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_55.htm"
+    },
+    {
+      "file": "archive/objects/0a/0ad38e188ddd3457c30c6c1baffed7491a69cb7f8d18d5b3e9cb1c9cd378117c.html",
+      "sha256": "0ad38e188ddd3457c30c6c1baffed7491a69cb7f8d18d5b3e9cb1c9cd378117c",
+      "status": "変更なし",
+      "title": "第55条　《海外投資等損失準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_55_2.htm"
+    },
+    {
+      "file": "archive/objects/83/83313b17633fc6b6586cbb1dcf0c1fa248381d57abb0ae621aa4c1b738e2ff08.html",
+      "sha256": "83313b17633fc6b6586cbb1dcf0c1fa248381d57abb0ae621aa4c1b738e2ff08",
+      "status": "変更なし",
+      "title": "第56条《中小企業事業再編投資損失準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_55_7.htm"
+    },
+    {
+      "file": "archive/objects/88/88200c1adb34ba8442bed14f4d165f5187e3b7d62142b523b45fb0af35a025c8.html",
+      "sha256": "88200c1adb34ba8442bed14f4d165f5187e3b7d62142b523b45fb0af35a025c8",
+      "status": "変更なし",
+      "title": "第57条の4　《特定原子力施設炉心等除去準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_4_2.htm"
+    },
+    {
+      "file": "archive/objects/84/84293aad06543ae5d563ccb27563e8f114bf5d737f8d04b328c3a3f0cb682bfc.html",
+      "sha256": "84293aad06543ae5d563ccb27563e8f114bf5d737f8d04b328c3a3f0cb682bfc",
+      "status": "変更なし",
+      "title": "第57条の5　《保険会社等の異常危険準備金》 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_5.htm"
+    },
+    {
+      "file": "archive/objects/09/09736f2d3df6578eb5bbbf4539056da443d57cf8425fdc1c922d181e4f9e2a60.html",
+      "sha256": "09736f2d3df6578eb5bbbf4539056da443d57cf8425fdc1c922d181e4f9e2a60",
+      "status": "変更なし",
+      "title": "第57条の6　((原子力保険又は地震保険に係る異常危険準備金)) 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_6.htm"
+    },
+    {
+      "file": "archive/objects/ae/aea76a9022a500c29bd7a16909e18410f5f2cd8a6ccaf5f939bfc94f0a4ce4a2.html",
+      "sha256": "aea76a9022a500c29bd7a16909e18410f5f2cd8a6ccaf5f939bfc94f0a4ce4a2",
+      "status": "変更なし",
+      "title": "第57条の7　《関西国際空港用地整備準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_7.htm"
+    },
+    {
+      "file": "archive/objects/96/96fe875e085387a66cc76ef9ab06aee90df1901157ae3853958f44e4a1abbd02.html",
+      "sha256": "96fe875e085387a66cc76ef9ab06aee90df1901157ae3853958f44e4a1abbd02",
+      "status": "変更なし",
+      "title": "第57条の7の2　《中部国際空港整備準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_7_2.htm"
+    },
+    {
+      "file": "archive/objects/13/13e3ded925d1bf340ad41e940bae5395051907ad5da9c4d96396c57ff85da842.html",
+      "sha256": "13e3ded925d1bf340ad41e940bae5395051907ad5da9c4d96396c57ff85da842",
+      "status": "変更なし",
+      "title": "第57条の8　《特定船舶に係る特別修繕準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_8.htm"
+    },
+    {
+      "file": "archive/objects/5f/5f508b85fa12710d2fbc7e05e68098d80ac459db6473a7714a361fb6926ff828.html",
+      "sha256": "5f508b85fa12710d2fbc7e05e68098d80ac459db6473a7714a361fb6926ff828",
+      "status": "変更なし",
+      "title": "第57条の9《中小企業者等の貸倒引当金の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/02/02_57_10.htm"
+    },
+    {
+      "file": "archive/objects/ac/acee488b33f0c3db96e7dc6d307e403849236fd3a18914097882a4367f932332.html",
+      "sha256": "acee488b33f0c3db96e7dc6d307e403849236fd3a18914097882a4367f932332",
+      "status": "変更なし",
+      "title": "第58条　《探鉱準備金又は海外探鉱準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/04/04_58.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e12d49bf5ed523f3ab11417b24ab124c3e7ca85af4813d4693ad37b6ac1c9c2.html",
+      "sha256": "1e12d49bf5ed523f3ab11417b24ab124c3e7ca85af4813d4693ad37b6ac1c9c2",
+      "status": "変更なし",
+      "title": "第1款　特殊の関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/04/04_59_02a.htm"
+    },
+    {
+      "file": "archive/objects/2a/2af85b3a0e9c2ded15d66829a8ce23f75036e23c131e220575ca339ff88987ad.html",
+      "sha256": "2af85b3a0e9c2ded15d66829a8ce23f75036e23c131e220575ca339ff88987ad",
+      "status": "変更なし",
+      "title": "第2款　研究開発費の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/04/04_59_02b.htm"
+    },
+    {
+      "file": "archive/objects/b5/b53c4d8f330f592b684f3dd43845d457f2da158a7052ecf1e899a1376f4c3b57.html",
+      "sha256": "b53c4d8f330f592b684f3dd43845d457f2da158a7052ecf1e899a1376f4c3b57",
+      "status": "変更なし",
+      "title": "第3款　特許権譲渡等取引に係る所得の金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/04/04_59_02c.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b8e97a5fb7c67396b21736f6eab32bddf2e7951fb52bb4d773568d76beeaf42.html",
+      "sha256": "8b8e97a5fb7c67396b21736f6eab32bddf2e7951fb52bb4d773568d76beeaf42",
+      "status": "変更なし",
+      "title": "第4款　独立企業間価格｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/04/04_59_02d.htm"
+    },
+    {
+      "file": "archive/objects/f0/f0c9c7db33394b178c7a17c4267fae7765e2031c5e52dd12c7bc3049f0199b03.html",
+      "sha256": "f0c9c7db33394b178c7a17c4267fae7765e2031c5e52dd12c7bc3049f0199b03",
+      "status": "変更なし",
+      "title": "第5款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/04/04_59_02e.htm"
+    },
+    {
+      "file": "archive/objects/72/7215ef7387ad361c359eabc2a777c7cc818797ad10fbb766d3ba3e1e9603f3d1.html",
+      "sha256": "7215ef7387ad361c359eabc2a777c7cc818797ad10fbb766d3ba3e1e9603f3d1",
+      "status": "変更なし",
+      "title": "第60条《沖縄の認定法人の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/05/05_60.htm"
+    },
+    {
+      "file": "archive/objects/59/590e8e72c4a0e22708850a71af461683659c318d1c56d74b4323c3b4b18463d6.html",
+      "sha256": "590e8e72c4a0e22708850a71af461683659c318d1c56d74b4323c3b4b18463d6",
+      "status": "変更なし",
+      "title": "第61条《国家戦略特別区域における指定法人の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/05/05_60_2.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d03e3c27156d97949b7b6e99bbf1555af284c10b233a02389189b4df434a412.html",
+      "sha256": "1d03e3c27156d97949b7b6e99bbf1555af284c10b233a02389189b4df434a412",
+      "status": "変更なし",
+      "title": "第61条の2　《農業経営基盤強化準備金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/07/07_61_2.htm"
+    },
+    {
+      "file": "archive/objects/78/7848cea02b17ee18b3981b3c412d800661e947101727c3736343b733e8b2b617.html",
+      "sha256": "7848cea02b17ee18b3981b3c412d800661e947101727c3736343b733e8b2b617",
+      "status": "変更なし",
+      "title": "第61条の3《農用地等を取得した場合の課税の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/07/07_61_3.htm"
+    },
+    {
+      "file": "archive/objects/45/4555bf71aff220e3c0e12a5e3ecb032fb1e646130ae9ad945afc4be9039b2128.html",
+      "sha256": "4555bf71aff220e3c0e12a5e3ecb032fb1e646130ae9ad945afc4be9039b2128",
+      "status": "変更なし",
+      "title": "第1款　交際費等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/08/08_61_4a.htm"
+    },
+    {
+      "file": "archive/objects/e6/e659c23f3163045ebc9762db3da5701817f66ada355c48955536211448cdea29.html",
+      "sha256": "e659c23f3163045ebc9762db3da5701817f66ada355c48955536211448cdea29",
+      "status": "変更なし",
+      "title": "第2款　損金不算入額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/08/08_61_4b.htm"
+    },
+    {
+      "file": "archive/objects/1a/1acef35afc12fbd92d037a657d8a459b66407e3d32bb6e0442352b8b3a3f5f22.html",
+      "sha256": "1acef35afc12fbd92d037a657d8a459b66407e3d32bb6e0442352b8b3a3f5f22",
+      "status": "変更なし",
+      "title": "第1款　課税対象の範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_62_3_01a.htm"
+    },
+    {
+      "file": "archive/objects/11/116562a5fa9ecee01af2ca9462b1362ef60f9f7e87de5c24f848266f8d187a58.html",
+      "sha256": "116562a5fa9ecee01af2ca9462b1362ef60f9f7e87de5c24f848266f8d187a58",
+      "status": "変更なし",
+      "title": "第2款　収益の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_62_3_01b.htm"
+    },
+    {
+      "file": "archive/objects/8a/8aa035f1de3f0a2a2f276a09ef1b6d5102830b4b07b56f1adad1f61390020dbc.html",
+      "sha256": "8aa035f1de3f0a2a2f276a09ef1b6d5102830b4b07b56f1adad1f61390020dbc",
+      "status": "変更なし",
+      "title": "第3款　原価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_62_3_02a.htm"
+    },
+    {
+      "file": "archive/objects/3a/3abfeaf0bc9d7632ad3933b0d3c77f5db65319ba113712a5197d871bd8ca1e87.html",
+      "sha256": "3abfeaf0bc9d7632ad3933b0d3c77f5db65319ba113712a5197d871bd8ca1e87",
+      "status": "変更なし",
+      "title": "第4款　直接又は間接に要した経費の額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_62_3_02b.htm"
+    },
+    {
+      "file": "archive/objects/91/919ad542ff37dd64e01e525d85c725f6890fa8f7d293f49be411fa78870641e4.html",
+      "sha256": "919ad542ff37dd64e01e525d85c725f6890fa8f7d293f49be411fa78870641e4",
+      "status": "変更なし",
+      "title": "第5款　適用除外関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_62_3_03.htm"
+    },
+    {
+      "file": "archive/objects/50/50102fbbf3a4a724e99b4d04d886990768e5ff83798eef586265b4544e17ef4e.html",
+      "sha256": "50102fbbf3a4a724e99b4d04d886990768e5ff83798eef586265b4544e17ef4e",
+      "status": "変更なし",
+      "title": "第6款　その他 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_62_3_04.htm"
+    },
+    {
+      "file": "archive/objects/e7/e77e4e17a0579c00d9f0421c8216827c2c0e083cdd20b255a14dad3047b65eb3.html",
+      "sha256": "e77e4e17a0579c00d9f0421c8216827c2c0e083cdd20b255a14dad3047b65eb3",
+      "status": "変更なし",
+      "title": "第1款　課税対象の範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_63_01a.htm"
+    },
+    {
+      "file": "archive/objects/2e/2ee7c14b7fc18e6d1cad2d8a57d8cf91ab8bf2b01f9c1426456d974dd132b080.html",
+      "sha256": "2ee7c14b7fc18e6d1cad2d8a57d8cf91ab8bf2b01f9c1426456d974dd132b080",
+      "status": "変更なし",
+      "title": "第2款　収益の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_63_01b.htm"
+    },
+    {
+      "file": "archive/objects/0d/0dbbb9645658cc3ad8ab12b7ee15f85195a86cb7ac875f5e72d097215a8f1ff0.html",
+      "sha256": "0dbbb9645658cc3ad8ab12b7ee15f85195a86cb7ac875f5e72d097215a8f1ff0",
+      "status": "変更なし",
+      "title": "第3款　原価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_63_02a.htm"
+    },
+    {
+      "file": "archive/objects/54/54bf56161aa50184fb43b065c31fa5e26bce26a01703ccd412b524f214d11f07.html",
+      "sha256": "54bf56161aa50184fb43b065c31fa5e26bce26a01703ccd412b524f214d11f07",
+      "status": "変更なし",
+      "title": "第4款　直接又は間接に要した経費の額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_63_02b.htm"
+    },
+    {
+      "file": "archive/objects/08/081ae89ff0a650088f0b9e5ecb3160ffda1db91b5d40402113fd8b7d4b83f883.html",
+      "sha256": "081ae89ff0a650088f0b9e5ecb3160ffda1db91b5d40402113fd8b7d4b83f883",
+      "status": "変更なし",
+      "title": "第5款　適用除外関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_63_03a.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc32ac80b5cd2259cec8df101372328bcccf1eb75875f8dca51349b839b0c137.html",
+      "sha256": "cc32ac80b5cd2259cec8df101372328bcccf1eb75875f8dca51349b839b0c137",
+      "status": "変更なし",
+      "title": "第6款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/09/09_63_03b.htm"
+    },
+    {
+      "file": "archive/objects/85/85a369232ebfa581d88e1a4a3113c0c732bb89fac2b02f42be32ea9567cae267.html",
+      "sha256": "85a369232ebfa581d88e1a4a3113c0c732bb89fac2b02f42be32ea9567cae267",
+      "status": "変更なし",
+      "title": "第64条〜第66条《共通事項》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_64.htm"
+    },
+    {
+      "file": "archive/objects/c2/c22bedd21852e133b98ea9525c54b6f68d3326e21d6db17ce853819234b210a4.html",
+      "sha256": "c22bedd21852e133b98ea9525c54b6f68d3326e21d6db17ce853819234b210a4",
+      "status": "変更なし",
+      "title": "第1款　収用等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_64_01a.htm"
+    },
+    {
+      "file": "archive/objects/bc/bc41cc19b4290d5aa8836e427ac8f29eed852c3727b18b35d706eebaed2e048f.html",
+      "sha256": "bc41cc19b4290d5aa8836e427ac8f29eed852c3727b18b35d706eebaed2e048f",
+      "status": "変更なし",
+      "title": "第2款　補償金の範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_64_01b.htm"
+    },
+    {
+      "file": "archive/objects/85/85cf9b87026cefed6a87a896587fc192cd1dce27fcce3458c6a5995e3e2fb8b0.html",
+      "sha256": "85cf9b87026cefed6a87a896587fc192cd1dce27fcce3458c6a5995e3e2fb8b0",
+      "status": "変更なし",
+      "title": "第3款　圧縮記帳等の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_64_02a.htm"
+    },
+    {
+      "file": "archive/objects/52/529cb644ba879640d2321cff7e75024b33d9807b8578f6e0f5b47d26dfede8c8.html",
+      "sha256": "529cb644ba879640d2321cff7e75024b33d9807b8578f6e0f5b47d26dfede8c8",
+      "status": "変更なし",
+      "title": "第4款　収用証明書等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_64_02b.htm"
+    },
+    {
+      "file": "archive/objects/50/501ed658ef782e12d224eb658626970a370d608e5d6893d9a423b01b6baf665e.html",
+      "sha256": "501ed658ef782e12d224eb658626970a370d608e5d6893d9a423b01b6baf665e",
+      "status": "変更なし",
+      "title": "第65条の2《収用換地等の場合の所得の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_2.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2fe9ec15b26e3090f53aac0ad913d1fc5deedfb287ad6996ddf74c7f4adf4b0.html",
+      "sha256": "a2fe9ec15b26e3090f53aac0ad913d1fc5deedfb287ad6996ddf74c7f4adf4b0",
+      "status": "変更なし",
+      "title": "第65条の3　《特定土地区画整理事業等のために土地等を譲渡した場合の所得の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_3.htm"
+    },
+    {
+      "file": "archive/objects/7a/7aae00261a2a81f62bbc0b3f1196ba49665f6588bb4c4d2ad9072d56ab25f798.html",
+      "sha256": "7aae00261a2a81f62bbc0b3f1196ba49665f6588bb4c4d2ad9072d56ab25f798",
+      "status": "変更なし",
+      "title": "第65条の4　《特定住宅地造成事業等のために土地等を譲渡した場合の所得の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_4.htm"
+    },
+    {
+      "file": "archive/objects/67/67140d535e83d3c74332173208d68e0c32ef537750aeba6f7af8bd4d509efb94.html",
+      "sha256": "67140d535e83d3c74332173208d68e0c32ef537750aeba6f7af8bd4d509efb94",
+      "status": "変更なし",
+      "title": "第65条の5　《農地保有の合理化のために農地等を譲渡した場合の所得の特別控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_5.htm"
+    },
+    {
+      "file": "archive/objects/d3/d361942c9488d9d12ff57c027638f5dd343154d16f577a055c60699b419b5044.html",
+      "sha256": "d361942c9488d9d12ff57c027638f5dd343154d16f577a055c60699b419b5044",
+      "status": "変更なし",
+      "title": "第1款　対象資産の範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_5_2_1.htm"
+    },
+    {
+      "file": "archive/objects/da/da3ae73b12bb94c1b25db7e5644695ae8f15ff985f69e0d51b85836127e90cd0.html",
+      "sha256": "da3ae73b12bb94c1b25db7e5644695ae8f15ff985f69e0d51b85836127e90cd0",
+      "status": "変更なし",
+      "title": "第2款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_5_2_2.htm"
+    },
+    {
+      "file": "archive/objects/d5/d59cb48a89270d15f2365953e224e234d658783227707f494b1b1bc19a184efe.html",
+      "sha256": "d59cb48a89270d15f2365953e224e234d658783227707f494b1b1bc19a184efe",
+      "status": "変更なし",
+      "title": "第65条の6《資産の譲渡に係る特別控除額の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_6.htm"
+    },
+    {
+      "file": "archive/objects/24/244462a770a383353f411e66cdcad0a60ea65f1c06e09117d73ad8009b3f22a7.html",
+      "sha256": "244462a770a383353f411e66cdcad0a60ea65f1c06e09117d73ad8009b3f22a7",
+      "status": "変更なし",
+      "title": "第1款　対象資産の範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_7_01.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c4ab6299c07ed9cd9bba3b0e1fe1453e033894a8e7a1002333f5567218eb4a5.html",
+      "sha256": "2c4ab6299c07ed9cd9bba3b0e1fe1453e033894a8e7a1002333f5567218eb4a5",
+      "status": "変更なし",
+      "title": "第2款　事業の用に供したことの意義等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_7_02a.htm"
+    },
+    {
+      "file": "archive/objects/73/73091782209497bb607e4a2de03138246c006c2920c1085c0c8a0937f2d7ec8c.html",
+      "sha256": "73091782209497bb607e4a2de03138246c006c2920c1085c0c8a0937f2d7ec8c",
+      "status": "変更なし",
+      "title": "第3款　圧縮限度額の計算等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_7_02b.htm"
+    },
+    {
+      "file": "archive/objects/68/68f1cb7730358a48d62a3f49ad5db478c3ec03b9f34dbf14061d771d27d5748e.html",
+      "sha256": "68f1cb7730358a48d62a3f49ad5db478c3ec03b9f34dbf14061d771d27d5748e",
+      "status": "変更なし",
+      "title": "第4款　特別勘定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_7_02c.htm"
+    },
+    {
+      "file": "archive/objects/b4/b4e0da88a1b41929b900e3c82579359825855d2e01f9c3e6b76801be9595ff54.html",
+      "sha256": "b4e0da88a1b41929b900e3c82579359825855d2e01f9c3e6b76801be9595ff54",
+      "status": "変更なし",
+      "title": "第5款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_65_7_02d.htm"
+    },
+    {
+      "file": "archive/objects/6a/6aeee84b1617129d735e8a47938a003805312dff39588c78a90f18ba545b4395.html",
+      "sha256": "6aeee84b1617129d735e8a47938a003805312dff39588c78a90f18ba545b4395",
+      "status": "変更なし",
+      "title": "第66条　((特定普通財産とその隣接する土地等の交換の場合の課税の特例)) 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_66.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2c14b3251a5edc56fdd76ff826af3de54c076fa5498cbeecbe8bce16c3a958d.html",
+      "sha256": "a2c14b3251a5edc56fdd76ff826af3de54c076fa5498cbeecbe8bce16c3a958d",
+      "status": "変更なし",
+      "title": "第66条の2　《株式等を対価とする株式の譲渡に係る所得の計算の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/10/10_66_2_2_01.htm"
+    },
+    {
+      "file": "archive/objects/53/53af8b08471715d62e90bc438bc45e6fd0686069afaf72337d4336bc3aaa2684.html",
+      "sha256": "53af8b08471715d62e90bc438bc45e6fd0686069afaf72337d4336bc3aaa2684",
+      "status": "変更なし",
+      "title": "第66条の4 ((国外関連者との取引に係る課税の特例等)) 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4a.htm"
+    },
+    {
+      "file": "archive/objects/21/21458bb9dd8d4a0a72213fd180162f3801e936738b30ac8f2e109293c9a89d89.html",
+      "sha256": "21458bb9dd8d4a0a72213fd180162f3801e936738b30ac8f2e109293c9a89d89",
+      "status": "変更なし",
+      "title": "第2款　独立企業間価格の算定方法の選定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4i.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf9019c64f550576f05a5ec3c91cfc0d623b3e4479ab3338534a4dd2da0614be.html",
+      "sha256": "cf9019c64f550576f05a5ec3c91cfc0d623b3e4479ab3338534a4dd2da0614be",
+      "status": "変更なし",
+      "title": "第3款　比較対象取引｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4b-00.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9306424b6bac4d99cb0a7f6d1b345c165fce3cb8664f55ad3545ebfbc7d3e96.html",
+      "sha256": "b9306424b6bac4d99cb0a7f6d1b345c165fce3cb8664f55ad3545ebfbc7d3e96",
+      "status": "変更なし",
+      "title": "第4款　独立企業間価格の算定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4c.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9eb0fa3d16538300b2bcdc7ec7e9a9083a3e0ffbc3345129360fab4e0728be9.html",
+      "sha256": "e9eb0fa3d16538300b2bcdc7ec7e9a9083a3e0ffbc3345129360fab4e0728be9",
+      "status": "変更なし",
+      "title": "第5款　利益分割法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4d.htm"
+    },
+    {
+      "file": "archive/objects/da/da5d19304c7eb8ed3fbaa26ef548a4a1299570b13ab87718f6f919cf23d905ce.html",
+      "sha256": "da5d19304c7eb8ed3fbaa26ef548a4a1299570b13ab87718f6f919cf23d905ce",
+      "status": "変更なし",
+      "title": "第6款　取引単位営業利益法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4h.htm"
+    },
+    {
+      "file": "archive/objects/c4/c46f66d7401445d32ed800b246af8396d9a8114f6db22d54b5ed966f2717eaba.html",
+      "sha256": "c46f66d7401445d32ed800b246af8396d9a8114f6db22d54b5ed966f2717eaba",
+      "status": "変更なし",
+      "title": "第7款　ディスカウント・キャッシュ・フロー法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4k.htm"
+    },
+    {
+      "file": "archive/objects/ac/acdeaa4416f8e58d8ba274b091c49b601299287c8035cc39c0ced4abcd108845.html",
+      "sha256": "acdeaa4416f8e58d8ba274b091c49b601299287c8035cc39c0ced4abcd108845",
+      "status": "変更なし",
+      "title": "第8款　棚卸資産の売買以外の取引における独立企業間価格の算定方法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4e.htm"
+    },
+    {
+      "file": "archive/objects/18/18c0b478934e49236e9b99578dd4979e126f17b01cfb05ead6dab1f783fb5887.html",
+      "sha256": "18c0b478934e49236e9b99578dd4979e126f17b01cfb05ead6dab1f783fb5887",
+      "status": "変更なし",
+      "title": "第9款　特定無形資産国外関連取引に係る価格調整措置の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4l.htm"
+    },
+    {
+      "file": "archive/objects/ce/ce104250fb5d34c6337cde8222c0f39a552b9737c45a45a068e20b6ac3acc2b9.html",
+      "sha256": "ce104250fb5d34c6337cde8222c0f39a552b9737c45a45a068e20b6ac3acc2b9",
+      "status": "変更なし",
+      "title": "第10款　申告調整等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4f.htm"
+    },
+    {
+      "file": "archive/objects/c2/c2119bb0dda88b011616871b99c137e47614932906e759a7ea6ddaafbf8aec8a.html",
+      "sha256": "c2119bb0dda88b011616871b99c137e47614932906e759a7ea6ddaafbf8aec8a",
+      "status": "変更なし",
+      "title": "第11款　国外移転所得金額の取扱い等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4g.htm"
+    },
+    {
+      "file": "archive/objects/09/09a3e8140f44b5b6862beb094ec7e6db31e32e924b4e99c89d1ab03529258be4.html",
+      "sha256": "09a3e8140f44b5b6862beb094ec7e6db31e32e924b4e99c89d1ab03529258be4",
+      "status": "変更なし",
+      "title": "第12款　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4j.htm"
+    },
+    {
+      "file": "archive/objects/0d/0d8e58d638b571763d9df3faedeaebf757b5824b7a02216188437ddf7eca706f.html",
+      "sha256": "0d8e58d638b571763d9df3faedeaebf757b5824b7a02216188437ddf7eca706f",
+      "status": "変更なし",
+      "title": "第1款　独立企業間価格の算定方法の選定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_1.htm"
+    },
+    {
+      "file": "archive/objects/d5/d5cbd6b1b4f89c6714c4efcd55020ed3344c9efd41d0f1361c7ab8ae22a3c238.html",
+      "sha256": "d5cbd6b1b4f89c6714c4efcd55020ed3344c9efd41d0f1361c7ab8ae22a3c238",
+      "status": "変更なし",
+      "title": "第2款　比較対象取引｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_2.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b63a901f4662d9d08b9b1c73f1c74352999423e011feec3266ddbda88ec0f33.html",
+      "sha256": "4b63a901f4662d9d08b9b1c73f1c74352999423e011feec3266ddbda88ec0f33",
+      "status": "変更なし",
+      "title": "第3款　独立企業間価格の算定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_3.htm"
+    },
+    {
+      "file": "archive/objects/11/11fb910bdc9e9ea67ca29374b98a3344e17ed6a3febded10fc4fd7273b0d0ff3.html",
+      "sha256": "11fb910bdc9e9ea67ca29374b98a3344e17ed6a3febded10fc4fd7273b0d0ff3",
+      "status": "変更なし",
+      "title": "第4款　利益分割法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_4.htm"
+    },
+    {
+      "file": "archive/objects/54/54615cf7a74075e284709c1fb77fdb95d2576711172d06430bff4782079541ad.html",
+      "sha256": "54615cf7a74075e284709c1fb77fdb95d2576711172d06430bff4782079541ad",
+      "status": "変更なし",
+      "title": "第5款　取引単位営業利益法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_5.htm"
+    },
+    {
+      "file": "archive/objects/0e/0e8f90eaaee0bd62a9811622e3064807757b9fafa9fa6c74449effc13b06dc96.html",
+      "sha256": "0e8f90eaaee0bd62a9811622e3064807757b9fafa9fa6c74449effc13b06dc96",
+      "status": "変更なし",
+      "title": "第6款　ディスカウント・キャッシュ・フロー法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_6a.htm"
+    },
+    {
+      "file": "archive/objects/66/66b0a1062ec94b6d81b91242d6f333c83cf3e882a9f5d451528fdfc8dba1168e.html",
+      "sha256": "66b0a1062ec94b6d81b91242d6f333c83cf3e882a9f5d451528fdfc8dba1168e",
+      "status": "変更なし",
+      "title": "第7款　棚卸資産の売買に相当する内部取引以外の内部取引における独立企業間価格の算定方法の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_6.htm"
+    },
+    {
+      "file": "archive/objects/94/94c517ab0cf9f4309c24bd68cdd85ad7c388f1b27793c5634085c5c0a5c5d325.html",
+      "sha256": "94c517ab0cf9f4309c24bd68cdd85ad7c388f1b27793c5634085c5c0a5c5d325",
+      "status": "変更なし",
+      "title": "第8款　特定無形資産国外関連取引に相当する内部取引に係る価格調整措置の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_8a.htm"
+    },
+    {
+      "file": "archive/objects/23/23ff713e32c713871f50b1e067083ab49b2e55471be8fddc20ba627195d0aef6.html",
+      "sha256": "23ff713e32c713871f50b1e067083ab49b2e55471be8fddc20ba627195d0aef6",
+      "status": "変更なし",
+      "title": "第9款　申告調整等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_7.htm"
+    },
+    {
+      "file": "archive/objects/07/07d36ff537ed4520cdd3e200a2340a20c532fc7234b4392f334725e23c89976a.html",
+      "sha256": "07d36ff537ed4520cdd3e200a2340a20c532fc7234b4392f334725e23c89976a",
+      "status": "変更なし",
+      "title": "第10款　国外移転所得金額の取扱い等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/750214/12/12_66_4_3_8.htm"
+    }
+  ],
+  "total": 16936
+}
