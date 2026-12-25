@@ -1,0 +1,559 @@
+{
+  "pending": 11655,
+  "results": [
+    {
+      "file": "archive/objects/a6/a6023890140cf00acc8759dd71ac321d70170dcbafed5b6fcaae6545c6b7f130.html",
+      "sha256": "a6023890140cf00acc8759dd71ac321d70170dcbafed5b6fcaae6545c6b7f130",
+      "status": "変更なし",
+      "title": "法第212条《源泉徴収義務》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/37/01.htm"
+    },
+    {
+      "file": "archive/objects/fa/fa11b005c549e830076308525e9129a478c041346338c0f9fb162b941e0504f0.html",
+      "sha256": "fa11b005c549e830076308525e9129a478c041346338c0f9fb162b941e0504f0",
+      "status": "変更なし",
+      "title": "法第216条《源泉徴収に係る所得税の納期の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/38/01.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c16d50b0a7206be4fe40a93074e739b94ca801c20ed2c4f6303fdf3cc0c1799.html",
+      "sha256": "9c16d50b0a7206be4fe40a93074e739b94ca801c20ed2c4f6303fdf3cc0c1799",
+      "status": "変更なし",
+      "title": "法第221条《源泉徴収に係る所得税の徴収》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/39/01.htm"
+    },
+    {
+      "file": "archive/objects/3d/3de3350566d5b4691ecb3c8ec07502d369b5f384ba5e59d5159476c1560e2af6.html",
+      "sha256": "3de3350566d5b4691ecb3c8ec07502d369b5f384ba5e59d5159476c1560e2af6",
+      "status": "変更なし",
+      "title": "法第232条（事業所得等を有する者の帳簿書類の備付け等）関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/40/02.htm"
+    },
+    {
+      "file": "archive/objects/d2/d2e7f491ab0ab76ab4cd54fe579b9fd412b2496fedefed3f9f9f8c4f57d91f82.html",
+      "sha256": "d2e7f491ab0ab76ab4cd54fe579b9fd412b2496fedefed3f9f9f8c4f57d91f82",
+      "status": "変更なし",
+      "title": "附則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/40/01.htm"
+    },
+    {
+      "file": "archive/objects/4d/4d1e16305c97dca9370d410802d52ecc1f46482012f264175472b6d469bbd322.html",
+      "sha256": "4d1e16305c97dca9370d410802d52ecc1f46482012f264175472b6d469bbd322",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/261211/index.htm"
+    },
+    {
+      "file": "archive/objects/b0/b0d8b703cc482280405ddcbcf9a9d9d5136ba2d953abe3792d0acd5cf0d00544.html",
+      "sha256": "b0d8b703cc482280405ddcbcf9a9d9d5136ba2d953abe3792d0acd5cf0d00544",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/2606/index.htm"
+    },
+    {
+      "file": "archive/objects/69/6931a64b9f9db5138b14e8b2e1e263c4b7b48e7b6b2830fb0271d166cfb2e9d6.html",
+      "sha256": "6931a64b9f9db5138b14e8b2e1e263c4b7b48e7b6b2830fb0271d166cfb2e9d6",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/260331/index.htm"
+    },
+    {
+      "file": "archive/objects/07/075c5d7152cb1b9439a02253538f36933c5072dda3179235bd5bdab15e3685ee.html",
+      "sha256": "075c5d7152cb1b9439a02253538f36933c5072dda3179235bd5bdab15e3685ee",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/251128/index.htm"
+    },
+    {
+      "file": "archive/objects/04/04ce74fb39964cf79c3d5c1ea69d00d82c404b257db45f72c695bcb0dedbf494.html",
+      "sha256": "04ce74fb39964cf79c3d5c1ea69d00d82c404b257db45f72c695bcb0dedbf494",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/250619/index.htm"
+    },
+    {
+      "file": "archive/objects/8a/8a79a63b8b2b04234c7c8e9d0f06f4c2fed2c18a0a79093c42cc928b25b6f964.html",
+      "sha256": "8a79a63b8b2b04234c7c8e9d0f06f4c2fed2c18a0a79093c42cc928b25b6f964",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/240628/index.htm"
+    },
+    {
+      "file": "archive/objects/88/8852e312b09c6e5084e80650a2343e5c18c243d1b795801c93ac2c7097841f19.html",
+      "sha256": "8852e312b09c6e5084e80650a2343e5c18c243d1b795801c93ac2c7097841f19",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230908/index.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3f64aace94efe309795a8f7a7fb316e6e39eb8eaede43ad9d0ceb2231a73f6f.html",
+      "sha256": "d3f64aace94efe309795a8f7a7fb316e6e39eb8eaede43ad9d0ceb2231a73f6f",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230707/index.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa8d3e608707083c020202f4881144cab8eb9315b1270a978414f5c62be920e1.html",
+      "sha256": "aa8d3e608707083c020202f4881144cab8eb9315b1270a978414f5c62be920e1",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/221007/index.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a8cd83b5a8d1c9bad49181dad70c5c29ed4fcc6ce95b0b446c24ef1d965f72e.html",
+      "sha256": "5a8cd83b5a8d1c9bad49181dad70c5c29ed4fcc6ce95b0b446c24ef1d965f72e",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/220701/index.htm"
+    },
+    {
+      "file": "archive/objects/34/3486fefb354f3c78d15d7567c77bfe5642975a2c76760183632ab24449e3874a.html",
+      "sha256": "3486fefb354f3c78d15d7567c77bfe5642975a2c76760183632ab24449e3874a",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/2111xx/index.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f47b7b9f95eb2168b1b81c7c6b30cf18444712ed7eb57b0184703099c21818c.html",
+      "sha256": "3f47b7b9f95eb2168b1b81c7c6b30cf18444712ed7eb57b0184703099c21818c",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/210702/index.htm"
+    },
+    {
+      "file": "archive/objects/e4/e4de20164f4f8437003d3dcd50be49e4c8c1df55d03412df9ffdf75c5e8e4acc.html",
+      "sha256": "e4de20164f4f8437003d3dcd50be49e4c8c1df55d03412df9ffdf75c5e8e4acc",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/210621/index.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f306e6feeff57d0678c522d3c714a39fbe1fce0bfe92c93b111537268366ac4.html",
+      "sha256": "3f306e6feeff57d0678c522d3c714a39fbe1fce0bfe92c93b111537268366ac4",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/201218/index.htm"
+    },
+    {
+      "file": "archive/objects/33/33f6932cc4c4b7d63aab2aad1fd1d1e8775890bacd2c77486ff053aaa5da5485.html",
+      "sha256": "33f6932cc4c4b7d63aab2aad1fd1d1e8775890bacd2c77486ff053aaa5da5485",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/200924/index.htm"
+    },
+    {
+      "file": "archive/objects/1b/1b9a5834e091cedea876d605311938cf7b9348a9e5eac65de39159582b2f2310.html",
+      "sha256": "1b9a5834e091cedea876d605311938cf7b9348a9e5eac65de39159582b2f2310",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/200821/index.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2ec5ab5e25ec8f1206e7deafba04a96f66d53071618b19d9eca7c7c4addbd92.html",
+      "sha256": "e2ec5ab5e25ec8f1206e7deafba04a96f66d53071618b19d9eca7c7c4addbd92",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/200629/index.htm"
+    },
+    {
+      "file": "archive/objects/f7/f7400a3333d011fa73bd0c94e67759f66709d2009ba5c0cd189d2ed534d7bfee.html",
+      "sha256": "f7400a3333d011fa73bd0c94e67759f66709d2009ba5c0cd189d2ed534d7bfee",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/191213/index.htm"
+    },
+    {
+      "file": "archive/objects/ef/ef5fec85c64dea7421558da5e5f6f89e890534df983bf3ea1cc0a7a7d4e8e5e4.html",
+      "sha256": "ef5fec85c64dea7421558da5e5f6f89e890534df983bf3ea1cc0a7a7d4e8e5e4",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/190628/index.htm"
+    },
+    {
+      "file": "archive/objects/d4/d45fdbc9a7f7c3b7f2c970a310a3a643a2ccaa686346142da5970444d2f0c74c.html",
+      "sha256": "d45fdbc9a7f7c3b7f2c970a310a3a643a2ccaa686346142da5970444d2f0c74c",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/181219/index.htm"
+    },
+    {
+      "file": "archive/objects/63/638049f395492e68fc4ecd25257186d4490c7d0cf82942b21e31fe3969e2cd1b.html",
+      "sha256": "638049f395492e68fc4ecd25257186d4490c7d0cf82942b21e31fe3969e2cd1b",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/180621/index.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d219cc18c31794eca751fb4244ebd24f54f3731dbc323a0fa848f40dc3d2c3d.html",
+      "sha256": "6d219cc18c31794eca751fb4244ebd24f54f3731dbc323a0fa848f40dc3d2c3d",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/180517/index.htm"
+    },
+    {
+      "file": "archive/objects/16/16fa2e8a38b4a4dcc3f96c8398353971e54cc61c906c739510526543d3c609e5.html",
+      "sha256": "16fa2e8a38b4a4dcc3f96c8398353971e54cc61c906c739510526543d3c609e5",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/171127/index.htm"
+    },
+    {
+      "file": "archive/objects/83/83e276420a62625885c56d0ecbd5aa1be825d0ff20b75186f050115a0e4b6251.html",
+      "sha256": "83e276420a62625885c56d0ecbd5aa1be825d0ff20b75186f050115a0e4b6251",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/170704/index.htm"
+    },
+    {
+      "file": "archive/objects/c3/c305db6d32d578d35ad6e970065eaf1bd78b3b265d9f437ca4b9633b08a49bb5.html",
+      "sha256": "c305db6d32d578d35ad6e970065eaf1bd78b3b265d9f437ca4b9633b08a49bb5",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/160630/index.htm"
+    },
+    {
+      "file": "archive/objects/29/2935488d1f6128d1aa8d680ce5159759019c77cf6570578a92387b7aed78340f.html",
+      "sha256": "2935488d1f6128d1aa8d680ce5159759019c77cf6570578a92387b7aed78340f",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/160628/index.htm"
+    },
+    {
+      "file": "archive/objects/83/83b794a3c6b4dbcf8b0fdd270c70943aec1251cae25ec62e7bbbefaf7a7c37fb.html",
+      "sha256": "83b794a3c6b4dbcf8b0fdd270c70943aec1251cae25ec62e7bbbefaf7a7c37fb",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/160318/index.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdccccaad55fa4745ff96463ec5f739878f12ecb2dbda6ed598ca209b32093f7.html",
+      "sha256": "fdccccaad55fa4745ff96463ec5f739878f12ecb2dbda6ed598ca209b32093f7",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/160304/index.htm"
+    },
+    {
+      "file": "archive/objects/f5/f501e96846f1f1d6c008b7cebb9da6cc89a1918edf9d2f1c2d5a04eaa9c441c9.html",
+      "sha256": "f501e96846f1f1d6c008b7cebb9da6cc89a1918edf9d2f1c2d5a04eaa9c441c9",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/151130/index.htm"
+    },
+    {
+      "file": "archive/objects/13/13950f6013f68b2a411c93254810ee7a0041e1627b06a7008901b9a4f67fe15e.html",
+      "sha256": "13950f6013f68b2a411c93254810ee7a0041e1627b06a7008901b9a4f67fe15e",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/150915/index.htm"
+    },
+    {
+      "file": "archive/objects/c0/c01ff3238bfac0ee96e60e816a8423c947d2dd9fe85df2bfa2edf154025c66e4.html",
+      "sha256": "c01ff3238bfac0ee96e60e816a8423c947d2dd9fe85df2bfa2edf154025c66e4",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/150630/index.htm"
+    },
+    {
+      "file": "archive/objects/08/086f2037f0e00fa25978cb310ba20888fe43f98cc5da417a8bbffe21da4990cf.html",
+      "sha256": "086f2037f0e00fa25978cb310ba20888fe43f98cc5da417a8bbffe21da4990cf",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/150529/index.htm"
+    },
+    {
+      "file": "archive/objects/7d/7dae02ee002b867da853c125a38f44478a62d322567d1e7b1c225118d6478ec9.html",
+      "sha256": "7dae02ee002b867da853c125a38f44478a62d322567d1e7b1c225118d6478ec9",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/150423/index.htm"
+    },
+    {
+      "file": "archive/objects/b5/b5385706f7951d33c3865027caec30769a977a2ed81bb2ed29ecf163e4aae1c2.html",
+      "sha256": "b5385706f7951d33c3865027caec30769a977a2ed81bb2ed29ecf163e4aae1c2",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について(法令解釈通達)｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/0014720-84/index.htm"
+    },
+    {
+      "file": "archive/objects/e1/e16d1585017da5d8cdc6526f0e592cc1f584b7c59f86d69e06ae234022fa7aa9.html",
+      "sha256": "e16d1585017da5d8cdc6526f0e592cc1f584b7c59f86d69e06ae234022fa7aa9",
+      "status": "変更なし",
+      "title": "所得税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/141200/index.htm"
+    },
+    {
+      "file": "archive/objects/21/211eaacfcf8c321922ca50a6636d4b3dd9a7d64ad525cc92f9a99a76b2443889.html",
+      "sha256": "211eaacfcf8c321922ca50a6636d4b3dd9a7d64ad525cc92f9a99a76b2443889",
+      "status": "変更なし",
+      "title": "所得税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/140630/index.htm"
+    },
+    {
+      "file": "archive/objects/a9/a9352b15752eac883c1b5c0151b2cc446e1aa44b8f30beceaaf55f5714736db2.html",
+      "sha256": "a9352b15752eac883c1b5c0151b2cc446e1aa44b8f30beceaaf55f5714736db2",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/130909/index.htm"
+    },
+    {
+      "file": "archive/objects/be/be80f557c5da6eb5ee896cc65e37a45a9504d2a6170b7cdbb49efe992107492e.html",
+      "sha256": "be80f557c5da6eb5ee896cc65e37a45a9504d2a6170b7cdbb49efe992107492e",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/130627/index.htm"
+    },
+    {
+      "file": "archive/objects/21/21aa9430d84fe137c4323677e61fe723ba1b4e3ab86323947bae507dc1aec2f3.html",
+      "sha256": "21aa9430d84fe137c4323677e61fe723ba1b4e3ab86323947bae507dc1aec2f3",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/121210/index.htm"
+    },
+    {
+      "file": "archive/objects/97/978d6368778cbd0cfab032e8c6fd81ae2ac7fbc36e56931e1c72c038acbab270.html",
+      "sha256": "978d6368778cbd0cfab032e8c6fd81ae2ac7fbc36e56931e1c72c038acbab270",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/120912/index.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d16484fac4aaf4684fab7a4065bb3f67e345e86a89baee4a78148af07ec8d86.html",
+      "sha256": "1d16484fac4aaf4684fab7a4065bb3f67e345e86a89baee4a78148af07ec8d86",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/120830/index.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a23f8fd2d3de5a5fcb9263b52bef436118d3071eb83330887c3fbe39c481c64.html",
+      "sha256": "7a23f8fd2d3de5a5fcb9263b52bef436118d3071eb83330887c3fbe39c481c64",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/120210/index.htm"
+    },
+    {
+      "file": "archive/objects/94/94de20ba3fe7a19c15e76c871a68787ccb11d653ac81a0e4b827a46fb2f46c10.html",
+      "sha256": "94de20ba3fe7a19c15e76c871a68787ccb11d653ac81a0e4b827a46fb2f46c10",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/111226/index.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f92c2a309aad088c3c8a839b279792e25a30916bfc742ef9dc9a3946c2a4eae.html",
+      "sha256": "8f92c2a309aad088c3c8a839b279792e25a30916bfc742ef9dc9a3946c2a4eae",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/101020/index.htm"
+    },
+    {
+      "file": "archive/objects/66/6624d3a4052529261e0bb9b5ec43ada0dc6bad9984e0af0657424e05cd8ba13b.html",
+      "sha256": "6624d3a4052529261e0bb9b5ec43ada0dc6bad9984e0af0657424e05cd8ba13b",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について(法令解釈通達)｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/100621/index.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b28fc676bb684cecd3409461bba36fa94fead0cf43bd7a9fb2dafbfd4a1729b.html",
+      "sha256": "0b28fc676bb684cecd3409461bba36fa94fead0cf43bd7a9fb2dafbfd4a1729b",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/091228/index.htm"
+    },
+    {
+      "file": "archive/objects/9d/9d79b7a74bfa62bb25e05da75bed945e3eb6e9bb4253a08a48fcd2855d1101c4.html",
+      "sha256": "9d79b7a74bfa62bb25e05da75bed945e3eb6e9bb4253a08a48fcd2855d1101c4",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/090625/index.htm"
+    },
+    {
+      "file": "archive/objects/24/242774ff1cfef9f09379f26937efadda2c6f5f6a49f0ca47448da058fa78a3c9.html",
+      "sha256": "242774ff1cfef9f09379f26937efadda2c6f5f6a49f0ca47448da058fa78a3c9",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/081218/index.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a5487d5d3e5101db98d76777caa9528d2a07a96ff56017081301625a7d799a4.html",
+      "sha256": "6a5487d5d3e5101db98d76777caa9528d2a07a96ff56017081301625a7d799a4",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/080702/index.htm"
+    },
+    {
+      "file": "archive/objects/0f/0ff8bd0729c58f19f61a2230cf69601a6e41a2f72be40ad0e48a405069dfdb2c.html",
+      "sha256": "0ff8bd0729c58f19f61a2230cf69601a6e41a2f72be40ad0e48a405069dfdb2c",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/071207/index.htm"
+    },
+    {
+      "file": "archive/objects/8d/8dd33dab642a824500568a9eaba0c2ca035954617951f06763c677a544a93c59.html",
+      "sha256": "8dd33dab642a824500568a9eaba0c2ca035954617951f06763c677a544a93c59",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/071102/index.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba7f4f9377024d3d34cbb1d2533b006efead356ee89e353633f8c95afa7611ea.html",
+      "sha256": "ba7f4f9377024d3d34cbb1d2533b006efead356ee89e353633f8c95afa7611ea",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/070627/index.htm"
+    },
+    {
+      "file": "archive/objects/e1/e14c981bb98bb56867b08c7e5c890b35ca107f85b4d648df2b1394418c52d6af.html",
+      "sha256": "e14c981bb98bb56867b08c7e5c890b35ca107f85b4d648df2b1394418c52d6af",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/070622/index.htm"
+    },
+    {
+      "file": "archive/objects/4d/4de1d8ac0394656b19d75619f9230d8142e433228c377664cbfc5d78831c3888.html",
+      "sha256": "4de1d8ac0394656b19d75619f9230d8142e433228c377664cbfc5d78831c3888",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/070329/index.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a63dc6418a7d4efbec10cab364a4d60a9977492ac933d3cc107215c2e57d7c6.html",
+      "sha256": "5a63dc6418a7d4efbec10cab364a4d60a9977492ac933d3cc107215c2e57d7c6",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/061219/index.htm"
+    },
+    {
+      "file": "archive/objects/39/39fbec05e8373613b3fea66976e2dd54309d0ee011a0f14450fc4b59b1eca0d5.html",
+      "sha256": "39fbec05e8373613b3fea66976e2dd54309d0ee011a0f14450fc4b59b1eca0d5",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/060704/01.htm"
+    },
+    {
+      "file": "archive/objects/cf/cfc43bbc17243fa1c5bf2cec17046faa7017de21f085f0ad1970512a71288508.html",
+      "sha256": "cfc43bbc17243fa1c5bf2cec17046faa7017de21f085f0ad1970512a71288508",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/051226/01.htm"
+    },
+    {
+      "file": "archive/objects/2b/2bc974dafacf86e7b324a1e9df8eead699580f5268cfa0b818864115ea216265.html",
+      "sha256": "2bc974dafacf86e7b324a1e9df8eead699580f5268cfa0b818864115ea216265",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/051220/01.htm"
+    },
+    {
+      "file": "archive/objects/86/868ec7a90ba4c38dae961734de439f851b259179a34d32a8434633af5f45cfa7.html",
+      "sha256": "868ec7a90ba4c38dae961734de439f851b259179a34d32a8434633af5f45cfa7",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/050624/01.htm"
+    },
+    {
+      "file": "archive/objects/1f/1f839ef60e4826e9ce4432e96dff23cd9c5ed36a329f9305b018c778a287a531.html",
+      "sha256": "1f839ef60e4826e9ce4432e96dff23cd9c5ed36a329f9305b018c778a287a531",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/050620/01.htm"
+    },
+    {
+      "file": "archive/objects/7f/7fd920e4cb3e99f76f3ad174c6f20abb98049b279c185a16910690b06d693a8d.html",
+      "sha256": "7fd920e4cb3e99f76f3ad174c6f20abb98049b279c185a16910690b06d693a8d",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/041216/01.htm"
+    },
+    {
+      "file": "archive/objects/07/07b77b2f1399a348674b021e4ae126dae1d6865b8d53b145b2a8fbef763fe7dc.html",
+      "sha256": "07b77b2f1399a348674b021e4ae126dae1d6865b8d53b145b2a8fbef763fe7dc",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/040624/01.htm"
+    },
+    {
+      "file": "archive/objects/12/1223011cc09fbbf385fdf960fcab079136e06f3a3b51d8f65a273ee526817fb5.html",
+      "sha256": "1223011cc09fbbf385fdf960fcab079136e06f3a3b51d8f65a273ee526817fb5",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/031212-2/01.htm"
+    },
+    {
+      "file": "archive/objects/72/72ce95bb5d9721c5c6ef3a902bf0aaf3e35dbac808259684977ef14bca12447f.html",
+      "sha256": "72ce95bb5d9721c5c6ef3a902bf0aaf3e35dbac808259684977ef14bca12447f",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/030627/01.htm"
+    },
+    {
+      "file": "archive/objects/27/27c5b5ca6de8a4abfa7d0f38052aec0dfbefc7d58e07c4c9147d4515df21995e.html",
+      "sha256": "27c5b5ca6de8a4abfa7d0f38052aec0dfbefc7d58e07c4c9147d4515df21995e",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/021122/01.htm"
+    },
+    {
+      "file": "archive/objects/48/48cb80d327864e97f0a9a275995fbfd8922b178ada633898fb5c7fde62b86575.html",
+      "sha256": "48cb80d327864e97f0a9a275995fbfd8922b178ada633898fb5c7fde62b86575",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/020624/01.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b19edffa0008e5c11867d7e7f9cde1e79c9f7142ec28457c0c0cbd6e3a94ee8.html",
+      "sha256": "0b19edffa0008e5c11867d7e7f9cde1e79c9f7142ec28457c0c0cbd6e3a94ee8",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/020624-2/01.htm"
+    },
+    {
+      "file": "archive/objects/b1/b1a105ed6a429a55079a835b2b51c3e72558ad5989a026144a19ca9e7e7cb583.html",
+      "sha256": "b1a105ed6a429a55079a835b2b51c3e72558ad5989a026144a19ca9e7e7cb583",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/011128/01.htm"
+    },
+    {
+      "file": "archive/objects/9d/9de5d8f45f208de1e4ca904fc456cb63263628d2ad0a5f63d12d0808dd255513.html",
+      "sha256": "9de5d8f45f208de1e4ca904fc456cb63263628d2ad0a5f63d12d0808dd255513",
+      "status": "変更なし",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/010711/01.htm"
+    },
+    {
+      "file": "archive/objects/38/38fa3a0ba6a311e350e9dda4639ee85e02946ab21f27f2125fdc09102a1dce1a.html",
+      "sha256": "38fa3a0ba6a311e350e9dda4639ee85e02946ab21f27f2125fdc09102a1dce1a",
+      "status": "変更なし",
+      "title": "「所得税基本通達」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/010413/01.htm"
+    },
+    {
+      "file": "archive/objects/36/36bcae2c0237d404a3c2c51665715dcc112ec1a72be72da2e4ea48f787c8d57f.html",
+      "sha256": "36bcae2c0237d404a3c2c51665715dcc112ec1a72be72da2e4ea48f787c8d57f",
+      "status": "変更なし",
+      "title": "所得税基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/001228/01.htm"
+    },
+    {
+      "file": "archive/objects/e0/e01e9c36988def0085aa2e04a57df305c4ef97e017533caaf76c480c886d7278.html",
+      "sha256": "e01e9c36988def0085aa2e04a57df305c4ef97e017533caaf76c480c886d7278",
+      "status": "変更なし",
+      "title": "所得税基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/001222/01.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b4ec203fd1e99bfa513eceb4932a0a57759ee50be4ebce9827ecac0b8c82616.html",
+      "sha256": "4b4ec203fd1e99bfa513eceb4932a0a57759ee50be4ebce9827ecac0b8c82616",
+      "status": "変更なし",
+      "title": "所得税基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/991224/01.htm"
+    },
+    {
+      "file": "archive/objects/69/69126988b216e2253bda43f88c4fc6dc5ec82c820eacf7863ba76a197313f9ed.html",
+      "sha256": "69126988b216e2253bda43f88c4fc6dc5ec82c820eacf7863ba76a197313f9ed",
+      "status": "変更なし",
+      "title": "「「所得税基本通達」の一部改正（源泉所得税関係）について（法令解釈通達）」｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/991223/01.htm"
+    }
+  ],
+  "total": 16933
+}

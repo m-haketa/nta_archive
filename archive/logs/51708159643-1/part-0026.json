@@ -1,0 +1,1413 @@
+{
+  "pending": 11734,
+  "results": [
+    {
+      "file": "archive/objects/16/16f0b8e422cbc9eabb5253286be41a956a59e07833555b84fbf6a855b4503621.html",
+      "sha256": "16f0b8e422cbc9eabb5253286be41a956a59e07833555b84fbf6a855b4503621",
+      "status": "変更なし",
+      "title": "第2節　調整対象固定資産の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/12/02.htm"
+    },
+    {
+      "file": "archive/objects/db/dba88f765e930b93debad8fc62356d29321df0feed3046ee4be42019a7a39b38.html",
+      "sha256": "dba88f765e930b93debad8fc62356d29321df0feed3046ee4be42019a7a39b38",
+      "status": "変更なし",
+      "title": "第3節　課税売上割合が著しく変動した場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/12/03.htm"
+    },
+    {
+      "file": "archive/objects/c8/c804f06ce28da2f156f23e1f731881b07cc069c0269a30c6ff947406f5bbedfd.html",
+      "sha256": "c804f06ce28da2f156f23e1f731881b07cc069c0269a30c6ff947406f5bbedfd",
+      "status": "変更なし",
+      "title": "第4節　課税業務用から非課税業務用に転用した場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/12/04.htm"
+    },
+    {
+      "file": "archive/objects/25/2569ed11f017618bb4bed95e429347941ba4d873aea1e31c0f38a1ce3617c271.html",
+      "sha256": "2569ed11f017618bb4bed95e429347941ba4d873aea1e31c0f38a1ce3617c271",
+      "status": "変更なし",
+      "title": "第5節　非課税業務用から課税業務用に転用した場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/12/05.htm"
+    },
+    {
+      "file": "archive/objects/0c/0c95c65426739c192f187cb0e47898ea6cbea2211a99353eda94f4d011e75d45.html",
+      "sha256": "0c95c65426739c192f187cb0e47898ea6cbea2211a99353eda94f4d011e75d45",
+      "status": "変更なし",
+      "title": "第6節　居住用賃貸建物を課税賃貸用に供した場合等の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/12/07.htm"
+    },
+    {
+      "file": "archive/objects/dd/ddb4362bcfae4e4365e8503b0ea1e355ea804b2e68cb1507ad6cf0b66b655925.html",
+      "sha256": "ddb4362bcfae4e4365e8503b0ea1e355ea804b2e68cb1507ad6cf0b66b655925",
+      "status": "変更なし",
+      "title": "第7節　納税義務の免除を受けないこととなった場合等の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/12/06.htm"
+    },
+    {
+      "file": "archive/objects/85/850ed866638af143b67bca3869eeeb8e932baaeca3bdec3164e5659e3bed99f0.html",
+      "sha256": "850ed866638af143b67bca3869eeeb8e932baaeca3bdec3164e5659e3bed99f0",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/13/01.htm"
+    },
+    {
+      "file": "archive/objects/c7/c746172c8340fd65512a5447078d927d2ae1acec69ca725858afccd194972da2.html",
+      "sha256": "c746172c8340fd65512a5447078d927d2ae1acec69ca725858afccd194972da2",
+      "status": "変更なし",
+      "title": "第2節　事業区分の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/13/02.htm"
+    },
+    {
+      "file": "archive/objects/b8/b848f46b4f9485a60d3e96cab2d90a2b2b2ae48bafcfafffaa64c97ba932ae26.html",
+      "sha256": "b848f46b4f9485a60d3e96cab2d90a2b2b2ae48bafcfafffaa64c97ba932ae26",
+      "status": "変更なし",
+      "title": "第3節　事業の区分及び区分記載の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/13/03.htm"
+    },
+    {
+      "file": "archive/objects/4f/4fdc7c10668091dbf8d1e18134b42030fcb22f312c06bf25ffce7fdbf73ea9d0.html",
+      "sha256": "4fdc7c10668091dbf8d1e18134b42030fcb22f312c06bf25ffce7fdbf73ea9d0",
+      "status": "変更なし",
+      "title": "第4節　二以上の事業を営む場合のみなし仕入率の適用関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/13/04.htm"
+    },
+    {
+      "file": "archive/objects/99/9942152539596b51649ef7ef179dd54ad82b88007482d3c0ea296bf5528862c0.html",
+      "sha256": "9942152539596b51649ef7ef179dd54ad82b88007482d3c0ea296bf5528862c0",
+      "status": "変更なし",
+      "title": "第1款　売上げに係る対価の返還等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/14/01/01.htm"
+    },
+    {
+      "file": "archive/objects/de/def6bd51f212fa6058a20d68c54af65721ad0237b4c22c951ff6a72a73f35f52.html",
+      "sha256": "def6bd51f212fa6058a20d68c54af65721ad0237b4c22c951ff6a72a73f35f52",
+      "status": "変更なし",
+      "title": "第2款　対価の返還等を行った時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/14/01/02.htm"
+    },
+    {
+      "file": "archive/objects/0f/0fcad9ae7f1aae60c6e0864f38aa30353aaa6cbd5a99a11507d0699b7af158ee.html",
+      "sha256": "0fcad9ae7f1aae60c6e0864f38aa30353aaa6cbd5a99a11507d0699b7af158ee",
+      "status": "変更なし",
+      "title": "第3款　特定課税仕入れに係る対価の返還等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/14/01/03.htm"
+    },
+    {
+      "file": "archive/objects/79/79997506166353827301d31e5270f1d9d5e8218d5b9765aacf4c5aab5eb216c6.html",
+      "sha256": "79997506166353827301d31e5270f1d9d5e8218d5b9765aacf4c5aab5eb216c6",
+      "status": "変更なし",
+      "title": "第2節　貸倒れに係る消費税額の控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/14/02.htm"
+    },
+    {
+      "file": "archive/objects/1e/1efd4a1b372e46ed4e87d946efe0bc8bd16dc996142f2c6e5a9ac61b7447e428.html",
+      "sha256": "1efd4a1b372e46ed4e87d946efe0bc8bd16dc996142f2c6e5a9ac61b7447e428",
+      "status": "変更なし",
+      "title": "第1節　中間申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/15/01.htm"
+    },
+    {
+      "file": "archive/objects/6b/6bdb0e490eb28a6a594dc88ea4bd4ca842cc51084a3ab83b91f72033280e27fb.html",
+      "sha256": "6bdb0e490eb28a6a594dc88ea4bd4ca842cc51084a3ab83b91f72033280e27fb",
+      "status": "変更なし",
+      "title": "第2節　確定申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/15/02.htm"
+    },
+    {
+      "file": "archive/objects/ee/eeede3f9773ee8374a7ae481d61f7a07121fd1ef1739cbb583ca0b75ebfb85a1.html",
+      "sha256": "eeede3f9773ee8374a7ae481d61f7a07121fd1ef1739cbb583ca0b75ebfb85a1",
+      "status": "変更なし",
+      "title": "第3節　還付を受けるための申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/15/03.htm"
+    },
+    {
+      "file": "archive/objects/c8/c8cb7330bbdd196cdcc3ab8895ca1e678f86fe5ed748f23fc9f72e4a3b4d732e.html",
+      "sha256": "c8cb7330bbdd196cdcc3ab8895ca1e678f86fe5ed748f23fc9f72e4a3b4d732e",
+      "status": "変更なし",
+      "title": "第4節　引取りに係る課税貨物についての申告及び納期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/15/04.htm"
+    },
+    {
+      "file": "archive/objects/79/7988629c29f37eca42bb932a42bd628a6e1c2d975091a1e08a426f6f2260c2ab.html",
+      "sha256": "7988629c29f37eca42bb932a42bd628a6e1c2d975091a1e08a426f6f2260c2ab",
+      "status": "変更なし",
+      "title": "第5節　仕入控除不足額の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/15/05.htm"
+    },
+    {
+      "file": "archive/objects/01/01b32a80c3016492f724ac94dd942355312b0f1926e254dd20a40e1e80344672.html",
+      "sha256": "01b32a80c3016492f724ac94dd942355312b0f1926e254dd20a40e1e80344672",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/16/01.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d22518f80d42d8e93b5663ad3a7182b241620e7e8097328d2ba53e0314ca9b3.html",
+      "sha256": "2d22518f80d42d8e93b5663ad3a7182b241620e7e8097328d2ba53e0314ca9b3",
+      "status": "変更なし",
+      "title": "第2節　特定収入の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/16/02.htm"
+    },
+    {
+      "file": "archive/objects/a3/a3b5dfa82d795ee763b682eaacfc1f05a1e64d068fdd9ee5a7833fce711ade30.html",
+      "sha256": "a3b5dfa82d795ee763b682eaacfc1f05a1e64d068fdd9ee5a7833fce711ade30",
+      "status": "変更なし",
+      "title": "第3節　申告関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/16/03.htm"
+    },
+    {
+      "file": "archive/objects/65/653324231f112c323169e8d6569e8f47bce4a432a54eb37f895e83cfb4504793.html",
+      "sha256": "653324231f112c323169e8d6569e8f47bce4a432a54eb37f895e83cfb4504793",
+      "status": "変更なし",
+      "title": "第1節　納税義務の免除が適用されなくなった場合等の届出｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/17/01.htm"
+    },
+    {
+      "file": "archive/objects/44/441dedc939ee8831013071a7bccfe5c051ef9198de6d689639804d0918b298e2.html",
+      "sha256": "441dedc939ee8831013071a7bccfe5c051ef9198de6d689639804d0918b298e2",
+      "status": "変更なし",
+      "title": "第2節　申告義務の承継｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/17/02.htm"
+    },
+    {
+      "file": "archive/objects/ac/ace0da132da103edb6b44f197f4294ddf58ad4e61fd3f408d3d02b097ce69332.html",
+      "sha256": "ace0da132da103edb6b44f197f4294ddf58ad4e61fd3f408d3d02b097ce69332",
+      "status": "変更なし",
+      "title": "第3節　帳簿等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/17/03.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa855eaceb2bf8b5b0c9b917c4e6ac396c0881b28e18d40c395051767399cb30.html",
+      "sha256": "aa855eaceb2bf8b5b0c9b917c4e6ac396c0881b28e18d40c395051767399cb30",
+      "status": "変更なし",
+      "title": "第18章　事業者が消費者に対して価格を表示する場合の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/18/01.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e02f1e86f681cc6b4359e5b65ee257f1fc692bc95b6681a4140214b813eeab3.html",
+      "sha256": "1e02f1e86f681cc6b4359e5b65ee257f1fc692bc95b6681a4140214b813eeab3",
+      "status": "変更なし",
+      "title": "第19章　消費税と地方消費税との関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/19/01.htm"
+    },
+    {
+      "file": "archive/objects/64/64dedd8204b91489aee9a504426e26adc0925f151e8354a331a98c928b9ee003.html",
+      "sha256": "64dedd8204b91489aee9a504426e26adc0925f151e8354a331a98c928b9ee003",
+      "status": "変更なし",
+      "title": "第20章　特定非常災害の被災事業者からの届出等に関する特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20/01.htm"
+    },
+    {
+      "file": "archive/objects/ca/ca1045de097d1f9a054c194d0a5fa5a5e804c083ee2fae59c9de1c62bd53a848.html",
+      "sha256": "ca1045de097d1f9a054c194d0a5fa5a5e804c083ee2fae59c9de1c62bd53a848",
+      "status": "変更なし",
+      "title": "第21章　経過措置｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/21/01.htm"
+    },
+    {
+      "file": "archive/objects/2a/2a6d8b556a6f1c80bf94afe87c465d127e75c6b336f2333335a496359e8fd405.html",
+      "sha256": "2a6d8b556a6f1c80bf94afe87c465d127e75c6b336f2333335a496359e8fd405",
+      "status": "変更なし",
+      "title": "消費税法基本通達｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01.htm"
+    },
+    {
+      "file": "archive/objects/2c/2ca4552ca4334c9ab88f2f508f5ada3522a633c89972b81ffcccaf61fecb5a81.html",
+      "sha256": "2ca4552ca4334c9ab88f2f508f5ada3522a633c89972b81ffcccaf61fecb5a81",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0026003-067/index.htm"
+    },
+    {
+      "file": "archive/objects/c1/c107d1d2d2dbd27a4d014a709672f5995047921bfd12b38ee4476a21cdadadc3.html",
+      "sha256": "c107d1d2d2dbd27a4d014a709672f5995047921bfd12b38ee4476a21cdadadc3",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0025006-073/index.htm"
+    },
+    {
+      "file": "archive/objects/4e/4ec23eb84ecc62ac17fef1db05ce11d2219cf8464d813ec782eaca5342d8a93e.html",
+      "sha256": "4ec23eb84ecc62ac17fef1db05ce11d2219cf8464d813ec782eaca5342d8a93e",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0025004-026/index.htm"
+    },
+    {
+      "file": "archive/objects/55/55cb2a20372869ae53814d7540dab6ef06f97961f353e8bbe27f1d387855c321.html",
+      "sha256": "55cb2a20372869ae53814d7540dab6ef06f97961f353e8bbe27f1d387855c321",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0024005-033/index.htm"
+    },
+    {
+      "file": "archive/objects/b1/b11f4b7b4a5e534eaec8f66fc8201679f46d62ef14cc34e30856819396634ef9.html",
+      "sha256": "b11f4b7b4a5e534eaec8f66fc8201679f46d62ef14cc34e30856819396634ef9",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/240401/index.htm"
+    },
+    {
+      "file": "archive/objects/87/8729e4ef303489a8fff34acaf891267a68edf1bbb74ec980c558e735cb346764.html",
+      "sha256": "8729e4ef303489a8fff34acaf891267a68edf1bbb74ec980c558e735cb346764",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/tougou/index.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8167216e314d398987e5cb34757c8ff2c8987df7ea225e4cca865d5d1726012.html",
+      "sha256": "e8167216e314d398987e5cb34757c8ff2c8987df7ea225e4cca865d5d1726012",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/230331/index.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecffa8847a4ab65b4f0127ffb4d91be99c23ea8d81945777a4a919349ae31d09.html",
+      "sha256": "ecffa8847a4ab65b4f0127ffb4d91be99c23ea8d81945777a4a919349ae31d09",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/220401/index.htm"
+    },
+    {
+      "file": "archive/objects/82/8288cbcc226f452fc2c75fa0024987928404915c8a254c59e69613f2137c8c65.html",
+      "sha256": "8288cbcc226f452fc2c75fa0024987928404915c8a254c59e69613f2137c8c65",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/210401/index.htm"
+    },
+    {
+      "file": "archive/objects/37/379151956bd2d8274734e01ee46a0c98092d40f015547ccbac6e4b67283ff36d.html",
+      "sha256": "379151956bd2d8274734e01ee46a0c98092d40f015547ccbac6e4b67283ff36d",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0020006-036/index.htm"
+    },
+    {
+      "file": "archive/objects/c7/c7c040ad7802fb2cd65a991bb8e18aae073b37f8c95d5667d735179afd86bb80.html",
+      "sha256": "c7c040ad7802fb2cd65a991bb8e18aae073b37f8c95d5667d735179afd86bb80",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/200401/index.htm"
+    },
+    {
+      "file": "archive/objects/70/70e22f166da4c5b43c73cb163bf835df36a72aee36d6b4e52973614809a4a369.html",
+      "sha256": "70e22f166da4c5b43c73cb163bf835df36a72aee36d6b4e52973614809a4a369",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/191001/index.htm"
+    },
+    {
+      "file": "archive/objects/bb/bbdc442e377ab7a8514ebd3e5917387c04fe49df4d47d9090f3c06f0dec7a0ae.html",
+      "sha256": "bbdc442e377ab7a8514ebd3e5917387c04fe49df4d47d9090f3c06f0dec7a0ae",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0019004-082/index.htm"
+    },
+    {
+      "file": "archive/objects/e0/e0e0fc024e3017f37ec94203f14c3b0ebe43d29b89fa0a8bf9f28a692e2740e1.html",
+      "sha256": "e0e0fc024e3017f37ec94203f14c3b0ebe43d29b89fa0a8bf9f28a692e2740e1",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/180518/index.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d47bb19a13da10ff0782e44ff78c0a208a429ec9e777d60c758f99a0036c7bf.html",
+      "sha256": "6d47bb19a13da10ff0782e44ff78c0a208a429ec9e777d60c758f99a0036c7bf",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/170331/index.htm"
+    },
+    {
+      "file": "archive/objects/b9/b98a7b59545dcb09a377d945558f60a64100e6605be23160ea594a8c12ba7730.html",
+      "sha256": "b98a7b59545dcb09a377d945558f60a64100e6605be23160ea594a8c12ba7730",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/160401/index.htm"
+    },
+    {
+      "file": "archive/objects/82/8215ac779a52d95b5efbcbacaf54df161f403b1edea149b90213954a28cc791e.html",
+      "sha256": "8215ac779a52d95b5efbcbacaf54df161f403b1edea149b90213954a28cc791e",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/index.htm"
+    },
+    {
+      "file": "archive/objects/13/132c04a2f872ebe72c5b4d9087e2ab6af13eb8e68244e24e89b4b55735e90d33.html",
+      "sha256": "132c04a2f872ebe72c5b4d9087e2ab6af13eb8e68244e24e89b4b55735e90d33",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150331/index.htm"
+    },
+    {
+      "file": "archive/objects/22/22dd670ac4c53fc3326310aa45500c082a259c8e1287f431f47ca149ce4d00d7.html",
+      "sha256": "22dd670ac4c53fc3326310aa45500c082a259c8e1287f431f47ca149ce4d00d7",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/140529/index.htm"
+    },
+    {
+      "file": "archive/objects/a4/a470c3c051c0b3cb68b32891f4566ba95c2a1daef76cee12360c65b5d5d6baf0.html",
+      "sha256": "a470c3c051c0b3cb68b32891f4566ba95c2a1daef76cee12360c65b5d5d6baf0",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/130701/index.htm"
+    },
+    {
+      "file": "archive/objects/64/645073c46e4b921f5c20ba5bce36e80808a789bfecd32b35f5dd129793f78cf7.html",
+      "sha256": "645073c46e4b921f5c20ba5bce36e80808a789bfecd32b35f5dd129793f78cf7",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/120402/index.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e73c10218fa330ff4bc8a0524b21b39e209d2428e6a5fa6e49912a2b34658e3.html",
+      "sha256": "2e73c10218fa330ff4bc8a0524b21b39e209d2428e6a5fa6e49912a2b34658e3",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/110930/index.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec5e88fa4e71e8a56c298f3e32adfa550cb21b2434637722f623c990dee12594.html",
+      "sha256": "ec5e88fa4e71e8a56c298f3e32adfa550cb21b2434637722f623c990dee12594",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/100401/01.htm"
+    },
+    {
+      "file": "archive/objects/02/02088c79424279d220dff1ea38ba0538ab8732c7a9a8a4664a9aeb8e0ad74abc.html",
+      "sha256": "02088c79424279d220dff1ea38ba0538ab8732c7a9a8a4664a9aeb8e0ad74abc",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/090330/01.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e48fd32cce7271f49e1062af87c2140d7bbd428019d15c97fd53527b9304d9f.html",
+      "sha256": "8e48fd32cce7271f49e1062af87c2140d7bbd428019d15c97fd53527b9304d9f",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/080328/01.htm"
+    },
+    {
+      "file": "archive/objects/9c/9cbc92c8107a5f319da5e65ab6b9eadae729ab9669891b03650d9906f5367c2b.html",
+      "sha256": "9cbc92c8107a5f319da5e65ab6b9eadae729ab9669891b03650d9906f5367c2b",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/080219/01.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1395b2aa29a74e5dd71fd821bba26f90f03109480b1f263dddc5c979ae26d14.html",
+      "sha256": "d1395b2aa29a74e5dd71fd821bba26f90f03109480b1f263dddc5c979ae26d14",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/070622/070622.htm"
+    },
+    {
+      "file": "archive/objects/aa/aaf3b6ca81481e839596b0b4cd12fee7717f00e2836787b1a0c610bf66ed8a48.html",
+      "sha256": "aaf3b6ca81481e839596b0b4cd12fee7717f00e2836787b1a0c610bf66ed8a48",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/060929.htm"
+    },
+    {
+      "file": "archive/objects/67/674385ade05f95a272831f978393a831ed630b3290ef1784538ab4ca0e473ce4.html",
+      "sha256": "674385ade05f95a272831f978393a831ed630b3290ef1784538ab4ca0e473ce4",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/060428.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc0cd1bf5ccfde1f14fce3fe1db925e7732d8c4191b54e430714890ebfa28917.html",
+      "sha256": "cc0cd1bf5ccfde1f14fce3fe1db925e7732d8c4191b54e430714890ebfa28917",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/060404.htm"
+    },
+    {
+      "file": "archive/objects/86/862119e363e96cc5f78f158aab4683b2a24a7e83a754e9fc696a6e2c06831ef2.html",
+      "sha256": "862119e363e96cc5f78f158aab4683b2a24a7e83a754e9fc696a6e2c06831ef2",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/060301syouhi.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab16dacacb9c2327f682341165c8918554b83d5f4de561db88234bf50ddf3b48.html",
+      "sha256": "ab16dacacb9c2327f682341165c8918554b83d5f4de561db88234bf50ddf3b48",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/050929.htm"
+    },
+    {
+      "file": "archive/objects/5d/5dbd8ce52a96a1fbea65c1de3faa505b06f5743c86dbc9e451b468d42ee2ee80.html",
+      "sha256": "5dbd8ce52a96a1fbea65c1de3faa505b06f5743c86dbc9e451b468d42ee2ee80",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/050414/01.htm"
+    },
+    {
+      "file": "archive/objects/27/2772d23720c9b256b7ac8f75ac5cbb8c29dc07234c7b1e8f9078a8a38f713d81.html",
+      "sha256": "2772d23720c9b256b7ac8f75ac5cbb8c29dc07234c7b1e8f9078a8a38f713d81",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/040607/01.htm"
+    },
+    {
+      "file": "archive/objects/ff/ffb1507f7d2d24a7da2bd0aec7ee41800e6da38d5d4c871ba9a3849f9d8ff816.html",
+      "sha256": "ffb1507f7d2d24a7da2bd0aec7ee41800e6da38d5d4c871ba9a3849f9d8ff816",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/030630/01.htm"
+    },
+    {
+      "file": "archive/objects/a5/a5d8d90e22c9447c3976980d6f242ad3254af2c919eeb277d1c630a107ae0bc3.html",
+      "sha256": "a5d8d90e22c9447c3976980d6f242ad3254af2c919eeb277d1c630a107ae0bc3",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/030430/01.htm"
+    },
+    {
+      "file": "archive/objects/68/68808d9d383ede74f8d405aa5550a785866a62bf1fada1be52d3a6ea297a0e41.html",
+      "sha256": "68808d9d383ede74f8d405aa5550a785866a62bf1fada1be52d3a6ea297a0e41",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/021202/01.htm"
+    },
+    {
+      "file": "archive/objects/b3/b3b5ecb2a641e875fb94c878ca38a0fe3d4a386a07fa6f465a8249a48784bfcd.html",
+      "sha256": "b3b5ecb2a641e875fb94c878ca38a0fe3d4a386a07fa6f465a8249a48784bfcd",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/020925/01.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab07c2bb6d86f88602336fbd84f5dd06dbc66363728943e9e69c6ba19a960aa2.html",
+      "sha256": "ab07c2bb6d86f88602336fbd84f5dd06dbc66363728943e9e69c6ba19a960aa2",
+      "status": "変更なし",
+      "title": "消費税法基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/020617/01.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e664eb421785a27176e36a1bb82da0d7e4fb2a88638e1eab9120b1827be4043.html",
+      "sha256": "3e664eb421785a27176e36a1bb82da0d7e4fb2a88638e1eab9120b1827be4043",
+      "status": "変更なし",
+      "title": "消費税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/010507/01.htm"
+    },
+    {
+      "file": "archive/objects/72/727afbab6f36eed670dfcd09d0ce3aadb50b03888fa270e9ec278951b11e09fc.html",
+      "sha256": "727afbab6f36eed670dfcd09d0ce3aadb50b03888fa270e9ec278951b11e09fc",
+      "status": "変更なし",
+      "title": "「消費税法基本通達の一部改正について」（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/000512/01.htm"
+    },
+    {
+      "file": "archive/objects/4d/4df7907981452336ac9d49736cb82ab56437ae0fe830d1da25d711837bfbcdfa.html",
+      "sha256": "4df7907981452336ac9d49736cb82ab56437ae0fe830d1da25d711837bfbcdfa",
+      "status": "変更なし",
+      "title": "「消費税法基本通達の一部改正等について」（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/990412/01.htm"
+    },
+    {
+      "file": "archive/objects/49/49f75d62452b5909be7585c9d037aa46600256ea39892e85474987c908e8b7ec.html",
+      "sha256": "49f75d62452b5909be7585c9d037aa46600256ea39892e85474987c908e8b7ec",
+      "status": "変更なし",
+      "title": "「消費税法基本通達の一部改正について」（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/990305/01.htm"
+    },
+    {
+      "file": "archive/objects/f2/f2e849bd20bae259a5f4d69aa20b39c7568a1973ea4b9a50b25ed26f9f899aae.html",
+      "sha256": "f2e849bd20bae259a5f4d69aa20b39c7568a1973ea4b9a50b25ed26f9f899aae",
+      "status": "変更なし",
+      "title": "所得税基本通達の制定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/00/01.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d7d6ba43294e00afd3b42b9202138232b93cfa521a4af171dfbf7e2e946a0bd.html",
+      "sha256": "6d7d6ba43294e00afd3b42b9202138232b93cfa521a4af171dfbf7e2e946a0bd",
+      "status": "変更なし",
+      "title": "〔居住者、非永住者及び非居住者（第3、4、5号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/01.htm"
+    },
+    {
+      "file": "archive/objects/b0/b003176470d6dc91c8e2b8da0eea2bdfbdd05839c929a404ea56ae5b80e33e33.html",
+      "sha256": "b003176470d6dc91c8e2b8da0eea2bdfbdd05839c929a404ea56ae5b80e33e33",
+      "status": "変更なし",
+      "title": "〔人格のない社団等（第8号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/02.htm"
+    },
+    {
+      "file": "archive/objects/2d/2de10f554f5b7905239e9ec1eef3289398b2ca6a3de85a50abb2ed7dd6ebabe2.html",
+      "sha256": "2de10f554f5b7905239e9ec1eef3289398b2ca6a3de85a50abb2ed7dd6ebabe2",
+      "status": "変更なし",
+      "title": "〔公社債（第9号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/03.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf6880a3a19b14f1562708ee7a33bddfd80cb5a89bad33f866626d9a53c95784.html",
+      "sha256": "cf6880a3a19b14f1562708ee7a33bddfd80cb5a89bad33f866626d9a53c95784",
+      "status": "変更なし",
+      "title": "〔減価償却資産（第19号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/04.htm"
+    },
+    {
+      "file": "archive/objects/8a/8ad936d0963a49d3e807fbf01db365480cef41cedddae17ec7fb83a475ba58f8.html",
+      "sha256": "8ad936d0963a49d3e807fbf01db365480cef41cedddae17ec7fb83a475ba58f8",
+      "status": "変更なし",
+      "title": "〔繰延資産（第20号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/05.htm"
+    },
+    {
+      "file": "archive/objects/7f/7fdffd8b0cf796374b937a2822554fff06b5375dd02293c5f0d711d66e0f9ef4.html",
+      "sha256": "7fdffd8b0cf796374b937a2822554fff06b5375dd02293c5f0d711d66e0f9ef4",
+      "status": "変更なし",
+      "title": "〔変動所得（第23号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/06.htm"
+    },
+    {
+      "file": "archive/objects/52/52d60882df0b13f94fd2869ce1d9d2bf458ec654dca38a68ef225ac5b0506301.html",
+      "sha256": "52d60882df0b13f94fd2869ce1d9d2bf458ec654dca38a68ef225ac5b0506301",
+      "status": "変更なし",
+      "title": "〔障害者（第28号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/07.htm"
+    },
+    {
+      "file": "archive/objects/b5/b57943f268a2d319e2646cfd1cc915e2305dfb56d229e661e65de55a6178caf7.html",
+      "sha256": "b57943f268a2d319e2646cfd1cc915e2305dfb56d229e661e65de55a6178caf7",
+      "status": "変更なし",
+      "title": "法第3条《居住者及び非居住者等の区分》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/01/08.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad22ca8b5b07d5385d645334f2e2e5004bcb651a8bc3cff1696b53fd4145e5fc.html",
+      "sha256": "ad22ca8b5b07d5385d645334f2e2e5004bcb651a8bc3cff1696b53fd4145e5fc",
+      "status": "変更なし",
+      "title": "〔法第7条《課税所得の範囲》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/01.htm"
+    },
+    {
+      "file": "archive/objects/45/45d8b911d277d857a16a9f2d75c76be7ae1a1454502123411dd769b0b11c49b9.html",
+      "sha256": "45d8b911d277d857a16a9f2d75c76be7ae1a1454502123411dd769b0b11c49b9",
+      "status": "変更なし",
+      "title": "〔傷病者の恩給等（第3号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/02.htm"
+    },
+    {
+      "file": "archive/objects/8f/8fa558114cd51ad47e36e9b6f8947e5ed9e643f073629181f95e2687d05f1c13.html",
+      "sha256": "8fa558114cd51ad47e36e9b6f8947e5ed9e643f073629181f95e2687d05f1c13",
+      "status": "変更なし",
+      "title": "〔強制換価等による譲渡（第10号関係)〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/03.htm"
+    },
+    {
+      "file": "archive/objects/d7/d76a85dbe547d975eebf852c7c34076be564de566d27c74af3623cfebc70fd84.html",
+      "sha256": "d76a85dbe547d975eebf852c7c34076be564de566d27c74af3623cfebc70fd84",
+      "status": "変更なし",
+      "title": "〔証券投資信託の収益の分配（第11号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/04.htm"
+    },
+    {
+      "file": "archive/objects/4a/4aef7f0c0648b8124ece63359d178c50790731d1d8e3e8b787e8b574a0af53a5.html",
+      "sha256": "4aef7f0c0648b8124ece63359d178c50790731d1d8e3e8b787e8b574a0af53a5",
+      "status": "変更なし",
+      "title": "法第10条《障害者等の少額預金の利子所得等の非課税》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/06.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a9f1ee7bc6d183a39543737e6fdc4a3965970b26939a7344f3185f4c5c04add.html",
+      "sha256": "7a9f1ee7bc6d183a39543737e6fdc4a3965970b26939a7344f3185f4c5c04add",
+      "status": "変更なし",
+      "title": "法第11条《公共法人等及び公益信託等に係る非課税》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/02/07.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d7c8e5c2dbede33097e680c7122b84e9e3ffe973fae6a2e6ea4e36b3cf0ced2.html",
+      "sha256": "6d7c8e5c2dbede33097e680c7122b84e9e3ffe973fae6a2e6ea4e36b3cf0ced2",
+      "status": "変更なし",
+      "title": "法第12条《実質所得者課税の原則》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/03/01.htm"
+    },
+    {
+      "file": "archive/objects/86/863ff65408c1747def35923c03fde4ab2d2fa929db2d51df9aa49605294bb0cd.html",
+      "sha256": "863ff65408c1747def35923c03fde4ab2d2fa929db2d51df9aa49605294bb0cd",
+      "status": "変更なし",
+      "title": "法第13条《信託財産に属する資産及び負債並びに信託財産に帰せられる収益及び費用の帰属》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/03/02.htm"
+    },
+    {
+      "file": "archive/objects/75/7547cbb733896728863b895d91d329d0b8c3d55b68c4298926fa5b633bded1ea.html",
+      "sha256": "7547cbb733896728863b895d91d329d0b8c3d55b68c4298926fa5b633bded1ea",
+      "status": "変更なし",
+      "title": "法第23条《利子所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/01.htm"
+    },
+    {
+      "file": "archive/objects/b6/b6af300ee6469a0e140a71d94b84fbec8b4612bcd310e32aa4497921a9d2b1b0.html",
+      "sha256": "b6af300ee6469a0e140a71d94b84fbec8b4612bcd310e32aa4497921a9d2b1b0",
+      "status": "変更なし",
+      "title": "法第26条《不動産所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/02.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7ce1f6b86197bfff0a9fedfd8028d64708faca810bca8153a2d688540477f5a.html",
+      "sha256": "d7ce1f6b86197bfff0a9fedfd8028d64708faca810bca8153a2d688540477f5a",
+      "status": "変更なし",
+      "title": "法第28条《給与所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/03.htm"
+    },
+    {
+      "file": "archive/objects/e3/e39928235cd98d3e1325406cd262aafa60d488d2bf17fe40f569a57437fe33a2.html",
+      "sha256": "e39928235cd98d3e1325406cd262aafa60d488d2bf17fe40f569a57437fe33a2",
+      "status": "変更なし",
+      "title": "法第30条《退職所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/04.htm"
+    },
+    {
+      "file": "archive/objects/c8/c82fb23415564bad2d318448572030ef3bb884cd7f09211612f24430a9199880.html",
+      "sha256": "c82fb23415564bad2d318448572030ef3bb884cd7f09211612f24430a9199880",
+      "status": "変更なし",
+      "title": "法第31条《退職手当等とみなす一時金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/05.htm"
+    },
+    {
+      "file": "archive/objects/65/65ddf0408e73374837f0c7179273ed10ece0d13b56afe3f13964f7f28b9168ed.html",
+      "sha256": "65ddf0408e73374837f0c7179273ed10ece0d13b56afe3f13964f7f28b9168ed",
+      "status": "変更なし",
+      "title": "法第32条《山林所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/06.htm"
+    },
+    {
+      "file": "archive/objects/49/4923238537f5b3b8fcf0b0675556929e27b72767687a16440294b203295235fc.html",
+      "sha256": "4923238537f5b3b8fcf0b0675556929e27b72767687a16440294b203295235fc",
+      "status": "変更なし",
+      "title": "法第33条《譲渡所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/07.htm"
+    },
+    {
+      "file": "archive/objects/a5/a5b3b3cf7fb1a4e7d1ff76b9bd2439fc976ea6d90145aa501c3af78885f5d574.html",
+      "sha256": "a5b3b3cf7fb1a4e7d1ff76b9bd2439fc976ea6d90145aa501c3af78885f5d574",
+      "status": "変更なし",
+      "title": "法第34条《一時所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/08.htm"
+    },
+    {
+      "file": "archive/objects/56/56b1ea747294e180c99f9f66aa0e5c05db0f56fb56cafca0acd0624cef648d63.html",
+      "sha256": "56b1ea747294e180c99f9f66aa0e5c05db0f56fb56cafca0acd0624cef648d63",
+      "status": "変更なし",
+      "title": "法第35条《雑所得》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/09.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd0719ac98aa7b509b0ab74744eed6fc976794f8dbbd1b01779c9e5cfd1dbeeb.html",
+      "sha256": "bd0719ac98aa7b509b0ab74744eed6fc976794f8dbbd1b01779c9e5cfd1dbeeb",
+      "status": "変更なし",
+      "title": "法第23条から第35条まで（各種所得）共通関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/10.htm"
+    },
+    {
+      "file": "archive/objects/45/458205a5f118bde28c6f312875bc473d8122a2d61c02999a3ee86da4f03d5b5d.html",
+      "sha256": "458205a5f118bde28c6f312875bc473d8122a2d61c02999a3ee86da4f03d5b5d",
+      "status": "変更なし",
+      "title": "〔経済的利益〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/02.htm"
+    },
+    {
+      "file": "archive/objects/54/54cdc2208fffe37edb8c3271e8bbe687aa3ff97600e5986898176d864213f401.html",
+      "sha256": "54cdc2208fffe37edb8c3271e8bbe687aa3ff97600e5986898176d864213f401",
+      "status": "変更なし",
+      "title": "〔給与等に係る経済的利益〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/03.htm"
+    },
+    {
+      "file": "archive/objects/53/5307cd271226af2253c6c65f665d83b653fe670d12891086b9a40c5ebc53d74b.html",
+      "sha256": "5307cd271226af2253c6c65f665d83b653fe670d12891086b9a40c5ebc53d74b",
+      "status": "変更なし",
+      "title": "〔給与等とされる経済的利益の評価〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/04.htm"
+    },
+    {
+      "file": "archive/objects/2f/2f6b79a20ed69b03165e8b47331badf3f5245057e3ddeddb55a5f38491f633d3.html",
+      "sha256": "2f6b79a20ed69b03165e8b47331badf3f5245057e3ddeddb55a5f38491f633d3",
+      "status": "変更なし",
+      "title": "〔債務が確定している費用〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/05.htm"
+    },
+    {
+      "file": "archive/objects/57/57db9561dc7c3070f5ffd19e4a18fe9ab397696b19ae3855615fd26bbadd4421.html",
+      "sha256": "57db9561dc7c3070f5ffd19e4a18fe9ab397696b19ae3855615fd26bbadd4421",
+      "status": "変更なし",
+      "title": "〔租税公課〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/06.htm"
+    },
+    {
+      "file": "archive/objects/32/32d364312d5d6bbfc6e5e22717e311bc4d59747e7390451af8a7d26d1d9cb569.html",
+      "sha256": "32d364312d5d6bbfc6e5e22717e311bc4d59747e7390451af8a7d26d1d9cb569",
+      "status": "変更なし",
+      "title": "〔資本的支出と修繕費等〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/07.htm"
+    },
+    {
+      "file": "archive/objects/cb/cba2912abaeb93dba4050f592a2a952ab2e05b69370aa371d92398e9c320d121.html",
+      "sha256": "cba2912abaeb93dba4050f592a2a952ab2e05b69370aa371d92398e9c320d121",
+      "status": "変更なし",
+      "title": "〔海外渡航費〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/08.htm"
+    },
+    {
+      "file": "archive/objects/86/869ca82b63fa4a847c93d392d0692db61aa097ce2d8feb32efae679d85baab71.html",
+      "sha256": "869ca82b63fa4a847c93d392d0692db61aa097ce2d8feb32efae679d85baab71",
+      "status": "変更なし",
+      "title": "〔その他の共通費用〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/09.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9e1a46338b0033263f420282e48fda0ca6781a51d800f9c2810ac6973c80e3f.html",
+      "sha256": "e9e1a46338b0033263f420282e48fda0ca6781a51d800f9c2810ac6973c80e3f",
+      "status": "変更なし",
+      "title": "〔山林に係る費用〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/10.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c421d2c19fcc29e7e86783cbed3f68d17832c27563a6d34bb45c5d24a83d26a.html",
+      "sha256": "4c421d2c19fcc29e7e86783cbed3f68d17832c27563a6d34bb45c5d24a83d26a",
+      "status": "変更なし",
+      "title": "〔販売代金の額が未確定の場合の所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/11.htm"
+    },
+    {
+      "file": "archive/objects/88/88704ebefa93624dcdfddd3bb98363ace68ae751bfa82cc26aa53cef7538f046.html",
+      "sha256": "88704ebefa93624dcdfddd3bb98363ace68ae751bfa82cc26aa53cef7538f046",
+      "status": "変更なし",
+      "title": "〔造成団地の分譲による所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/12.htm"
+    },
+    {
+      "file": "archive/objects/f6/f6d9a65f53995a8aad2e28cc4dd45e3ae93b62e0d3698d7682f1c0643ad90710.html",
+      "sha256": "f6d9a65f53995a8aad2e28cc4dd45e3ae93b62e0d3698d7682f1c0643ad90710",
+      "status": "変更なし",
+      "title": "〔災害損失特別勘定〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/19.htm"
+    },
+    {
+      "file": "archive/objects/93/93c8f98d5d61958fcbd14c0aa92694c7fd4e40e88eea0827a39a33af38d4f6e4.html",
+      "sha256": "93c8f98d5d61958fcbd14c0aa92694c7fd4e40e88eea0827a39a33af38d4f6e4",
+      "status": "変更なし",
+      "title": "〔売上割戻し〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/13.htm"
+    },
+    {
+      "file": "archive/objects/7f/7f54581ebd5acaeb91bd338a5e2a13fcc4fe40e4fb3ba6f6340f0635a3f2e28e.html",
+      "sha256": "7f54581ebd5acaeb91bd338a5e2a13fcc4fe40e4fb3ba6f6340f0635a3f2e28e",
+      "status": "変更なし",
+      "title": "〔商品引換券等の発行に係る所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/14.htm"
+    },
+    {
+      "file": "archive/objects/87/87d67fb3402e28ca2b09333ba08e28f23a3669bdbcc611f556f07b6203536f2b.html",
+      "sha256": "87d67fb3402e28ca2b09333ba08e28f23a3669bdbcc611f556f07b6203536f2b",
+      "status": "変更なし",
+      "title": "〔長期の損害保険契約に係る支払保険料等〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/15.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbfd369783573c198a522d32311c7dc831bb7cc9f764921c4dcdacc670fa09d3.html",
+      "sha256": "fbfd369783573c198a522d32311c7dc831bb7cc9f764921c4dcdacc670fa09d3",
+      "status": "変更なし",
+      "title": "〔組合の所得計算〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/16.htm"
+    },
+    {
+      "file": "archive/objects/91/915bda6126fd9eaaccec8fea05a778a551d0a823e268c723960c54334b1d301d.html",
+      "sha256": "915bda6126fd9eaaccec8fea05a778a551d0a823e268c723960c54334b1d301d",
+      "status": "変更なし",
+      "title": "法第38条《譲渡所得の金額の計算上控除する取得費》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/05/18.htm"
+    },
+    {
+      "file": "archive/objects/a1/a187fd5fffba917a3566434f82943bc4d7b2af5cbb3f13910c8dfae6894e1fab.html",
+      "sha256": "a187fd5fffba917a3566434f82943bc4d7b2af5cbb3f13910c8dfae6894e1fab",
+      "status": "変更なし",
+      "title": "法第39条《たな卸資産等の自家消費の場合の総収入金額算入》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/06/01.htm"
+    },
+    {
+      "file": "archive/objects/66/66b11a01ef0a9caac3c699e38cb7ec7c16362ea630650653b3f7c3ac94b7578a.html",
+      "sha256": "66b11a01ef0a9caac3c699e38cb7ec7c16362ea630650653b3f7c3ac94b7578a",
+      "status": "変更なし",
+      "title": "〔家事関連費（第1号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/07/01.htm"
+    },
+    {
+      "file": "archive/objects/9e/9e05e4c32069824f790ed9a0f4bdc5fd5e20eb6dd94e4721b2b36eb534fbefff.html",
+      "sha256": "9e05e4c32069824f790ed9a0f4bdc5fd5e20eb6dd94e4721b2b36eb534fbefff",
+      "status": "変更なし",
+      "title": "〔棚卸資産の評価の方法（令第99条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/01.htm"
+    },
+    {
+      "file": "archive/objects/c9/c93e35924706c6ba49e104bcfe8dd87ecec8ed5e45b2c3c8b9a2b4ee59b40a8f.html",
+      "sha256": "c93e35924706c6ba49e104bcfe8dd87ecec8ed5e45b2c3c8b9a2b4ee59b40a8f",
+      "status": "変更なし",
+      "title": "〔棚卸資産の評価の方法の選定（令第100条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/02.htm"
+    },
+    {
+      "file": "archive/objects/86/86316129db4a2dd70e1b5ae87b9cd1a7e5dce7e7e56937c25e2fb7739c46d692.html",
+      "sha256": "86316129db4a2dd70e1b5ae87b9cd1a7e5dce7e7e56937c25e2fb7739c46d692",
+      "status": "変更なし",
+      "title": "〔棚卸資産の取得価額の特例（令第104条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/03.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed0c1161c8f37da62347b874b90dd493cafd507b7251ee18ff487ea8692df2fb.html",
+      "sha256": "ed0c1161c8f37da62347b874b90dd493cafd507b7251ee18ff487ea8692df2fb",
+      "status": "変更なし",
+      "title": "法第48条《有価証券の譲渡原価等の計算及びその評価の方法》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/04.htm"
+    },
+    {
+      "file": "archive/objects/80/80d2ce1d22f90a73a6b66cf0c26c7f6ca2c9e1110a24a00ca29460d3daf5a5d8.html",
+      "sha256": "80d2ce1d22f90a73a6b66cf0c26c7f6ca2c9e1110a24a00ca29460d3daf5a5d8",
+      "status": "変更なし",
+      "title": "法第48条の2《暗号資産の譲渡原価等の計算及びその評価の方法》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/04-2.htm"
+    },
+    {
+      "file": "archive/objects/30/30106b4f247464cd7e7bf71ab1c810f499d75163158186867409c82e38fea4e9.html",
+      "sha256": "30106b4f247464cd7e7bf71ab1c810f499d75163158186867409c82e38fea4e9",
+      "status": "変更なし",
+      "title": "〔減価償却資産の償却の方法（令第120条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/05.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf74fc838520f3283bb41e01b0ef0e00c24d84362a4323a34a7b02fa1cc83288.html",
+      "sha256": "bf74fc838520f3283bb41e01b0ef0e00c24d84362a4323a34a7b02fa1cc83288",
+      "status": "変更なし",
+      "title": "〔減価償却資産の取得価額（令第126条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/06.htm"
+    },
+    {
+      "file": "archive/objects/d7/d715ee59e4d3de70660abcb2e464caecd7e73d4833ce98ffcddc53f43b49d15e.html",
+      "sha256": "d715ee59e4d3de70660abcb2e464caecd7e73d4833ce98ffcddc53f43b49d15e",
+      "status": "変更なし",
+      "title": "〔耐用年数の短縮（令第130条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/07.htm"
+    },
+    {
+      "file": "archive/objects/c8/c851fcef5d2218fbd87b361b4bd3396b5c2ca8790f909265c8c8cb94693f5eb4.html",
+      "sha256": "c851fcef5d2218fbd87b361b4bd3396b5c2ca8790f909265c8c8cb94693f5eb4",
+      "status": "変更なし",
+      "title": "〔償却費の計算（令第131条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/08.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb82c9e1a5f49e8958c1c2e1280e2770d804c910fade559130f10fb2ba7ed4c3.html",
+      "sha256": "cb82c9e1a5f49e8958c1c2e1280e2770d804c910fade559130f10fb2ba7ed4c3",
+      "status": "変更なし",
+      "title": "〔温泉利用権の償却〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/09.htm"
+    },
+    {
+      "file": "archive/objects/e1/e19ac138ce44d6e9ba08272d7186ae21c66fd7952347428ffe02f3e2763d86e5.html",
+      "sha256": "e19ac138ce44d6e9ba08272d7186ae21c66fd7952347428ffe02f3e2763d86e5",
+      "status": "変更なし",
+      "title": "〔年の中途で業務の用に供した減価償却資産等の償却費の特例（令第132条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/10.htm"
+    },
+    {
+      "file": "archive/objects/7e/7eb3a7fd17cf0b845d195ac5fe10861009157e28baaf0113db99f3ac354759ed.html",
+      "sha256": "7eb3a7fd17cf0b845d195ac5fe10861009157e28baaf0113db99f3ac354759ed",
+      "status": "変更なし",
+      "title": "〔少額の減価償却資産及び一括償却資産（令第138条及び第139条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/12.htm"
+    },
+    {
+      "file": "archive/objects/15/15c644e0a812bf8bbf76c7642273108c27e9873903db3d48f8e445964be3ad52.html",
+      "sha256": "15c644e0a812bf8bbf76c7642273108c27e9873903db3d48f8e445964be3ad52",
+      "status": "変更なし",
+      "title": "〔償却累積額による償却費の特例及び堅牢な建物等の償却費の特例（令第134条及び第134条の2関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/13.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b93e355544a617e69fe139d23a72df2accb050e57602c5371b52a2211a891b9.html",
+      "sha256": "7b93e355544a617e69fe139d23a72df2accb050e57602c5371b52a2211a891b9",
+      "status": "変更なし",
+      "title": "〔繰延資産の償却費の計算（令第137条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/08/14.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f4e8849c99b2757bb65bd8c129778277c4372379695b4d86df17c5475d6a556.html",
+      "sha256": "8f4e8849c99b2757bb65bd8c129778277c4372379695b4d86df17c5475d6a556",
+      "status": "変更なし",
+      "title": "〔固定資産等の損失〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/09/01.htm"
+    },
+    {
+      "file": "archive/objects/b2/b26e20744c0f2034aff70155c02a7491111f65c5a541355361dda77441273549.html",
+      "sha256": "b26e20744c0f2034aff70155c02a7491111f65c5a541355361dda77441273549",
+      "status": "変更なし",
+      "title": "〔貸倒損失〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/09/02.htm"
+    },
+    {
+      "file": "archive/objects/29/29e597355fff8f57c0ee779803691a321d429213637da79a3670a5e717cb02ee.html",
+      "sha256": "29e597355fff8f57c0ee779803691a321d429213637da79a3670a5e717cb02ee",
+      "status": "変更なし",
+      "title": "〔返品〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/09/03.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9debd18ce5fe3d1ec9dd5d49f7af80739f9c16ebe4eeda5c30b90d015283933.html",
+      "sha256": "e9debd18ce5fe3d1ec9dd5d49f7af80739f9c16ebe4eeda5c30b90d015283933",
+      "status": "変更なし",
+      "title": "〔個別評価による繰入れ（第1項関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/10/01.htm"
+    },
+    {
+      "file": "archive/objects/a0/a0345a6c6210d216ee635c12c2ee2c4071613722cdadff4ed411421e8956578e.html",
+      "sha256": "a0345a6c6210d216ee635c12c2ee2c4071613722cdadff4ed411421e8956578e",
+      "status": "変更なし",
+      "title": "〔一括評価による繰入れ（第2項関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/10/02.htm"
+    },
+    {
+      "file": "archive/objects/e6/e6d7ec101d1e23b6d7253d673fcc78011242ac95bc27afb14cb8a7cc9fdccaf8.html",
+      "sha256": "e6d7ec101d1e23b6d7253d673fcc78011242ac95bc27afb14cb8a7cc9fdccaf8",
+      "status": "変更なし",
+      "title": "〔退職給与規程の範囲（令第153条関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/10/04.htm"
+    },
+    {
+      "file": "archive/objects/35/357de2fabe640a6a55507196a0021baa5d8665ae899addf93783f249d89f35d9.html",
+      "sha256": "357de2fabe640a6a55507196a0021baa5d8665ae899addf93783f249d89f35d9",
+      "status": "変更なし",
+      "title": "法第56条《事業から対価を受ける親族がある場合の必要経費の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/11/01.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6f02e4dd54d597887b0044cdc2f9340466bce0bb5034a4adce6924259ba2b1e.html",
+      "sha256": "c6f02e4dd54d597887b0044cdc2f9340466bce0bb5034a4adce6924259ba2b1e",
+      "status": "変更なし",
+      "title": "法第57条の3《外貨建取引の換算》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/11a/01.htm"
+    },
+    {
+      "file": "archive/objects/42/42e83f02b6e341cf796c4675af00c4676238a47af3a8f47c14bd77a72b235d53.html",
+      "sha256": "42e83f02b6e341cf796c4675af00c4676238a47af3a8f47c14bd77a72b235d53",
+      "status": "変更なし",
+      "title": "法第57条の4《株式交換等に係る譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/11a/02.htm"
+    },
+    {
+      "file": "archive/objects/10/106d4e6304cace5e1afb5f98a6a70d06f23574fc55b434fda89d540a7d3ae90d.html",
+      "sha256": "106d4e6304cace5e1afb5f98a6a70d06f23574fc55b434fda89d540a7d3ae90d",
+      "status": "変更なし",
+      "title": "法第58条《固定資産の交換の場合の譲渡所得の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/01.htm"
+    },
+    {
+      "file": "archive/objects/49/4906d73dd8f12f747047719ac1ac86d38e7a3fe6540bfd0e0a4de2552b3e3905.html",
+      "sha256": "4906d73dd8f12f747047719ac1ac86d38e7a3fe6540bfd0e0a4de2552b3e3905",
+      "status": "変更なし",
+      "title": "法第59条《贈与等の場合の譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/02.htm"
+    },
+    {
+      "file": "archive/objects/82/82edbd103ea582625880b2a45e2c970c7934abc4477930555a6f0826189c7a79.html",
+      "sha256": "82edbd103ea582625880b2a45e2c970c7934abc4477930555a6f0826189c7a79",
+      "status": "変更なし",
+      "title": "法第60条《贈与等により取得した資産の取得費等》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a9b93e08e1552f0b119e837b8a03709ea44265963bbf5ef4306ab08a832efc4.html",
+      "sha256": "5a9b93e08e1552f0b119e837b8a03709ea44265963bbf5ef4306ab08a832efc4",
+      "status": "変更なし",
+      "title": "法第60条の2《国外転出をする場合の譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03-2.htm"
+    },
+    {
+      "file": "archive/objects/cd/cd1aec09c44877389293e2890fcb7e29304d23e88d0a652167907deffba6e21f.html",
+      "sha256": "cd1aec09c44877389293e2890fcb7e29304d23e88d0a652167907deffba6e21f",
+      "status": "変更なし",
+      "title": "法第60条の3《贈与等により非居住者に資産が移転した場合の譲渡所得等の特例》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03-3.htm"
+    },
+    {
+      "file": "archive/objects/f7/f774a3c0762442f8e734bcf2d68d364b99669237ccd780080ad63cfcdcbef303.html",
+      "sha256": "f774a3c0762442f8e734bcf2d68d364b99669237ccd780080ad63cfcdcbef303",
+      "status": "変更なし",
+      "title": "法第60条の4《外国転出時課税の規定の適用を受けた場合の譲渡所得等の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/03-4.htm"
+    },
+    {
+      "file": "archive/objects/44/447203945bda9aaf105e7572a81c1c3035bdd0df36657c74e524b288be6fbff3.html",
+      "sha256": "447203945bda9aaf105e7572a81c1c3035bdd0df36657c74e524b288be6fbff3",
+      "status": "変更なし",
+      "title": "法第62条《生活に通常必要でない資産の災害による損失》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/12/04.htm"
+    },
+    {
+      "file": "archive/objects/32/329de508632334040d268a2d2055057b70e0a21389bb16a26e286c529c33cbe6.html",
+      "sha256": "329de508632334040d268a2d2055057b70e0a21389bb16a26e286c529c33cbe6",
+      "status": "変更なし",
+      "title": "法第63条《事業を廃止した場合の必要経費の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/13/01.htm"
+    },
+    {
+      "file": "archive/objects/48/4852d0a64b63aaf67c0c93b3e8d6bd5a263a5f6288c21c6643c69a859225df3d.html",
+      "sha256": "4852d0a64b63aaf67c0c93b3e8d6bd5a263a5f6288c21c6643c69a859225df3d",
+      "status": "変更なし",
+      "title": "法第66条《工事の請負に係る収入及び費用の帰属時期》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/14/02.htm"
+    },
+    {
+      "file": "archive/objects/ea/ead14cdf750a95909c51baf48fe751982f2df09ad83c908fc20f5f5503e26349.html",
+      "sha256": "ead14cdf750a95909c51baf48fe751982f2df09ad83c908fc20f5f5503e26349",
+      "status": "変更なし",
+      "title": "〔被災事業用資産の損失の金額の計算等〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/15/01.htm"
+    },
+    {
+      "file": "archive/objects/c0/c00969ebe1eb83e0528faf332c93d90326196e27a0631c7547c712e38c485b96.html",
+      "sha256": "c00969ebe1eb83e0528faf332c93d90326196e27a0631c7547c712e38c485b96",
+      "status": "変更なし",
+      "title": "法第72条《雑損控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/01.htm"
+    },
+    {
+      "file": "archive/objects/c2/c2f88d72b969cb95eeac12376cf6e31d0b2e16b4d694c0a9ed9e7d233ae81d71.html",
+      "sha256": "c2f88d72b969cb95eeac12376cf6e31d0b2e16b4d694c0a9ed9e7d233ae81d71",
+      "status": "変更なし",
+      "title": "法第74条《社会保険料控除》及び第75条《小規模企業共済等掛金控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/02.htm"
+    },
+    {
+      "file": "archive/objects/c2/c26562a874bbead4ad368fbbd31c38d95604b75f4d76ce84ab30f85cd407e2e5.html",
+      "sha256": "c26562a874bbead4ad368fbbd31c38d95604b75f4d76ce84ab30f85cd407e2e5",
+      "status": "変更なし",
+      "title": "法第76条《生命保険料控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/03.htm"
+    },
+    {
+      "file": "archive/objects/77/771948518a01900481ffbd43a3bafdad42d7d1e6b1adfe59e804f91fda6ec9e6.html",
+      "sha256": "771948518a01900481ffbd43a3bafdad42d7d1e6b1adfe59e804f91fda6ec9e6",
+      "status": "変更なし",
+      "title": "法第77条《地震保険料控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/04.htm"
+    },
+    {
+      "file": "archive/objects/50/50f0070469597674fd8abbb1eaf13a6c421abf80719f574d75079c17d14fb3cf.html",
+      "sha256": "50f0070469597674fd8abbb1eaf13a6c421abf80719f574d75079c17d14fb3cf",
+      "status": "変更なし",
+      "title": "法第78条《寄附金控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/05.htm"
+    },
+    {
+      "file": "archive/objects/73/73c6009edd9c2ed350eab73aca71530dc58a45807da74a34539cd959f604f023.html",
+      "sha256": "73c6009edd9c2ed350eab73aca71530dc58a45807da74a34539cd959f604f023",
+      "status": "変更なし",
+      "title": "法第79条《障害者控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/16/06.htm"
+    },
+    {
+      "file": "archive/objects/79/799a577c120a0f6dad09e6311bfbbb8193fcda812bb7914060663b4c4886fa54.html",
+      "sha256": "799a577c120a0f6dad09e6311bfbbb8193fcda812bb7914060663b4c4886fa54",
+      "status": "変更なし",
+      "title": "法第90条《変動所得及び臨時所得の平均課税》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/01.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c56d462efb1e2b1de0f2c74413e90895c7c74ff18118cda0cd3906eb9d0090a.html",
+      "sha256": "1c56d462efb1e2b1de0f2c74413e90895c7c74ff18118cda0cd3906eb9d0090a",
+      "status": "変更なし",
+      "title": "法第93条《分配時調整外国税相当額控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/03.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c58b16b3c5507a43af923e5e4de258004402e30a08b97ced950913684db6407.html",
+      "sha256": "1c58b16b3c5507a43af923e5e4de258004402e30a08b97ced950913684db6407",
+      "status": "変更なし",
+      "title": "法第95条《外国税額控除》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/02.htm"
+    },
+    {
+      "file": "archive/objects/b8/b8eb12fccdf5e29d83434b1e0f3a474c220337f027ced3520d6bf2c4a357ad9b.html",
+      "sha256": "b8eb12fccdf5e29d83434b1e0f3a474c220337f027ced3520d6bf2c4a357ad9b",
+      "status": "変更なし",
+      "title": "法第95条の2《国外転出をする場合の譲渡所得等の特例に係る外国税額控除の特例》関係　/　所得税基本通達｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/17/02-2.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d05b86c824cf4701de42bf8984ea97b87f3c50603e2620a3eb289c5599410cb.html",
+      "sha256": "2d05b86c824cf4701de42bf8984ea97b87f3c50603e2620a3eb289c5599410cb",
+      "status": "変更なし",
+      "title": "法第104条《予定納税額の納付》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/18/01.htm"
+    },
+    {
+      "file": "archive/objects/82/821775b26aea497aa15deae4a51b6dbfcc69571ecd0de74bcb4d7f36d7b6d293.html",
+      "sha256": "821775b26aea497aa15deae4a51b6dbfcc69571ecd0de74bcb4d7f36d7b6d293",
+      "status": "変更なし",
+      "title": "法第111条《予定納税額の減額の承認の申請》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/18/02.htm"
+    },
+    {
+      "file": "archive/objects/9e/9e7dbd6d0d4d691416185063a37bf2e016439a7d4af45d68c00fc0a7861f14e2.html",
+      "sha256": "9e7dbd6d0d4d691416185063a37bf2e016439a7d4af45d68c00fc0a7861f14e2",
+      "status": "変更なし",
+      "title": "法第120条《確定所得申告》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/01.htm"
+    },
+    {
+      "file": "archive/objects/a9/a9a3b2a8f9de88eb0c5c89d3e7d89307d9ff02b5473a543a919058adfda715a4.html",
+      "sha256": "a9a3b2a8f9de88eb0c5c89d3e7d89307d9ff02b5473a543a919058adfda715a4",
+      "status": "変更なし",
+      "title": "法第122条《還付等を受けるための申告》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/02.htm"
+    },
+    {
+      "file": "archive/objects/c6/c69de89e6485808497abdf79307a94c80962a1e04e835e840b08404f538cdad2.html",
+      "sha256": "c69de89e6485808497abdf79307a94c80962a1e04e835e840b08404f538cdad2",
+      "status": "変更なし",
+      "title": "法第137条の2《国外転出をする場合の譲渡所得等の特例の適用がある場合の納税猶予》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/02-2.htm"
+    },
+    {
+      "file": "archive/objects/22/2216cf2898a955692b8cf355f5dc0b1a38dc84d7cbf0ae8358bf7c2937bb845d.html",
+      "sha256": "2216cf2898a955692b8cf355f5dc0b1a38dc84d7cbf0ae8358bf7c2937bb845d",
+      "status": "変更なし",
+      "title": "法第137条の3《贈与等により非居住者に資産が移転した場合の譲渡所得等の特例の適用がある場合の納税猶予》関係 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/19/02-3.htm"
+    },
+    {
+      "file": "archive/objects/09/096ae07ac0983fe33c0561f2ce6bdd1431cb2395f145b24c36b77c34aae95656.html",
+      "sha256": "096ae07ac0983fe33c0561f2ce6bdd1431cb2395f145b24c36b77c34aae95656",
+      "status": "変更なし",
+      "title": "法第143条《青色申告》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/20/01.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecc2eb5da4af5a0ae5bf93933d79ae412884647e37d084aaa5606155e4b9f84e.html",
+      "sha256": "ecc2eb5da4af5a0ae5bf93933d79ae412884647e37d084aaa5606155e4b9f84e",
+      "status": "変更なし",
+      "title": "法第151条の6《遺産分割等があった場合の修正申告の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/20/02.htm"
+    },
+    {
+      "file": "archive/objects/00/00af37ec6eb243ccf7e53e4fa294fe91dcae216beac2db1c30b75a198cedd591.html",
+      "sha256": "00af37ec6eb243ccf7e53e4fa294fe91dcae216beac2db1c30b75a198cedd591",
+      "status": "変更なし",
+      "title": "法第152条《各種所得の金額に異動を生じた場合の更正の請求の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/21/01.htm"
+    },
+    {
+      "file": "archive/objects/63/632428da60c7d9070c716c9c8e2705e6bdfe1abbd70a5e645af72f104253b293.html",
+      "sha256": "632428da60c7d9070c716c9c8e2705e6bdfe1abbd70a5e645af72f104253b293",
+      "status": "変更なし",
+      "title": "法第153条の6《国外転出をした者が外国所得税を納付する場合の更正の請求の特例》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/21/02.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbf2e3416fa82df9554d6d9622838dde1a204ea1510d3f2ed17c47d84e68c83d.html",
+      "sha256": "fbf2e3416fa82df9554d6d9622838dde1a204ea1510d3f2ed17c47d84e68c83d",
+      "status": "変更なし",
+      "title": "〔恒久的施設〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/01.htm"
+    },
+    {
+      "file": "archive/objects/e7/e736e6d44931a69dca6823594b11eb2ad9d61742fba26150e6f2e02bd1e48846.html",
+      "sha256": "e736e6d44931a69dca6823594b11eb2ad9d61742fba26150e6f2e02bd1e48846",
+      "status": "変更なし",
+      "title": "〔人的役務の提供事業の対価（第6号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/02.htm"
+    },
+    {
+      "file": "archive/objects/d4/d41cda3c93ace63e9938532d13763edb38c4b3585f2f4e2beac1dc1fa321f5ec.html",
+      "sha256": "d41cda3c93ace63e9938532d13763edb38c4b3585f2f4e2beac1dc1fa321f5ec",
+      "status": "変更なし",
+      "title": "〔不動産の賃貸料等（第7号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/03.htm"
+    },
+    {
+      "file": "archive/objects/99/99bbfca836c4d36ec6b628f21e1a0ccca44a8404536b248a61c0b28d159945c9.html",
+      "sha256": "99bbfca836c4d36ec6b628f21e1a0ccca44a8404536b248a61c0b28d159945c9",
+      "status": "変更なし",
+      "title": "〔使用料等の所得（第11号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/04.htm"
+    },
+    {
+      "file": "archive/objects/85/857742738069f7baf35e82e7b4fbf0f0208d588c9ccc569673365dda018350ba.html",
+      "sha256": "857742738069f7baf35e82e7b4fbf0f0208d588c9ccc569673365dda018350ba",
+      "status": "変更なし",
+      "title": "〔給与、報酬又は年金（第12号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/22/05.htm"
+    },
+    {
+      "file": "archive/objects/98/98b0b2d18f5ffce4e1fd9bb58dcbd66377ace43eaf355feb7abda3fdad3644bc.html",
+      "sha256": "98b0b2d18f5ffce4e1fd9bb58dcbd66377ace43eaf355feb7abda3fdad3644bc",
+      "status": "変更なし",
+      "title": "法第164条《非居住者に対する課税の方法》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/23/01.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7082384a0572f3766920c5f455d996118454a7ee6e08dac7913fc893c047d09.html",
+      "sha256": "d7082384a0572f3766920c5f455d996118454a7ee6e08dac7913fc893c047d09",
+      "status": "変更なし",
+      "title": "法第165条《総合課税に係る所得税の課税標準、税額等の計算》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/24/01.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8b64dfdc6edb528abaa799c26aa80a6cb9e388e823b9cfcb58eb2d8beac5a63.html",
+      "sha256": "e8b64dfdc6edb528abaa799c26aa80a6cb9e388e823b9cfcb58eb2d8beac5a63",
+      "status": "変更なし",
+      "title": "法第174条《内国法人に係る所得税の課税標準》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/26/01.htm"
+    },
+    {
+      "file": "archive/objects/e9/e98ca02ddd9ac5e6212359a0f632a9f99e56a0964bd06473b0b985523081d370.html",
+      "sha256": "e98ca02ddd9ac5e6212359a0f632a9f99e56a0964bd06473b0b985523081d370",
+      "status": "変更なし",
+      "title": "法第178条《外国法人に係る所得税の課税標準》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/27/01.htm"
+    },
+    {
+      "file": "archive/objects/6e/6e033afb9ee8fd0aac10f45efbfe499d7e35764bf54b63314b8b5cdd3968d98c.html",
+      "sha256": "6e033afb9ee8fd0aac10f45efbfe499d7e35764bf54b63314b8b5cdd3968d98c",
+      "status": "変更なし",
+      "title": "法第181条から第223条まで（源泉徴収）共通関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/28/01.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1099a848c1bc01abb0c23d0404fee2c449fda59eea9c846d3791efd804026b4.html",
+      "sha256": "d1099a848c1bc01abb0c23d0404fee2c449fda59eea9c846d3791efd804026b4",
+      "status": "変更なし",
+      "title": "法第181条《源泉徴収義務》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/29/01.htm"
+    },
+    {
+      "file": "archive/objects/1c/1cade9e6ceb2dddc83545545aa8e755d5c9cec8f112ceb6b5929327bfd67f419.html",
+      "sha256": "1cade9e6ceb2dddc83545545aa8e755d5c9cec8f112ceb6b5929327bfd67f419",
+      "status": "変更なし",
+      "title": "法第183条から第193条まで《源泉徴収義務及び徴収税額並びに年末調整》共通関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/30/01.htm"
+    },
+    {
+      "file": "archive/objects/b6/b659cb049b3cefd7441da14626de6112418b7d1bcacd69969eee7c280e7470f7.html",
+      "sha256": "b659cb049b3cefd7441da14626de6112418b7d1bcacd69969eee7c280e7470f7",
+      "status": "変更なし",
+      "title": "法第183条《源泉徴収義務》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/31/01.htm"
+    },
+    {
+      "file": "archive/objects/62/629e4d9fb1dfd5a6d14fa2de10a6e0900d24b63fb3dd81d96f1e4f78203eff51.html",
+      "sha256": "629e4d9fb1dfd5a6d14fa2de10a6e0900d24b63fb3dd81d96f1e4f78203eff51",
+      "status": "変更なし",
+      "title": "法第186条《賞与に係る徴収税額》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/31/02.htm"
+    },
+    {
+      "file": "archive/objects/fb/fb9625f6710b048db0132ce296f447b02ac4239085d5f28070cef1ff74357a05.html",
+      "sha256": "fb9625f6710b048db0132ce296f447b02ac4239085d5f28070cef1ff74357a05",
+      "status": "変更なし",
+      "title": "法第190条《年末調整》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/32/01.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2cc87937e33882e193ab8f2ec736d20183b0d97effe27c279cef60a61fd4ea3.html",
+      "sha256": "e2cc87937e33882e193ab8f2ec736d20183b0d97effe27c279cef60a61fd4ea3",
+      "status": "変更なし",
+      "title": "法第191条《過納額の還付》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/32/02.htm"
+    },
+    {
+      "file": "archive/objects/42/4208d45dcb91bfa8197c60442f94141f7be10dd63b3f69b3760111ade4b7b38d.html",
+      "sha256": "4208d45dcb91bfa8197c60442f94141f7be10dd63b3f69b3760111ade4b7b38d",
+      "status": "変更なし",
+      "title": "法第194条から第198条まで（給与所得者の源泉徴収に関する申告）共通関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/33/01.htm"
+    },
+    {
+      "file": "archive/objects/22/225870eb402f56395e5d2df90b097aa7cf8125d785e836e28f6053fcf1569d0c.html",
+      "sha256": "225870eb402f56395e5d2df90b097aa7cf8125d785e836e28f6053fcf1569d0c",
+      "status": "変更なし",
+      "title": "法第195条の2《給与所得者の配偶者控除等申告書》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/33/02.htm"
+    },
+    {
+      "file": "archive/objects/e3/e3f5c1d30562f097452347f77486913f4902206f88c4223c5ff686a884d8a1c6.html",
+      "sha256": "e3f5c1d30562f097452347f77486913f4902206f88c4223c5ff686a884d8a1c6",
+      "status": "変更なし",
+      "title": "法第196条《給与所得者の保険料控除申告書》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/33/03.htm"
+    },
+    {
+      "file": "archive/objects/59/59429391d1e420ebf41601c3972f5d87fc1219c0611cf047b7b12fb8d4772679.html",
+      "sha256": "59429391d1e420ebf41601c3972f5d87fc1219c0611cf047b7b12fb8d4772679",
+      "status": "変更なし",
+      "title": "法第201条《徴収税額》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/34/01.htm"
+    },
+    {
+      "file": "archive/objects/13/13bda1aed253776857478a427cc7b1709a8a2a0f115cf8d55c51065c49cefa17.html",
+      "sha256": "13bda1aed253776857478a427cc7b1709a8a2a0f115cf8d55c51065c49cefa17",
+      "status": "変更なし",
+      "title": "法第203条の3《徴収税額》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/35/01.htm"
+    },
+    {
+      "file": "archive/objects/77/77072b7afa534957adf8ee3541cd047b5445f66d5747730005823acbc48f8835.html",
+      "sha256": "77072b7afa534957adf8ee3541cd047b5445f66d5747730005823acbc48f8835",
+      "status": "変更なし",
+      "title": "〔共通関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/01.htm"
+    },
+    {
+      "file": "archive/objects/be/be62e0e790fd2cf656b9204a788ea597996088eb5809b1fe50ed77de8fa03374.html",
+      "sha256": "be62e0e790fd2cf656b9204a788ea597996088eb5809b1fe50ed77de8fa03374",
+      "status": "変更なし",
+      "title": "〔原稿等の報酬又は料金（第1号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/02.htm"
+    },
+    {
+      "file": "archive/objects/1a/1a1bf20b169bfdb87ea55534426eeda6e348f0cac5983794010cbaba933fa806.html",
+      "sha256": "1a1bf20b169bfdb87ea55534426eeda6e348f0cac5983794010cbaba933fa806",
+      "status": "変更なし",
+      "title": "〔弁護士等の報酬又は料金（第2号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/03.htm"
+    },
+    {
+      "file": "archive/objects/46/46861f12a19eae7fc1e5e46f7fe85cc40de67822d70d2e028aba1c8660d5d5c1.html",
+      "sha256": "46861f12a19eae7fc1e5e46f7fe85cc40de67822d70d2e028aba1c8660d5d5c1",
+      "status": "変更なし",
+      "title": "〔診療報酬（第3号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/04.htm"
+    },
+    {
+      "file": "archive/objects/b0/b02c9f1b9eb80122f306c79d0d035982ae3badb1c3377d96e37cfb7572506489.html",
+      "sha256": "b02c9f1b9eb80122f306c79d0d035982ae3badb1c3377d96e37cfb7572506489",
+      "status": "変更なし",
+      "title": "〔映画、演劇等の出演等の報酬又は料金（第5号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/05.htm"
+    },
+    {
+      "file": "archive/objects/e1/e1c9f1decf9ff37d6f7f1beaea6491c0289e26fd5a53bd3ff54adc3c41979ab4.html",
+      "sha256": "e1c9f1decf9ff37d6f7f1beaea6491c0289e26fd5a53bd3ff54adc3c41979ab4",
+      "status": "変更なし",
+      "title": "〔契約金（第7号関係）〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/06.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b364b014b370ce72375a64f15ea744364f22d117e0121c06f9f667518016a05.html",
+      "sha256": "4b364b014b370ce72375a64f15ea744364f22d117e0121c06f9f667518016a05",
+      "status": "変更なし",
+      "title": "法第205条《徴収税額》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/07.htm"
+    },
+    {
+      "file": "archive/objects/84/843de2eaaf20cddfef2c918225440483a8b3b424e85b76bce8ceb95b20f4e625.html",
+      "sha256": "843de2eaaf20cddfef2c918225440483a8b3b424e85b76bce8ceb95b20f4e625",
+      "status": "変更なし",
+      "title": "法第206条《源泉徴収を要しない報酬又は料金》関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/36/08.htm"
+    }
+  ],
+  "total": 16933
+}

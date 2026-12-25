@@ -1,0 +1,1413 @@
+{
+  "pending": 15345,
+  "results": [
+    {
+      "file": "archive/objects/21/21b3644da69264f2e4d5fa2d0ed9c4e076f916db76ff6dfadc0484d72bec2938.html",
+      "sha256": "21b3644da69264f2e4d5fa2d0ed9c4e076f916db76ff6dfadc0484d72bec2938",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C――固定資産の譲渡が数回ある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/03.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbc640f20e43bce1a65a6b789232fb3aba2b77ba1bbc2bbfcea264e63873e533.html",
+      "sha256": "fbc640f20e43bce1a65a6b789232fb3aba2b77ba1bbc2bbfcea264e63873e533",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C――種類の異なる非経常的な損益がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/04.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed17d4b068065488e18c91d76b0765f4a9e59e1d992dec7de48fac3412f02c8e.html",
+      "sha256": "ed17d4b068065488e18c91d76b0765f4a9e59e1d992dec7de48fac3412f02c8e",
+      "status": "変更なし",
+      "title": "1株当たりの配当金額B――株主優待利用券等による経済的利益相当額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/06.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e4f7541388f88116e3c35e7b18d2e60119f0a74f97d7e2b5176877328b05415.html",
+      "sha256": "1e4f7541388f88116e3c35e7b18d2e60119f0a74f97d7e2b5176877328b05415",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C――継続的に有価証券売却益がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/07.htm"
+    },
+    {
+      "file": "archive/objects/c8/c822c5f76ecbbb57f18ee6669e76b514496ba3ca0ed8af930f494c65a4e47d30.html",
+      "sha256": "c822c5f76ecbbb57f18ee6669e76b514496ba3ca0ed8af930f494c65a4e47d30",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−外国子会社等から剰余金の配当等がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/08.htm"
+    },
+    {
+      "file": "archive/objects/8a/8aa794a9c0f8e5780142c2997950691707a1b248c70324a99d466d6a052ccfd7.html",
+      "sha256": "8aa794a9c0f8e5780142c2997950691707a1b248c70324a99d466d6a052ccfd7",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−譲渡損益調整資産の譲渡等があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/09.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a419d1f763b535c9f5c0d5eedb3745181db853e365b5a1c381d45895875baa3.html",
+      "sha256": "6a419d1f763b535c9f5c0d5eedb3745181db853e365b5a1c381d45895875baa3",
+      "status": "変更なし",
+      "title": "1株当たりの純資産価額D−寄附修正により利益積立金額が変動する場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/10.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1910be78060b973c75eb4b84ad4facc0be985353d1c0fdab167c77924ec2251.html",
+      "sha256": "f1910be78060b973c75eb4b84ad4facc0be985353d1c0fdab167c77924ec2251",
+      "status": "変更なし",
+      "title": "1株当たりの配当金額B−自己株式の取得によるみなし配当の金額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/11.htm"
+    },
+    {
+      "file": "archive/objects/a6/a68e3adc94bd08961491755919d90414a4d01d36c0c63e0137ccadeb11822083.html",
+      "sha256": "a68e3adc94bd08961491755919d90414a4d01d36c0c63e0137ccadeb11822083",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−みなし配当の金額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/12.htm"
+    },
+    {
+      "file": "archive/objects/03/03dee99e9ae650bfdc15e3af0fd47515b978454d3fe2f875deeb8e81bff9f563.html",
+      "sha256": "03dee99e9ae650bfdc15e3af0fd47515b978454d3fe2f875deeb8e81bff9f563",
+      "status": "変更なし",
+      "title": "1株当たりの配当金額Ｂ−現物分配により資産の移転をした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/13.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea9952a4e7b795d3b86ca6bc85c5da49d5c9ab5aef0ece22789836b032ddebc7.html",
+      "sha256": "ea9952a4e7b795d3b86ca6bc85c5da49d5c9ab5aef0ece22789836b032ddebc7",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−適格現物分配により資産の移転を受けた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/14.htm"
+    },
+    {
+      "file": "archive/objects/67/674201e2b1346221462cd6b76cde685d3e6e442d6e1bae83feceab4012d9fcf5.html",
+      "sha256": "674201e2b1346221462cd6b76cde685d3e6e442d6e1bae83feceab4012d9fcf5",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C－グループ通算制度における損益通算等の適用がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/15.htm"
+    },
+    {
+      "file": "archive/objects/c2/c24503787b0f149ade7d8e6259772e6920541e4c453e2c2d5de0cd6d1ad09b29.html",
+      "sha256": "c24503787b0f149ade7d8e6259772e6920541e4c453e2c2d5de0cd6d1ad09b29",
+      "status": "変更なし",
+      "title": "評価会社が受け取った生命保険金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/01.htm"
+    },
+    {
+      "file": "archive/objects/67/67ad9049afd5eeb9c0cb2760a84381739fb209d68d337ec6e974b4cfe12990cc.html",
+      "sha256": "67ad9049afd5eeb9c0cb2760a84381739fb209d68d337ec6e974b4cfe12990cc",
+      "status": "変更なし",
+      "title": "欠損法人の負債に計上する保険差益に対応する法人税額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/02.htm"
+    },
+    {
+      "file": "archive/objects/34/346d6a98965e8a213fbc8a9a45a6f4aeecd55d613a2a1ba9b131c77c9b5694c2.html",
+      "sha256": "346d6a98965e8a213fbc8a9a45a6f4aeecd55d613a2a1ba9b131c77c9b5694c2",
+      "status": "変更なし",
+      "title": "売買目的で保有する有価証券の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/03.htm"
+    },
+    {
+      "file": "archive/objects/fe/fed924666cdff6679685a4bc7ffccf6b5e19c5894138f1fd5268c0165b7fdb6f.html",
+      "sha256": "fed924666cdff6679685a4bc7ffccf6b5e19c5894138f1fd5268c0165b7fdb6f",
+      "status": "変更なし",
+      "title": "評価会社が支払った弔慰金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/04.htm"
+    },
+    {
+      "file": "archive/objects/b1/b17f36dc4059503581c78ff09a2d49732963ba3302841e07ba0b9b70916ed2fb.html",
+      "sha256": "b17f36dc4059503581c78ff09a2d49732963ba3302841e07ba0b9b70916ed2fb",
+      "status": "変更なし",
+      "title": "金利スワップ（デリバティブ）の純資産価額計算上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/05.htm"
+    },
+    {
+      "file": "archive/objects/1f/1feddcf27a4dac10545d9984109a46e59979d1b6b9d3435d98745f79a5df67e4.html",
+      "sha256": "1feddcf27a4dac10545d9984109a46e59979d1b6b9d3435d98745f79a5df67e4",
+      "status": "変更なし",
+      "title": "匿名組合契約に係る権利の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/06.htm"
+    },
+    {
+      "file": "archive/objects/79/79f1b28594ee16991952c6ce934daee01767d356f8f1c04911d9ab24d98ae9e2.html",
+      "sha256": "79f1b28594ee16991952c6ce934daee01767d356f8f1c04911d9ab24d98ae9e2",
+      "status": "変更なし",
+      "title": "新株引受権等が発生している場合の価額修正の要否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/09/01.htm"
+    },
+    {
+      "file": "archive/objects/28/2814031dcba314c5678b0947ae33d989cfab77395b38ca64c933773c6078a2f8.html",
+      "sha256": "2814031dcba314c5678b0947ae33d989cfab77395b38ca64c933773c6078a2f8",
+      "status": "変更なし",
+      "title": "判定の基礎となる「株式等」の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/01.htm"
+    },
+    {
+      "file": "archive/objects/79/7944a3a9fd7d413a0371be1b2e2f9930cb0e47cd337613dc44c59a85b061301c.html",
+      "sha256": "7944a3a9fd7d413a0371be1b2e2f9930cb0e47cd337613dc44c59a85b061301c",
+      "status": "変更なし",
+      "title": "受取配当金等収受割合が負数となる場合の計算方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/02.htm"
+    },
+    {
+      "file": "archive/objects/e5/e5e1198dec6741f241883e4c99ebacd8b22161050fe559aa3af5736f1763b49a.html",
+      "sha256": "e5e1198dec6741f241883e4c99ebacd8b22161050fe559aa3af5736f1763b49a",
+      "status": "変更なし",
+      "title": "「比準要素数1の会社」の判定の際の端数処理｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/11/01.htm"
+    },
+    {
+      "file": "archive/objects/0b/0ba8c11b3dfdc27b331d3dd05af0f25771f1c1fa0ab059c54b497b4ee8b344cd.html",
+      "sha256": "0ba8c11b3dfdc27b331d3dd05af0f25771f1c1fa0ab059c54b497b4ee8b344cd",
+      "status": "変更なし",
+      "title": "長期間清算中の会社｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/12/01.htm"
+    },
+    {
+      "file": "archive/objects/65/65a15b33787f8113112393196cb1fd7c790c65c93a8887f9e17d866d2b0a4805.html",
+      "sha256": "65a15b33787f8113112393196cb1fd7c790c65c93a8887f9e17d866d2b0a4805",
+      "status": "変更なし",
+      "title": "信用金庫等の出資の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/01.htm"
+    },
+    {
+      "file": "archive/objects/be/be177d77b070d7f3f8ac895034b1d17420aa4968ba3f2b04c13bdb7577957675.html",
+      "sha256": "be177d77b070d7f3f8ac895034b1d17420aa4968ba3f2b04c13bdb7577957675",
+      "status": "変更なし",
+      "title": "医療法人の出資を類似業種比準方式により評価する場合の業種目の判定等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/02.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1ca7f60b409c9f63d9636c55400b2949ee118a743cc7a9f1fd159b1ce1cea76.html",
+      "sha256": "f1ca7f60b409c9f63d9636c55400b2949ee118a743cc7a9f1fd159b1ce1cea76",
+      "status": "変更なし",
+      "title": "持分会社の退社時の出資の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/03.htm"
+    },
+    {
+      "file": "archive/objects/a9/a983ba31a2aeec826feb824ac0bb10f28d7c604f76adb11d62e4d5460d65cc8c.html",
+      "sha256": "a983ba31a2aeec826feb824ac0bb10f28d7c604f76adb11d62e4d5460d65cc8c",
+      "status": "変更なし",
+      "title": "企業組合の定款に特別の定めがある場合の出資の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/13/04.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf27c2de55ceae0f6ec44867d55f36b383daee0b974fb91dcc6d5823ab14c9bc.html",
+      "sha256": "cf27c2de55ceae0f6ec44867d55f36b383daee0b974fb91dcc6d5823ab14c9bc",
+      "status": "変更なし",
+      "title": "外国の証券取引所に上場されている株式の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/14/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac1a455ec4005364a0dfddda96a41c3f489ddceef55b602ed089f2b56c9b6a4e.html",
+      "sha256": "ac1a455ec4005364a0dfddda96a41c3f489ddceef55b602ed089f2b56c9b6a4e",
+      "status": "変更なし",
+      "title": "国外財産の評価――取引金融機関の為替相場(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/01.htm"
+    },
+    {
+      "file": "archive/objects/1b/1b296710180cf7134fdb14c8a95dd0078b519af0e2f37ae65bcfa3cce085464a.html",
+      "sha256": "1b296710180cf7134fdb14c8a95dd0078b519af0e2f37ae65bcfa3cce085464a",
+      "status": "変更なし",
+      "title": "国外財産の評価――取引金融機関の為替相場(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/02.htm"
+    },
+    {
+      "file": "archive/objects/35/35c2d852f203bd59614c7c44f5220177472a5b1a5a22ce8138a0f2b2ece86cb6.html",
+      "sha256": "35c2d852f203bd59614c7c44f5220177472a5b1a5a22ce8138a0f2b2ece86cb6",
+      "status": "変更なし",
+      "title": "国外財産の評価――取得価額等を基に評価することについて課税上弊害がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/03.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbb9a55a4a2477710c4ff37bd562806773afcc71603fb6be67c69383f866ea9e.html",
+      "sha256": "fbb9a55a4a2477710c4ff37bd562806773afcc71603fb6be67c69383f866ea9e",
+      "status": "変更なし",
+      "title": "国外財産の評価――国外で相続税に相当する税が課せられた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/04.htm"
+    },
+    {
+      "file": "archive/objects/75/753836a3b418c061a17acbb087943659ca891c8279a7690a4236eeda2e9d41d7.html",
+      "sha256": "753836a3b418c061a17acbb087943659ca891c8279a7690a4236eeda2e9d41d7",
+      "status": "変更なし",
+      "title": "外貨(現金)の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/05.htm"
+    },
+    {
+      "file": "archive/objects/23/2384b86c87b231412087f58506d8c81f21699864b46146505b486beb5f2c6830.html",
+      "sha256": "2384b86c87b231412087f58506d8c81f21699864b46146505b486beb5f2c6830",
+      "status": "変更なし",
+      "title": "個人向け国債の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/06.htm"
+    },
+    {
+      "file": "archive/objects/35/35c9c36b98d432608d8ab85821d1f4869b8ff7419b669da6fa758f6af07b32d7.html",
+      "sha256": "35c9c36b98d432608d8ab85821d1f4869b8ff7419b669da6fa758f6af07b32d7",
+      "status": "変更なし",
+      "title": "EB債（他社株転換債）の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/07.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad4f746246182f4fa5de60cfbc7bdc0767ac1cb8fdb1a29f52398bc67738e98e.html",
+      "sha256": "ad4f746246182f4fa5de60cfbc7bdc0767ac1cb8fdb1a29f52398bc67738e98e",
+      "status": "変更なし",
+      "title": "ディスカウント債の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/08.htm"
+    },
+    {
+      "file": "archive/objects/75/753197b1a1982d0752d8225bdfc4fed27dd66ab3a030ebe05be7a2895af9a2ae.html",
+      "sha256": "753197b1a1982d0752d8225bdfc4fed27dd66ab3a030ebe05be7a2895af9a2ae",
+      "status": "変更なし",
+      "title": "不動産所有権付リゾート会員権の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/09.htm"
+    },
+    {
+      "file": "archive/objects/80/80567adbc285fb5e2808ed6f6e8e4fa13f640094dcc3a00a591b3ec158e36c2f.html",
+      "sha256": "80567adbc285fb5e2808ed6f6e8e4fa13f640094dcc3a00a591b3ec158e36c2f",
+      "status": "変更なし",
+      "title": "国外財産の評価−土地の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/10.htm"
+    },
+    {
+      "file": "archive/objects/78/786baf556d1ea1ffe2f99615f2df4bde40efb4907ae67bb348b4d29312b408f0.html",
+      "sha256": "786baf556d1ea1ffe2f99615f2df4bde40efb4907ae67bb348b4d29312b408f0",
+      "status": "変更なし",
+      "title": "国外財産の評価−取引相場のない株式の場合(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/12.htm"
+    },
+    {
+      "file": "archive/objects/72/725f085c5d9880a9d4c5473a6b434c87ad039b3e2665e962845ce56e3d8cbc4a.html",
+      "sha256": "725f085c5d9880a9d4c5473a6b434c87ad039b3e2665e962845ce56e3d8cbc4a",
+      "status": "変更なし",
+      "title": "国外財産の評価−取引相場のない株式の場合(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/14.htm"
+    },
+    {
+      "file": "archive/objects/57/57befbb42bc0be10588f7a50827af66481484f7c62e2c932d499a39300298847.html",
+      "sha256": "57befbb42bc0be10588f7a50827af66481484f7c62e2c932d499a39300298847",
+      "status": "変更なし",
+      "title": "償却費の額の合計額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/15.htm"
+    },
+    {
+      "file": "archive/objects/48/48f81d79f5e4b38a57105ff1ef3fbc40d0a0f679274c51e2f93631b3a2a0df06.html",
+      "sha256": "48f81d79f5e4b38a57105ff1ef3fbc40d0a0f679274c51e2f93631b3a2a0df06",
+      "status": "変更なし",
+      "title": "源泉徴収されるべき所得税の額に相当する金額（復興特別所得税の取扱い）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/16.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea3c0acadf7f22b5095f25d0ba1407bec47dfe1d3a976c6aa1fd0c0256039460.html",
+      "sha256": "ea3c0acadf7f22b5095f25d0ba1407bec47dfe1d3a976c6aa1fd0c0256039460",
+      "status": "変更なし",
+      "title": "電話加入権の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/15/17.htm"
+    },
+    {
+      "file": "archive/objects/0e/0ef4170cb7cef95c28018c8458cc98eee4e8c9feb45a73c5ed8b7c31dde194ac.html",
+      "sha256": "0ef4170cb7cef95c28018c8458cc98eee4e8c9feb45a73c5ed8b7c31dde194ac",
+      "status": "変更なし",
+      "title": "不動産販売会社がたな卸資産として所有する土地等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/16/01.htm"
+    },
+    {
+      "file": "archive/objects/ae/ae7aa84e0de2a1fac35b02b09044410ae40b5fb9616bfa7699637707213f7ea1.html",
+      "sha256": "ae7aa84e0de2a1fac35b02b09044410ae40b5fb9616bfa7699637707213f7ea1",
+      "status": "変更なし",
+      "title": "種類株式の評価（その1）−上場会社が発行した利益による消却が予定されている非上場株式の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/17/01.htm"
+    },
+    {
+      "file": "archive/objects/97/975966276c031c2a167fb2ddaaf2dc26f67386b35fe9f7848e8a38eb11313915.html",
+      "sha256": "975966276c031c2a167fb2ddaaf2dc26f67386b35fe9f7848e8a38eb11313915",
+      "status": "変更なし",
+      "title": "種類株式の評価（その2）−上場会社が発行した普通株式に転換が予定されている非上場株式の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/17/02.htm"
+    },
+    {
+      "file": "archive/objects/3f/3fc2885ed202892dae67f512583e9132ecc3949989181a4b1342b2efdf5de3eb.html",
+      "sha256": "3fc2885ed202892dae67f512583e9132ecc3949989181a4b1342b2efdf5de3eb",
+      "status": "変更なし",
+      "title": "増改築等に係る家屋の状況に応じた固定資産税評価額が付されていない家屋の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/19/01.htm"
+    },
+    {
+      "file": "archive/objects/d7/d74f014c140867c984c6e305c9e5665fe124eec28b48451c0308ed45ba04ff4a.html",
+      "sha256": "d74f014c140867c984c6e305c9e5665fe124eec28b48451c0308ed45ba04ff4a",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−共有地の場合の地積規模の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/01.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e5aeb23136ff07ca957bdcc6ba464d06deda534e44b315653208647825713a2.html",
+      "sha256": "2e5aeb23136ff07ca957bdcc6ba464d06deda534e44b315653208647825713a2",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−工業専用地域とそれ以外の用途地域にわたる場合の用途地域の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/02.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7a319dd9fc93035a00d0aaa4154b9651e5d553e00fa848bcf97f0ed73080f9a.html",
+      "sha256": "d7a319dd9fc93035a00d0aaa4154b9651e5d553e00fa848bcf97f0ed73080f9a",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−指定容積率の異なる2以上の地域にわたる場合の容積率の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/03.htm"
+    },
+    {
+      "file": "archive/objects/51/51b460f18a49eb58b025662935f93ac81d3efee12936a986a920642ca001023f.html",
+      "sha256": "51b460f18a49eb58b025662935f93ac81d3efee12936a986a920642ca001023f",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−基準容積率が指定容積率を下回る場合の容積率の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/04.htm"
+    },
+    {
+      "file": "archive/objects/59/59f0a74cc1b36eec828f434f5fb64f18e7533362140f9f85e703a157bbade720.html",
+      "sha256": "59f0a74cc1b36eec828f434f5fb64f18e7533362140f9f85e703a157bbade720",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−正面路線が2以上の地区にわたる場合の地区の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/05.htm"
+    },
+    {
+      "file": "archive/objects/29/29a62c67f24e11c3855ebcffe44bf7002452c2f989f460167e7ed672e564b1b3.html",
+      "sha256": "29a62c67f24e11c3855ebcffe44bf7002452c2f989f460167e7ed672e564b1b3",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−倍率地域に所在する場合の評価方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/06.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9d4a4ade456274ce35ac3a4ac91812f5e8b0d62eb6011c49879ae2b9ba4c1ce.html",
+      "sha256": "e9d4a4ade456274ce35ac3a4ac91812f5e8b0d62eb6011c49879ae2b9ba4c1ce",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−市街地農地等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/07.htm"
+    },
+    {
+      "file": "archive/objects/fd/fd333f4b990386a6a87e1fcc6dfb6cf792dd1a9912550c57bce132c8283fa69f.html",
+      "sha256": "fd333f4b990386a6a87e1fcc6dfb6cf792dd1a9912550c57bce132c8283fa69f",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価－計算例①（一般的な宅地の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/08.htm"
+    },
+    {
+      "file": "archive/objects/06/0677e6fd0e180c8a2ee122470adfad85b46dc7b5c6b0a88a86360781a3b0c993.html",
+      "sha256": "0677e6fd0e180c8a2ee122470adfad85b46dc7b5c6b0a88a86360781a3b0c993",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価－計算例②（用途地域が工業専用地域とそれ以外の地域にわたる場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/09.htm"
+    },
+    {
+      "file": "archive/objects/6b/6be0e03671f905af2b419e58cecc68c92a561cdc2250123800368e2b338e2026.html",
+      "sha256": "6be0e03671f905af2b419e58cecc68c92a561cdc2250123800368e2b338e2026",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価－計算例③（指定容積率の異なる2以上の地域にわたる場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/10.htm"
+    },
+    {
+      "file": "archive/objects/c2/c2bdc34a2d591e8eb318b2bfa93e31d03833e3771e071ff8995705ab5e987b0f.html",
+      "sha256": "c2bdc34a2d591e8eb318b2bfa93e31d03833e3771e071ff8995705ab5e987b0f",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価－計算例④（正面路線が2以上の地区にわたる場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/11.htm"
+    },
+    {
+      "file": "archive/objects/b3/b3754201e87b566078f7ace8e91a161590be9b158d183cd2a1f70dcf199036a9.html",
+      "sha256": "b3754201e87b566078f7ace8e91a161590be9b158d183cd2a1f70dcf199036a9",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価－計算例⑤（倍率地域に所在する宅地の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/12.htm"
+    },
+    {
+      "file": "archive/objects/7f/7feaf33e7c2c2408e1c14a3624b2c0ce05780990c45ee4dcd4ba0e4546854262.html",
+      "sha256": "7feaf33e7c2c2408e1c14a3624b2c0ce05780990c45ee4dcd4ba0e4546854262",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−計算例⑥（不整形地の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/13.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b08f7a021ca51cdbaf54d66c9f5841dc837bce7db2092f850a691e72c765d7b.html",
+      "sha256": "8b08f7a021ca51cdbaf54d66c9f5841dc837bce7db2092f850a691e72c765d7b",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−地積規模の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/14.htm"
+    },
+    {
+      "file": "archive/objects/ba/badd8a968833ac0cd6e2840c3785b405bc54d2298777ebd7458b19e842ad1261.html",
+      "sha256": "badd8a968833ac0cd6e2840c3785b405bc54d2298777ebd7458b19e842ad1261",
+      "status": "変更なし",
+      "title": "地積規模の大きな宅地の評価−計算例⑦（市街地農地の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/20/15.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa590cce0e4279fa24708ec2f60eed60299f6b09d0e0baebb6c953ad69cfdcf9.html",
+      "sha256": "aa590cce0e4279fa24708ec2f60eed60299f6b09d0e0baebb6c953ad69cfdcf9",
+      "status": "変更なし",
+      "title": "2以上の号に該当する文書の所属の決定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/01/01.htm"
+    },
+    {
+      "file": "archive/objects/0c/0cb26cad5ef142fb1ff9deef24241316cc3162db8d1ef59d9b5047734c0dde33.html",
+      "sha256": "0cb26cad5ef142fb1ff9deef24241316cc3162db8d1ef59d9b5047734c0dde33",
+      "status": "変更なし",
+      "title": "契約書の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/01.htm"
+    },
+    {
+      "file": "archive/objects/b5/b563cbc4aec9417da1a57cbf4666292d44f68bb40ed5932612ef70fbb9657221.html",
+      "sha256": "b563cbc4aec9417da1a57cbf4666292d44f68bb40ed5932612ef70fbb9657221",
+      "status": "変更なし",
+      "title": "写、副本、謄本等と表示された契約書の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/02.htm"
+    },
+    {
+      "file": "archive/objects/9c/9cbb7fd052d67f57e18756b7a79b6ca47d4d5d5a7ebbdb20e7f5f5415e790f7e.html",
+      "sha256": "9cbb7fd052d67f57e18756b7a79b6ca47d4d5d5a7ebbdb20e7f5f5415e790f7e",
+      "status": "変更なし",
+      "title": "仮契約書・仮文書等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/03.htm"
+    },
+    {
+      "file": "archive/objects/67/67a298659696b15cb4f29a8f3b0523769128d02dd19a4c05e0e74a2f8782c157.html",
+      "sha256": "67a298659696b15cb4f29a8f3b0523769128d02dd19a4c05e0e74a2f8782c157",
+      "status": "変更なし",
+      "title": "申込書、注文書、依頼書等と表示された文書の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/04.htm"
+    },
+    {
+      "file": "archive/objects/f5/f509fbec3e00bbbebd7b0e18b8435401299c596111cfea6218c674aba9796ead.html",
+      "sha256": "f509fbec3e00bbbebd7b0e18b8435401299c596111cfea6218c674aba9796ead",
+      "status": "変更なし",
+      "title": "契約当事者以外の者に提出する文書の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/05.htm"
+    },
+    {
+      "file": "archive/objects/d5/d5ff5b8ee755391ca3c4ba8ff19f5fc849123fcd1d43bd5703901524d8bd1d62.html",
+      "sha256": "d5ff5b8ee755391ca3c4ba8ff19f5fc849123fcd1d43bd5703901524d8bd1d62",
+      "status": "変更なし",
+      "title": "予約契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/06.htm"
+    },
+    {
+      "file": "archive/objects/77/7753c267c9d0ce381eba397e899ea42559c563546796a01de420006c3540f85c.html",
+      "sha256": "7753c267c9d0ce381eba397e899ea42559c563546796a01de420006c3540f85c",
+      "status": "変更なし",
+      "title": "更改契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/07.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4f9bdd2c2a7b4e66655506cdfd1ae853434b0ca9cd2368f64a5ffe441341fdf.html",
+      "sha256": "c4f9bdd2c2a7b4e66655506cdfd1ae853434b0ca9cd2368f64a5ffe441341fdf",
+      "status": "変更なし",
+      "title": "変更契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/08.htm"
+    },
+    {
+      "file": "archive/objects/4d/4d45e48889f6551739f4477df31cb3217caeeba7a53b53802148a14566456c37.html",
+      "sha256": "4d45e48889f6551739f4477df31cb3217caeeba7a53b53802148a14566456c37",
+      "status": "変更なし",
+      "title": "補充契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/09.htm"
+    },
+    {
+      "file": "archive/objects/90/90a6604f3a63b6ccd4687a51cd737a2f78f220182374efc66392be09788c3127.html",
+      "sha256": "90a6604f3a63b6ccd4687a51cd737a2f78f220182374efc66392be09788c3127",
+      "status": "変更なし",
+      "title": "取引先にメール送信した電磁的記録に関する印紙税の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/10.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a08748f0ddf9efb523a502bae1eae7f7636af2d5614799dd3031d220d71607a.html",
+      "sha256": "5a08748f0ddf9efb523a502bae1eae7f7636af2d5614799dd3031d220d71607a",
+      "status": "変更なし",
+      "title": "変更契約書に電磁的記録（電子契約）を引用する旨の記載がある場合",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/11.htm"
+    },
+    {
+      "file": "archive/objects/21/21503a33f521b0a886abf4638183136aa51013edb4ca88a7a200629a16040920.html",
+      "sha256": "21503a33f521b0a886abf4638183136aa51013edb4ca88a7a200629a16040920",
+      "status": "変更なし",
+      "title": "電磁的記録（電子契約）に係る契約金額等を記載した変更契約書の記載金額",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/02/12.htm"
+    },
+    {
+      "file": "archive/objects/d5/d51479eea392cd8b43ad93e627d1f641e7c5fc63b0f64d0cd0f9ee1852f14443.html",
+      "sha256": "d51479eea392cd8b43ad93e627d1f641e7c5fc63b0f64d0cd0f9ee1852f14443",
+      "status": "変更なし",
+      "title": "記載金額の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/01.htm"
+    },
+    {
+      "file": "archive/objects/be/be113dbad4bb2f3c42f2e6cda839cb4b5849a831fd558cf5b36a7609890102d6.html",
+      "sha256": "be113dbad4bb2f3c42f2e6cda839cb4b5849a831fd558cf5b36a7609890102d6",
+      "status": "変更なし",
+      "title": "契約金額の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/02.htm"
+    },
+    {
+      "file": "archive/objects/58/5878c768b0b9404682369c13606c3d0253d5a1e6aa285a4af72b2f79fbb3f9ef.html",
+      "sha256": "5878c768b0b9404682369c13606c3d0253d5a1e6aa285a4af72b2f79fbb3f9ef",
+      "status": "変更なし",
+      "title": "消費税額等が区分記載された契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/03.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e656d0e8feb39bb59a70cbc4ded67a2016fe048ef0e60be2133c2a64c9632c6.html",
+      "sha256": "2e656d0e8feb39bb59a70cbc4ded67a2016fe048ef0e60be2133c2a64c9632c6",
+      "status": "変更なし",
+      "title": "消費税込みの価格及び税抜価格が記載された契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/04.htm"
+    },
+    {
+      "file": "archive/objects/11/1151e6464cb37256fdd51b5922a1d53789aff55a74dcc3d08ec3bbc0810a2d39.html",
+      "sha256": "1151e6464cb37256fdd51b5922a1d53789aff55a74dcc3d08ec3bbc0810a2d39",
+      "status": "変更なし",
+      "title": "記載金額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/05.htm"
+    },
+    {
+      "file": "archive/objects/30/30980d9dedd5e37fba392f60a228eca47709e685642cae879cf3f47055accf5b.html",
+      "sha256": "30980d9dedd5e37fba392f60a228eca47709e685642cae879cf3f47055accf5b",
+      "status": "変更なし",
+      "title": "消費税額等が区分記載された受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/06.htm"
+    },
+    {
+      "file": "archive/objects/3f/3fe9a5d308c0ab72f80da0ac890111530727f70edebb80cd8fd60e89f2f53f6f.html",
+      "sha256": "3fe9a5d308c0ab72f80da0ac890111530727f70edebb80cd8fd60e89f2f53f6f",
+      "status": "変更なし",
+      "title": "消費税額等の区分記載後に一括値引きした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/07.htm"
+    },
+    {
+      "file": "archive/objects/64/64230792aa4a2092a551038834fc25d68f97c893eef6c779264551f8e7f5aa23.html",
+      "sha256": "64230792aa4a2092a551038834fc25d68f97c893eef6c779264551f8e7f5aa23",
+      "status": "変更なし",
+      "title": "税込金額と税抜金額をそれぞれ記載した後に一括値引きした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/08.htm"
+    },
+    {
+      "file": "archive/objects/9b/9b3ad3ff2becfd7f0c2c35349f5da45438b94cc023b7289a740acefba242b323.html",
+      "sha256": "9b3ad3ff2becfd7f0c2c35349f5da45438b94cc023b7289a740acefba242b323",
+      "status": "変更なし",
+      "title": "税込価格及び税抜価格が記載された受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/03/09.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d8ffd7e549627be2565f9476f65ce9f8aca90724974095d32923bc2ae57274f.html",
+      "sha256": "2d8ffd7e549627be2565f9476f65ce9f8aca90724974095d32923bc2ae57274f",
+      "status": "変更なし",
+      "title": "通帳等のみなし作成の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/04/01.htm"
+    },
+    {
+      "file": "archive/objects/69/69c48ca9de0a058720a38cc1fabd4125dd485be118868b1d52865dc55f257f35.html",
+      "sha256": "69c48ca9de0a058720a38cc1fabd4125dd485be118868b1d52865dc55f257f35",
+      "status": "変更なし",
+      "title": "課税文書の作成時期及び作成者｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/05/01.htm"
+    },
+    {
+      "file": "archive/objects/af/affed583817a6a361625dba14b3656b2ea2605c81871812f08e9d2eccad786c8.html",
+      "sha256": "affed583817a6a361625dba14b3656b2ea2605c81871812f08e9d2eccad786c8",
+      "status": "変更なし",
+      "title": "同一の号の課税事項が2以上記載されている文書の作成者｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/05/02.htm"
+    },
+    {
+      "file": "archive/objects/f9/f9b355489e3685b8eb5bf1510c5779c075671e828ff7968b55ca97478587b164.html",
+      "sha256": "f9b355489e3685b8eb5bf1510c5779c075671e828ff7968b55ca97478587b164",
+      "status": "変更なし",
+      "title": "納税地の特定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/01.htm"
+    },
+    {
+      "file": "archive/objects/cd/cda6950488a0d9a1eaa15ddea225b54e9d544b41bb9335a01caa835302e69c7a.html",
+      "sha256": "cda6950488a0d9a1eaa15ddea225b54e9d544b41bb9335a01caa835302e69c7a",
+      "status": "変更なし",
+      "title": "外国で作成される契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/02.htm"
+    },
+    {
+      "file": "archive/objects/d0/d0e469c0027d96de041041aaae4eda0262ff06b415cc64298c831f61e28aae4f.html",
+      "sha256": "d0e469c0027d96de041041aaae4eda0262ff06b415cc64298c831f61e28aae4f",
+      "status": "変更なし",
+      "title": "印紙の消印の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/03.htm"
+    },
+    {
+      "file": "archive/objects/6b/6bb38350fb0682ccb401e83c9da06e6982ef38d610193ac2f44a7337600641df.html",
+      "sha256": "6bb38350fb0682ccb401e83c9da06e6982ef38d610193ac2f44a7337600641df",
+      "status": "変更なし",
+      "title": "印紙を貼らないで印紙税を納付する方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/04.htm"
+    },
+    {
+      "file": "archive/objects/d8/d80a4a4fd3385e9e91945e68944c01561456ed2dda65e72148ada1f8fd24a16e.html",
+      "sha256": "d80a4a4fd3385e9e91945e68944c01561456ed2dda65e72148ada1f8fd24a16e",
+      "status": "変更なし",
+      "title": "誤って納付した印紙税の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/05.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbdf570bf0f027abe4374896bacd4cdfa1bd6657af245ae7fc3c46881a93e725.html",
+      "sha256": "fbdf570bf0f027abe4374896bacd4cdfa1bd6657af245ae7fc3c46881a93e725",
+      "status": "変更なし",
+      "title": "印紙税の還付請求権の消滅時効｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/06.htm"
+    },
+    {
+      "file": "archive/objects/74/74976642b7e00e6482fcba3795b84c833817163975495134db134e31b5083ac8.html",
+      "sha256": "74976642b7e00e6482fcba3795b84c833817163975495134db134e31b5083ac8",
+      "status": "変更なし",
+      "title": "印紙の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/07.htm"
+    },
+    {
+      "file": "archive/objects/26/261d49a1373f17cf3dcd6251d1256bf4d06cdfcb907da558e557354e8b27148c.html",
+      "sha256": "261d49a1373f17cf3dcd6251d1256bf4d06cdfcb907da558e557354e8b27148c",
+      "status": "変更なし",
+      "title": "税印押なつによる納付の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/08.htm"
+    },
+    {
+      "file": "archive/objects/3b/3b18f852ace53029072792cec5c163680b60e8b08fd996ad390c9c8366134f3f.html",
+      "sha256": "3b18f852ace53029072792cec5c163680b60e8b08fd996ad390c9c8366134f3f",
+      "status": "変更なし",
+      "title": "印紙税納付計器による納付の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/09.htm"
+    },
+    {
+      "file": "archive/objects/e0/e046f70d917f39322613c551bfef1c38ff772899c57c815ca6db07ab9b6edad5.html",
+      "sha256": "e046f70d917f39322613c551bfef1c38ff772899c57c815ca6db07ab9b6edad5",
+      "status": "変更なし",
+      "title": "納付印を押すことができる文書の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/10.htm"
+    },
+    {
+      "file": "archive/objects/45/45901f2560e6bbfd8e235f1dd1906019a0abd088b8604591efa7f65381e60a6f.html",
+      "sha256": "45901f2560e6bbfd8e235f1dd1906019a0abd088b8604591efa7f65381e60a6f",
+      "status": "変更なし",
+      "title": "書式表示による納付の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/11.htm"
+    },
+    {
+      "file": "archive/objects/be/bec4ea2658bbb9ccb61fa3f91a2cf86dc6a62b384b2c2fc9cf6ffa277623a756.html",
+      "sha256": "bec4ea2658bbb9ccb61fa3f91a2cf86dc6a62b384b2c2fc9cf6ffa277623a756",
+      "status": "変更なし",
+      "title": "書式表示の承認の効力｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/12.htm"
+    },
+    {
+      "file": "archive/objects/5d/5d93e3cbc4d2baf0fe6d9dc1326d2b309a9ea2ed74e5017686db3f4618a73489.html",
+      "sha256": "5d93e3cbc4d2baf0fe6d9dc1326d2b309a9ea2ed74e5017686db3f4618a73489",
+      "status": "変更なし",
+      "title": "非課税文書への書式表示｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/13.htm"
+    },
+    {
+      "file": "archive/objects/06/06645287ab3e75c46a202e52f45b160f26167e59b82b5ee3c402945402f94d73.html",
+      "sha256": "06645287ab3e75c46a202e52f45b160f26167e59b82b5ee3c402945402f94d73",
+      "status": "変更なし",
+      "title": "預貯金通帳に係る納付の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/14.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc4bc706d4f2e4ce53caa5a4ed56d9c0bcc326e8a3a618a95518fdef5ba6169e.html",
+      "sha256": "cc4bc706d4f2e4ce53caa5a4ed56d9c0bcc326e8a3a618a95518fdef5ba6169e",
+      "status": "変更なし",
+      "title": "預貯金通帳に係る一括納付の承認区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/15.htm"
+    },
+    {
+      "file": "archive/objects/a8/a84309867569f2ebf6216ed336321704a879c2a64576952776015af6472edfae.html",
+      "sha256": "a84309867569f2ebf6216ed336321704a879c2a64576952776015af6472edfae",
+      "status": "変更なし",
+      "title": "一括納付をする場合の口座の数の計算方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/16.htm"
+    },
+    {
+      "file": "archive/objects/62/6278a1df06ff4625bcdbfc234788ff2075c493320fe5385a2851ffb663f4bb6b.html",
+      "sha256": "6278a1df06ff4625bcdbfc234788ff2075c493320fe5385a2851ffb663f4bb6b",
+      "status": "変更なし",
+      "title": "複合預金通帳及び複合寄託通帳に係る口座の数の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/17.htm"
+    },
+    {
+      "file": "archive/objects/28/28bd42b879df626a7128d04853f6c3e48d4e4c736b55712bf10ea19fc5c4d965.html",
+      "sha256": "28bd42b879df626a7128d04853f6c3e48d4e4c736b55712bf10ea19fc5c4d965",
+      "status": "変更なし",
+      "title": "印紙税の還付が受けられる範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/18.htm"
+    },
+    {
+      "file": "archive/objects/84/84fe89f6b62d11f2d344fcefec053e16a50e3fd3694cd8d91493ef9a912f8c7a.html",
+      "sha256": "84fe89f6b62d11f2d344fcefec053e16a50e3fd3694cd8d91493ef9a912f8c7a",
+      "status": "変更なし",
+      "title": "納付印を誤って押した場合の印紙税の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/19.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d5a3113f518064bdba714db898d5e2753a2c34821b2bf50fe7c50a3cbdf3f55.html",
+      "sha256": "1d5a3113f518064bdba714db898d5e2753a2c34821b2bf50fe7c50a3cbdf3f55",
+      "status": "変更なし",
+      "title": "交付を受けた文書に過誤納があった場合の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/20.htm"
+    },
+    {
+      "file": "archive/objects/a8/a8d19e7895a33980de608f606fc6973462d14add1d3da037cc6acfce74e311cb.html",
+      "sha256": "a8d19e7895a33980de608f606fc6973462d14add1d3da037cc6acfce74e311cb",
+      "status": "変更なし",
+      "title": "印紙を貼り付けなかった場合の過怠税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/21.htm"
+    },
+    {
+      "file": "archive/objects/52/52ee944a36cd323a7be58ea924403f5eb3425298220928fb6fd0ec96b52d1905.html",
+      "sha256": "52ee944a36cd323a7be58ea924403f5eb3425298220928fb6fd0ec96b52d1905",
+      "status": "変更なし",
+      "title": "未使用の収入印紙についての印紙税過誤納還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/06/22.htm"
+    },
+    {
+      "file": "archive/objects/c1/c1950ad1c5691cf76a8d667f4c36fccaea406c9ce2092eaaba62574dffb4d8de.html",
+      "sha256": "c1950ad1c5691cf76a8d667f4c36fccaea406c9ce2092eaaba62574dffb4d8de",
+      "status": "変更なし",
+      "title": "収入印紙の交換制度｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/07/01.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e4e4768532e69d0572a70b7db2bd8f70f47283d0479d240c532d1acda6766fd.html",
+      "sha256": "8e4e4768532e69d0572a70b7db2bd8f70f47283d0479d240c532d1acda6766fd",
+      "status": "変更なし",
+      "title": "不動産購入申込書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/01.htm"
+    },
+    {
+      "file": "archive/objects/8c/8cf14d89a6227491e71ab0221dfaed6d359d1b92979bf7bfa37f5f5bc858c7cf.html",
+      "sha256": "8cf14d89a6227491e71ab0221dfaed6d359d1b92979bf7bfa37f5f5bc858c7cf",
+      "status": "変更なし",
+      "title": "土地売買契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/02.htm"
+    },
+    {
+      "file": "archive/objects/3c/3cc3ff0e25943412c45a6e6f552857831e431a41ae3221508cc4dc543e457763.html",
+      "sha256": "3cc3ff0e25943412c45a6e6f552857831e431a41ae3221508cc4dc543e457763",
+      "status": "変更なし",
+      "title": "不動産の売渡証書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/03.htm"
+    },
+    {
+      "file": "archive/objects/46/4637b133599f9d10d50f8fd4bb47d91a66b59d72b1023bff0d2a008f7183f7f6.html",
+      "sha256": "4637b133599f9d10d50f8fd4bb47d91a66b59d72b1023bff0d2a008f7183f7f6",
+      "status": "変更なし",
+      "title": "土地贈与契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/04.htm"
+    },
+    {
+      "file": "archive/objects/ea/eacab7911e23f572922300db7bcacd0f923921bb00c1119a3bab1940974b4670.html",
+      "sha256": "eacab7911e23f572922300db7bcacd0f923921bb00c1119a3bab1940974b4670",
+      "status": "変更なし",
+      "title": "不動産の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/05.htm"
+    },
+    {
+      "file": "archive/objects/51/511d3fd49a819fe02ec4994f464e891c5cf71bcee2909ba02543830d4580303f.html",
+      "sha256": "511d3fd49a819fe02ec4994f464e891c5cf71bcee2909ba02543830d4580303f",
+      "status": "変更なし",
+      "title": "無体財産権の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/06.htm"
+    },
+    {
+      "file": "archive/objects/62/62960a0b881a25f9f6592fbcee74a9b9f0e4907877012c5c8968f903b32a3eb9.html",
+      "sha256": "62960a0b881a25f9f6592fbcee74a9b9f0e4907877012c5c8968f903b32a3eb9",
+      "status": "変更なし",
+      "title": "船舶の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/07.htm"
+    },
+    {
+      "file": "archive/objects/36/36076503518e4ec643202d877b370f233626a7e965f91f0a6b0d3df57d3e5f97.html",
+      "sha256": "36076503518e4ec643202d877b370f233626a7e965f91f0a6b0d3df57d3e5f97",
+      "status": "変更なし",
+      "title": "航空機の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/08.htm"
+    },
+    {
+      "file": "archive/objects/e1/e113b117d298ea1882cb63d30eec48eb7fea2a63a1075bb9684a84ffd9e50386.html",
+      "sha256": "e113b117d298ea1882cb63d30eec48eb7fea2a63a1075bb9684a84ffd9e50386",
+      "status": "変更なし",
+      "title": "営業の譲渡の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/09.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3ddac9ee27fd344f486bd556d5ce39177a126c1dab0085d6fd069824e7c99df.html",
+      "sha256": "d3ddac9ee27fd344f486bd556d5ce39177a126c1dab0085d6fd069824e7c99df",
+      "status": "変更なし",
+      "title": "不動産売買契約書の印紙税の軽減措置｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/10.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e526c86741bf905798e845934e2764d87e4a856c959382ac308136d9f77c832.html",
+      "sha256": "3e526c86741bf905798e845934e2764d87e4a856c959382ac308136d9f77c832",
+      "status": "変更なし",
+      "title": "協定書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/11.htm"
+    },
+    {
+      "file": "archive/objects/bc/bcd54d69fcf6e2cd0763451e36d6cbf86213d53255781c7449abb39894a12ccb.html",
+      "sha256": "bcd54d69fcf6e2cd0763451e36d6cbf86213d53255781c7449abb39894a12ccb",
+      "status": "変更なし",
+      "title": "土地交換契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/08/12.htm"
+    },
+    {
+      "file": "archive/objects/0c/0cae2188b6a6727bf0c7ba1c67b1d54f26ca74b4ca31fac2549745aece600bc0.html",
+      "sha256": "0cae2188b6a6727bf0c7ba1c67b1d54f26ca74b4ca31fac2549745aece600bc0",
+      "status": "変更なし",
+      "title": "土地賃貸借契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/09/01.htm"
+    },
+    {
+      "file": "archive/objects/92/92ecdbbbda0381a8d418bb30564f4f5cf819dd5bfc36fd3f852202c5cd88153b.html",
+      "sha256": "92ecdbbbda0381a8d418bb30564f4f5cf819dd5bfc36fd3f852202c5cd88153b",
+      "status": "変更なし",
+      "title": "土地賃貸借変更契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/09/02.htm"
+    },
+    {
+      "file": "archive/objects/95/95378ebf87f114d168f9228d30bb1aab18e4c43f683fd5e8e88acf8709755fc6.html",
+      "sha256": "95378ebf87f114d168f9228d30bb1aab18e4c43f683fd5e8e88acf8709755fc6",
+      "status": "変更なし",
+      "title": "地上権、土地の賃借権、使用貸借権の区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/09/03.htm"
+    },
+    {
+      "file": "archive/objects/7a/7ad67bf95aecf33f2f5423b4014c9e2122ff747f3b23f2aba34c0e6b9abb366a.html",
+      "sha256": "7ad67bf95aecf33f2f5423b4014c9e2122ff747f3b23f2aba34c0e6b9abb366a",
+      "status": "変更なし",
+      "title": "借地権譲渡契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/09/04.htm"
+    },
+    {
+      "file": "archive/objects/50/503dd1d6dd44078668ba0137f5ee827ab060d158161f5387afddcae3cc01a80b.html",
+      "sha256": "503dd1d6dd44078668ba0137f5ee827ab060d158161f5387afddcae3cc01a80b",
+      "status": "変更なし",
+      "title": "駐車場使用契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/09/05.htm"
+    },
+    {
+      "file": "archive/objects/3e/3ed1a6328d0e6e66b5c8f86b7e1d59d9c04ceec37eeca26b8adc01cc03cc467b.html",
+      "sha256": "3ed1a6328d0e6e66b5c8f86b7e1d59d9c04ceec37eeca26b8adc01cc03cc467b",
+      "status": "変更なし",
+      "title": "墓地使用承諾証｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/09/06.htm"
+    },
+    {
+      "file": "archive/objects/b2/b24279a3a6965733165bbff6068b747b877a710163e2c6886da735efb32353a4.html",
+      "sha256": "b24279a3a6965733165bbff6068b747b877a710163e2c6886da735efb32353a4",
+      "status": "変更なし",
+      "title": "住宅資金借用証｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/01.htm"
+    },
+    {
+      "file": "archive/objects/4e/4edb282e9369a86e284ad46cc909fbabc83c3c2b67665454893afd9d6c8fe6d9.html",
+      "sha256": "4edb282e9369a86e284ad46cc909fbabc83c3c2b67665454893afd9d6c8fe6d9",
+      "status": "変更なし",
+      "title": "連帯保証人の記載がある借入申込書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/02.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a3256ec25d4fd000503adc6d13e82e6f991719424133a0a5a8a37554602adf4.html",
+      "sha256": "9a3256ec25d4fd000503adc6d13e82e6f991719424133a0a5a8a37554602adf4",
+      "status": "変更なし",
+      "title": "貸付決定通知書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/03.htm"
+    },
+    {
+      "file": "archive/objects/7c/7ceb11a23011209b7647d8c981c105db633e20906eca9413fea14d73c41f22cc.html",
+      "sha256": "7ceb11a23011209b7647d8c981c105db633e20906eca9413fea14d73c41f22cc",
+      "status": "変更なし",
+      "title": "極度貸付契約証書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/04.htm"
+    },
+    {
+      "file": "archive/objects/16/16288783d2fe3487885d7060a29f1121aa90129a9b1c08e576ae0c28088cadee.html",
+      "sha256": "16288783d2fe3487885d7060a29f1121aa90129a9b1c08e576ae0c28088cadee",
+      "status": "変更なし",
+      "title": "債務承認弁済契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/05.htm"
+    },
+    {
+      "file": "archive/objects/08/082246c92892f53b6e173c45b0afb3f4dae722c76b4fba8eec09e89eb6a28630.html",
+      "sha256": "082246c92892f53b6e173c45b0afb3f4dae722c76b4fba8eec09e89eb6a28630",
+      "status": "変更なし",
+      "title": "消費貸借の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/06.htm"
+    },
+    {
+      "file": "archive/objects/a6/a61405a5ed0686c492bb00f1ec8caf484563ebefc90904785c9270ca21cc31fa.html",
+      "sha256": "a61405a5ed0686c492bb00f1ec8caf484563ebefc90904785c9270ca21cc31fa",
+      "status": "変更なし",
+      "title": "借入金の受取書(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/07.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e4e160be21972134513d5ed51529d564ab378ff5320679509d14ceec4432bcb.html",
+      "sha256": "1e4e160be21972134513d5ed51529d564ab378ff5320679509d14ceec4432bcb",
+      "status": "変更なし",
+      "title": "借入金の受取書(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/08.htm"
+    },
+    {
+      "file": "archive/objects/dc/dcb434ed9712a9937b7b607037510c28f228bb99724e67805b92da5dca3c6205.html",
+      "sha256": "dcb434ed9712a9937b7b607037510c28f228bb99724e67805b92da5dca3c6205",
+      "status": "変更なし",
+      "title": "借入金の利率を変更する覚書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/09.htm"
+    },
+    {
+      "file": "archive/objects/ff/ff122b1569c89b23e0da183e0c337c0f0973a309b1e2511c4808f4fafeab2106.html",
+      "sha256": "ff122b1569c89b23e0da183e0c337c0f0973a309b1e2511c4808f4fafeab2106",
+      "status": "変更なし",
+      "title": "手形債務残高確認弁済契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/10.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c9559339a228e4231cecc3b011b2e64fd465c2c6932a1768809265e5a7139e4.html",
+      "sha256": "9c9559339a228e4231cecc3b011b2e64fd465c2c6932a1768809265e5a7139e4",
+      "status": "変更なし",
+      "title": "建設協力金、保証金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/11.htm"
+    },
+    {
+      "file": "archive/objects/16/16894b4470f54132cf8dfa62dc9968817bb7db4862624d326f0271b358fefb3a.html",
+      "sha256": "16894b4470f54132cf8dfa62dc9968817bb7db4862624d326f0271b358fefb3a",
+      "status": "変更なし",
+      "title": "会社と社員の間で作成される借入申込書、金銭借用証書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/12.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec317415656ac5ed461ca49ba85a9e690f02f76754eaff3611bd7faa11245427.html",
+      "sha256": "ec317415656ac5ed461ca49ba85a9e690f02f76754eaff3611bd7faa11245427",
+      "status": "変更なし",
+      "title": "社団医療法人と基金を引き受ける者との間で作成する基金拠出契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/13.htm"
+    },
+    {
+      "file": "archive/objects/ae/aeaa9d013b439466a3bb88a5b9ae6361c7e7dfdb2de000503a57d78b12464a40.html",
+      "sha256": "aeaa9d013b439466a3bb88a5b9ae6361c7e7dfdb2de000503a57d78b12464a40",
+      "status": "変更なし",
+      "title": "住宅ローン本審査のご案内｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/10/14.htm"
+    },
+    {
+      "file": "archive/objects/b7/b74d7005c6dcfd70a213c19624e6254c5c822f8393398c784e46c12fd6268c6c.html",
+      "sha256": "b74d7005c6dcfd70a213c19624e6254c5c822f8393398c784e46c12fd6268c6c",
+      "status": "変更なし",
+      "title": "車両賃貸借契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/01.htm"
+    },
+    {
+      "file": "archive/objects/e5/e575cd7a5314277776a9692dd3d2a4fd9505fc3e8c973cffdb5ae23c2fba632d.html",
+      "sha256": "e575cd7a5314277776a9692dd3d2a4fd9505fc3e8c973cffdb5ae23c2fba632d",
+      "status": "変更なし",
+      "title": "覚書（運送契約書の内容を一部変更する覚書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/02.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f3d3518e5df816f1512c576aad5981b0e26de107163bae87f4d428357ca5778.html",
+      "sha256": "3f3d3518e5df816f1512c576aad5981b0e26de107163bae87f4d428357ca5778",
+      "status": "変更なし",
+      "title": "運送の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/03.htm"
+    },
+    {
+      "file": "archive/objects/70/707f388f677a1e97d2e5c7e62baaca17d162809d795cc179d318d6bde8687560.html",
+      "sha256": "707f388f677a1e97d2e5c7e62baaca17d162809d795cc179d318d6bde8687560",
+      "status": "変更なし",
+      "title": "送り状の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/04.htm"
+    },
+    {
+      "file": "archive/objects/31/31a6cd2eb5af00ad130596719593ac6246a892532cfa7e2a8f409f0a7d466d49.html",
+      "sha256": "31a6cd2eb5af00ad130596719593ac6246a892532cfa7e2a8f409f0a7d466d49",
+      "status": "変更なし",
+      "title": "貨物運送に関して作成される文書の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/05.htm"
+    },
+    {
+      "file": "archive/objects/38/3851660b380fc8f99d37dd3caac2e7d1dc626a7a3985d544c2f9bc29b57704a0.html",
+      "sha256": "3851660b380fc8f99d37dd3caac2e7d1dc626a7a3985d544c2f9bc29b57704a0",
+      "status": "変更なし",
+      "title": "傭船契約書の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/06.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd89e763cef113f10430acd4704772ecbd891ed2b152aea98749862f20f3556a.html",
+      "sha256": "bd89e763cef113f10430acd4704772ecbd891ed2b152aea98749862f20f3556a",
+      "status": "変更なし",
+      "title": "定期傭船契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/07.htm"
+    },
+    {
+      "file": "archive/objects/08/08f1cd6e8703487b314130a3c286138ad137dc91b6181962502539d0b0309cdb.html",
+      "sha256": "08f1cd6e8703487b314130a3c286138ad137dc91b6181962502539d0b0309cdb",
+      "status": "変更なし",
+      "title": "裸傭船契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/08.htm"
+    },
+    {
+      "file": "archive/objects/57/5721be69a1d2caa55bb01f1ae37218c6c80a905c00ae286e0e641a1901533b9c.html",
+      "sha256": "5721be69a1d2caa55bb01f1ae37218c6c80a905c00ae286e0e641a1901533b9c",
+      "status": "変更なし",
+      "title": "送り状｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/09.htm"
+    },
+    {
+      "file": "archive/objects/b2/b2df29262b4b3646cd972b4a8ba197280835cc2233dec13b6d4d44938a5077ce.html",
+      "sha256": "b2df29262b4b3646cd972b4a8ba197280835cc2233dec13b6d4d44938a5077ce",
+      "status": "変更なし",
+      "title": "貨物受取書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/10.htm"
+    },
+    {
+      "file": "archive/objects/b4/b45daa130b2dedbce48ee4fc53a916733021ae99e02e439eb1099f8b095479fc.html",
+      "sha256": "b45daa130b2dedbce48ee4fc53a916733021ae99e02e439eb1099f8b095479fc",
+      "status": "変更なし",
+      "title": "リサイクル券（特定家庭用機器廃棄物管理票）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/11.htm"
+    },
+    {
+      "file": "archive/objects/63/63d15faffcef38d15c1f181ce7f298a1d787a931e5eb35caed4f37cd503fbf7e.html",
+      "sha256": "63d15faffcef38d15c1f181ce7f298a1d787a931e5eb35caed4f37cd503fbf7e",
+      "status": "変更なし",
+      "title": "ご進物品承り票｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/11/12.htm"
+    },
+    {
+      "file": "archive/objects/51/51c70d8ae2f576c4bc295c2bb4d7bcf7dfa5807f27a7b55c83a9db8ff4cb8b08.html",
+      "sha256": "51c70d8ae2f576c4bc295c2bb4d7bcf7dfa5807f27a7b55c83a9db8ff4cb8b08",
+      "status": "変更なし",
+      "title": "請負と売買の判断基準(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/01.htm"
+    },
+    {
+      "file": "archive/objects/ba/bacf49b7df5dbf0e58d687ffb93b407a7139abbb214a77f582b22c81965d315d.html",
+      "sha256": "bacf49b7df5dbf0e58d687ffb93b407a7139abbb214a77f582b22c81965d315d",
+      "status": "変更なし",
+      "title": "請負と売買の判断基準(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/02.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c16c67b031f6ae29e13eaa7b4e95b660f00ec628d9955d509c6ee56ad19c6ff.html",
+      "sha256": "1c16c67b031f6ae29e13eaa7b4e95b660f00ec628d9955d509c6ee56ad19c6ff",
+      "status": "変更なし",
+      "title": "建設工事請負契約書の印紙税の軽減措置｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/03.htm"
+    },
+    {
+      "file": "archive/objects/47/4734cc15b862658e1bf5c1110d63f9edd60d4ac89ecabcc2e38120c1794f0f88.html",
+      "sha256": "4734cc15b862658e1bf5c1110d63f9edd60d4ac89ecabcc2e38120c1794f0f88",
+      "status": "変更なし",
+      "title": "工事注文書等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/04.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdd751525faabd2ca743cea618d929d3f9ad1db5629ec81314f63401a03db00a.html",
+      "sha256": "fdd751525faabd2ca743cea618d929d3f9ad1db5629ec81314f63401a03db00a",
+      "status": "変更なし",
+      "title": "国等と締結した請負契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/05.htm"
+    },
+    {
+      "file": "archive/objects/f9/f9c516a8143a1bcbbb3e091793ab3f9b94616f8f634f45553cc37afbf9157005.html",
+      "sha256": "f9c516a8143a1bcbbb3e091793ab3f9b94616f8f634f45553cc37afbf9157005",
+      "status": "変更なし",
+      "title": "契約金額が明らかである請負契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/06.htm"
+    },
+    {
+      "file": "archive/objects/7d/7d0ca5d8c65ce47c9e60c7ba51266cfff127b5d05f347d4dd10c3eb7ce79135b.html",
+      "sha256": "7d0ca5d8c65ce47c9e60c7ba51266cfff127b5d05f347d4dd10c3eb7ce79135b",
+      "status": "変更なし",
+      "title": "個別契約書の変更契約書と記載金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/07.htm"
+    },
+    {
+      "file": "archive/objects/62/628ddb4c77d8f354cf6801eeec2b1a8e06c69b5d8abe59688a338f196ce1355e.html",
+      "sha256": "628ddb4c77d8f354cf6801eeec2b1a8e06c69b5d8abe59688a338f196ce1355e",
+      "status": "変更なし",
+      "title": "修理品の承り票、引受票等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/08.htm"
+    },
+    {
+      "file": "archive/objects/f7/f7a16035121ee1fc79b4ed55fdfeeefd46bc3f71ef6ce63129e31651e49e00e3.html",
+      "sha256": "f7a16035121ee1fc79b4ed55fdfeeefd46bc3f71ef6ce63129e31651e49e00e3",
+      "status": "変更なし",
+      "title": "請負の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/09.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f215ddcb1cd52633ff8fdce84e69cd0f08bf1043999f928e60a21ca4eb7a94e.html",
+      "sha256": "8f215ddcb1cd52633ff8fdce84e69cd0f08bf1043999f928e60a21ca4eb7a94e",
+      "status": "変更なし",
+      "title": "取付工事を行う機械の売買契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/10.htm"
+    },
+    {
+      "file": "archive/objects/db/db8bbb8ac776ed05c91b9a49b7790fa0265acbd15c8ae44c13ad697d6403135d.html",
+      "sha256": "db8bbb8ac776ed05c91b9a49b7790fa0265acbd15c8ae44c13ad697d6403135d",
+      "status": "変更なし",
+      "title": "物品販売の注文請書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/11.htm"
+    },
+    {
+      "file": "archive/objects/41/4179378621ea84d424364482e49006b0e7cfe70440e08f7fdfd51f82a1f547cf.html",
+      "sha256": "4179378621ea84d424364482e49006b0e7cfe70440e08f7fdfd51f82a1f547cf",
+      "status": "変更なし",
+      "title": "工事注文請書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/12.htm"
+    },
+    {
+      "file": "archive/objects/86/86077faa44b4671a1b171fea9216fcd3b878831123c49372377ccc7a0f03844e.html",
+      "sha256": "86077faa44b4671a1b171fea9216fcd3b878831123c49372377ccc7a0f03844e",
+      "status": "変更なし",
+      "title": "基本契約に基づき下請業者に交付する注文書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/13.htm"
+    },
+    {
+      "file": "archive/objects/ab/aba1dc1f9915c4439266e5f56e6b797102b46cb76a34a3ecdc090d92f52e9556.html",
+      "sha256": "aba1dc1f9915c4439266e5f56e6b797102b46cb76a34a3ecdc090d92f52e9556",
+      "status": "変更なし",
+      "title": "基本契約に基づき作成する加工明細等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/14.htm"
+    },
+    {
+      "file": "archive/objects/62/62824010fc72c328b2b8c3ac420406e63554f195ef743c7a8c56bb4e421a98a5.html",
+      "sha256": "62824010fc72c328b2b8c3ac420406e63554f195ef743c7a8c56bb4e421a98a5",
+      "status": "変更なし",
+      "title": "見積書とワンライティングで作成する注文書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/15.htm"
+    },
+    {
+      "file": "archive/objects/93/9345a58091809ef82b79689c5b975374009141035260d1bfa4a4630503b6274d.html",
+      "sha256": "9345a58091809ef82b79689c5b975374009141035260d1bfa4a4630503b6274d",
+      "status": "変更なし",
+      "title": "受付印を押なつした工事注文書控｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/16.htm"
+    },
+    {
+      "file": "archive/objects/21/21761e8c2e3e4ae1fbaa546942d0c8ce1457eca7a3aca9e4bf8096ac02c34f9f.html",
+      "sha256": "21761e8c2e3e4ae1fbaa546942d0c8ce1457eca7a3aca9e4bf8096ac02c34f9f",
+      "status": "変更なし",
+      "title": "仮請負契約書と本契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/17.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee4a4a90a21faa5abe50c50f5a13c0fd941d73cc646b4652ff1341037f7a41cf.html",
+      "sha256": "ee4a4a90a21faa5abe50c50f5a13c0fd941d73cc646b4652ff1341037f7a41cf",
+      "status": "変更なし",
+      "title": "請負契約書の変更契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/18.htm"
+    },
+    {
+      "file": "archive/objects/88/883db470c17b33ce6826f817cbea4e0aa17c52e7cda4e96e3fc09bc251ecc05a.html",
+      "sha256": "883db470c17b33ce6826f817cbea4e0aa17c52e7cda4e96e3fc09bc251ecc05a",
+      "status": "変更なし",
+      "title": "注文請書の記載金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/19.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a3e870e2abe897a6c2d50a85d44cf896b844eb8b124c88f7bce6cfe5bd8b7f7.html",
+      "sha256": "3a3e870e2abe897a6c2d50a85d44cf896b844eb8b124c88f7bce6cfe5bd8b7f7",
+      "status": "変更なし",
+      "title": "単価、数量、記号等により記載金額の計算ができる請負契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/20.htm"
+    },
+    {
+      "file": "archive/objects/f5/f5c387d0e222576ebb42f79ca4e3a4fe60524544d2a98eeb1253c9c7db28d062.html",
+      "sha256": "f5c387d0e222576ebb42f79ca4e3a4fe60524544d2a98eeb1253c9c7db28d062",
+      "status": "変更なし",
+      "title": "注文番号を記載した注文請書の記載金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/21.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a10b3c014c52b0da2ab6ff83c64062efe37aeced1971d08b029c223b0c7dc26.html",
+      "sha256": "6a10b3c014c52b0da2ab6ff83c64062efe37aeced1971d08b029c223b0c7dc26",
+      "status": "変更なし",
+      "title": "広告契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/22.htm"
+    },
+    {
+      "file": "archive/objects/0c/0c7a24ba4d52ddaa0bad6dbc367477d87a81d7209eb4ec8ae6b978e5363fcd5f.html",
+      "sha256": "0c7a24ba4d52ddaa0bad6dbc367477d87a81d7209eb4ec8ae6b978e5363fcd5f",
+      "status": "変更なし",
+      "title": "エレベーターの保守契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/23.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6c37363d09abdb6721a6159e949c2a83c4d92855cd4207e9e8b84ddc390f8ec.html",
+      "sha256": "c6c37363d09abdb6721a6159e949c2a83c4d92855cd4207e9e8b84ddc390f8ec",
+      "status": "変更なし",
+      "title": "プログラムの設計・開発契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/24.htm"
+    },
+    {
+      "file": "archive/objects/6f/6fae61bed60c4dc4193d0ff31eeda9cfaa5605608be02eddaebda66fd7019f68.html",
+      "sha256": "6fae61bed60c4dc4193d0ff31eeda9cfaa5605608be02eddaebda66fd7019f68",
+      "status": "変更なし",
+      "title": "森林経営委託契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/25.htm"
+    },
+    {
+      "file": "archive/objects/87/8779fb82e620ed8d030e0755b50965f855f9cad3d28acc4c577a20561da115fa.html",
+      "sha256": "8779fb82e620ed8d030e0755b50965f855f9cad3d28acc4c577a20561da115fa",
+      "status": "変更なし",
+      "title": "反社会的勢力排除条項を追加する変更契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/26.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c72f877408ed16d87cf696bf74bc16a8e2fca79a7cdd3492d52d42b750ced95.html",
+      "sha256": "9c72f877408ed16d87cf696bf74bc16a8e2fca79a7cdd3492d52d42b750ced95",
+      "status": "変更なし",
+      "title": "建築士法第22条の3の3の規定に基づき作成される「設計・工事監理受託契約事項の変更書面」に係る印紙税の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/27.htm"
+    },
+    {
+      "file": "archive/objects/48/484b3ac1d995893c3e28bc4731aeec87c22ffbdcacc39965b94f603c6bfb47ec.html",
+      "sha256": "484b3ac1d995893c3e28bc4731aeec87c22ffbdcacc39965b94f603c6bfb47ec",
+      "status": "変更なし",
+      "title": "総価契約単価合意方式における「単価合意書」の印紙税の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/28.htm"
+    },
+    {
+      "file": "archive/objects/f4/f4e841a10e56e0aa6529b42c677ff972d09de5325d0866008d81442c131536f3.html",
+      "sha256": "f4e841a10e56e0aa6529b42c677ff972d09de5325d0866008d81442c131536f3",
+      "status": "変更なし",
+      "title": "住宅宿泊管理受託標準契約書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/12/29.htm"
+    },
+    {
+      "file": "archive/objects/16/16065578db3875ded8cc1fba74ce90d44e0ab302d9abd066750fd61ca098bb10.html",
+      "sha256": "16065578db3875ded8cc1fba74ce90d44e0ab302d9abd066750fd61ca098bb10",
+      "status": "変更なし",
+      "title": "株券の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/13/02.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a0576ff0a065fbd93630735dd2438f4dcd2b354a01988411d12e5a518dd3079.html",
+      "sha256": "5a0576ff0a065fbd93630735dd2438f4dcd2b354a01988411d12e5a518dd3079",
+      "status": "変更なし",
+      "title": "株券の作成時期及び納付方法等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/13/03.htm"
+    },
+    {
+      "file": "archive/objects/c8/c8dc49340e269f67864ed4ad73641db3d94be74d5f4e062d7efae94968cf41f3.html",
+      "sha256": "c8dc49340e269f67864ed4ad73641db3d94be74d5f4e062d7efae94968cf41f3",
+      "status": "変更なし",
+      "title": "合併契約書の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/14/01.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b1155e55ad381ac0a0ecacacec31a79c96371cce0379076dfa68e573c752f5f.html",
+      "sha256": "7b1155e55ad381ac0a0ecacacec31a79c96371cce0379076dfa68e573c752f5f",
+      "status": "変更なし",
+      "title": "吸収分割契約書・新設分割計画書の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/14/02.htm"
+    },
+    {
+      "file": "archive/objects/fb/fb7cd2ccbc4899e959d8433d13e1bb5493472d752b8a3c9ec020872cd79bd676.html",
+      "sha256": "fb7cd2ccbc4899e959d8433d13e1bb5493472d752b8a3c9ec020872cd79bd676",
+      "status": "変更なし",
+      "title": "継続的取引の基本となる契約書とは｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/01.htm"
+    },
+    {
+      "file": "archive/objects/dd/dd9161de843d79c1686589d3bbc46c59a164b0b745038f83a32d9a8e064f87ff.html",
+      "sha256": "dd9161de843d79c1686589d3bbc46c59a164b0b745038f83a32d9a8e064f87ff",
+      "status": "変更なし",
+      "title": "契約期間が3か月を超えるものの判断｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/02.htm"
+    },
+    {
+      "file": "archive/objects/c5/c54d1f4fcbf2c0e2c67d4a8e5d6c2630b78fe3278f1f0c9baff72119551eef8a.html",
+      "sha256": "c54d1f4fcbf2c0e2c67d4a8e5d6c2630b78fe3278f1f0c9baff72119551eef8a",
+      "status": "変更なし",
+      "title": "「売買」に関する契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/03.htm"
+    },
+    {
+      "file": "archive/objects/d0/d033484f35ec335c83301c6213820cd503423fdd89e4804d2f53e6ede822f1bb.html",
+      "sha256": "d033484f35ec335c83301c6213820cd503423fdd89e4804d2f53e6ede822f1bb",
+      "status": "変更なし",
+      "title": "「売買の委託」に関する契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/04.htm"
+    },
+    {
+      "file": "archive/objects/a1/a168b2e6be0892f5c4958c1c2d0119a7b6891359c2da73b56474ec886196b3dc.html",
+      "sha256": "a168b2e6be0892f5c4958c1c2d0119a7b6891359c2da73b56474ec886196b3dc",
+      "status": "変更なし",
+      "title": "2以上の取引を継続して行うための契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/05.htm"
+    },
+    {
+      "file": "archive/objects/4e/4ebe647cbeb48f5044a130687feea220f1c740697d9850688a7e4207ca9b44e7.html",
+      "sha256": "4ebe647cbeb48f5044a130687feea220f1c740697d9850688a7e4207ca9b44e7",
+      "status": "変更なし",
+      "title": "「目的物の種類」を定める契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/06.htm"
+    },
+    {
+      "file": "archive/objects/f1/f10010b6d5a0e49e525534a9efaf7a3a9ba0a562113d9e0f3b0a7af7e5f08425.html",
+      "sha256": "f10010b6d5a0e49e525534a9efaf7a3a9ba0a562113d9e0f3b0a7af7e5f08425",
+      "status": "変更なし",
+      "title": "「取扱数量」を定める契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/07.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf59808238223ad6a2aecc653a204aeec6d22774a6b7ae60434c2e37bf6629c8.html",
+      "sha256": "bf59808238223ad6a2aecc653a204aeec6d22774a6b7ae60434c2e37bf6629c8",
+      "status": "変更なし",
+      "title": "「単価」を定める契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/08.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a2b4c53cd754a8acce9d30a7965520415d4bc55fad991d5c665b45c3f3e89a1.html",
+      "sha256": "7a2b4c53cd754a8acce9d30a7965520415d4bc55fad991d5c665b45c3f3e89a1",
+      "status": "変更なし",
+      "title": "「対価の支払方法」を定める契約であることの要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/09.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c5f6fb11be2bb25ea95622331961588459eb43ee960e2b98df39851083f1bb3.html",
+      "sha256": "1c5f6fb11be2bb25ea95622331961588459eb43ee960e2b98df39851083f1bb3",
+      "status": "変更なし",
+      "title": "「売買に関する業務」に該当する要件(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/10.htm"
+    },
+    {
+      "file": "archive/objects/7c/7c2899ea520302a61f6347c5a09a28c746050d776d72ec854dc908c93f70bc4b.html",
+      "sha256": "7c2899ea520302a61f6347c5a09a28c746050d776d72ec854dc908c93f70bc4b",
+      "status": "変更なし",
+      "title": "第7号文書と他の号に該当する文書の所属の決定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/11.htm"
+    },
+    {
+      "file": "archive/objects/21/21903a0a47a18989f2a25f49e653deb3f2ff97ba1f1d9603fa0d5b791e1aab02.html",
+      "sha256": "21903a0a47a18989f2a25f49e653deb3f2ff97ba1f1d9603fa0d5b791e1aab02",
+      "status": "変更なし",
+      "title": "単価決定通知書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/12.htm"
+    },
+    {
+      "file": "archive/objects/95/9538dc42c1a237d9a0e027cf24cdc5f58e5e73c2eeb7ef5c657c327f032246e1.html",
+      "sha256": "9538dc42c1a237d9a0e027cf24cdc5f58e5e73c2eeb7ef5c657c327f032246e1",
+      "status": "変更なし",
+      "title": "警備請負契約の契約内容を変更する覚書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/13.htm"
+    },
+    {
+      "file": "archive/objects/d3/d33664eb16257351b4412be02b1ac50a6480ba07a47dd1a0f2856af687debe0e.html",
+      "sha256": "d33664eb16257351b4412be02b1ac50a6480ba07a47dd1a0f2856af687debe0e",
+      "status": "変更なし",
+      "title": "加盟店契約書（フランチャイズ契約書）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/15/14.htm"
+    }
+  ],
+  "total": 16931
+}

@@ -1,0 +1,1417 @@
+{
+  "pending": 16728,
+  "results": [
+    {
+      "file": "archive/objects/da/da7505ead9a0442115f1d49a7b08f68ef144930f63c0ca317f09be44e2700666.html",
+      "sha256": "da7505ead9a0442115f1d49a7b08f68ef144930f63c0ca317f09be44e2700666",
+      "status": "変更なし",
+      "title": "所得税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/02.htm"
+    },
+    {
+      "file": "archive/objects/d8/d801ae42f101df93a837dd9c278ce2238e59b6eccd08f53a839d6d1ff441ca4a.html",
+      "sha256": "d801ae42f101df93a837dd9c278ce2238e59b6eccd08f53a839d6d1ff441ca4a",
+      "status": "変更なし",
+      "title": "源泉所得税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/03.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6fdc3ece498c1a141d89d4af372dfcc25a6af71594a2c37138310088b397a33.html",
+      "sha256": "c6fdc3ece498c1a141d89d4af372dfcc25a6af71594a2c37138310088b397a33",
+      "status": "変更なし",
+      "title": "譲渡・山林所得｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/04.htm"
+    },
+    {
+      "file": "archive/objects/12/12cb752a0186655a78e2e96f23a648cf5f3b507e2d63204150106f7e1491324c.html",
+      "sha256": "12cb752a0186655a78e2e96f23a648cf5f3b507e2d63204150106f7e1491324c",
+      "status": "変更なし",
+      "title": "相続税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sozoku/05.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea265d51713658cccbd2f194d0ec8e75c85bb5bbe16d777aa245751f0d4fe5da.html",
+      "sha256": "ea265d51713658cccbd2f194d0ec8e75c85bb5bbe16d777aa245751f0d4fe5da",
+      "status": "変更なし",
+      "title": "贈与税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/zoyo/06.htm"
+    },
+    {
+      "file": "archive/objects/47/4748982c9dfa7edb9681c1af14ea34a0d2dc70baab9dd8acbcbc9efcd5552d04.html",
+      "sha256": "4748982c9dfa7edb9681c1af14ea34a0d2dc70baab9dd8acbcbc9efcd5552d04",
+      "status": "変更なし",
+      "title": "財産の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hyoka/07.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f59bac69219a22164de117722aa63339b53885a5d0c070dbd2edb9797dcac44.html",
+      "sha256": "8f59bac69219a22164de117722aa63339b53885a5d0c070dbd2edb9797dcac44",
+      "status": "変更なし",
+      "title": "法人税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/08.htm"
+    },
+    {
+      "file": "archive/objects/e5/e57a1b6d6ea43e3afc17a827286a5e813200b2a2b7ce28d25bc64fe6d597d7b3.html",
+      "sha256": "e57a1b6d6ea43e3afc17a827286a5e813200b2a2b7ce28d25bc64fe6d597d7b3",
+      "status": "変更なし",
+      "title": "消費税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/09.htm"
+    },
+    {
+      "file": "archive/objects/40/40ba85a41edf3a1324c73da4edb78c857138fca62169b6259ccd2b084c739925.html",
+      "sha256": "40ba85a41edf3a1324c73da4edb78c857138fca62169b6259ccd2b084c739925",
+      "status": "変更なし",
+      "title": "印紙税その他間接諸税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shozei/10.htm"
+    },
+    {
+      "file": "archive/objects/31/31a3b405f5ac90fa67e6f0a1252121e4dd57a00981c7e6603c929ac72c9f1ddb.html",
+      "sha256": "31a3b405f5ac90fa67e6f0a1252121e4dd57a00981c7e6603c929ac72c9f1ddb",
+      "status": "変更なし",
+      "title": "その他の国税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/sonota/01.htm"
+    },
+    {
+      "file": "archive/objects/0a/0a8f3b4be05772e9c76e419b696f003499f54eb2fcb5999242ad0ccf3fa9e032.html",
+      "sha256": "0a8f3b4be05772e9c76e419b696f003499f54eb2fcb5999242ad0ccf3fa9e032",
+      "status": "変更なし",
+      "title": "所得税目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/01.htm"
+    },
+    {
+      "file": "archive/objects/56/56a1e7b5eadfcd186375969696197aeeacd717b49ff5fffbd759ef82ca246638.html",
+      "sha256": "56a1e7b5eadfcd186375969696197aeeacd717b49ff5fffbd759ef82ca246638",
+      "status": "変更なし",
+      "title": "源泉所得税目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/gensen/01.htm"
+    },
+    {
+      "file": "archive/objects/e5/e5615cc1a8d6763c82d21dcc331a453e344a61797f9a3c7c442ac0a47eae43f1.html",
+      "sha256": "e5615cc1a8d6763c82d21dcc331a453e344a61797f9a3c7c442ac0a47eae43f1",
+      "status": "変更なし",
+      "title": "譲渡所得目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/aced6fffade539343a46885b69d27f22d41f00654affeb7293d32114851f62c6.html",
+      "sha256": "aced6fffade539343a46885b69d27f22d41f00654affeb7293d32114851f62c6",
+      "status": "変更なし",
+      "title": "相続税・贈与税目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/01.htm"
+    },
+    {
+      "file": "archive/objects/8e/8ed7046858d22e79cbe80b1440f0ebdbae5c934d62bd0dd1d7a1cc7e90d23db3.html",
+      "sha256": "8ed7046858d22e79cbe80b1440f0ebdbae5c934d62bd0dd1d7a1cc7e90d23db3",
+      "status": "変更なし",
+      "title": "財産の評価目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d56d054a0290e3fcc185735bc19955d67c518f0ec2cd555f538ee0b8a8d69b0.html",
+      "sha256": "6d56d054a0290e3fcc185735bc19955d67c518f0ec2cd555f538ee0b8a8d69b0",
+      "status": "変更なし",
+      "title": "法人税目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/01.htm"
+    },
+    {
+      "file": "archive/objects/51/51e025dbc5d6d722c3c1a966e621325f3247312fbe75996a87adf532a2cb3c3f.html",
+      "sha256": "51e025dbc5d6d722c3c1a966e621325f3247312fbe75996a87adf532a2cb3c3f",
+      "status": "変更なし",
+      "title": "消費税目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/01.htm"
+    },
+    {
+      "file": "archive/objects/bd/bdf9054304fb15d350ad394e4317d30b2e1ed8c6ec5a41ea318df5a96d0b66b4.html",
+      "sha256": "bdf9054304fb15d350ad394e4317d30b2e1ed8c6ec5a41ea318df5a96d0b66b4",
+      "status": "変更なし",
+      "title": "印紙税目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/inshi/01.htm"
+    },
+    {
+      "file": "archive/objects/d4/d467b61f51b649519a336dad446161d2f4e0df59c7e4b26a3e6b2a85d3f69a9e.html",
+      "sha256": "d467b61f51b649519a336dad446161d2f4e0df59c7e4b26a3e6b2a85d3f69a9e",
+      "status": "変更なし",
+      "title": "お酒についてのQ&A｜国税庁",
+      "url": "https://www.nta.go.jp/taxes/sake/qa/01.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b75260cc83169093a22329def441af400ed311ab9dd74035097f41e8a11abd8.html",
+      "sha256": "7b75260cc83169093a22329def441af400ed311ab9dd74035097f41e8a11abd8",
+      "status": "変更なし",
+      "title": "法定調書目次一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/01.htm"
+    },
+    {
+      "file": "archive/objects/21/214c972e2874eabd8b63f9de03caef2ef294fdf0083df7930d3d73510361aaae.html",
+      "sha256": "214c972e2874eabd8b63f9de03caef2ef294fdf0083df7930d3d73510361aaae",
+      "status": "変更なし",
+      "title": "税理士関係法令等・Q&A｜国税庁",
+      "url": "https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa.htm"
+    },
+    {
+      "file": "archive/objects/ae/ae3cfa43653699d1d1d197dba8025e578ce45fa950936ce188ce9855ef32660a.html",
+      "previous": "archive/objects/5f/5f77253d31d9c0eb022a96eb29682f95a98020ac4e9e0ed4eb458ab2ae2bb552.html",
+      "previous_sha256": "5f77253d31d9c0eb022a96eb29682f95a98020ac4e9e0ed4eb458ab2ae2bb552",
+      "sha256": "ae3cfa43653699d1d1d197dba8025e578ce45fa950936ce188ce9855ef32660a",
+      "status": "変更",
+      "title": "法令解釈通達｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/menu.htm"
+    },
+    {
+      "file": "archive/objects/d9/d9a0c20b1bf49f393201c5ddfc81ccaa59e02e37202cd481b0f124e4d9d87a61.html",
+      "previous": "archive/objects/47/47c9ce0d067b0b9d10d12bcb649dfb5e93e7249c54167582b0ff50885ab23771.html",
+      "previous_sha256": "47c9ce0d067b0b9d10d12bcb649dfb5e93e7249c54167582b0ff50885ab23771",
+      "sha256": "d9a0c20b1bf49f393201c5ddfc81ccaa59e02e37202cd481b0f124e4d9d87a61",
+      "status": "変更",
+      "title": "事務運営指針｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/jimu.htm"
+    },
+    {
+      "file": "archive/objects/1f/1f66bb2dd27908b4647e0d9ada3bf5b0cfa04815a61d33dc8fab49d834cec09d.html",
+      "sha256": "1f66bb2dd27908b4647e0d9ada3bf5b0cfa04815a61d33dc8fab49d834cec09d",
+      "status": "変更なし",
+      "title": "国税庁告示｜国税庁",
+      "url": "https://www.nta.go.jp/law/kokuji/kokuji.htm"
+    },
+    {
+      "file": "archive/objects/b1/b10632a5d3db2dbbdea9eb6a9fe77a17c7e068d32dd11b3041889c9b6b7ab84e.html",
+      "sha256": "b10632a5d3db2dbbdea9eb6a9fe77a17c7e068d32dd11b3041889c9b6b7ab84e",
+      "status": "変更なし",
+      "title": "文書回答事例｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/01.htm"
+    },
+    {
+      "file": "archive/objects/bf/bfc1cd1ca9aa09932af203fbd3382c8aa098afb3ebcbb037c34b579f755d5e57.html",
+      "sha256": "bfc1cd1ca9aa09932af203fbd3382c8aa098afb3ebcbb037c34b579f755d5e57",
+      "status": "変更なし",
+      "title": "質疑応答事例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/01.htm"
+    },
+    {
+      "file": "archive/objects/11/115598bd43ef2b73d272b4f5a54191acd044bf97671f0ea6bc9152ab9a8aff1a.pdf",
+      "sha256": "115598bd43ef2b73d272b4f5a54191acd044bf97671f0ea6bc9152ab9a8aff1a",
+      "status": "変更なし",
+      "title": "0023005-114.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/0023005-114.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6fa859837db247cd37b9c7a8196912073328baf77b2a3a9bc63f7e45f6e5d0fd.pdf",
+      "sha256": "6fa859837db247cd37b9c7a8196912073328baf77b2a3a9bc63f7e45f6e5d0fd",
+      "status": "変更なし",
+      "title": "bunsho_besshi.pdf",
+      "url": "https://www.nta.go.jp/law/bunshokaito/bunsho_besshi.pdf"
+    },
+    {
+      "file": "archive/objects/6a/6a32010d806ebce248b4ca8f124256f102249f15efef48e9896d79a68e34fc36.html",
+      "sha256": "6a32010d806ebce248b4ca8f124256f102249f15efef48e9896d79a68e34fc36",
+      "status": "変更なし",
+      "title": "ソニー株式会社が発行する子会社連動株式に係る所得税及び法人税の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/010521/01.htm"
+    },
+    {
+      "file": "archive/objects/b6/b641e18fd937600721de234be03f9a8e1ea334295ae62e7f0a072fb7232765c7.html",
+      "sha256": "b641e18fd937600721de234be03f9a8e1ea334295ae62e7f0a072fb7232765c7",
+      "status": "変更なし",
+      "title": "ソニー株式会社が発行する子会社連動株式に係る所得税及び法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/010521/02.htm"
+    },
+    {
+      "file": "archive/objects/19/197ca8ec69e542208dc46641d9f1877406d22ea6d8dd9e0b648a82ae2cff4c60.html",
+      "sha256": "197ca8ec69e542208dc46641d9f1877406d22ea6d8dd9e0b648a82ae2cff4c60",
+      "status": "変更なし",
+      "title": "源泉所得税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/03_1.htm"
+    },
+    {
+      "file": "archive/objects/c2/c26fa9f7bcc56d4f93b72530180eaac0af27ad7876fc123a7d3f4b9f49881f05.html",
+      "sha256": "c26fa9f7bcc56d4f93b72530180eaac0af27ad7876fc123a7d3f4b9f49881f05",
+      "status": "変更なし",
+      "title": "米国国債の受渡不履行に係るフェイルチャージの所得税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/090617/index.htm"
+    },
+    {
+      "file": "archive/objects/38/388df9504f37542b82ac1fd5330c3a0885491248588d48556f9caa453f766d4c.html",
+      "sha256": "388df9504f37542b82ac1fd5330c3a0885491248588d48556f9caa453f766d4c",
+      "status": "変更なし",
+      "title": "全国銀行内国為替制度の清算参加者から担保として差し入れられた公社債の利子に対する源泉徴収の要否について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/101021/index.htm"
+    },
+    {
+      "file": "archive/objects/ed/eda528faa4a1d7cc397463578f0b716c5ae982fa4ed236d75799e7e786b8b00c.html",
+      "sha256": "eda528faa4a1d7cc397463578f0b716c5ae982fa4ed236d75799e7e786b8b00c",
+      "status": "変更なし",
+      "title": "永久劣後債に係る民間国外債等の利子の課税の特例（租税特別措置法第6条）の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/101224/index.htm"
+    },
+    {
+      "file": "archive/objects/27/27564e2b1e360935370ac160fd8c83c990a5359138629b2a142c1d3f5a9a5f09.html",
+      "sha256": "27564e2b1e360935370ac160fd8c83c990a5359138629b2a142c1d3f5a9a5f09",
+      "status": "変更なし",
+      "title": "国内の金融商品取引所に上場する国外株式の配当金の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/110805/index.htm"
+    },
+    {
+      "file": "archive/objects/10/106653c85bab7560ba1abec830a3a27c5ae23c4bc8df1ab7773b37cc1fd1a5ec.html",
+      "sha256": "106653c85bab7560ba1abec830a3a27c5ae23c4bc8df1ab7773b37cc1fd1a5ec",
+      "status": "変更なし",
+      "title": "投資信託振替制度に移行していない無記名の公募株式投資信託の受益証券の収益の分配に係る配当等に対する源泉徴収等の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/111207/index.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c15c892b1ebd3bcb64aedf6c60c6dde58b712f0b7972247d28b9825e86de44b.html",
+      "sha256": "1c15c892b1ebd3bcb64aedf6c60c6dde58b712f0b7972247d28b9825e86de44b",
+      "status": "変更なし",
+      "title": "利払停止条項付永久劣後債に係る民間国外債等の利子の課税の特例（租税特別措置法第6条第4項）の適用について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/120920/index.htm"
+    },
+    {
+      "file": "archive/objects/80/8072ad9d300f69dc0dbf439d6173a36ab419d55352dac52fd8357e7da264d935.html",
+      "sha256": "8072ad9d300f69dc0dbf439d6173a36ab419d55352dac52fd8357e7da264d935",
+      "status": "変更なし",
+      "title": "特定退職金共済団体の退職金共済規程への反社会的勢力排除条項の導入について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/121105/index.htm"
+    },
+    {
+      "file": "archive/objects/22/22619f60763532a88e0c6acd1daaaade72cd7fb14a07677822eaf7340c58d1fb.html",
+      "sha256": "22619f60763532a88e0c6acd1daaaade72cd7fb14a07677822eaf7340c58d1fb",
+      "status": "変更なし",
+      "title": "災害派遣手当の所得税の取扱いについて.｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/131209/index.htm"
+    },
+    {
+      "file": "archive/objects/88/88a08b593cba008d063179693859242065e1bd4724a1bbdc59984fdc57bbb590.html",
+      "sha256": "88a08b593cba008d063179693859242065e1bd4724a1bbdc59984fdc57bbb590",
+      "status": "変更なし",
+      "title": "育成就労外国人が育成就労実施者から支払を受ける給与の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/260915/index.htm"
+    },
+    {
+      "file": "archive/objects/ba/bad1ea41da31507d63aaf0923d004b1aad861f7a7c9089eed3781a15f5f7b627.html",
+      "sha256": "bad1ea41da31507d63aaf0923d004b1aad861f7a7c9089eed3781a15f5f7b627",
+      "status": "変更なし",
+      "title": "優先配当株式を普通株式とするために支払う補償金の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/651027/01.htm"
+    },
+    {
+      "file": "archive/objects/f5/f5caac05042c20d620a9c397de6d1269ced1d1c25b81be82929e1030543a4ade.html",
+      "sha256": "f5caac05042c20d620a9c397de6d1269ced1d1c25b81be82929e1030543a4ade",
+      "status": "変更なし",
+      "title": "日雇港湾労働者に支払う給与に対する所得税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/660119/1549/01.htm"
+    },
+    {
+      "file": "archive/objects/20/20e4be5bb3898544b73a8231c4661791be44dcac932ad9466c9f3996bcbb61d3.html",
+      "sha256": "20e4be5bb3898544b73a8231c4661791be44dcac932ad9466c9f3996bcbb61d3",
+      "status": "変更なし",
+      "title": "メキシコの電話会社テレフォノス・デ・メヒコ社株式に係るADR（米国預託証書）の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/gensen/910603/01.htm"
+    },
+    {
+      "file": "archive/objects/19/1989f434902986b49b4af15238fa51a7c586946d91abd17988d9a6b8c6a426ff.html",
+      "sha256": "1989f434902986b49b4af15238fa51a7c586946d91abd17988d9a6b8c6a426ff",
+      "status": "変更なし",
+      "title": "ソニー株式会社が発行する子会社連動株式に係る所得税及び法人税の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/010521/01.htm"
+    },
+    {
+      "file": "archive/objects/76/7665c506377ca1aa85073f0603da6426b37f00f702db9f854eae688cd54fb530.html",
+      "sha256": "7665c506377ca1aa85073f0603da6426b37f00f702db9f854eae688cd54fb530",
+      "status": "変更なし",
+      "title": "大同生命保険相互会社が株式会社へ組織変更した場合の税務上の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/010711/01.htm"
+    },
+    {
+      "file": "archive/objects/62/62ddfcb9898124b28e6c1e6882fb5d80dcbebfef8307ab9beec80889a7dd89a0.html",
+      "sha256": "62ddfcb9898124b28e6c1e6882fb5d80dcbebfef8307ab9beec80889a7dd89a0",
+      "status": "変更なし",
+      "title": "市街地再開発事業による施設建築物及びその敷地を民事信託により信託した場合の税務上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/011115/01.htm"
+    },
+    {
+      "file": "archive/objects/77/77ad2af74a09a0745c6f7b6b89eeea359abba7f92f490745b49540130b9c57e3.html",
+      "sha256": "77ad2af74a09a0745c6f7b6b89eeea359abba7f92f490745b49540130b9c57e3",
+      "status": "変更なし",
+      "title": "郵便振替票の払込金受領証を寄付金控除等の証明書の代替として取扱うことについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/011126-2/01.htm"
+    },
+    {
+      "file": "archive/objects/19/19b0499b265cfee18daee75bbea9e81799bf2b18d393ed3a98df4f88eb030349.html",
+      "sha256": "19b0499b265cfee18daee75bbea9e81799bf2b18d393ed3a98df4f88eb030349",
+      "status": "変更なし",
+      "title": "「私的整理に関するガイドライン」に基づき策定された再建計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/011126/01.htm"
+    },
+    {
+      "file": "archive/objects/79/794fa9df875c9c444887c699e73d5231e94523a496e72791d170cd4a843fc9e0.html",
+      "sha256": "794fa9df875c9c444887c699e73d5231e94523a496e72791d170cd4a843fc9e0",
+      "status": "変更なし",
+      "title": "指定住宅紛争処理機関（弁護士会）が行う紛争処理業務の税務上の取扱いについて(2001年12月12日付日弁連総第55号照会)｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/011218/01.htm"
+    },
+    {
+      "file": "archive/objects/79/7996f9b9944defbc4a9dd753f326892b5d75a5e31993dc932e1e6ee47bd5dc42.html",
+      "sha256": "7996f9b9944defbc4a9dd753f326892b5d75a5e31993dc932e1e6ee47bd5dc42",
+      "status": "変更なし",
+      "title": "産業活力再生特別措置法において債権放棄を含む計画が認定された場合の資産評価損の計上に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/030417/01.htm"
+    },
+    {
+      "file": "archive/objects/20/20d24b72060efe71951e4e265a82a79e0bcd5cf51afb8e23592f8f0b08b3ab6f.html",
+      "sha256": "20d24b72060efe71951e4e265a82a79e0bcd5cf51afb8e23592f8f0b08b3ab6f",
+      "status": "変更なし",
+      "title": "株式会社産業再生機構が買取決定を行った債権の債務者に係る事業再生計画に基づき債権放棄が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/030508/01.htm"
+    },
+    {
+      "file": "archive/objects/42/422f53faf56e0dc302cba952471181fc905741da8d68c31768deefcfd6a32be3.html",
+      "sha256": "422f53faf56e0dc302cba952471181fc905741da8d68c31768deefcfd6a32be3",
+      "status": "変更なし",
+      "title": "支援費サービス事業に係る法人税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/030917/01.htm"
+    },
+    {
+      "file": "archive/objects/92/9265ab82c3c75514a9de85b295294e83ac3639d7bde7a9d22602f79c9a8f7294.html",
+      "sha256": "9265ab82c3c75514a9de85b295294e83ac3639d7bde7a9d22602f79c9a8f7294",
+      "status": "変更なし",
+      "title": "「RCC企業再生スキーム」に基づき策定された再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/040324/01.htm"
+    },
+    {
+      "file": "archive/objects/57/57844bb9f962157b224561e38f3152ebc27baa260d963df319548189d95657f9.html",
+      "sha256": "57844bb9f962157b224561e38f3152ebc27baa260d963df319548189d95657f9",
+      "status": "変更なし",
+      "title": "医薬品の製造業者等が独立行政法人医薬品医療機器総合機構法の規定に基づき拠出する拠出金の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/040616-2/01.htm"
+    },
+    {
+      "file": "archive/objects/34/3422cba681d084286f6c582d2128cabfbaa9fe4e22aded0aa39d17a20bd04438.html",
+      "sha256": "3422cba681d084286f6c582d2128cabfbaa9fe4e22aded0aa39d17a20bd04438",
+      "status": "変更なし",
+      "title": "持分の定めのある医療法人が出資額限度法人に移行した場合等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/040616/02.htm"
+    },
+    {
+      "file": "archive/objects/5d/5dab3bfef77245fe584318e596aab6e9c467b54851b2a8c8199acfd7d6de196a.html",
+      "sha256": "5dab3bfef77245fe584318e596aab6e9c467b54851b2a8c8199acfd7d6de196a",
+      "status": "変更なし",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/050107/01.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b8b7bed8562de02e7f2756e76842df4f0f3d2c8b4e88853f605997a6e3fb371.html",
+      "sha256": "4b8b7bed8562de02e7f2756e76842df4f0f3d2c8b4e88853f605997a6e3fb371",
+      "status": "変更なし",
+      "title": "出資持分の定めのある社団医療法人が特別医療法人に移行する場合の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/050427/01.htm"
+    },
+    {
+      "file": "archive/objects/ee/eee040a222e244657dd3aab0e73ddbbbd2e81c3fb0e53091e4b81db262944078.html",
+      "sha256": "eee040a222e244657dd3aab0e73ddbbbd2e81c3fb0e53091e4b81db262944078",
+      "status": "変更なし",
+      "title": "私的整理に関するガイドライン及び同Q＆Aに基づき策定された再建計画 により債権放棄等が行われた場合の債務者側の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/050511/01.htm"
+    },
+    {
+      "file": "archive/objects/44/4437d7c223829e5ebff4e48740ac65e706ff93689d39d7b0e568078310df7578.html",
+      "sha256": "4437d7c223829e5ebff4e48740ac65e706ff93689d39d7b0e568078310df7578",
+      "status": "変更なし",
+      "title": "「中小企業再生支援協議会の支援による再生計画の策定手順（再生計画検討委員会が再生計画案の調査・報告を行う場合）」に従って策定された再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/050630/01.htm"
+    },
+    {
+      "file": "archive/objects/86/86ef8972e2c343c760a97930f5360c78cf4aeb99123a3afa0af0d15998b60e47.html",
+      "sha256": "86ef8972e2c343c760a97930f5360c78cf4aeb99123a3afa0af0d15998b60e47",
+      "status": "変更なし",
+      "title": "2005年日本国際博覧会（愛・地球博）に係る費用の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/050707/01.htm"
+    },
+    {
+      "file": "archive/objects/25/252ac36f74652d948403abf1eb07afd25f97c5691f20a117adadad435c09a6b2.html",
+      "sha256": "252ac36f74652d948403abf1eb07afd25f97c5691f20a117adadad435c09a6b2",
+      "status": "変更なし",
+      "title": "「RCC企業再生スキーム」に基づき策定された再生計画により債権放棄等が行われた場合の債務者側の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/050826/01.htm"
+    },
+    {
+      "file": "archive/objects/c4/c48b7208c08213fa227aa11096421c6f2aef8139a506735ab86b570b702e2770.html",
+      "sha256": "c48b7208c08213fa227aa11096421c6f2aef8139a506735ab86b570b702e2770",
+      "status": "変更なし",
+      "title": "長期傷害保険（終身保障タイプ）に関する税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/060428/01.htm"
+    },
+    {
+      "file": "archive/objects/af/af239236ff1a02a65d19cafea2ca5996cebac1ec19f64bfc4421e8ea55095ab0.html",
+      "sha256": "af239236ff1a02a65d19cafea2ca5996cebac1ec19f64bfc4421e8ea55095ab0",
+      "status": "変更なし",
+      "title": "土地区画整理事業のために支出する賦課金の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/060707/01.htm"
+    },
+    {
+      "file": "archive/objects/96/969bb4d994e6267ebebd2a749db40ffe16886da5217dd405a5137f53c7492cfd.html",
+      "sha256": "969bb4d994e6267ebebd2a749db40ffe16886da5217dd405a5137f53c7492cfd",
+      "status": "変更なし",
+      "title": "水先人等が水先人会に支払う特別会費に係る所得税及び法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/070626/index.htm"
+    },
+    {
+      "file": "archive/objects/65/65bf94347e64b0d999912b28245a53408ef95e3116aaa7026c4e3d576728c5e0.html",
+      "sha256": "65bf94347e64b0d999912b28245a53408ef95e3116aaa7026c4e3d576728c5e0",
+      "status": "変更なし",
+      "title": "PFI法に基づく刑務所の整備・運営事業契約によるPFI建設等事業費に係る法人税法及び消費税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/071219/01.htm"
+    },
+    {
+      "file": "archive/objects/2a/2af4b697a393d265c719a9c578207322c29b5763ba23986dbd11f77ff8980e8f.html",
+      "sha256": "2af4b697a393d265c719a9c578207322c29b5763ba23986dbd11f77ff8980e8f",
+      "status": "変更なし",
+      "title": "社内預金引当信託における社内預金者の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/080225/index.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb757733537b69ea3f4dbdfee8b7febe53e6261522c29e9e6e36aa1946d23d08.html",
+      "sha256": "cb757733537b69ea3f4dbdfee8b7febe53e6261522c29e9e6e36aa1946d23d08",
+      "status": "変更なし",
+      "title": "Ｊリーグの会員クラブに対して支出した広告宣伝費等の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/080256/index.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed7272126149e71cd61d0c855a362a76c14883f0395fa24fd2b5546a287c1bf6.html",
+      "sha256": "ed7272126149e71cd61d0c855a362a76c14883f0395fa24fd2b5546a287c1bf6",
+      "status": "変更なし",
+      "title": "特定認証紛争解決手続に従って策定された事業再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/080328/index.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d3153b578a5a8f27920740eb6428ca0da8ad7051a999c9805ae75f0243415b1.html",
+      "sha256": "1d3153b578a5a8f27920740eb6428ca0da8ad7051a999c9805ae75f0243415b1",
+      "status": "変更なし",
+      "title": "法人税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/08_1.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c7fa4a9776a49d53dfbac8097d159ea4c268aba2cb188c7ed6eb0e8636e9cc4.html",
+      "sha256": "4c7fa4a9776a49d53dfbac8097d159ea4c268aba2cb188c7ed6eb0e8636e9cc4",
+      "status": "変更なし",
+      "title": "三社合併における適格判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/090130/index.htm"
+    },
+    {
+      "file": "archive/objects/2c/2cc5163ad85613175a4ad708de165c73e7349c695bec803efcf2ebe5a90b1831.html",
+      "sha256": "2cc5163ad85613175a4ad708de165c73e7349c695bec803efcf2ebe5a90b1831",
+      "status": "変更なし",
+      "title": "京都メカニズムを活用したクレジットの取引に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/090219/index.htm"
+    },
+    {
+      "file": "archive/objects/08/086d4d77ddc0207113ab50bd2300b3580650f40d29804ca15a02f6da458e3d4f.html",
+      "sha256": "086d4d77ddc0207113ab50bd2300b3580650f40d29804ca15a02f6da458e3d4f",
+      "status": "変更なし",
+      "title": "グリーン・エネルギー・マークの使用料に対する税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/090303/index.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b6d39b49324d4c8a21ebd8e47ea9fcab3203a3bb1711a217e4478dcaf8c760e.html",
+      "sha256": "4b6d39b49324d4c8a21ebd8e47ea9fcab3203a3bb1711a217e4478dcaf8c760e",
+      "status": "変更なし",
+      "title": "投資法人が共同で事業を営むための合併を行う場合の適格判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/090319/index.htm"
+    },
+    {
+      "file": "archive/objects/50/505a04af8ea33b2fe8c98d232b8229c14848ad958cf1f1c9cb666bd4647d0e5b.html",
+      "sha256": "505a04af8ea33b2fe8c98d232b8229c14848ad958cf1f1c9cb666bd4647d0e5b",
+      "status": "変更なし",
+      "title": "医薬品の製造業者等がＣ型肝炎感染被害者救済法の規定に基づき納付する拠出金の法人税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/090515/index.htm"
+    },
+    {
+      "file": "archive/objects/62/62fd955f0314b4e930d16a33d376791b2a34cd2ae76270d1a25013ce790e1d4d.html",
+      "sha256": "62fd955f0314b4e930d16a33d376791b2a34cd2ae76270d1a25013ce790e1d4d",
+      "status": "変更なし",
+      "title": "特定認証紛争解決手続に従って策定された事業再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/090709/index.htm"
+    },
+    {
+      "file": "archive/objects/da/da10a50ee6140459ec9f7640fd3dd388221d986d8b34c292a0bd5198da22af6e.html",
+      "sha256": "da10a50ee6140459ec9f7640fd3dd388221d986d8b34c292a0bd5198da22af6e",
+      "status": "変更なし",
+      "title": "株式会社企業再生支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/091106/index.htm"
+    },
+    {
+      "file": "archive/objects/fd/fd533bc99e09cd565da834dbb008492bc772e9e8f76e2118a22c5dd4cf9b2366.html",
+      "sha256": "fd533bc99e09cd565da834dbb008492bc772e9e8f76e2118a22c5dd4cf9b2366",
+      "status": "変更なし",
+      "title": "中東の産油国との共同プロジェクトにおける外国法人に対する法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/091106_2/index.htm"
+    },
+    {
+      "file": "archive/objects/d5/d59457e1d5452d09bac8f71b0f8e47f4cd18de60fba67bf1d07657cea5473838.html",
+      "sha256": "d59457e1d5452d09bac8f71b0f8e47f4cd18de60fba67bf1d07657cea5473838",
+      "status": "変更なし",
+      "title": "企業再生税制適用場面においてDESが行われた場合の債権等の評価に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/100222/index.htm"
+    },
+    {
+      "file": "archive/objects/f0/f0925166f5c621fcd27528fe9f41b0eb3d2cba14aab11988c643763e64788caf.html",
+      "sha256": "f0925166f5c621fcd27528fe9f41b0eb3d2cba14aab11988c643763e64788caf",
+      "status": "変更なし",
+      "title": "国内クレジットの取引に係る法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/100326/index.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe6260413c14a69d8fb5d7f997a55469b2379f138f1722ed27273ac8fabb88ca.html",
+      "sha256": "fe6260413c14a69d8fb5d7f997a55469b2379f138f1722ed27273ac8fabb88ca",
+      "status": "変更なし",
+      "title": "株主に無償で割り当てられた上場新株予約権の行使により交付される端数金等の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/100331/index.htm"
+    },
+    {
+      "file": "archive/objects/75/759587dcb4120afb952fe78f02342a3d8d705e6d929e2cec80b77b430a6e4dad.html",
+      "sha256": "759587dcb4120afb952fe78f02342a3d8d705e6d929e2cec80b77b430a6e4dad",
+      "status": "変更なし",
+      "title": "住宅瑕疵担保責任保険法人が引受けを行う住宅瑕疵担保責任保険契約等に係る法人税法上の所得計算について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/100610/index.htm"
+    },
+    {
+      "file": "archive/objects/8d/8d04a8a0cde8d60f0ff396dbf1f385d53c5676b5218cad85000217108d0b48db.html",
+      "sha256": "8d04a8a0cde8d60f0ff396dbf1f385d53c5676b5218cad85000217108d0b48db",
+      "status": "変更なし",
+      "title": "中東の産油国との共同プロジェクトにおける外国法人に対する法人税の取扱いについて（追加照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/101124/index.htm"
+    },
+    {
+      "file": "archive/objects/36/36a3a45a9e10b4b66109440f61a8a4d640bddf486228235fc506ed28ac9c3230.html",
+      "sha256": "36a3a45a9e10b4b66109440f61a8a4d640bddf486228235fc506ed28ac9c3230",
+      "status": "変更なし",
+      "title": "口蹄疫対策特別措置法等に基づき交付される手当金等に対する肉用牛の売却による農業所得の課税の特例措置(租税特別措置法第25条)等における取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/101207/index.htm"
+    },
+    {
+      "file": "archive/objects/f6/f69e458d5774e6da7272d57f95f419a47061e5d205f210ca7ddbe7e0f75edc41.html",
+      "sha256": "f69e458d5774e6da7272d57f95f419a47061e5d205f210ca7ddbe7e0f75edc41",
+      "status": "変更なし",
+      "title": "金融機関が破綻した場合における預金保険制度による保護の対象外の預金に係る所得税及び法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/110210/index.htm"
+    },
+    {
+      "file": "archive/objects/21/21ad2d2a5a36c2fd2903cabd3332472f253aaa8006f0427d1bc050ee9b6e9f27.html",
+      "sha256": "21ad2d2a5a36c2fd2903cabd3332472f253aaa8006f0427d1bc050ee9b6e9f27",
+      "status": "変更なし",
+      "title": "カーボン・オフセットを目的とした京都メカニズムを活用したクレジットの取引に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/110324/index.htm"
+    },
+    {
+      "file": "archive/objects/59/59426b283835b5f0234722e9227de3027ee0a33aff132d3de9518193f1fb1b1d.html",
+      "sha256": "59426b283835b5f0234722e9227de3027ee0a33aff132d3de9518193f1fb1b1d",
+      "status": "変更なし",
+      "title": "特定民間再開発事業の共同化要件について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/110708/index.htm"
+    },
+    {
+      "file": "archive/objects/60/60e3fa02565f7cb265e761df03588dd31058994389592045d0091d10134d1a8c.html",
+      "sha256": "60e3fa02565f7cb265e761df03588dd31058994389592045d0091d10134d1a8c",
+      "status": "変更なし",
+      "title": "「個人債務者の私的整理に関するガイドライン」に基づき作成された弁済計画に従い債権放棄が行われた場合の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/110816/index.htm"
+    },
+    {
+      "file": "archive/objects/88/8808f4ba017dae7c8ab1dff0ede3f8159f43417ea89459b3330cfd7dd7f1ac09.html",
+      "sha256": "8808f4ba017dae7c8ab1dff0ede3f8159f43417ea89459b3330cfd7dd7f1ac09",
+      "status": "変更なし",
+      "title": "「RCC企業再生スキーム」に基づき策定された再生計画により債権放棄等が行われた場合の税務上の取扱いについて(照会)｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/110915/index.htm"
+    },
+    {
+      "file": "archive/objects/55/55c14ea2957ae7db3b84f3dad99bde5912bd1c4b8fac61eda83cf0380f0198cc.html",
+      "sha256": "55c14ea2957ae7db3b84f3dad99bde5912bd1c4b8fac61eda83cf0380f0198cc",
+      "status": "変更なし",
+      "title": "マンション管理組合が区分所有者以外の者へのマンション駐車場の使用を認めた場合の収益事業の判定について(照会)｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/120117/index.htm"
+    },
+    {
+      "file": "archive/objects/38/3853aac489119e57c88528e5c070708d966aaf97764ff5fa4dc860a5754097d4.html",
+      "sha256": "3853aac489119e57c88528e5c070708d966aaf97764ff5fa4dc860a5754097d4",
+      "status": "変更なし",
+      "title": "「中小企業再生支援協議会の支援による再生計画の策定手順（再生計画検討委員会が再生計画案の調査・報告を行う場合）」に従って策定された再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/120328/index.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe8e681cd4ab397441eccf995e57bd61d30eb58929e2874bb9ee45c351c94752.html",
+      "sha256": "fe8e681cd4ab397441eccf995e57bd61d30eb58929e2874bb9ee45c351c94752",
+      "status": "変更なし",
+      "title": "オフセット・クレジット（J-VER）の取引に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/121019/index.htm"
+    },
+    {
+      "file": "archive/objects/61/6166ae0d1dbe8a8d20dc3a32c1a13095b35015eb75f84b784151d2100c6d1f46.html",
+      "sha256": "6166ae0d1dbe8a8d20dc3a32c1a13095b35015eb75f84b784151d2100c6d1f46",
+      "status": "変更なし",
+      "title": "原子力発電所の事故により被害を受けられた方々にお支払する「財物価値の喪失又は減少等」に対する賠償金の所得税法上の取扱い等について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/121129/index.htm"
+    },
+    {
+      "file": "archive/objects/da/da63f9fcc546b49ce60add117f8bfe55e6ee38edb595f6f2aeadbc71c90c77ac.html",
+      "sha256": "da63f9fcc546b49ce60add117f8bfe55e6ee38edb595f6f2aeadbc71c90c77ac",
+      "status": "変更なし",
+      "title": "株式会社地域経済活性化支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/130618/index.htm"
+    },
+    {
+      "file": "archive/objects/1b/1bf60bfcb9df2cc7fd030729c698e75fa099d78d0b0cba5bf9753df4ffbec85b.html",
+      "sha256": "1bf60bfcb9df2cc7fd030729c698e75fa099d78d0b0cba5bf9753df4ffbec85b",
+      "status": "変更なし",
+      "title": "株式会社東日本大震災事業者再生支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/130626/index.htm"
+    },
+    {
+      "file": "archive/objects/26/26653a435448598cce3abf035259130d0e0318937f892dce381e3bf2e198f7c7.html",
+      "sha256": "26653a435448598cce3abf035259130d0e0318937f892dce381e3bf2e198f7c7",
+      "status": "変更なし",
+      "title": "バラスト水処理装置の設置に係る費用の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/140313/index.htm"
+    },
+    {
+      "file": "archive/objects/d9/d9d3d934bec25468a7484a5e244d8a1244ae6a7da0c93295ba4fad154635072a.html",
+      "sha256": "d9d3d934bec25468a7484a5e244d8a1244ae6a7da0c93295ba4fad154635072a",
+      "status": "変更なし",
+      "title": "「中小企業再生支援協議会の支援による再生計画の策定手順（再生計画検討委員会が再生計画案の調査・報告を行う場合）」に従って策定された再生計画により債務免除等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/140620/index.htm"
+    },
+    {
+      "file": "archive/objects/92/92b84a7184d0dd2c6ccb33791ec69e42a3bae557606cdd6b58e3a39df19d69cd.html",
+      "sha256": "92b84a7184d0dd2c6ccb33791ec69e42a3bae557606cdd6b58e3a39df19d69cd",
+      "status": "変更なし",
+      "title": "株式会社地域経済活性化支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/140625/index.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb1747d4e440df9063c709207b7fcbb86f55c8b20653325827328d55ed7e75ff.html",
+      "sha256": "bb1747d4e440df9063c709207b7fcbb86f55c8b20653325827328d55ed7e75ff",
+      "status": "変更なし",
+      "title": "特定調停スキームに基づき策定された再建計画により債権放棄が行われた場合の税務上の取扱いについて（照会）",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/140630/index.htm"
+    },
+    {
+      "file": "archive/objects/de/def260d8a6b75c04fdb8920d4d72de93e10ad80d7e20127a19a5d66b0f55dcd1.html",
+      "sha256": "def260d8a6b75c04fdb8920d4d72de93e10ad80d7e20127a19a5d66b0f55dcd1",
+      "status": "変更なし",
+      "title": "民活空港運営法に基づく公共施設等運営権実施契約により実施される更新投資の法人税法上の取扱いについて",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/141118/index.htm"
+    },
+    {
+      "file": "archive/objects/fb/fb41c7dfc31bf96504fac685ffa9081f48845f406ace2b1f849930bd59f62c08.html",
+      "sha256": "fb41c7dfc31bf96504fac685ffa9081f48845f406ace2b1f849930bd59f62c08",
+      "status": "変更なし",
+      "title": "中小企業再生支援全国本部の支援により「中小企業再生支援スキーム」に従って策定された再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/150330/index.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c5c03d0b722de2f188b41d0a8e11ee69a40663192ad3ae3e5d2fda320c70207.html",
+      "sha256": "6c5c03d0b722de2f188b41d0a8e11ee69a40663192ad3ae3e5d2fda320c70207",
+      "status": "変更なし",
+      "title": "「自然災害による被災者の債務整理に関するガイドライン」に基づき作成された調停条項に従い債権放棄が行われた場合の課税関係について",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/160106/index.htm"
+    },
+    {
+      "file": "archive/objects/4d/4d9ac70ba7ff8a2108baeb1cdd5f6c5708702f61e65a9557638c154abf6fff60.html",
+      "sha256": "4d9ac70ba7ff8a2108baeb1cdd5f6c5708702f61e65a9557638c154abf6fff60",
+      "status": "変更なし",
+      "title": "地域経済活性化支援機構が行う特定支援業務に基づき作成された弁済計画に従い債権放棄が行われた場合の課税関係について",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/160601_01/index.htm"
+    },
+    {
+      "file": "archive/objects/12/125e5ceba078f262485b2f6f04715c8364e77c56882afe15bb2ad95a768c18d4.html",
+      "sha256": "125e5ceba078f262485b2f6f04715c8364e77c56882afe15bb2ad95a768c18d4",
+      "status": "変更なし",
+      "title": "改定後の「中小企業再生支援スキーム」に従って策定された再生計画に基づき産業復興機構の組合財産である債権の債務者が債務免除を受けた場合の税務上の取扱いについて",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/160601_02/index.htm"
+    },
+    {
+      "file": "archive/objects/54/540a224965f85daa3c853f4ca3543b9c491897ef723fded059e030f8e04c8575.html",
+      "sha256": "540a224965f85daa3c853f4ca3543b9c491897ef723fded059e030f8e04c8575",
+      "status": "変更なし",
+      "title": "JCMクレジットの取引に係る税務上の取扱いについて",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/160701/index.htm"
+    },
+    {
+      "file": "archive/objects/73/7370253763078b618217250f1072df0817d72b024af7d7757ca625d17829ce5e.html",
+      "sha256": "7370253763078b618217250f1072df0817d72b024af7d7757ca625d17829ce5e",
+      "status": "変更なし",
+      "title": "異なる商品間でのヘッジ及びロールオーバーを伴う取引に係る法人税法第61条の6《繰延ヘッジ処理による利益額又は損失額の繰延べ》の適用について",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/160705/index.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa646a57f8472ff86fd4887d4d393ee2d3d41afda742c0f21b69971e66b6e7c0.html",
+      "sha256": "aa646a57f8472ff86fd4887d4d393ee2d3d41afda742c0f21b69971e66b6e7c0",
+      "status": "変更なし",
+      "title": "RCCが貸付債権信託を活用して金融債権者等間調整を行う企業再生において「RCC企業再生スキームⅡ」に従って策定された再生計画により金融機関等が債務免除等を行った場合の税務上の取扱いについて（照会）",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/170626/index.htm"
+    },
+    {
+      "file": "archive/objects/33/33ce9df9151669027e90d38e217d9548b6eba4217b767391061500a89465e108.html",
+      "sha256": "33ce9df9151669027e90d38e217d9548b6eba4217b767391061500a89465e108",
+      "status": "変更なし",
+      "title": "農業競争力強化支援法において債権放棄を伴う事業再編計画が認定された場合の資産評価損の計上に係る税務上の取扱いについて（照会）",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/170825/01.htm"
+    },
+    {
+      "file": "archive/objects/30/3028a249f8366cb6df8d0e009725598d0345ec921ebb5b530e99f5e0166d02c6.html",
+      "sha256": "3028a249f8366cb6df8d0e009725598d0345ec921ebb5b530e99f5e0166d02c6",
+      "status": "変更なし",
+      "title": "農業競争力強化支援法において債権放棄を伴う事業再編計画が認定された場合の資産評価損の計上に係る税務上の取扱いについて",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/170825/index.htm"
+    },
+    {
+      "file": "archive/objects/a3/a37b98f3f3281f41f56efaa90ed9e7da1fbe355f03f90ed6badb2ce13da7766f.html",
+      "sha256": "a37b98f3f3281f41f56efaa90ed9e7da1fbe355f03f90ed6badb2ce13da7766f",
+      "status": "変更なし",
+      "title": "特定調停スキーム（廃業支援型）に基づき債権放棄が行われた場合の税務上の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/1805xx/index.htm"
+    },
+    {
+      "file": "archive/objects/44/4427a55663ae8e6114a3f0b13a6da569154497b11a989d6ecbedd420a26e8d05.html",
+      "sha256": "4427a55663ae8e6114a3f0b13a6da569154497b11a989d6ecbedd420a26e8d05",
+      "status": "変更なし",
+      "title": "試験研究費税額控除制度におけるリサーチ・アドミニストレーター（URA）の人件費の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/190710/index.htm"
+    },
+    {
+      "file": "archive/objects/2a/2a1847f23e61c85c086b1bdc2c090022eb411fe82aca1bc47186bb095896a23e.html",
+      "sha256": "2a1847f23e61c85c086b1bdc2c090022eb411fe82aca1bc47186bb095896a23e",
+      "status": "変更なし",
+      "title": "緊急需給調整事業における野菜の無償提供に係る費用の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202006/index.htm"
+    },
+    {
+      "file": "archive/objects/24/24f2dfc36dabe5aae28d1cabea6ef4eff00c26eafb860e9e8de8b18cd0da3015.html",
+      "sha256": "24f2dfc36dabe5aae28d1cabea6ef4eff00c26eafb860e9e8de8b18cd0da3015",
+      "status": "変更なし",
+      "title": "金属鉱業における環境社会影響評価に要する費用の新鉱床探鉱費該当性について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202006_1/index.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9aadf55007d8b860b5731cec7104ea4d0b24d4db6c054c262773da1af89a3dd.html",
+      "sha256": "b9aadf55007d8b860b5731cec7104ea4d0b24d4db6c054c262773da1af89a3dd",
+      "status": "変更なし",
+      "title": "「自然災害による被災者の債務整理に関するガイドライン」に基づき作成された調停条項に従い債権放棄が行われた場合の課税関係について（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/202011/index.htm"
+    },
+    {
+      "file": "archive/objects/19/19e42e3f187ce686c8e6bfa51f287921f68ee27dbe55c0ff6521a2a458ae2393.html",
+      "sha256": "19e42e3f187ce686c8e6bfa51f287921f68ee27dbe55c0ff6521a2a458ae2393",
+      "status": "変更なし",
+      "title": "LIBORを参照する金融商品の金利置換に伴う税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/210225/index.htm"
+    },
+    {
+      "file": "archive/objects/c5/c51ba3d059a9c6569201daaeed35015191986423932e9242522e86aec8f7afd2.html",
+      "sha256": "c51ba3d059a9c6569201daaeed35015191986423932e9242522e86aec8f7afd2",
+      "status": "変更なし",
+      "title": "「中小企業の事業再生等に関するガイドライン（再生型私的整理手続）」に基づき策定された事業再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311/index.htm"
+    },
+    {
+      "file": "archive/objects/c8/c818253122a5fb09354b625d6b20f71fdfd0439b48f80230c0ed414f331f9963.html",
+      "sha256": "c818253122a5fb09354b625d6b20f71fdfd0439b48f80230c0ed414f331f9963",
+      "status": "変更なし",
+      "title": "「中小企業の事業再生等に関するガイドライン（廃業型私的整理手続）」に基づき策定された弁済計画により債権放棄が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220311_02/index.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4c7688367c0ec1075cdc25f7c7fbd4d667b2b481bc276dfb45ecae0a05bd78c.html",
+      "sha256": "c4c7688367c0ec1075cdc25f7c7fbd4d667b2b481bc276dfb45ecae0a05bd78c",
+      "status": "変更なし",
+      "title": "中小企業活性化協議会の「中小企業活性化協議会実施基本要領」に基づき策定された再生計画により債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/220617/index.htm"
+    },
+    {
+      "file": "archive/objects/f8/f872c0dec58cd45d0aa0a2dcbbcc86eeda11b76c489e01308dc12dd38ae2087e.html",
+      "sha256": "f872c0dec58cd45d0aa0a2dcbbcc86eeda11b76c489e01308dc12dd38ae2087e",
+      "status": "変更なし",
+      "title": "従業員に対して職場つみたてＮＩＳＡの奨励金を給付した場合の賃上げ促進税制（租税特別措置法第10条の５の４又は第42条の12の５）の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/230331/index.htm"
+    },
+    {
+      "file": "archive/objects/01/01f5efd6d5bf1439fb67e0e5f21d828fb5bf159120f327eeb22d7fcd58f4fecf.html",
+      "sha256": "01f5efd6d5bf1439fb67e0e5f21d828fb5bf159120f327eeb22d7fcd58f4fecf",
+      "status": "変更なし",
+      "title": "買戻条件の付された種類株式について買戻しが行われた場合における譲渡法人の税務上の取扱いについて（株価算定書の価額を参酌して決定された価額に基づき買戻しが行われた場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/240328/index.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c3cebbd76c97d048da88f483c76b8c65def34a1406722318e5198938c99292d.html",
+      "sha256": "9c3cebbd76c97d048da88f483c76b8c65def34a1406722318e5198938c99292d",
+      "status": "変更なし",
+      "title": "早期事業再生手続に基づく権利変更決議の効力が生じたことにより金銭債務が減免された場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/261214/index.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf5a39e9559be781bf5ee4285e3861e99632e94ab6658fd6e658095b3c2703ce.html",
+      "sha256": "cf5a39e9559be781bf5ee4285e3861e99632e94ab6658fd6e658095b3c2703ce",
+      "status": "変更なし",
+      "title": "優先配当株式を普通株式とするために支払う補償金の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/651027/01.htm"
+    },
+    {
+      "file": "archive/objects/41/41596a8ce1e3e6c91d0a694f5a6e60ea101656879bc4af409e9b3ecceebad813.html",
+      "sha256": "41596a8ce1e3e6c91d0a694f5a6e60ea101656879bc4af409e9b3ecceebad813",
+      "status": "変更なし",
+      "title": "工場等集団化計画および店舗等集団化計画にかかる税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/680420/01.htm"
+    },
+    {
+      "file": "archive/objects/77/773dbbc63d1abe7140c0bb69684c02cf19317b9c08c84c5926f81b487553c1a1.html",
+      "sha256": "773dbbc63d1abe7140c0bb69684c02cf19317b9c08c84c5926f81b487553c1a1",
+      "status": "変更なし",
+      "title": "土地区画整理組合が保留地の処分に係る余剰金を組合員に分配した場合の所得税及び法人税の課税について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/750217/01.htm"
+    },
+    {
+      "file": "archive/objects/e4/e4dd150e796b2c207ee3d4a66fec86b63a4593181011a63b53a7dd964eee78c8.html",
+      "sha256": "e4dd150e796b2c207ee3d4a66fec86b63a4593181011a63b53a7dd964eee78c8",
+      "status": "変更なし",
+      "title": "定年退職者医療保険制度に基づき負担する保険料の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/850228/01.htm"
+    },
+    {
+      "file": "archive/objects/9a/9aa8f129224ce030a8c36f499da975c3df6af614086ffb63ad56bb18241fa782.html",
+      "sha256": "9aa8f129224ce030a8c36f499da975c3df6af614086ffb63ad56bb18241fa782",
+      "status": "変更なし",
+      "title": "メキシコの電話会社テレフォノス・デ・メヒコ社株式に係るADR（米国預託証書）の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/910603/01.htm"
+    },
+    {
+      "file": "archive/objects/f1/f17bef93c7f59bf843810d011ffe0ac4b709c20079625651f05eec073afd64fd.html",
+      "sha256": "f17bef93c7f59bf843810d011ffe0ac4b709c20079625651f05eec073afd64fd",
+      "status": "変更なし",
+      "title": "損害保険代理店の役員・使用人が証券取引法第65条の2第11項に規定する特定証券業務を行った場合に支払われる対価の税務上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/981202/01.htm"
+    },
+    {
+      "file": "archive/objects/3e/3ebb070c961e141d2551564f27a1697d8bc3cf006adaa9795800c8bf75a81249.html",
+      "sha256": "3ebb070c961e141d2551564f27a1697d8bc3cf006adaa9795800c8bf75a81249",
+      "status": "変更なし",
+      "title": "排気ガス洗浄装置（スクラバー）の設置に係る費用の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hojin/h31/001/index.htm"
+    },
+    {
+      "file": "archive/objects/27/27ed720f1a7a8806af7a21dfc5a6aeb17dbecdd849c4499a937e528f01b95389.html",
+      "sha256": "27ed720f1a7a8806af7a21dfc5a6aeb17dbecdd849c4499a937e528f01b95389",
+      "status": "変更なし",
+      "title": "持分の定めのある医療法人が出資額限度法人に移行した場合等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hyoka/040616/02.htm"
+    },
+    {
+      "file": "archive/objects/52/52d0db15da0f5d76840164725b3ecdc5c70dbff3925314355095158907e7828a.html",
+      "sha256": "52d0db15da0f5d76840164725b3ecdc5c70dbff3925314355095158907e7828a",
+      "status": "変更なし",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における相続税の財産評価及び所得税の経済的利益に係る課税等の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hyoka/050707/01.htm"
+    },
+    {
+      "file": "archive/objects/07/07e7e9ebcb9c5d60d63b3be234394f2e74eb899575abbc2fc7f71088a0e32ad9.html",
+      "sha256": "07e7e9ebcb9c5d60d63b3be234394f2e74eb899575abbc2fc7f71088a0e32ad9",
+      "status": "変更なし",
+      "title": "相続等により取得した種類株式の評価について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hyoka/070226/index.htm"
+    },
+    {
+      "file": "archive/objects/29/2946eb2f61bee07c8ccb60dadc3cfe46d69f2a3d197392f3ed0ee7dae676d051.html",
+      "sha256": "2946eb2f61bee07c8ccb60dadc3cfe46d69f2a3d197392f3ed0ee7dae676d051",
+      "status": "変更なし",
+      "title": "財産の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hyoka/07_1.htm"
+    },
+    {
+      "file": "archive/objects/72/72c0fe05af31867bef422163b644c4fe087786ff79fbc8e21f2f71ed069a0183.html",
+      "sha256": "72c0fe05af31867bef422163b644c4fe087786ff79fbc8e21f2f71ed069a0183",
+      "status": "変更なし",
+      "title": "金融機関が破綻した場合における預金に係る相続税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/hyoka/110225/index.htm"
+    },
+    {
+      "file": "archive/objects/bb/bbca853ab13fa5f4e66c5ebca93ce5d08b42248a48bc386fbdd05477942c33d1.html",
+      "sha256": "bbca853ab13fa5f4e66c5ebca93ce5d08b42248a48bc386fbdd05477942c33d1",
+      "status": "変更なし",
+      "title": "ソニー株式会社が発行する子会社連動株式に係る所得税及び法人税の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/010521/01.htm"
+    },
+    {
+      "file": "archive/objects/1f/1f4d62efdd8957ee2f6318513591e8153f40eeebb9ea992520c247f2d89aca24.html",
+      "sha256": "1f4d62efdd8957ee2f6318513591e8153f40eeebb9ea992520c247f2d89aca24",
+      "status": "変更なし",
+      "title": "大同生命保険相互会社が株式会社へ組織変更した場合の税務上の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/010711/01.htm"
+    },
+    {
+      "file": "archive/objects/37/3754f32b86f08801061e2578a1d8ba6db587f5ecd435e268cd1c8f072d9b5acd.html",
+      "sha256": "3754f32b86f08801061e2578a1d8ba6db587f5ecd435e268cd1c8f072d9b5acd",
+      "status": "変更なし",
+      "title": "市街地再開発事業による施設建築物及びその敷地を民事信託により信託した場合の税務上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/011115/01.htm"
+    },
+    {
+      "file": "archive/objects/84/84a5c9afa9a188f2091674ebbba716fa433229cc40df197408a145246fa54c78.html",
+      "sha256": "84a5c9afa9a188f2091674ebbba716fa433229cc40df197408a145246fa54c78",
+      "status": "変更なし",
+      "title": "持分の定めのある医療法人が出資額限度法人に移行した場合等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/040616/02.htm"
+    },
+    {
+      "file": "archive/objects/6a/6ae265c3d6863a2fc5eba0ce6f9a6422b921df3ba64e7c2068345a280bea6cb9.html",
+      "sha256": "6ae265c3d6863a2fc5eba0ce6f9a6422b921df3ba64e7c2068345a280bea6cb9",
+      "status": "変更なし",
+      "title": "投資事業有限責任組合及び民法上の任意組合を通じた株式等への投資に係る所得税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/040618/01.htm"
+    },
+    {
+      "file": "archive/objects/b2/b297a7e0369b634da32f0144bb8e225d1826171b528644ba5284db40d416fba3.html",
+      "sha256": "b297a7e0369b634da32f0144bb8e225d1826171b528644ba5284db40d416fba3",
+      "status": "変更なし",
+      "title": "譲渡・山林所得｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/04_1.htm"
+    },
+    {
+      "file": "archive/objects/85/85037e1f100df8c89aefc129ce4c2ede6b775485bc2b11725824b8eb838cb387.html",
+      "sha256": "85037e1f100df8c89aefc129ce4c2ede6b775485bc2b11725824b8eb838cb387",
+      "status": "変更なし",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/050107/01.htm"
+    },
+    {
+      "file": "archive/objects/1f/1f3379c888f09810a06750eeef52ce45e6c8dffadd5e663539fe401229a8924a.html",
+      "sha256": "1f3379c888f09810a06750eeef52ce45e6c8dffadd5e663539fe401229a8924a",
+      "status": "変更なし",
+      "title": "商品取引員の破綻に伴い委託者が預託していた充用有価証券が換価処分され債権の払渡しが行われた場合等の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/050210/01.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2c26eea4153f9e338d8c25fa0fd4847dfdfc1f2d8c0c5f4fc20700253a4980d.html",
+      "sha256": "a2c26eea4153f9e338d8c25fa0fd4847dfdfc1f2d8c0c5f4fc20700253a4980d",
+      "status": "変更なし",
+      "title": "土地区画整理事業のために支出する賦課金の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/060707/01.htm"
+    },
+    {
+      "file": "archive/objects/a3/a33d1134a415fc5654b826bf2349e92ddc261012d37806a573b0f35c69b7973f.html",
+      "sha256": "a33d1134a415fc5654b826bf2349e92ddc261012d37806a573b0f35c69b7973f",
+      "status": "変更なし",
+      "title": "株式会社企業再生支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/091106/index.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2b2ddbd878c551020a93329ccba3cc311573e155a222669baa1b774d96e1793.html",
+      "sha256": "e2b2ddbd878c551020a93329ccba3cc311573e155a222669baa1b774d96e1793",
+      "status": "変更なし",
+      "title": "株主に無償で割り当てられた上場新株予約権の行使により交付される端数金等の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/100331/index.htm"
+    },
+    {
+      "file": "archive/objects/98/9852d545941e460dc3868ab9c2541dbd4aa470de2b0868e37cd16432449f3e88.html",
+      "sha256": "9852d545941e460dc3868ab9c2541dbd4aa470de2b0868e37cd16432449f3e88",
+      "status": "変更なし",
+      "title": "特定民間再開発事業の共同化要件について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/110708/index.htm"
+    },
+    {
+      "file": "archive/objects/90/90595cc934f8acf3203af88ff6cd27cf2d3b1f9a166ddad60af41dd7dbeaa43e.html",
+      "sha256": "90595cc934f8acf3203af88ff6cd27cf2d3b1f9a166ddad60af41dd7dbeaa43e",
+      "status": "変更なし",
+      "title": "投資信託振替制度に移行していない無記名の公募株式投資信託の受益証券の収益の分配に係る配当等に対する源泉徴収等の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/111207/index.htm"
+    },
+    {
+      "file": "archive/objects/e5/e5ead1152d01a5eecb3ab63509d6bd224431a02c45ffd6af76ea0dc9b4e57548.html",
+      "sha256": "e5ead1152d01a5eecb3ab63509d6bd224431a02c45ffd6af76ea0dc9b4e57548",
+      "status": "変更なし",
+      "title": "株式会社地域経済活性化支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/130618/index.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d103499ad38b1fcff702d05cfcdf5c9ba86d21c230e03768c40d7d73f8b73b9.html",
+      "sha256": "1d103499ad38b1fcff702d05cfcdf5c9ba86d21c230e03768c40d7d73f8b73b9",
+      "status": "変更なし",
+      "title": "株式会社東日本大震災事業者再生支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/130626/index.htm"
+    },
+    {
+      "file": "archive/objects/7f/7fb272b6889369e085ab37c7277558f48cec1afe888b88d7859f79815c1aca87.html",
+      "sha256": "7fb272b6889369e085ab37c7277558f48cec1afe888b88d7859f79815c1aca87",
+      "status": "変更なし",
+      "title": "米国の永住権の放棄により所有する有価証券について譲渡があったものとみなされて外国所得税を課された場合の有価証券の取得費について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/220318/index.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a7718fd149d1a1eaee6dd9adaf1b04dd20cf2c37bdb9d852605c7b1820d92b6.html",
+      "sha256": "6a7718fd149d1a1eaee6dd9adaf1b04dd20cf2c37bdb9d852605c7b1820d92b6",
+      "status": "変更なし",
+      "title": "メキシコの電話会社テレフォノス・デ・メヒコ社株式に係るADR（米国預託証書）の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/joto-sanrin/910603/01.htm"
+    },
+    {
+      "file": "archive/objects/27/272a51f42770072e0ebe0b899692e0d8e68e146738258c080a8cebff66780e06.html",
+      "sha256": "272a51f42770072e0ebe0b899692e0d8e68e146738258c080a8cebff66780e06",
+      "status": "変更なし",
+      "title": "市街地再開発事業による施設建築物及びその敷地を民事信託により信託した場合の税務上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/011115/01.htm"
+    },
+    {
+      "file": "archive/objects/48/48fa2402008fc74cfabea5a389c1824553026f4cfa39d070bf7872f37dbcc266.html",
+      "sha256": "48fa2402008fc74cfabea5a389c1824553026f4cfa39d070bf7872f37dbcc266",
+      "status": "変更なし",
+      "title": "建設業法改正後の経営状況分析業務の手数料に係る消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/041208/01.htm"
+    },
+    {
+      "file": "archive/objects/9b/9bd2de66d5d1a50e63b59e4070be2a774ed62901aa9a6235da096b396bb592b2.html",
+      "sha256": "9bd2de66d5d1a50e63b59e4070be2a774ed62901aa9a6235da096b396bb592b2",
+      "status": "変更なし",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/050107/01.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec28858fadf941a137b5b338f5ba94b4fbf47d9ba93ffbabc200d1eb3b81d329.html",
+      "sha256": "ec28858fadf941a137b5b338f5ba94b4fbf47d9ba93ffbabc200d1eb3b81d329",
+      "status": "変更なし",
+      "title": "水道法改正後の簡易専用水道検査業務の手数料に係る消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/050120/01.htm"
+    },
+    {
+      "file": "archive/objects/46/4627649cfc0391c32c27380ac3f884f4925d14fb76e72eb950dc155a057527c8.html",
+      "sha256": "4627649cfc0391c32c27380ac3f884f4925d14fb76e72eb950dc155a057527c8",
+      "status": "変更なし",
+      "title": "農業協同組合等が行う共済事業に係る事業実施方式の変更に伴う共済掛金等の消費税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/050401/01.htm"
+    },
+    {
+      "file": "archive/objects/6c/6cc14c10e77eb6d6aa152e0b3dd61cfc8bfef02b2a450e63d9fe85f43a994996.html",
+      "sha256": "6cc14c10e77eb6d6aa152e0b3dd61cfc8bfef02b2a450e63d9fe85f43a994996",
+      "status": "変更なし",
+      "title": "国際線から徴収する公共用飛行場の保安料に係る消費税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/050908/01.htm"
+    },
+    {
+      "file": "archive/objects/24/249d491178621ac7f540a07dc1721716348bdee20e81d643f5809b09738b55b7.html",
+      "sha256": "249d491178621ac7f540a07dc1721716348bdee20e81d643f5809b09738b55b7",
+      "status": "変更なし",
+      "title": "PFI法に基づく刑務所の整備・運営事業契約によるPFI建設等事業費に係る法人税法及び消費税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/071219/01.htm"
+    },
+    {
+      "file": "archive/objects/5d/5d0fc95fde34127695df47a57b28b8e9989aadb3301988786fad4264475b75be.html",
+      "sha256": "5d0fc95fde34127695df47a57b28b8e9989aadb3301988786fad4264475b75be",
+      "status": "変更なし",
+      "title": "京都メカニズムを活用したクレジットの取引に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/090219/index.htm"
+    },
+    {
+      "file": "archive/objects/31/3168e1056e1707d41bb4b758dd7b777ab3fbdf89458c73058f0f9f3cd66de601.html",
+      "sha256": "3168e1056e1707d41bb4b758dd7b777ab3fbdf89458c73058f0f9f3cd66de601",
+      "status": "変更なし",
+      "title": "グリーン・エネルギー・マークの使用料に対する税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/090303/index.htm"
+    },
+    {
+      "file": "archive/objects/d8/d83b73b0c8f5a502b9c84a22f64a25d5a4dc49a9cc8e6ec30447a1b8a0213335.html",
+      "sha256": "d83b73b0c8f5a502b9c84a22f64a25d5a4dc49a9cc8e6ec30447a1b8a0213335",
+      "status": "変更なし",
+      "title": "教員免許更新のための講習に係る受講料の消費税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/090327/index.htm"
+    },
+    {
+      "file": "archive/objects/89/896670921f20d82e1e515cfcd1e5f284589aaaafa3bb80ce312a374aeb9c11a1.html",
+      "sha256": "896670921f20d82e1e515cfcd1e5f284589aaaafa3bb80ce312a374aeb9c11a1",
+      "status": "変更なし",
+      "title": "消費税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/09_1.htm"
+    },
+    {
+      "file": "archive/objects/b2/b2295c7e6de9bf12a25f24c836d76dda915e40da220760f8f57b06d79baec17d.html",
+      "sha256": "b2295c7e6de9bf12a25f24c836d76dda915e40da220760f8f57b06d79baec17d",
+      "status": "変更なし",
+      "title": "カーボン・オフセットを目的とした京都メカニズムを活用したクレジットの取引に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/110324/index.htm"
+    },
+    {
+      "file": "archive/objects/d6/d6cf179a9def8b13e8a7c0479cf4d44608d1b0c7a07ee1cb8397bcd052854ef4.html",
+      "sha256": "d6cf179a9def8b13e8a7c0479cf4d44608d1b0c7a07ee1cb8397bcd052854ef4",
+      "status": "変更なし",
+      "title": "公文書管理法に規定する特定歴史公文書等の写しの交付に係る手数料に関する消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/110415/index.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a84d2569ea41834f7562f93558c2fffb0c28cb9cba3fc621ca32d5cb0d693ff.html",
+      "sha256": "3a84d2569ea41834f7562f93558c2fffb0c28cb9cba3fc621ca32d5cb0d693ff",
+      "status": "変更なし",
+      "title": "オフセット・クレジット（J-VER）の取引に係る税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/121019/index.htm"
+    },
+    {
+      "file": "archive/objects/44/44e1f60fdc75bd1568cf3c5ffc7316b529ad6dc75095d340852a83188af1d876.html",
+      "sha256": "44e1f60fdc75bd1568cf3c5ffc7316b529ad6dc75095d340852a83188af1d876",
+      "status": "変更なし",
+      "title": "計量法関係法令改正後の器差検定を中心とした指定検定機関が行う特定計量器の検定に係る手数料の消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/181213/index.htm"
+    },
+    {
+      "file": "archive/objects/8a/8a743b1f12d3f17fe81b987f06a68fddb7f8ea43cc7444e82ede7e361d834be5.html",
+      "sha256": "8a743b1f12d3f17fe81b987f06a68fddb7f8ea43cc7444e82ede7e361d834be5",
+      "status": "変更なし",
+      "title": "がん登録等の推進に関する法律第41条第１項に規定する手数料に係る消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/190709/index.htm"
+    },
+    {
+      "file": "archive/objects/7d/7d370afee8b8dcbba7597e949e204f60ecf31ed52e7b9c55bd1a49f865f3a217.html",
+      "sha256": "7d370afee8b8dcbba7597e949e204f60ecf31ed52e7b9c55bd1a49f865f3a217",
+      "status": "変更なし",
+      "title": "道路交通法の規定に基づき都道府県公安委員会の指定を受けた法人等が認定を受けて行う運転免許証の更新時等の教育及び検査の手数料に係る消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/220309/index.htm"
+    },
+    {
+      "file": "archive/objects/fa/fa4855b13cd96aac90e9043e06dcfd794a35fe6ef7acce5ad64c65fb0667be82.html",
+      "sha256": "fa4855b13cd96aac90e9043e06dcfd794a35fe6ef7acce5ad64c65fb0667be82",
+      "status": "変更なし",
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律第56条の49に規定する匿名感染症関連情報の提供に係る手数料に関する消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/240331/index.htm"
+    },
+    {
+      "file": "archive/objects/1e/1ec5046ea30ea19d87f6ab65d17719634e75309e88a7f0d22528779b0fa54025.html",
+      "sha256": "1ec5046ea30ea19d87f6ab65d17719634e75309e88a7f0d22528779b0fa54025",
+      "status": "変更なし",
+      "title": "官報の発行に関する法律に基づき国から委託を受けた受託者が行う書面等による提供等に係る手数料に関する消費税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shohi/250124/index.htm"
+    },
+    {
+      "file": "archive/objects/74/74d36f44151f4e7a3efacfd8cde8bca39551d99525b11da9a208f77914a3e4d6.html",
+      "sha256": "74d36f44151f4e7a3efacfd8cde8bca39551d99525b11da9a208f77914a3e4d6",
+      "status": "変更なし",
+      "title": "ソニー株式会社が発行する子会社連動株式に係る所得税及び法人税の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/010521/01.htm"
+    },
+    {
+      "file": "archive/objects/37/374a1d30fe48716eacd5234de0dac5888aa94c8388631f862543688a422e727a.html",
+      "sha256": "374a1d30fe48716eacd5234de0dac5888aa94c8388631f862543688a422e727a",
+      "status": "変更なし",
+      "title": "大同生命保険相互会社が株式会社へ組織変更した場合の税務上の取扱いについて（通知）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/010711/01.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6bc9b1b18709af705bb66b37df4910578b8d3ce0e8e9e9e4ee7dfcf6c5f054f.html",
+      "sha256": "c6bc9b1b18709af705bb66b37df4910578b8d3ce0e8e9e9e4ee7dfcf6c5f054f",
+      "status": "変更なし",
+      "title": "市街地再開発事業による施設建築物及びその敷地を民事信託により信託した場合の税務上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/011115/01.htm"
+    },
+    {
+      "file": "archive/objects/f7/f77a87434f309aa729c0a8873ae021d31cb9c73b3ca527925b6539a1c97c634d.html",
+      "sha256": "f77a87434f309aa729c0a8873ae021d31cb9c73b3ca527925b6539a1c97c634d",
+      "status": "変更なし",
+      "title": "郵便振替票の払込金受領証を寄付金控除等の証明書の代替として取扱うことについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/011126/01.htm"
+    },
+    {
+      "file": "archive/objects/db/db1f9c472fc4fa62a1a05dcff18ca2524c7fc11a3982f24bb2895180b8dbe232.html",
+      "sha256": "db1f9c472fc4fa62a1a05dcff18ca2524c7fc11a3982f24bb2895180b8dbe232",
+      "status": "変更なし",
+      "title": "所得税｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/02_1.htm"
+    },
+    {
+      "file": "archive/objects/63/63a38429cadf2c28c4fafe5be9ddf0920397fd8aa87c937e0149ca0a9910615f.html",
+      "sha256": "63a38429cadf2c28c4fafe5be9ddf0920397fd8aa87c937e0149ca0a9910615f",
+      "status": "変更なし",
+      "title": "医薬品の製造業者等が独立行政法人医薬品医療機器総合機構法の規定に基づき拠出する拠出金の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/040616-2/01.htm"
+    },
+    {
+      "file": "archive/objects/43/43a47a84e03d4ecc85927d99054cdb740a0c3a4976808e55f70bdd7af308d016.html",
+      "sha256": "43a47a84e03d4ecc85927d99054cdb740a0c3a4976808e55f70bdd7af308d016",
+      "status": "変更なし",
+      "title": "持分の定めのある医療法人が出資額限度法人に移行した場合等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/040616/02.htm"
+    },
+    {
+      "file": "archive/objects/c1/c13111928e3301ca74acdb5902ff3a3aae52612725e79ed5266a86ec39f4db40.html",
+      "sha256": "c13111928e3301ca74acdb5902ff3a3aae52612725e79ed5266a86ec39f4db40",
+      "status": "変更なし",
+      "title": "投資事業有限責任組合及び民法上の任意組合を通じた株式等への投資に係る所得税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/040618/01.htm"
+    },
+    {
+      "file": "archive/objects/a3/a3de4cf93625fcb9f8438b41a61d5b309e31ed5c12c3e343e628bb0577905042.html",
+      "sha256": "a3de4cf93625fcb9f8438b41a61d5b309e31ed5c12c3e343e628bb0577905042",
+      "status": "変更なし",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/050107/01.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f8e313c1f5f6c29613ac7f7b949d4e655f54aded13b86517abc734e63252caf.html",
+      "sha256": "3f8e313c1f5f6c29613ac7f7b949d4e655f54aded13b86517abc734e63252caf",
+      "status": "変更なし",
+      "title": "商品取引員の破綻に伴い委託者が預託していた充用有価証券が換価処分され債権の払渡しが行われた場合等の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/050210/01.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f9d91331fea86e22ebe826a2152f2624a0c1faf65a7c3608b344390b8f3c74a.html",
+      "sha256": "0f9d91331fea86e22ebe826a2152f2624a0c1faf65a7c3608b344390b8f3c74a",
+      "status": "変更なし",
+      "title": "出資持分の定めのある社団医療法人が特別医療法人に移行する場合の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/050427/01.htm"
+    },
+    {
+      "file": "archive/objects/4e/4e2ca986b5dae91bd5bf1b9dc6a2dae76cc47435903c713c155cd979e1948fd6.html",
+      "sha256": "4e2ca986b5dae91bd5bf1b9dc6a2dae76cc47435903c713c155cd979e1948fd6",
+      "status": "変更なし",
+      "title": "2005年日本国際博覧会（愛・地球博）に係る費用の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/050707/01-2.htm"
+    },
+    {
+      "file": "archive/objects/d8/d864a5b5f9dc291e44665d546c3f84eda8baac077ecd7dbf6a128048f2a4133d.html",
+      "sha256": "d864a5b5f9dc291e44665d546c3f84eda8baac077ecd7dbf6a128048f2a4133d",
+      "status": "変更なし",
+      "title": "定期借地権の賃料の一部又は全部を前払いとして一括して授受した場合における相続税の財産評価及び所得税の経済的利益に係る課税等の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/050707/01.htm"
+    },
+    {
+      "file": "archive/objects/36/366e6c165c331e3ea0c9185a9acd0445c3e69445dfb74a24266f9401ff56af21.html",
+      "sha256": "366e6c165c331e3ea0c9185a9acd0445c3e69445dfb74a24266f9401ff56af21",
+      "status": "変更なし",
+      "title": "土地区画整理事業のために支出する賦課金の課税上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/060707/01.htm"
+    },
+    {
+      "file": "archive/objects/1e/1eec78ef6e1ff98fd5c5b3df5869eca4fd839b43f42c6386fa48b1b54c286f85.html",
+      "sha256": "1eec78ef6e1ff98fd5c5b3df5869eca4fd839b43f42c6386fa48b1b54c286f85",
+      "status": "変更なし",
+      "title": "造成宅地の災害防止工事のための支出の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/061208/index.htm"
+    },
+    {
+      "file": "archive/objects/5a/5a44c32ea6d63f37beb990e62e044743fa47fef33d002f0c12500737b23915b2.html",
+      "sha256": "5a44c32ea6d63f37beb990e62e044743fa47fef33d002f0c12500737b23915b2",
+      "status": "変更なし",
+      "title": "地震保険料控除制度の経過措置の適用関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/061227/index.htm"
+    },
+    {
+      "file": "archive/objects/3c/3c580787efa305b481ac90ebe432a56074f558d21bdb437aa4deed7984468a02.html",
+      "sha256": "3c580787efa305b481ac90ebe432a56074f558d21bdb437aa4deed7984468a02",
+      "status": "変更なし",
+      "title": "水先人等が水先人会に支払う特別会費に係る所得税及び法人税の取扱いについて（照会）｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/070626/another.htm"
+    },
+    {
+      "file": "archive/objects/83/83147202da8bc50f5aff1fb780e8744d4f35c413fa852a8685b0d87310c6b555.html",
+      "sha256": "83147202da8bc50f5aff1fb780e8744d4f35c413fa852a8685b0d87310c6b555",
+      "status": "変更なし",
+      "title": "水先人等が水先人会に支払う特別会費に係る所得税及び法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/070626/index.htm"
+    },
+    {
+      "file": "archive/objects/d5/d563cb3b1f75f10f5f692d86e55c8f8fa30ed3bca931a1c1c08b76e24cfe4ad6.html",
+      "sha256": "d563cb3b1f75f10f5f692d86e55c8f8fa30ed3bca931a1c1c08b76e24cfe4ad6",
+      "status": "変更なし",
+      "title": "自転車競技会の組織統合に伴う退職金の打切支給について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/071002/index.htm"
+    },
+    {
+      "file": "archive/objects/04/0486f5ea329303bb29db8b0130d507cba3ddde018d6b0a258f7c9b834a678ffd.html",
+      "sha256": "0486f5ea329303bb29db8b0130d507cba3ddde018d6b0a258f7c9b834a678ffd",
+      "status": "変更なし",
+      "title": "社内預金引当信託における社内預金者の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/080225/index.htm"
+    },
+    {
+      "file": "archive/objects/49/498232a566df20cf29f6883e9630f8ebf885bfc03bf8d2b3f23f0ba15de20525.html",
+      "sha256": "498232a566df20cf29f6883e9630f8ebf885bfc03bf8d2b3f23f0ba15de20525",
+      "status": "変更なし",
+      "title": "モーターボート競走会の組織統合に伴う退職金の打切支給について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/080229/index.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f523c1a53d4732097c7f9556736c93b3f8d41659d2360451539e5ae1a031bbe.html",
+      "sha256": "3f523c1a53d4732097c7f9556736c93b3f8d41659d2360451539e5ae1a031bbe",
+      "status": "変更なし",
+      "title": "特定健康診査及び特定保健指導に係る自己負担額の医療費控除の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/080501/index.htm"
+    },
+    {
+      "file": "archive/objects/14/14a2bc35c0e586ca9bb07fff7fea8324fb5f93f24479de153803b7ae5aa0aeba.html",
+      "sha256": "14a2bc35c0e586ca9bb07fff7fea8324fb5f93f24479de153803b7ae5aa0aeba",
+      "status": "変更なし",
+      "title": "裁判員等に支給される旅費、日当及び宿泊料に対する所得税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/081101/index.htm"
+    },
+    {
+      "file": "archive/objects/00/0050c0c51feac6b846465633379c91b42565cc73643398b7df2f3fd67784630f.html",
+      "sha256": "0050c0c51feac6b846465633379c91b42565cc73643398b7df2f3fd67784630f",
+      "status": "変更なし",
+      "title": "産科医療補償制度に基づき支払われる補償金の所得税法上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/081102/index.htm"
+    },
+    {
+      "file": "archive/objects/89/89b6c541c162125111184bdc712c246f42cfc29b910eac4f56c3fca30c8ad377.html",
+      "sha256": "89b6c541c162125111184bdc712c246f42cfc29b910eac4f56c3fca30c8ad377",
+      "status": "変更なし",
+      "title": "株式会社企業再生支援機構が買取決定等を行った債権の債務者に係る事業再生計画に基づき債権放棄等が行われた場合の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/091106/index.htm"
+    },
+    {
+      "file": "archive/objects/ff/ff2df3b5132ebef19ee10b268a848e2e3ece6f7b8fc25819a187edeb5a775c10.html",
+      "sha256": "ff2df3b5132ebef19ee10b268a848e2e3ece6f7b8fc25819a187edeb5a775c10",
+      "status": "変更なし",
+      "title": "消費生活相談員養成事業（法人募集型）に参加する研修員に支給される日当の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/091224/index.htm"
+    },
+    {
+      "file": "archive/objects/14/14bb739e4ceee1d0b0ba7e2d1e61407e1b21300c6674f9c1354c98587e030092.html",
+      "sha256": "14bb739e4ceee1d0b0ba7e2d1e61407e1b21300c6674f9c1354c98587e030092",
+      "status": "変更なし",
+      "title": "緊急人材育成支援事業による職業訓練等を受講する者に支給される訓練・生活支援給付金等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/100205/index.htm"
+    },
+    {
+      "file": "archive/objects/64/64d303dd94696b66c8b041a0f45591ee13887fc1675708d5c5027c9587c0e77c.html",
+      "sha256": "64d303dd94696b66c8b041a0f45591ee13887fc1675708d5c5027c9587c0e77c",
+      "status": "変更なし",
+      "title": "株主に無償で割り当てられた上場新株予約権の行使により交付される端数金等の税務上の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/100331/index.htm"
+    },
+    {
+      "file": "archive/objects/38/3818e68d1a20247a71ed4f7ec984646aa02332dbb043fb363ff5da882bb77fc4.html",
+      "sha256": "3818e68d1a20247a71ed4f7ec984646aa02332dbb043fb363ff5da882bb77fc4",
+      "status": "変更なし",
+      "title": "「水俣病被害者の救済及び水俣病問題の解決に関する特別措置法」の救済措置の方針により対象者が支給を受ける一時金等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/100427/index.htm"
+    },
+    {
+      "file": "archive/objects/25/25deae37bbbd30ffe82737afaf72c380feff666b2707c043be9b4ac49ec3ffc7.html",
+      "sha256": "25deae37bbbd30ffe82737afaf72c380feff666b2707c043be9b4ac49ec3ffc7",
+      "status": "変更なし",
+      "title": "口蹄疫対策特別措置法等に基づき交付される手当金等に対する肉用牛の売却による農業所得の課税の特例措置(租税特別措置法第25条)等における取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/101207/index.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee0e8f483c442d69cc6e8bc6c0b3031f8eee6f0ab70f69d89b72185df61198a5.html",
+      "sha256": "ee0e8f483c442d69cc6e8bc6c0b3031f8eee6f0ab70f69d89b72185df61198a5",
+      "status": "変更なし",
+      "title": "金融機関が破綻した場合における預金保険制度による保護の対象外の預金に係る所得税及び法人税の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/110210/index.htm"
+    },
+    {
+      "file": "archive/objects/68/685dda8db717877957820a3573156993b971074cf481710532f551528dd92313.html",
+      "sha256": "685dda8db717877957820a3573156993b971074cf481710532f551528dd92313",
+      "status": "変更なし",
+      "title": "非血縁者間末梢血幹細胞移植のあっせんに係る財団法人骨髄移植推進財団に支払われる患者負担金の医療費控除の取扱いについて｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/110221/index.htm"
+    },
+    {
+      "file": "archive/objects/44/44d749cbb60d9e6a4758f90594b7e5c7cd4779778ca65728f93f124994f7bc8e.html",
+      "sha256": "44d749cbb60d9e6a4758f90594b7e5c7cd4779778ca65728f93f124994f7bc8e",
+      "status": "変更なし",
+      "title": "集団予防接種等に起因するB型肝炎訴訟における「基本合意」により和解対象者が支払を受ける和解金等の課税関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/bunshokaito/shotoku/110704/index.htm"
+    }
+  ],
+  "total": 16929
+}
