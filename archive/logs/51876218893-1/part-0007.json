@@ -1,0 +1,1413 @@
+{
+  "pending": 15539,
+  "results": [
+    {
+      "file": "archive/objects/af/af34391011fd8985fc42dc9025edffeca5bc12c6a087404ddd68fca2e4659321.html",
+      "sha256": "af34391011fd8985fc42dc9025edffeca5bc12c6a087404ddd68fca2e4659321",
+      "status": "変更なし",
+      "title": "いわゆる「三角合併」において、三角合併後に合併法人の親法人を被合併法人とする適格合併を行うことが見込まれている場合の対価要件の判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/48.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3743bdeb108f59b285d8479f318ea3251f26b6eca88ed8807eb6db25734c504.html",
+      "sha256": "d3743bdeb108f59b285d8479f318ea3251f26b6eca88ed8807eb6db25734c504",
+      "status": "変更なし",
+      "title": "株式交換後に株式交換完全親法人を被合併法人とし、株式交換完全子法人を合併法人とする適格合併を行うことが見込まれている場合の同一の者による支配関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/49.htm"
+    },
+    {
+      "file": "archive/objects/e7/e71fa66f1891e611bdd69d060943ab3f76e7627b5e8635a297759c1ae4b58df4.html",
+      "sha256": "e71fa66f1891e611bdd69d060943ab3f76e7627b5e8635a297759c1ae4b58df4",
+      "status": "変更なし",
+      "title": "株式売渡請求を行う法人との間に完全支配関係がある者から対象法人の株式を取得しなかった場合の株式交換等該当性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/50.htm"
+    },
+    {
+      "file": "archive/objects/e6/e6dede24352565562dec25ee2f0293d0c86efaaf2532bc84ebad9fcf19a119ce.html",
+      "sha256": "e6dede24352565562dec25ee2f0293d0c86efaaf2532bc84ebad9fcf19a119ce",
+      "status": "変更なし",
+      "title": "被合併法人が債務超過の場合の対価省略型の非適格合併における資産調整勘定の金額及び差額負債調整勘定の金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/51.htm"
+    },
+    {
+      "file": "archive/objects/ae/ae00d3b2aa903a4cd05b65cbc07905c2d49e20f3e0006afc117bb2edb4b1fb4c.html",
+      "sha256": "ae00d3b2aa903a4cd05b65cbc07905c2d49e20f3e0006afc117bb2edb4b1fb4c",
+      "status": "変更なし",
+      "title": "スクイーズアウトを目的とした株式併合に反対する株主から株式買取請求があった場合の「完全支配関係を有することとなった日」について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/52.htm"
+    },
+    {
+      "file": "archive/objects/97/977c9d83b7267dee530a61bf2954bbc82e95b4521c19fc4210288740900dceae.html",
+      "sha256": "977c9d83b7267dee530a61bf2954bbc82e95b4521c19fc4210288740900dceae",
+      "status": "変更なし",
+      "title": "一定の資産評定が行われる対価省略型の非適格分割（分社型分割）が行われた場合の調整勘定の金額及び資本金等の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/53.htm"
+    },
+    {
+      "file": "archive/objects/5b/5be98b0ab631e45aae1cfd9d88251a1b9349cf2d1f49e250d2af6b46f3248535.html",
+      "sha256": "5be98b0ab631e45aae1cfd9d88251a1b9349cf2d1f49e250d2af6b46f3248535",
+      "status": "変更なし",
+      "title": "合併後に合併法人の株式が親族に譲渡される場合の同一の者による完全支配関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/54.htm"
+    },
+    {
+      "file": "archive/objects/4d/4dad36cdb692632bddb7a6b2e4f6a2afe86a4b0c219eb0114e4b80beebb0b43b.html",
+      "sha256": "4dad36cdb692632bddb7a6b2e4f6a2afe86a4b0c219eb0114e4b80beebb0b43b",
+      "status": "変更なし",
+      "title": "簿価純資産超過額がある場合の特定資産譲渡等損失額から控除することができる金額等（法令123の９①二）について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/55.htm"
+    },
+    {
+      "file": "archive/objects/ea/eaa072538da16123e7c565cc0fe805511196711c614fa1ddc9f12e84f36de948.html",
+      "sha256": "eaa072538da16123e7c565cc0fe805511196711c614fa1ddc9f12e84f36de948",
+      "status": "変更なし",
+      "title": "合併法人の売上先が被合併法人のみであった場合の事業関連性について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/56.htm"
+    },
+    {
+      "file": "archive/objects/ae/ae067aec7fde967109f2b8327c37c2d2bcc4dab9f253a7e232c5a19f46a13bd0.html",
+      "sha256": "ae067aec7fde967109f2b8327c37c2d2bcc4dab9f253a7e232c5a19f46a13bd0",
+      "status": "変更なし",
+      "title": "合併法人と被合併法人の特定役員を兼務している場合の特定役員引継要件について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/58.htm"
+    },
+    {
+      "file": "archive/objects/93/93b784f43c6c95a5c010527fa8219551bdcff083aa21ca8cc301fd6fefda3b3c.html",
+      "sha256": "93b784f43c6c95a5c010527fa8219551bdcff083aa21ca8cc301fd6fefda3b3c",
+      "status": "変更なし",
+      "title": "分割型分割における分割法人の株主等について、実質的な権利者が存在する場合の株式あん分交付要件について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/59.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b2c985149547aa36fabbe973341912e8fc988e1ab376aeac961dc5d9fb8ac8f.html",
+      "sha256": "8b2c985149547aa36fabbe973341912e8fc988e1ab376aeac961dc5d9fb8ac8f",
+      "status": "変更なし",
+      "title": "適格合併を行った場合の青色欠損金額の引継ぎ（合併法人の白色申告事業年度において生じた欠損金額とみなされた場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/60.htm"
+    },
+    {
+      "file": "archive/objects/9e/9e25c5f05de0549042f2b521aa44e13d79a9952e94bae6c29e8ad730cac6b9ef.html",
+      "sha256": "9e25c5f05de0549042f2b521aa44e13d79a9952e94bae6c29e8ad730cac6b9ef",
+      "status": "変更なし",
+      "title": "一定の資産評定が行われない対価省略型の非適格分割(分社型分割)が行われた場合の調整勘定の金額及び資本金等の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/33/61.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb4addd6eac03102111bb025169b98aa5072d2f4ae68e437ba85152a3be947ee.html",
+      "sha256": "cb4addd6eac03102111bb025169b98aa5072d2f4ae68e437ba85152a3be947ee",
+      "status": "変更なし",
+      "title": "解散法人の残余財産がないと見込まれる場合の損金算入制度（法法59 4）における「残余財産がないと見込まれるとき」の判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/34/01.htm"
+    },
+    {
+      "file": "archive/objects/56/56b5f506ec9d9913194a4f02daf31096fcc6eb9897ed359684aeedec7f9fbaff.html",
+      "sha256": "56b5f506ec9d9913194a4f02daf31096fcc6eb9897ed359684aeedec7f9fbaff",
+      "status": "変更なし",
+      "title": "解散法人の残余財産が零となる事業年度の「残余財産がないと見込まれるとき」（法法59 4））の判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/34/02.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe048092ac69c0585046cb77bb659fcacaae08cdeb338b55abcf61428bb39f00.html",
+      "sha256": "fe048092ac69c0585046cb77bb659fcacaae08cdeb338b55abcf61428bb39f00",
+      "status": "変更なし",
+      "title": "完全支配関係のある法人間でリース取引を行った場合の譲渡損益の計上について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/35/01.htm"
+    },
+    {
+      "file": "archive/objects/f1/f10530948ddc5a1f3622b2a11ef50bd2a42df13899701e175482dd18d17fca2a.html",
+      "sha256": "f10530948ddc5a1f3622b2a11ef50bd2a42df13899701e175482dd18d17fca2a",
+      "status": "変更なし",
+      "title": "買収した欠損等法人の事業性の有無の判定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/01.htm"
+    },
+    {
+      "file": "archive/objects/0c/0cba1f4d4187a52563e0ba70ab048555cb4eec630d9e81fa61ec43a246a7f449.html",
+      "sha256": "0cba1f4d4187a52563e0ba70ab048555cb4eec630d9e81fa61ec43a246a7f449",
+      "status": "変更なし",
+      "title": "グループ通算制度の開始に当たり、過去に特別償却の適用を受けた減価償却資産を有する場合の時価評価損益について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/02.htm"
+    },
+    {
+      "file": "archive/objects/a4/a485baf582cdf2f500a1331eeb4a3dce28465af7ccc2ac0d7d1f62eea7e75087.html",
+      "sha256": "a485baf582cdf2f500a1331eeb4a3dce28465af7ccc2ac0d7d1f62eea7e75087",
+      "status": "変更なし",
+      "title": "通算承認の効力が生じた日の５年前の日後に設立された法人を合併法人とする適格合併が行われた場合のその設立法人の欠損金額の切捨て（５年前の日以前から支配関係がある法人を被合併法人とする場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/03.htm"
+    },
+    {
+      "file": "archive/objects/9e/9efa06f249f42b398efa2a67f485da6b0f241f4fe4fb24ba2680a98cc346d22f.html",
+      "sha256": "9efa06f249f42b398efa2a67f485da6b0f241f4fe4fb24ba2680a98cc346d22f",
+      "status": "変更なし",
+      "title": "通算承認の効力が生じた日の５年前の日後に設立された法人を合併法人とする適格合併が行われた場合のその設立法人の欠損金額の切捨て（５年前の日後にその発行済株式の全てを取得された法人を被合併法人とする場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/04.htm"
+    },
+    {
+      "file": "archive/objects/bd/bda4d4f925fed53343e9735ab8a74f0e1d6689bf94249df62eb689d7e9beb34e.html",
+      "sha256": "bda4d4f925fed53343e9735ab8a74f0e1d6689bf94249df62eb689d7e9beb34e",
+      "status": "変更なし",
+      "title": "通算承認の効力が生じた日の５年前の日後に設立された法人を合併法人とする適格合併が行われた場合のその設立法人の欠損金額の切捨て（他の通算法人が複数存在する場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/05.htm"
+    },
+    {
+      "file": "archive/objects/4e/4e874d05c2c5ad3ee2a1554f98c3723ef4bc38fc623730e040f288439babe513.html",
+      "sha256": "4e874d05c2c5ad3ee2a1554f98c3723ef4bc38fc623730e040f288439babe513",
+      "status": "変更なし",
+      "title": "通算親法人との間に完全支配関係を有することとなった法人が特例決算期間（会計期間）の末日の翌日に適格合併により消滅する場合について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/06.htm"
+    },
+    {
+      "file": "archive/objects/27/27c0b69582714fd68b64b4dcbd721eaa5d65ff9b17c70812e1a9c23bb5be12a6.html",
+      "sha256": "27c0b69582714fd68b64b4dcbd721eaa5d65ff9b17c70812e1a9c23bb5be12a6",
+      "status": "変更なし",
+      "title": "グループ通算制度に加入する法人に対する時価評価の適用免除要件について（従業者継続要件の「完全支配関係がある法人」の該当性について）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hojin/36/07.htm"
+    },
+    {
+      "file": "archive/objects/e1/e1e01db1e02335dc88fa8c191c853f8c5a8dd01c4ad3a32df2f0429c9504156f.html",
+      "sha256": "e1e01db1e02335dc88fa8c191c853f8c5a8dd01c4ad3a32df2f0429c9504156f",
+      "status": "変更なし",
+      "title": "法人が合併した場合の法定調書の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/01.htm"
+    },
+    {
+      "file": "archive/objects/21/21d85b6a43bfd919b2b2808db4c6cea838bb410c92d982eba97bec5056c48409.html",
+      "sha256": "21d85b6a43bfd919b2b2808db4c6cea838bb410c92d982eba97bec5056c48409",
+      "status": "変更なし",
+      "title": "法人が事業譲渡した場合の法定調書の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/02.htm"
+    },
+    {
+      "file": "archive/objects/5f/5f0ca443283e739bbc6edb4fb47021b2759ae8a45711576f7fbb7476558ce979.html",
+      "sha256": "5f0ca443283e739bbc6edb4fb47021b2759ae8a45711576f7fbb7476558ce979",
+      "status": "変更なし",
+      "title": "年の中途で法人成りをした場合の法定調書の提出｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/03.htm"
+    },
+    {
+      "file": "archive/objects/07/0748801c80e9193d3904ec9e3946ee9efbc88a51a24cfaf6d8b53bf6d6866a33.html",
+      "sha256": "0748801c80e9193d3904ec9e3946ee9efbc88a51a24cfaf6d8b53bf6d6866a33",
+      "status": "変更なし",
+      "title": "給与所得の源泉徴収票等の交付義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/04.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e781b37220a2f997dbe5e93ad6ca08225720927d7d4dca790a57bb62cd238eb.html",
+      "sha256": "1e781b37220a2f997dbe5e93ad6ca08225720927d7d4dca790a57bb62cd238eb",
+      "status": "変更なし",
+      "title": "消費税等が含まれている場合の提出範囲の金額基準及び記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/05.htm"
+    },
+    {
+      "file": "archive/objects/24/246e616823519865bd5a3390873a921cad31303484d5d3733e88752567c7bf51.html",
+      "sha256": "246e616823519865bd5a3390873a921cad31303484d5d3733e88752567c7bf51",
+      "status": "変更なし",
+      "title": "提出した法定調書に記載誤りを発見した場合の訂正方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/06.htm"
+    },
+    {
+      "file": "archive/objects/01/0118d81a7d54fbaceb7e75a8645f8ec0c03240b524bc8153e0ce2d54555a5a40.html",
+      "sha256": "0118d81a7d54fbaceb7e75a8645f8ec0c03240b524bc8153e0ce2d54555a5a40",
+      "status": "変更なし",
+      "title": "e-Tax、認定クラウド等又は光ディスク等による法定調書の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/07.htm"
+    },
+    {
+      "file": "archive/objects/53/531a88576453362235b25b2e5cea1f606da444a1f3cad2b6f7a5ae82af167ef9.html",
+      "sha256": "531a88576453362235b25b2e5cea1f606da444a1f3cad2b6f7a5ae82af167ef9",
+      "status": "変更なし",
+      "title": "法定調書の「源泉徴収税額」欄への復興特別所得税の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/1/08.htm"
+    },
+    {
+      "file": "archive/objects/6e/6ed0e2098a2d3bc34b66de8824f1bdd834451021e7ef847adbee62d99011f654.html",
+      "sha256": "6ed0e2098a2d3bc34b66de8824f1bdd834451021e7ef847adbee62d99011f654",
+      "status": "変更なし",
+      "title": "法人が非上場株式を購入した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/10/01.htm"
+    },
+    {
+      "file": "archive/objects/58/58a0b4314d0746141dafc436e7ee6d8f2712793ddcd2cd67b4167afb7cc12e1b.html",
+      "sha256": "58a0b4314d0746141dafc436e7ee6d8f2712793ddcd2cd67b4167afb7cc12e1b",
+      "status": "変更なし",
+      "title": "法人に対して支払った報酬等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/2/01.htm"
+    },
+    {
+      "file": "archive/objects/c6/c667bdabf5b58c1db123f285c9fe46dae706e14150e96aa860ca77b57b91836a.html",
+      "sha256": "c667bdabf5b58c1db123f285c9fe46dae706e14150e96aa860ca77b57b91836a",
+      "status": "変更なし",
+      "title": "行政書士に報酬を支払った場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/2/02.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c15a6c9077ae0cff45f95d382b88cf38a191dfb1590cec717a4420fba6e27d6.html",
+      "sha256": "1c15a6c9077ae0cff45f95d382b88cf38a191dfb1590cec717a4420fba6e27d6",
+      "status": "変更なし",
+      "title": "弁護士に支払う旅費相当額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/2/03.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec2bf2d362711f8addc95cb4a0ca714c05eb6ef8b3e3c950b4b31548aab7724d.html",
+      "sha256": "ec2bf2d362711f8addc95cb4a0ca714c05eb6ef8b3e3c950b4b31548aab7724d",
+      "status": "変更なし",
+      "title": "司法書士に支払った登録免許税等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/2/04.htm"
+    },
+    {
+      "file": "archive/objects/21/212e38bebd54d06f34ea8410620603263a3c43db15414eb86b5998ccf0dafda4.html",
+      "sha256": "212e38bebd54d06f34ea8410620603263a3c43db15414eb86b5998ccf0dafda4",
+      "status": "変更なし",
+      "title": "生命保険契約等の一時金の支払調書の提出省略範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/3/01.htm"
+    },
+    {
+      "file": "archive/objects/33/331b7b9eb57874110329b7c7257cebe785518801c306845e4a253a8d02d9b95b.html",
+      "sha256": "331b7b9eb57874110329b7c7257cebe785518801c306845e4a253a8d02d9b95b",
+      "status": "変更なし",
+      "title": "建物の賃借に伴って支払われる保証金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/01.htm"
+    },
+    {
+      "file": "archive/objects/a4/a47f3442211668a31120295fd9a08ea8447becb4e51b334c443f7a39d2575109.html",
+      "sha256": "a47f3442211668a31120295fd9a08ea8447becb4e51b334c443f7a39d2575109",
+      "status": "変更なし",
+      "title": "共有持分の不動産に係る支払調書の作成｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/02.htm"
+    },
+    {
+      "file": "archive/objects/43/43c7f719dfa729f241ce56e8d95c8c24bc88a78501a59183140cb965bf1f3398.html",
+      "sha256": "43c7f719dfa729f241ce56e8d95c8c24bc88a78501a59183140cb965bf1f3398",
+      "status": "変更なし",
+      "title": "前払家賃の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/03.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdc9d5eb2d46c6ac91f1c7c96df156b0fd35befa85b79fe43bdef338a3277b77.html",
+      "sha256": "fdc9d5eb2d46c6ac91f1c7c96df156b0fd35befa85b79fe43bdef338a3277b77",
+      "status": "変更なし",
+      "title": "法人に支払う賃借料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/04.htm"
+    },
+    {
+      "file": "archive/objects/19/19a9bdc4c29709e3ff3b339187333737ec4b9ea7df2871566f456508a5634fb1.html",
+      "sha256": "19a9bdc4c29709e3ff3b339187333737ec4b9ea7df2871566f456508a5634fb1",
+      "status": "変更なし",
+      "title": "不動産の賃借料を管理会社へ支払っている場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/05.htm"
+    },
+    {
+      "file": "archive/objects/5f/5feddbb392ecd3ad3ea7c2124e9c60cfa495822561be36f0ee1ce3b90daad286.html",
+      "sha256": "5feddbb392ecd3ad3ea7c2124e9c60cfa495822561be36f0ee1ce3b90daad286",
+      "status": "変更なし",
+      "title": "不動産の賃貸借契約者と賃借料の負担者が異なる場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/06.htm"
+    },
+    {
+      "file": "archive/objects/3f/3fbe2a92d7893e3c2cb31364ab94ed64708a45f6be475e6c395906f219aaeb0b.html",
+      "sha256": "3fbe2a92d7893e3c2cb31364ab94ed64708a45f6be475e6c395906f219aaeb0b",
+      "status": "変更なし",
+      "title": "返還を要しない敷金等に係る提出時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/4/07.htm"
+    },
+    {
+      "file": "archive/objects/9f/9f54ab83c25e49bc47bbac9b15631167a9b3eaf9db63bb8a4d1a90c12cdedd86.html",
+      "sha256": "9f54ab83c25e49bc47bbac9b15631167a9b3eaf9db63bb8a4d1a90c12cdedd86",
+      "status": "変更なし",
+      "title": "競売による取得｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/6/01.htm"
+    },
+    {
+      "file": "archive/objects/02/027e68eabc5e3aadef6b69316c2bd3d40d1cade9ac8ee5a14c604d8bc51d4ce3.html",
+      "sha256": "027e68eabc5e3aadef6b69316c2bd3d40d1cade9ac8ee5a14c604d8bc51d4ce3",
+      "status": "変更なし",
+      "title": "中途就職した者が退社した場合の提出範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/02.htm"
+    },
+    {
+      "file": "archive/objects/3a/3ae1542c8f6d5f26de455102ecbd478464904efa4a9628ac0f9e306a9a0c3b81.html",
+      "sha256": "3ae1542c8f6d5f26de455102ecbd478464904efa4a9628ac0f9e306a9a0c3b81",
+      "status": "変更なし",
+      "title": "年の中途で海外支店等に転勤した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/03.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2fbbfc4720b15cae5343c29feb8f3a5c1ea49bc0742fec109ab971d10077d38.html",
+      "sha256": "e2fbbfc4720b15cae5343c29feb8f3a5c1ea49bc0742fec109ab971d10077d38",
+      "status": "変更なし",
+      "title": "前の給与の支払者が支払った給与等の金額が分からないとき｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/04.htm"
+    },
+    {
+      "file": "archive/objects/89/890f6268b462b1575e96a309e8597387f7fcf364c09cac23d686f0e5af4e3f11.html",
+      "sha256": "890f6268b462b1575e96a309e8597387f7fcf364c09cac23d686f0e5af4e3f11",
+      "status": "変更なし",
+      "title": "死亡後に支給期が到来する給与｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/05.htm"
+    },
+    {
+      "file": "archive/objects/de/deb203ae9dfc20a0ded180a195732b4705ac3af426be726607c2c3be7de83d70.html",
+      "sha256": "deb203ae9dfc20a0ded180a195732b4705ac3af426be726607c2c3be7de83d70",
+      "status": "変更なし",
+      "title": "未払の給与がある場合の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/06.htm"
+    },
+    {
+      "file": "archive/objects/88/8841bf3f29462535c3a732eb6c8227e87ccab59f3eb3d5f9ae8898aa070a39e1.html",
+      "sha256": "8841bf3f29462535c3a732eb6c8227e87ccab59f3eb3d5f9ae8898aa070a39e1",
+      "status": "変更なし",
+      "title": "年末調整後に他の支店に転勤することになった従業員の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/08.htm"
+    },
+    {
+      "file": "archive/objects/a9/a94cbf024a58ecdb11bd24fd50990d523dd7907add831541958638b6e8b2807e.html",
+      "sha256": "a94cbf024a58ecdb11bd24fd50990d523dd7907add831541958638b6e8b2807e",
+      "status": "変更なし",
+      "title": "紹介所を通じてマネキンに対価を支払う場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/10.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec438448fe9ed6adea2d622872605c917efecfa458daa70af590dcf8e239cca5.html",
+      "sha256": "ec438448fe9ed6adea2d622872605c917efecfa458daa70af590dcf8e239cca5",
+      "status": "変更なし",
+      "title": "主たる給与の支払者が交代した場合の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/11.htm"
+    },
+    {
+      "file": "archive/objects/b6/b6cf8bebd4bd4961f447efb924159378ecba8a1268a947e0c14b51d3660de1d0.html",
+      "sha256": "b6cf8bebd4bd4961f447efb924159378ecba8a1268a947e0c14b51d3660de1d0",
+      "status": "変更なし",
+      "title": "「給与所得の源泉徴収票」の「住所又は居所」欄の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/12.htm"
+    },
+    {
+      "file": "archive/objects/a5/a561211b5732c442b4190bda5fc30ee5f98ba4f467eb1001fe69e55da521f1dd.html",
+      "sha256": "a561211b5732c442b4190bda5fc30ee5f98ba4f467eb1001fe69e55da521f1dd",
+      "status": "変更なし",
+      "title": "居住者が年の中途で出国した場合の「給与所得の源泉徴収票」の「住所又は居所」欄の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/13.htm"
+    },
+    {
+      "file": "archive/objects/76/76d3874bb6f1a49244532309e557f7ba889898d5c8ba1fce81bad170b11d1bb0.html",
+      "sha256": "76d3874bb6f1a49244532309e557f7ba889898d5c8ba1fce81bad170b11d1bb0",
+      "status": "変更なし",
+      "title": "途就職者で就職前の会社が支払った給与等を合計すると2,000万円を超える場合の源泉徴収票の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/15.htm"
+    },
+    {
+      "file": "archive/objects/ae/ae858666c804300e490c09505cdbf7e4e1a6a101eb4b32edc62b1882438d3629.html",
+      "sha256": "ae858666c804300e490c09505cdbf7e4e1a6a101eb4b32edc62b1882438d3629",
+      "status": "変更なし",
+      "title": "死亡により退職した者の給与に係る源泉徴収票の交付｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/16.htm"
+    },
+    {
+      "file": "archive/objects/74/747ccc0fde73f8610df7b89f5258629fbd40bfd8e06c075e2c4ec963dd5856bd.html",
+      "sha256": "747ccc0fde73f8610df7b89f5258629fbd40bfd8e06c075e2c4ec963dd5856bd",
+      "status": "変更なし",
+      "title": "退職後に改訂差額を支給する場合の源泉徴収票の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/17.htm"
+    },
+    {
+      "file": "archive/objects/9b/9b601aa41394daa059925963eac758ec7a785fb22fff87d84c7551656d4beb34.html",
+      "sha256": "9b601aa41394daa059925963eac758ec7a785fb22fff87d84c7551656d4beb34",
+      "status": "変更なし",
+      "title": "租税条約に基づき課税の免除を受ける給与等がある場合の「給与所得の源泉徴収票」の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/18.htm"
+    },
+    {
+      "file": "archive/objects/02/021270c9d1cc467a0596fc193d6b76f16193b8e6c7cefe18e6cff7dddae5512f.html",
+      "sha256": "021270c9d1cc467a0596fc193d6b76f16193b8e6c7cefe18e6cff7dddae5512f",
+      "status": "変更なし",
+      "title": "役員等に支給する渡切交際費がある場合の「給与所得の源泉徴収票」の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/19.htm"
+    },
+    {
+      "file": "archive/objects/90/90fc76c8cddee58402ec6240827c0a6ac3e508bf0cde4116884b8aab2c533d29.html",
+      "sha256": "90fc76c8cddee58402ec6240827c0a6ac3e508bf0cde4116884b8aab2c533d29",
+      "status": "変更なし",
+      "title": "年末調整が未済の場合に作成する「給与所得の源泉徴収票」の記載事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/7/20.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6c9273ce4938d80bf5822692c782b4880ecd3ca58f950d93981619a8ba4fe18.html",
+      "sha256": "c6c9273ce4938d80bf5822692c782b4880ecd3ca58f950d93981619a8ba4fe18",
+      "status": "変更なし",
+      "title": "同一年中に2か所からの退職手当等の支給があった場合の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/8/01.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3ade93c30610168ffc852d19e607b384d1c26901df2303764f976759353a5de.html",
+      "sha256": "d3ade93c30610168ffc852d19e607b384d1c26901df2303764f976759353a5de",
+      "status": "変更なし",
+      "title": "死亡による退職の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/8/02.htm"
+    },
+    {
+      "file": "archive/objects/c1/c12a845b8d495a704c069939bae6d8861dbfc68d3c513dfa1252619475cb4c41.html",
+      "sha256": "c12a845b8d495a704c069939bae6d8861dbfc68d3c513dfa1252619475cb4c41",
+      "status": "変更なし",
+      "title": "同一年中に一の勤務先から、使用人としての退職金と役員退職金の双方の支給があった場合の記載方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/8/03.htm"
+    },
+    {
+      "file": "archive/objects/22/22c7b6579f2ea54775b6439726f11b906e68fa7e0355cf0b5e255b17ffbdb129.html",
+      "sha256": "22c7b6579f2ea54775b6439726f11b906e68fa7e0355cf0b5e255b17ffbdb129",
+      "status": "変更なし",
+      "title": "死亡退職した場合の「退職手当金等受給者別支払調書」の記載方法と提出省略範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/01.htm"
+    },
+    {
+      "file": "archive/objects/b0/b0729450ffcee06553ede26bcd3d83c4d8b570a60672e161a467f681c9a895c8.html",
+      "sha256": "b0729450ffcee06553ede26bcd3d83c4d8b570a60672e161a467f681c9a895c8",
+      "status": "変更なし",
+      "title": "退職手当金等を年金で支給する場合の「退職手当金等受給者別支払調書」の提出期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/02.htm"
+    },
+    {
+      "file": "archive/objects/3e/3e2d3d462375cc703616449b09942e642e55ff6e24344c800ddfbd7619eb70a9.html",
+      "sha256": "3e2d3d462375cc703616449b09942e642e55ff6e24344c800ddfbd7619eb70a9",
+      "status": "変更なし",
+      "title": "適格退職年金の受給権の相続と「退職手当金等受給者別支払調書」の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/03.htm"
+    },
+    {
+      "file": "archive/objects/00/00763a69e0ab31bbaa28dbda4355315ae8d789eb69d68e1cc08672ea8e4d985d.html",
+      "sha256": "00763a69e0ab31bbaa28dbda4355315ae8d789eb69d68e1cc08672ea8e4d985d",
+      "status": "変更なし",
+      "title": "厚生年金基金が支給する死亡一時金に係る「退職手当金等受給者別支払調書」の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/04.htm"
+    },
+    {
+      "file": "archive/objects/c9/c914d2d9b6e82d30686ae501935a0ea254f761a6f05e64faee70621d830735ee.html",
+      "sha256": "c914d2d9b6e82d30686ae501935a0ea254f761a6f05e64faee70621d830735ee",
+      "status": "変更なし",
+      "title": "弔慰金名目での支給がある場合の「退職手当金等受給者別支払調書」の提出義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hotei/9/05.htm"
+    },
+    {
+      "file": "archive/objects/0f/0fd4b4ab042723c14745501f93db6c52d45e459ef2d3a4a874b1133c33db7114.html",
+      "sha256": "0fd4b4ab042723c14745501f93db6c52d45e459ef2d3a4a874b1133c33db7114",
+      "status": "変更なし",
+      "title": "共有地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac3f0c9fa6693649fb8ace6b23ce22d88e10a1861ffac95a21cad3f8d1e451e2.html",
+      "sha256": "ac3f0c9fa6693649fb8ace6b23ce22d88e10a1861ffac95a21cad3f8d1e451e2",
+      "status": "変更なし",
+      "title": "土地の地目の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/02.htm"
+    },
+    {
+      "file": "archive/objects/5e/5e6e898d7be0a604136e2fadc7fed5917da17d7da4bd9a6ddb625f8c3bbf96ef.html",
+      "sha256": "5e6e898d7be0a604136e2fadc7fed5917da17d7da4bd9a6ddb625f8c3bbf96ef",
+      "status": "変更なし",
+      "title": "土地の地目の判定−農地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/03.htm"
+    },
+    {
+      "file": "archive/objects/3c/3c4c56ed2305acdaf810c3b3d0b34ce22d373f51d408da426c515bd1dc0f297b.html",
+      "sha256": "3c4c56ed2305acdaf810c3b3d0b34ce22d373f51d408da426c515bd1dc0f297b",
+      "status": "変更なし",
+      "title": "地目の異なる土地が一体として利用されている場合の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/04.htm"
+    },
+    {
+      "file": "archive/objects/23/2369236cb67de9cb9fd950800d45e07a9e3e3c8278defead21ad66a4876ee3a3.html",
+      "sha256": "2369236cb67de9cb9fd950800d45e07a9e3e3c8278defead21ad66a4876ee3a3",
+      "status": "変更なし",
+      "title": "「実際の地積」によることの意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/05.htm"
+    },
+    {
+      "file": "archive/objects/db/db38b48408ccda8028a06ac3d7a7a70552e99701a7dea5336bcf37f28dca9f33.html",
+      "sha256": "db38b48408ccda8028a06ac3d7a7a70552e99701a7dea5336bcf37f28dca9f33",
+      "status": "変更なし",
+      "title": "採草放牧地の地目｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/06.htm"
+    },
+    {
+      "file": "archive/objects/df/dfd7c5c0d9f6f79b1fadb2bd2483c9b1106fe4d259de87adba0ca407b46747e6.html",
+      "sha256": "dfd7c5c0d9f6f79b1fadb2bd2483c9b1106fe4d259de87adba0ca407b46747e6",
+      "status": "変更なし",
+      "title": "山林の地積｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/01/07.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf18b4faec9b30404d5f076ac6fef7b61d4ecc419e58fffdccefb1ae58dc4f5e.html",
+      "sha256": "bf18b4faec9b30404d5f076ac6fef7b61d4ecc419e58fffdccefb1ae58dc4f5e",
+      "status": "変更なし",
+      "title": "宅地の評価単位｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/01.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba5db1067e9061dc5bf7c281377f124bf74b03b6ce9d6e832bd126e02fa25aa4.html",
+      "sha256": "ba5db1067e9061dc5bf7c281377f124bf74b03b6ce9d6e832bd126e02fa25aa4",
+      "status": "変更なし",
+      "title": "宅地の評価単位−自用地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/02.htm"
+    },
+    {
+      "file": "archive/objects/18/189459912a996a887b6d48f17c1baa8d8797ef35c85b8857bf34b5e2d02336ba.html",
+      "sha256": "189459912a996a887b6d48f17c1baa8d8797ef35c85b8857bf34b5e2d02336ba",
+      "status": "変更なし",
+      "title": "宅地の評価単位−自用地と自用地以外の宅地が連接している場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/03.htm"
+    },
+    {
+      "file": "archive/objects/a2/a247a361d4ade5c66736b6e7978b020977c80c7a2f5161708bb204556a6b87ef.html",
+      "sha256": "a247a361d4ade5c66736b6e7978b020977c80c7a2f5161708bb204556a6b87ef",
+      "status": "変更なし",
+      "title": "宅地の評価単位−使用貸借｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/04.htm"
+    },
+    {
+      "file": "archive/objects/a7/a794c4384a4855d97f4b50dbf5e9b6bec762fa60f8d8c642329fa9bd81aec8be.html",
+      "sha256": "a794c4384a4855d97f4b50dbf5e9b6bec762fa60f8d8c642329fa9bd81aec8be",
+      "status": "変更なし",
+      "title": "宅地の評価単位−貸宅地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/05.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a1c4b663e975bce991d05e1342ee07ab87cfcb46822fe52c0e95fe6da9a0e79.html",
+      "sha256": "6a1c4b663e975bce991d05e1342ee07ab87cfcb46822fe52c0e95fe6da9a0e79",
+      "status": "変更なし",
+      "title": "宅地の評価単位−借地権｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/06.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c5f2ad39a18f903fc902d558e79ffca70587d902110fc14b4bd396d5712b649.html",
+      "sha256": "9c5f2ad39a18f903fc902d558e79ffca70587d902110fc14b4bd396d5712b649",
+      "status": "変更なし",
+      "title": "宅地の評価単位−地目の異なる土地が一体として利用されている場合(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/07.htm"
+    },
+    {
+      "file": "archive/objects/a2/a28f2845b53e7a194db63c78649c26bab7182815edad03b3d3a46c326a606a5a.html",
+      "sha256": "a28f2845b53e7a194db63c78649c26bab7182815edad03b3d3a46c326a606a5a",
+      "status": "変更なし",
+      "title": "宅地の評価単位−自用地と借地権｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/08.htm"
+    },
+    {
+      "file": "archive/objects/2a/2a7e83d8e170a6ff20beb5298d6fb6620bd737eee201591013209729db018461.html",
+      "sha256": "2a7e83d8e170a6ff20beb5298d6fb6620bd737eee201591013209729db018461",
+      "status": "変更なし",
+      "title": "宅地の評価単位−地目の異なる土地が一体として利用されている場合(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/09.htm"
+    },
+    {
+      "file": "archive/objects/a7/a75e5e1d9ca30d971c05947bb1d45caae4e101b9d2f74fc225f9151e60a177bd.html",
+      "sha256": "a75e5e1d9ca30d971c05947bb1d45caae4e101b9d2f74fc225f9151e60a177bd",
+      "status": "変更なし",
+      "title": "宅地の評価単位−不合理分割(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/10.htm"
+    },
+    {
+      "file": "archive/objects/1a/1a40db21f61fa7310d6fc1e7da46d0da4e1741aae80dc9520ec03845e8119331.html",
+      "sha256": "1a40db21f61fa7310d6fc1e7da46d0da4e1741aae80dc9520ec03845e8119331",
+      "status": "変更なし",
+      "title": "宅地の評価単位−不合理分割(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/11.htm"
+    },
+    {
+      "file": "archive/objects/09/098d621c6da13abfd722cf0566ace9c3937187ff4990a4af1d7b846137e56907.html",
+      "sha256": "098d621c6da13abfd722cf0566ace9c3937187ff4990a4af1d7b846137e56907",
+      "status": "変更なし",
+      "title": "宅地の評価単位−貸宅地と貸家建付地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/12.htm"
+    },
+    {
+      "file": "archive/objects/59/59069a675cf0e4319d8d03a020e371f1f6e763eb3ad00cbe0a853a40278d28e1.html",
+      "sha256": "59069a675cf0e4319d8d03a020e371f1f6e763eb3ad00cbe0a853a40278d28e1",
+      "status": "変更なし",
+      "title": "宅地の評価単位−共同ビルの敷地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/02/13.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb218e360086ed83e7dd438e9aca9894a55bdd873ab5cdd6470caa4f985a0d3e.html",
+      "sha256": "bb218e360086ed83e7dd438e9aca9894a55bdd873ab5cdd6470caa4f985a0d3e",
+      "status": "変更なし",
+      "title": "正面路線の判定(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/01.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad2051bd6a3e0c523995be9f88cf5413c0db46d6347c76d63ab6e6cd3f8779fb.html",
+      "sha256": "ad2051bd6a3e0c523995be9f88cf5413c0db46d6347c76d63ab6e6cd3f8779fb",
+      "status": "変更なし",
+      "title": "正面路線の判定(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/02.htm"
+    },
+    {
+      "file": "archive/objects/69/69e5aa8e597cf4682e688d082b78ff5fb169c1c7e694db465a94130c41f74e8c.html",
+      "sha256": "69e5aa8e597cf4682e688d082b78ff5fb169c1c7e694db465a94130c41f74e8c",
+      "status": "変更なし",
+      "title": "地区の異なる2以上の路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/03.htm"
+    },
+    {
+      "file": "archive/objects/81/81222bf51e0d4fe6da64f4c99459de843f893c2ba0b87102ea7ced8cb9d82164.html",
+      "sha256": "81222bf51e0d4fe6da64f4c99459de843f893c2ba0b87102ea7ced8cb9d82164",
+      "status": "変更なし",
+      "title": "側方路線影響加算又は二方路線影響加算と間口狭小補正との関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/04.htm"
+    },
+    {
+      "file": "archive/objects/e4/e4ede44bff93ac5f8d3c6abe7ec37e5d277feab620d62befee4ef58e0ca3e553.html",
+      "sha256": "e4ede44bff93ac5f8d3c6abe7ec37e5d277feab620d62befee4ef58e0ca3e553",
+      "status": "変更なし",
+      "title": "側方路線に宅地の一部が接している場合の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/05.htm"
+    },
+    {
+      "file": "archive/objects/5b/5bb40adfb0c5ad1d70c779d50221800c3cd7812ae1fa6d618c3b59b6b330baa2.html",
+      "sha256": "5bb40adfb0c5ad1d70c779d50221800c3cd7812ae1fa6d618c3b59b6b330baa2",
+      "status": "変更なし",
+      "title": "三方又は四方が路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/06.htm"
+    },
+    {
+      "file": "archive/objects/c7/c7a0cf94910cf00da9b842ad1a79302b887223aa1d4cbd00abd93ca3e3b5ea8f.html",
+      "sha256": "c7a0cf94910cf00da9b842ad1a79302b887223aa1d4cbd00abd93ca3e3b5ea8f",
+      "status": "変更なし",
+      "title": "路線価の高い路線の影響を受ける度合いが著しく少ない場合の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/07.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a3ef8a9c48234f8447a672984a6a33d1b1c4df9cb4f245be3c724c4d47c4a60.html",
+      "sha256": "3a3ef8a9c48234f8447a672984a6a33d1b1c4df9cb4f245be3c724c4d47c4a60",
+      "status": "変更なし",
+      "title": "間口距離の求め方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/08.htm"
+    },
+    {
+      "file": "archive/objects/73/73b7e6d14fdd105302572a61742345c0ea2c913c6108dbdeb1fac45bac688cd4.html",
+      "sha256": "73b7e6d14fdd105302572a61742345c0ea2c913c6108dbdeb1fac45bac688cd4",
+      "status": "変更なし",
+      "title": "間口が狭い宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/09.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f0f8163fc95fe134c592ccb7a9d31fbf24a0b30569bae56d5a12c5663fedf73.html",
+      "sha256": "8f0f8163fc95fe134c592ccb7a9d31fbf24a0b30569bae56d5a12c5663fedf73",
+      "status": "変更なし",
+      "title": "屈折路に面する宅地の間口距離の求め方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/10.htm"
+    },
+    {
+      "file": "archive/objects/71/71fe80864aaf2e36fcb647d0adc312deaf72c1dbbeced4e8cabc7bd2de247b16.html",
+      "sha256": "71fe80864aaf2e36fcb647d0adc312deaf72c1dbbeced4e8cabc7bd2de247b16",
+      "status": "変更なし",
+      "title": "不整形地の奥行距離の求め方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/11.htm"
+    },
+    {
+      "file": "archive/objects/d5/d5e27e10dae90bd7cdf932b6bf41b1887a698263fc2833209254dca40f0964ca.html",
+      "sha256": "d5e27e10dae90bd7cdf932b6bf41b1887a698263fc2833209254dca40f0964ca",
+      "status": "変更なし",
+      "title": "屈折路に面する不整形地の想定整形地のとり方｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/12.htm"
+    },
+    {
+      "file": "archive/objects/79/79f19e87d5c76c935c431e25fa75978d9495d4b7c91afc56a4c9a38202ae1094.html",
+      "sha256": "79f19e87d5c76c935c431e25fa75978d9495d4b7c91afc56a4c9a38202ae1094",
+      "status": "変更なし",
+      "title": "不整形地の評価――区分した整形地を基として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/13.htm"
+    },
+    {
+      "file": "archive/objects/d9/d97625de25b4ac0e78dd10f537946f4b0d2f5147e6aa9c625f97b41e8a5d8794.html",
+      "sha256": "d97625de25b4ac0e78dd10f537946f4b0d2f5147e6aa9c625f97b41e8a5d8794",
+      "status": "変更なし",
+      "title": "不整形地の評価――計算上の奥行距離を基として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/14.htm"
+    },
+    {
+      "file": "archive/objects/b2/b28dfc0151b41e51a97bb87e908a257a64be25d344f8cf555f0afd0433ec03e9.html",
+      "sha256": "b28dfc0151b41e51a97bb87e908a257a64be25d344f8cf555f0afd0433ec03e9",
+      "status": "変更なし",
+      "title": "不整形地の評価――近似整形地を基として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/15.htm"
+    },
+    {
+      "file": "archive/objects/de/dedec159c9b8803dbe7cfc179490cbaefd2674e44dbb0fb1f6ae20be9807f4c1.html",
+      "sha256": "dedec159c9b8803dbe7cfc179490cbaefd2674e44dbb0fb1f6ae20be9807f4c1",
+      "status": "変更なし",
+      "title": "不整形地の評価――差引き計算により評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/16.htm"
+    },
+    {
+      "file": "archive/objects/c9/c958ecda204e60d95b5a8c82fc058c81b97001c2f9ab3e945d82a95e529170d5.html",
+      "sha256": "c958ecda204e60d95b5a8c82fc058c81b97001c2f9ab3e945d82a95e529170d5",
+      "status": "変更なし",
+      "title": "不整形地の評価――不整形地としての評価を行わない場合(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/17.htm"
+    },
+    {
+      "file": "archive/objects/e4/e46f6ca9b4b58887ec1e697729ba71c68d6cd488aec474f99e568d890aaa953a.html",
+      "sha256": "e46f6ca9b4b58887ec1e697729ba71c68d6cd488aec474f99e568d890aaa953a",
+      "status": "変更なし",
+      "title": "不整形地の評価――不整形地としての評価を行わない場合(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/18.htm"
+    },
+    {
+      "file": "archive/objects/07/07b7fd37957c496a3127611f800c8924ee6d092b6b9a8f15a3c5483a831f1c06.html",
+      "sha256": "07b7fd37957c496a3127611f800c8924ee6d092b6b9a8f15a3c5483a831f1c06",
+      "status": "変更なし",
+      "title": "接道義務を満たしていない宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/19.htm"
+    },
+    {
+      "file": "archive/objects/da/da127c8bf81be1e0a25dec69924f50023684e55f97a50d9c902331b8f4ad1399.html",
+      "sha256": "da127c8bf81be1e0a25dec69924f50023684e55f97a50d9c902331b8f4ad1399",
+      "status": "変更なし",
+      "title": "がけ地等を有する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/20.htm"
+    },
+    {
+      "file": "archive/objects/6a/6ae2620dfc4e34d985fa16b04183c8d58b333a1c6a93c29b3ca20b363909499a.html",
+      "sha256": "6ae2620dfc4e34d985fa16b04183c8d58b333a1c6a93c29b3ca20b363909499a",
+      "status": "変更なし",
+      "title": "がけ地等を有する宅地の評価――南東を向いている場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/21.htm"
+    },
+    {
+      "file": "archive/objects/8f/8fac4c197028be98a53fbd8638b38e568622216f22c69b8538290871d018dc98.html",
+      "sha256": "8fac4c197028be98a53fbd8638b38e568622216f22c69b8538290871d018dc98",
+      "status": "変更なし",
+      "title": "がけ地等を有する宅地の評価――2方向にがけ地部分を有する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/22.htm"
+    },
+    {
+      "file": "archive/objects/85/85f7dfa015fcda22f2ba4f994cd3db747a7d464b776d046cdd323af34436ba80.html",
+      "sha256": "85f7dfa015fcda22f2ba4f994cd3db747a7d464b776d046cdd323af34436ba80",
+      "status": "変更なし",
+      "title": "宅地が2以上の地区にまたがる場合の画地調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/23.htm"
+    },
+    {
+      "file": "archive/objects/e3/e3672db0d6f21e39acb11da980b8714392afa441117075aec137f1b330aa2907.html",
+      "sha256": "e3672db0d6f21e39acb11da980b8714392afa441117075aec137f1b330aa2907",
+      "status": "変更なし",
+      "title": "側方路線影響加算の計算例――不整形地の場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/24.htm"
+    },
+    {
+      "file": "archive/objects/7e/7e9d01325e55a63a61c32b3f0f1765a1eb9e7adda58ef926441688d36d7a8c91.html",
+      "sha256": "7e9d01325e55a63a61c32b3f0f1765a1eb9e7adda58ef926441688d36d7a8c91",
+      "status": "変更なし",
+      "title": "二方路線影響加算の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/25.htm"
+    },
+    {
+      "file": "archive/objects/c9/c987b4fd64a4c032c39230b1359f8c433ee4bfdca2e91273ef81d44a80c628bf.html",
+      "sha256": "c987b4fd64a4c032c39230b1359f8c433ee4bfdca2e91273ef81d44a80c628bf",
+      "status": "変更なし",
+      "title": "側方路線影響加算等の計算――特定路線価を設定した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/26.htm"
+    },
+    {
+      "file": "archive/objects/4b/4bb441a8f73636be611fd339e0cf5998dd894833b52f846a7888b66b36f78c81.html",
+      "sha256": "4bb441a8f73636be611fd339e0cf5998dd894833b52f846a7888b66b36f78c81",
+      "status": "変更なし",
+      "title": "2の路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/27.htm"
+    },
+    {
+      "file": "archive/objects/4a/4afcecde785c0920134f05f2aefb1cd361d335bdf27a5fed140deebfca8996f0.html",
+      "sha256": "4afcecde785c0920134f05f2aefb1cd361d335bdf27a5fed140deebfca8996f0",
+      "status": "変更なし",
+      "title": "側方路線影響加算又は二方路線影響加算の方法――三方路線に面する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/28.htm"
+    },
+    {
+      "file": "archive/objects/a7/a79f3fc284475008bb65f756b00ba6cfc1f7fb787e0d222367bd88b8823d5c08.html",
+      "sha256": "a79f3fc284475008bb65f756b00ba6cfc1f7fb787e0d222367bd88b8823d5c08",
+      "status": "変更なし",
+      "title": "多数の路線に接する宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/29.htm"
+    },
+    {
+      "file": "archive/objects/90/909441b622399faf6c3f0dd8e19e0fa11066ba1ec418d4d36166f7801186db1d.html",
+      "sha256": "909441b622399faf6c3f0dd8e19e0fa11066ba1ec418d4d36166f7801186db1d",
+      "status": "変更なし",
+      "title": "無道路地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/30.htm"
+    },
+    {
+      "file": "archive/objects/05/056a3e4f089a34a049ef621c6d41b09ed49910075aed15b9bc00ea0e37b0560e.html",
+      "sha256": "056a3e4f089a34a049ef621c6d41b09ed49910075aed15b9bc00ea0e37b0560e",
+      "status": "変更なし",
+      "title": "正面路線に2以上の路線価が付されている場合の宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/03/31.htm"
+    },
+    {
+      "file": "archive/objects/22/225487b6ed29e9c0d517852518e7e8047be0099881456d745a8ffca55230a7c3.html",
+      "sha256": "225487b6ed29e9c0d517852518e7e8047be0099881456d745a8ffca55230a7c3",
+      "status": "変更なし",
+      "title": "土地の評価単位――地目の異なる土地を一団として評価する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/01.htm"
+    },
+    {
+      "file": "archive/objects/5e/5e62a1f55f40efffd19d9515c0a73ff2f659758a2b40c31bf98213491c8154b4.html",
+      "sha256": "5e62a1f55f40efffd19d9515c0a73ff2f659758a2b40c31bf98213491c8154b4",
+      "status": "変更なし",
+      "title": "市街地農地等の評価単位｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/02.htm"
+    },
+    {
+      "file": "archive/objects/99/99745e50a538a5feb1522e08362f9e44d75904d8c0fed2b1884a6eae067ab0c3.html",
+      "sha256": "99745e50a538a5feb1522e08362f9e44d75904d8c0fed2b1884a6eae067ab0c3",
+      "status": "変更なし",
+      "title": "一団の雑種地の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/03.htm"
+    },
+    {
+      "file": "archive/objects/0c/0c4fe65207df00de54f8dc1dcd0aab2e4c6f8da6dc80b57c5ab1efe9f6e3ce07.html",
+      "sha256": "0c4fe65207df00de54f8dc1dcd0aab2e4c6f8da6dc80b57c5ab1efe9f6e3ce07",
+      "status": "変更なし",
+      "title": "固定資産税評価額が付されていない土地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/04.htm"
+    },
+    {
+      "file": "archive/objects/47/476b1f53e7c8f0fb51294b98b0e2638c63e5e14eddb125368e40f2eef322ee56.html",
+      "sha256": "476b1f53e7c8f0fb51294b98b0e2638c63e5e14eddb125368e40f2eef322ee56",
+      "status": "変更なし",
+      "title": "私道の用に供されている宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/05.htm"
+    },
+    {
+      "file": "archive/objects/f2/f26df1bc8ee8e9919e074cb8894c69abe39a0408906f3ba5376509e721608dde.html",
+      "sha256": "f26df1bc8ee8e9919e074cb8894c69abe39a0408906f3ba5376509e721608dde",
+      "status": "変更なし",
+      "title": "不特定多数の者の通行の用に供されている私道｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/06.htm"
+    },
+    {
+      "file": "archive/objects/34/349b2ae9ac82591237855a204e2d67e290883ff0eaf4f435f9a44fd41f8d037f.html",
+      "sha256": "349b2ae9ac82591237855a204e2d67e290883ff0eaf4f435f9a44fd41f8d037f",
+      "status": "変更なし",
+      "title": "土地区画整理事業施行中の宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/07.htm"
+    },
+    {
+      "file": "archive/objects/f5/f58eea3c7bda649e97ae7a9360ff2b2fbdcfa9c727427f2bf2ee1a66faa62582.html",
+      "sha256": "f58eea3c7bda649e97ae7a9360ff2b2fbdcfa9c727427f2bf2ee1a66faa62582",
+      "status": "変更なし",
+      "title": "一般定期借地権の目的となっている宅地の評価――簡便法(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/08.htm"
+    },
+    {
+      "file": "archive/objects/72/72bce8ed9218ac09ba90fe0e93133366164395d020d1a7e76ea9530b29002b77.html",
+      "sha256": "72bce8ed9218ac09ba90fe0e93133366164395d020d1a7e76ea9530b29002b77",
+      "status": "変更なし",
+      "title": "一般定期借地権の目的となっている宅地の評価――簡便法(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/09.htm"
+    },
+    {
+      "file": "archive/objects/49/4933c70bbc0ac9008b6c174ed12b4d5d353111345f2053c47c2e8ddd3e186026.html",
+      "sha256": "4933c70bbc0ac9008b6c174ed12b4d5d353111345f2053c47c2e8ddd3e186026",
+      "status": "変更なし",
+      "title": "区分地上権の目的となっている宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/10.htm"
+    },
+    {
+      "file": "archive/objects/db/db2c746f923faae7ce5b19a5aeb29fa4b3e2ddc7565a2297d12c1d3fbea00214.html",
+      "sha256": "db2c746f923faae7ce5b19a5aeb29fa4b3e2ddc7565a2297d12c1d3fbea00214",
+      "status": "変更なし",
+      "title": "貸家が空き家となっている場合の貸家建付地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/11.htm"
+    },
+    {
+      "file": "archive/objects/fc/fc81cc13fd6f47d420b3d0c9feb650f749aaad85530847fcd1a30100b2f89c0e.html",
+      "sha256": "fc81cc13fd6f47d420b3d0c9feb650f749aaad85530847fcd1a30100b2f89c0e",
+      "status": "変更なし",
+      "title": "貸家建付地等の評価における一時的な空室の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/12.htm"
+    },
+    {
+      "file": "archive/objects/dc/dcf567d1c8aa58ad25c662b7be3485378f7b0a696eadf36a015cab089af6ca42.html",
+      "sha256": "dcf567d1c8aa58ad25c662b7be3485378f7b0a696eadf36a015cab089af6ca42",
+      "status": "変更なし",
+      "title": "従業員社宅の敷地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/13.htm"
+    },
+    {
+      "file": "archive/objects/a9/a9453c1cd0f0ecdacc6c49d6029712ef1d35692470d8557a32344eb0f422c783.html",
+      "sha256": "a9453c1cd0f0ecdacc6c49d6029712ef1d35692470d8557a32344eb0f422c783",
+      "status": "変更なし",
+      "title": "農地の評価上の分類｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/14.htm"
+    },
+    {
+      "file": "archive/objects/a5/a5a4e5e1b26835195eeffd7ecab10607edd3d9ec7e101af60f9033604ed6715e.html",
+      "sha256": "a5a4e5e1b26835195eeffd7ecab10607edd3d9ec7e101af60f9033604ed6715e",
+      "status": "変更なし",
+      "title": "市街地農地等を宅地比準方式で評価する場合の形状による条件差｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/15.htm"
+    },
+    {
+      "file": "archive/objects/9f/9fae7db6db2e2f18d328facf931ee7fc2adeac135efb68d6df6485723f01d95f.html",
+      "sha256": "9fae7db6db2e2f18d328facf931ee7fc2adeac135efb68d6df6485723f01d95f",
+      "status": "変更なし",
+      "title": "農地法の許可を受けないで他人に耕作させている農地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/16.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b330a5a6b67d2e5a5f1cccb2bae212e3c35758845729cc209af0aaa41946751.html",
+      "sha256": "7b330a5a6b67d2e5a5f1cccb2bae212e3c35758845729cc209af0aaa41946751",
+      "status": "変更なし",
+      "title": "市民農園として貸し付けている農地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/17.htm"
+    },
+    {
+      "file": "archive/objects/a1/a186ebeeafdb92f0ac10c7b9c217e4afd01db03644f700a8e6a05a005afb924a.html",
+      "sha256": "a186ebeeafdb92f0ac10c7b9c217e4afd01db03644f700a8e6a05a005afb924a",
+      "status": "変更なし",
+      "title": "雑種地の賃借権の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/18.htm"
+    },
+    {
+      "file": "archive/objects/69/69538f397884f61ed3d51270609207689d3027d54f18f9ccd55ba132cddf8bf8.html",
+      "sha256": "69538f397884f61ed3d51270609207689d3027d54f18f9ccd55ba132cddf8bf8",
+      "status": "変更なし",
+      "title": "貸駐車場として利用している土地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/19.htm"
+    },
+    {
+      "file": "archive/objects/62/6214b6430ec4ff21bc4170c8b55c7a42a0fea938a10cfbfaf91afa51e940190d.html",
+      "sha256": "6214b6430ec4ff21bc4170c8b55c7a42a0fea938a10cfbfaf91afa51e940190d",
+      "status": "変更なし",
+      "title": "臨時的な使用に係る賃借権の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/20.htm"
+    },
+    {
+      "file": "archive/objects/56/564178cf064d4175b84ac4e5ab58d1e01e05e7fedeb4941dcfa0e9cf5a7b2fe2.html",
+      "sha256": "564178cf064d4175b84ac4e5ab58d1e01e05e7fedeb4941dcfa0e9cf5a7b2fe2",
+      "status": "変更なし",
+      "title": "一時使用のための借地権の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/21.htm"
+    },
+    {
+      "file": "archive/objects/c2/c20816d204a9998ad2d5fc2847a51eba4e86beb82ca00ebf401e6ea1d244a7eb.html",
+      "sha256": "c20816d204a9998ad2d5fc2847a51eba4e86beb82ca00ebf401e6ea1d244a7eb",
+      "status": "変更なし",
+      "title": "土地の評価単位――市街地農地等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/22.htm"
+    },
+    {
+      "file": "archive/objects/fd/fd9d5d662d4d97ad5e91833e9c9e3abdcd419b198349c24d3fc5bc2125866ba5.html",
+      "sha256": "fd9d5d662d4d97ad5e91833e9c9e3abdcd419b198349c24d3fc5bc2125866ba5",
+      "status": "変更なし",
+      "title": "借地権の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/23.htm"
+    },
+    {
+      "file": "archive/objects/5f/5fe0e33119f7c5b0d1fdada563fb7115dede6247d09d985207216a33b1bbd304.html",
+      "sha256": "5fe0e33119f7c5b0d1fdada563fb7115dede6247d09d985207216a33b1bbd304",
+      "status": "変更なし",
+      "title": "区分地上権に準ずる地役権の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/24.htm"
+    },
+    {
+      "file": "archive/objects/f8/f8f802b54735b9a270225923dd3670e52a05bd1d21bbc07a8d1e29cebd1dc65b.html",
+      "sha256": "f8f802b54735b9a270225923dd3670e52a05bd1d21bbc07a8d1e29cebd1dc65b",
+      "status": "変更なし",
+      "title": "占用権の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/25.htm"
+    },
+    {
+      "file": "archive/objects/87/8763e647a973856a11fa6b0d5c2c82c2541052a9c07527a87fae9994067f40e8.html",
+      "sha256": "8763e647a973856a11fa6b0d5c2c82c2541052a9c07527a87fae9994067f40e8",
+      "status": "変更なし",
+      "title": "がけ地補正率を適用するがけ地等を有する宅地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/26.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d8912d621e9c164562db95fa3f5ce821aab7dba7e13f23cb112d18b07f7d067.html",
+      "sha256": "3d8912d621e9c164562db95fa3f5ce821aab7dba7e13f23cb112d18b07f7d067",
+      "status": "変更なし",
+      "title": "容積率の異なる2以上の地域にわたる宅地の評価(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/27.htm"
+    },
+    {
+      "file": "archive/objects/e0/e0b2ff81f4c28570d6b296cad676d8308c3eba71db8f220046a92ec67cdf46f6.html",
+      "sha256": "e0b2ff81f4c28570d6b296cad676d8308c3eba71db8f220046a92ec67cdf46f6",
+      "status": "変更なし",
+      "title": "容積率の異なる2以上の地域にわたる宅地の評価(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/28.htm"
+    },
+    {
+      "file": "archive/objects/99/99d13cf5d08d0030ffbb418039df3d2dc5c8d50cee46c5989f9dea88f741bd81.html",
+      "sha256": "99d13cf5d08d0030ffbb418039df3d2dc5c8d50cee46c5989f9dea88f741bd81",
+      "status": "変更なし",
+      "title": "倍率方式によって評価する土地の実際の面積が台帳地積と異なる場合の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/29.htm"
+    },
+    {
+      "file": "archive/objects/51/5104527dcda79b3cb6a15eb3d06fbf94f855697016c9a0d4932b02bf8e04717e.html",
+      "sha256": "5104527dcda79b3cb6a15eb3d06fbf94f855697016c9a0d4932b02bf8e04717e",
+      "status": "変更なし",
+      "title": "造成中の宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/30.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee2597ca403e304ca01b2fd7a188c41d1bc9b20db47f3deef024ac2637ff8289.html",
+      "sha256": "ee2597ca403e304ca01b2fd7a188c41d1bc9b20db47f3deef024ac2637ff8289",
+      "status": "変更なし",
+      "title": "区分地上権に準ずる地役権の目的となっている宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/31.htm"
+    },
+    {
+      "file": "archive/objects/a5/a54ac9b714a34d3d527772cc606daa4f2a00f54a55737dc2488e4576a5e6a6b8.html",
+      "sha256": "a54ac9b714a34d3d527772cc606daa4f2a00f54a55737dc2488e4576a5e6a6b8",
+      "status": "変更なし",
+      "title": "借地権の及ぶ範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/32.htm"
+    },
+    {
+      "file": "archive/objects/67/6701ba1f36b4f1ff975921812857faf10afb3f2032f8511b79007d2f3e40eddc.html",
+      "sha256": "6701ba1f36b4f1ff975921812857faf10afb3f2032f8511b79007d2f3e40eddc",
+      "status": "変更なし",
+      "title": "構築物の賃借人の土地に対する権利の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/33.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7d43b8773f0e1e7dcad76eaff0d84fdc9edbe907bf79a4e28ef84c802c2e703.html",
+      "sha256": "d7d43b8773f0e1e7dcad76eaff0d84fdc9edbe907bf79a4e28ef84c802c2e703",
+      "status": "変更なし",
+      "title": "公開空地のある宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/34.htm"
+    },
+    {
+      "file": "archive/objects/c3/c33815d490f2109481eadd67dace384b3e64a4e828ffc634cbe8bfb968bdc032.html",
+      "sha256": "c33815d490f2109481eadd67dace384b3e64a4e828ffc634cbe8bfb968bdc032",
+      "status": "変更なし",
+      "title": "容積率の異なる2以上の地域にわたる宅地の一部が都市計画道路予定地の区域内となる宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/35.htm"
+    },
+    {
+      "file": "archive/objects/4a/4af30e3826e0dd75e90c5df961f174f04bb6f71b3c9de5e259654f36a91a2edf.html",
+      "sha256": "4af30e3826e0dd75e90c5df961f174f04bb6f71b3c9de5e259654f36a91a2edf",
+      "status": "変更なし",
+      "title": "農用地利用集積計画の公告により賃借権が設定されている農地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/36.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a4a664b94c7b52562e81f4f275f4d2d870ac0ac82549a997614e6340f0f87bc.html",
+      "sha256": "7a4a664b94c7b52562e81f4f275f4d2d870ac0ac82549a997614e6340f0f87bc",
+      "status": "変更なし",
+      "title": "10年以上の期間の定めのある賃貸借により貸し付けられている農地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/37.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac7399b6e13a61563302a14db5a5cc9e8506a603964e2713acae3596ecaf0e16.html",
+      "sha256": "ac7399b6e13a61563302a14db5a5cc9e8506a603964e2713acae3596ecaf0e16",
+      "status": "変更なし",
+      "title": "市街化調整区域内にある雑種地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/38.htm"
+    },
+    {
+      "file": "archive/objects/61/61c99c5ce77b125b7c7779c6d591f9fa8b91e9b3a2dc2a3a782625794b7a7c3f.html",
+      "sha256": "61c99c5ce77b125b7c7779c6d591f9fa8b91e9b3a2dc2a3a782625794b7a7c3f",
+      "status": "変更なし",
+      "title": "農業用施設用地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/39.htm"
+    },
+    {
+      "file": "archive/objects/52/520ff066d926b423d9c60591cd0cc38f7ed5eea8199afe154712fa4079a9c0be.html",
+      "sha256": "520ff066d926b423d9c60591cd0cc38f7ed5eea8199afe154712fa4079a9c0be",
+      "status": "変更なし",
+      "title": "農用地区域内等以外の地域に存する農業用施設の用に供されている土地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/40.htm"
+    },
+    {
+      "file": "archive/objects/ca/ca1285f78f58028dbef6d0cb1fff7a5a90d2940d8b44699ee2b5d728dd5e0f06.html",
+      "sha256": "ca1285f78f58028dbef6d0cb1fff7a5a90d2940d8b44699ee2b5d728dd5e0f06",
+      "status": "変更なし",
+      "title": "複数の地目の土地を一体利用している貸宅地等の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/41.htm"
+    },
+    {
+      "file": "archive/objects/57/57575eb793e3fcd27c89ec7d784d51d8fbb63172cf5d73be5cca59d7338fb08b.html",
+      "sha256": "57575eb793e3fcd27c89ec7d784d51d8fbb63172cf5d73be5cca59d7338fb08b",
+      "status": "変更なし",
+      "title": "借地権と区分地上権に準ずる地役権とが競合する場合の宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/42.htm"
+    },
+    {
+      "file": "archive/objects/9f/9fe3c59553479e045843bfce73dbb3b7c9caa7f7911ea8210430f90f9f751281.html",
+      "sha256": "9fe3c59553479e045843bfce73dbb3b7c9caa7f7911ea8210430f90f9f751281",
+      "status": "変更なし",
+      "title": "生産緑地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/44.htm"
+    },
+    {
+      "file": "archive/objects/41/414942bd53fb52a7839205a14a0c0b3ebabe78386eb19fc1148c3d7344038210.html",
+      "sha256": "414942bd53fb52a7839205a14a0c0b3ebabe78386eb19fc1148c3d7344038210",
+      "status": "変更なし",
+      "title": "特別緑地保全地区内で管理協定が締結されている山林の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/45.htm"
+    },
+    {
+      "file": "archive/objects/88/88c110b92c8c9bee0219fe38ec04714b1ad487b81617097183e7c9b6cddaf216.html",
+      "sha256": "88c110b92c8c9bee0219fe38ec04714b1ad487b81617097183e7c9b6cddaf216",
+      "status": "変更なし",
+      "title": "市民緑地契約が締結されている土地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/46.htm"
+    },
+    {
+      "file": "archive/objects/55/55774bec34213ae5d7f3cd717643f7854a5c4951de8de3b5e7c571b2128ad388.html",
+      "sha256": "55774bec34213ae5d7f3cd717643f7854a5c4951de8de3b5e7c571b2128ad388",
+      "status": "変更なし",
+      "title": "風景地保護協定が締結されている土地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/47.htm"
+    },
+    {
+      "file": "archive/objects/b2/b253294bad952661663435cc2aea736b80cdc9af921c171289b1c40ca05f804e.html",
+      "sha256": "b253294bad952661663435cc2aea736b80cdc9af921c171289b1c40ca05f804e",
+      "status": "変更なし",
+      "title": "農地中間管理機構に賃貸借により貸し付けられている農地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/48.htm"
+    },
+    {
+      "file": "archive/objects/a1/a196c7f95d41f3a6500380846cd63fc48107d0c1fdca4123c8fa1b091c7ec1ae.html",
+      "sha256": "a196c7f95d41f3a6500380846cd63fc48107d0c1fdca4123c8fa1b091c7ec1ae",
+      "status": "変更なし",
+      "title": "景観重要建造物である家屋及びその敷地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/49.htm"
+    },
+    {
+      "file": "archive/objects/44/442f01d379fed6be7a3ae6674ad926672dda8df9259adf957a0652b680e057fe.html",
+      "sha256": "442f01d379fed6be7a3ae6674ad926672dda8df9259adf957a0652b680e057fe",
+      "status": "変更なし",
+      "title": "歴史的風致形成建造物である家屋及びその敷地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/50.htm"
+    },
+    {
+      "file": "archive/objects/93/93e61381c900205eceebf22b1b3253ce2a0036ad63b4dacf17437dc4085a58bb.html",
+      "sha256": "93e61381c900205eceebf22b1b3253ce2a0036ad63b4dacf17437dc4085a58bb",
+      "status": "変更なし",
+      "title": "歩道状空地の用に供されている宅地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/51.htm"
+    },
+    {
+      "file": "archive/objects/2c/2cd23998ca3a471246375b638893b7ff48f849facd0d51a36b102b891698cfef.html",
+      "sha256": "2cd23998ca3a471246375b638893b7ff48f849facd0d51a36b102b891698cfef",
+      "status": "変更なし",
+      "title": "認定事業計画に基づき貸し付けられている農地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/52.htm"
+    },
+    {
+      "file": "archive/objects/fe/fefadebceeb88c4eba6af645c73a6321f229e65b70a1f51c5ef184126298c8dc.html",
+      "sha256": "fefadebceeb88c4eba6af645c73a6321f229e65b70a1f51c5ef184126298c8dc",
+      "status": "変更なし",
+      "title": "生物多様性維持協定が締結されている土地の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/04/53.htm"
+    },
+    {
+      "file": "archive/objects/98/98d001b1fc34084d8aac16dd4221f0bae5e24ad436a5b6f0f7e6cf6c30229990.html",
+      "sha256": "98d001b1fc34084d8aac16dd4221f0bae5e24ad436a5b6f0f7e6cf6c30229990",
+      "status": "変更なし",
+      "title": "同族株主の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/01.htm"
+    },
+    {
+      "file": "archive/objects/be/beb5dc1588e1e9c406e14f4603f2635b602aa82e65ded129c92127c92f1f5f4f.html",
+      "sha256": "beb5dc1588e1e9c406e14f4603f2635b602aa82e65ded129c92127c92f1f5f4f",
+      "status": "変更なし",
+      "title": "同族会社が株主である場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/02.htm"
+    },
+    {
+      "file": "archive/objects/9b/9bc22bf008c806ecc41fea475250e4853e29fb7a1909c79cc0c3b4949dde814e.html",
+      "sha256": "9bc22bf008c806ecc41fea475250e4853e29fb7a1909c79cc0c3b4949dde814e",
+      "status": "変更なし",
+      "title": "同族株主がいない会社の株主の議決権割合の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/03.htm"
+    },
+    {
+      "file": "archive/objects/88/8872bb284c6f2fab9b7be98261473a8d0e90003ee5366fb24e873033009dab8a.html",
+      "sha256": "8872bb284c6f2fab9b7be98261473a8d0e90003ee5366fb24e873033009dab8a",
+      "status": "変更なし",
+      "title": "遺産が未分割である場合の議決権割合の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/05/04.htm"
+    },
+    {
+      "file": "archive/objects/aa/aafd479fcbddc8dd2363067fe7670f0159432eed041a4b33d17e1c679bb9c4fd.html",
+      "sha256": "aafd479fcbddc8dd2363067fe7670f0159432eed041a4b33d17e1c679bb9c4fd",
+      "status": "変更なし",
+      "title": "事業年度を変更している場合の「直前期末以前1年間における取引金額」の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/01.htm"
+    },
+    {
+      "file": "archive/objects/6b/6b283b0fa851b028881fd608e8b3c2946895f193a9370cb6e6c8db730917229a.html",
+      "sha256": "6b283b0fa851b028881fd608e8b3c2946895f193a9370cb6e6c8db730917229a",
+      "status": "変更なし",
+      "title": "従業員の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm"
+    },
+    {
+      "file": "archive/objects/4f/4fc389d309e02b4b47b6988208edd72e86af7d430ea77954abc18d1744b1b9b4.html",
+      "sha256": "4fc389d309e02b4b47b6988208edd72e86af7d430ea77954abc18d1744b1b9b4",
+      "status": "変更なし",
+      "title": "直後期末の方が課税時期に近い場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/01.htm"
+    },
+    {
+      "file": "archive/objects/21/21b3644da69264f2e4d5fa2d0ed9c4e076f916db76ff6dfadc0484d72bec2938.html",
+      "sha256": "21b3644da69264f2e4d5fa2d0ed9c4e076f916db76ff6dfadc0484d72bec2938",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C――固定資産の譲渡が数回ある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/03.htm"
+    },
+    {
+      "file": "archive/objects/fb/fbc640f20e43bce1a65a6b789232fb3aba2b77ba1bbc2bbfcea264e63873e533.html",
+      "sha256": "fbc640f20e43bce1a65a6b789232fb3aba2b77ba1bbc2bbfcea264e63873e533",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C――種類の異なる非経常的な損益がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/04.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed17d4b068065488e18c91d76b0765f4a9e59e1d992dec7de48fac3412f02c8e.html",
+      "sha256": "ed17d4b068065488e18c91d76b0765f4a9e59e1d992dec7de48fac3412f02c8e",
+      "status": "変更なし",
+      "title": "1株当たりの配当金額B――株主優待利用券等による経済的利益相当額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/06.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e4f7541388f88116e3c35e7b18d2e60119f0a74f97d7e2b5176877328b05415.html",
+      "sha256": "1e4f7541388f88116e3c35e7b18d2e60119f0a74f97d7e2b5176877328b05415",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C――継続的に有価証券売却益がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/07.htm"
+    },
+    {
+      "file": "archive/objects/c8/c822c5f76ecbbb57f18ee6669e76b514496ba3ca0ed8af930f494c65a4e47d30.html",
+      "sha256": "c822c5f76ecbbb57f18ee6669e76b514496ba3ca0ed8af930f494c65a4e47d30",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−外国子会社等から剰余金の配当等がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/08.htm"
+    },
+    {
+      "file": "archive/objects/8a/8aa794a9c0f8e5780142c2997950691707a1b248c70324a99d466d6a052ccfd7.html",
+      "sha256": "8aa794a9c0f8e5780142c2997950691707a1b248c70324a99d466d6a052ccfd7",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−譲渡損益調整資産の譲渡等があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/09.htm"
+    },
+    {
+      "file": "archive/objects/6a/6a419d1f763b535c9f5c0d5eedb3745181db853e365b5a1c381d45895875baa3.html",
+      "sha256": "6a419d1f763b535c9f5c0d5eedb3745181db853e365b5a1c381d45895875baa3",
+      "status": "変更なし",
+      "title": "1株当たりの純資産価額D−寄附修正により利益積立金額が変動する場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/10.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1910be78060b973c75eb4b84ad4facc0be985353d1c0fdab167c77924ec2251.html",
+      "sha256": "f1910be78060b973c75eb4b84ad4facc0be985353d1c0fdab167c77924ec2251",
+      "status": "変更なし",
+      "title": "1株当たりの配当金額B−自己株式の取得によるみなし配当の金額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/11.htm"
+    },
+    {
+      "file": "archive/objects/a6/a68e3adc94bd08961491755919d90414a4d01d36c0c63e0137ccadeb11822083.html",
+      "sha256": "a68e3adc94bd08961491755919d90414a4d01d36c0c63e0137ccadeb11822083",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−みなし配当の金額がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/12.htm"
+    },
+    {
+      "file": "archive/objects/03/03dee99e9ae650bfdc15e3af0fd47515b978454d3fe2f875deeb8e81bff9f563.html",
+      "sha256": "03dee99e9ae650bfdc15e3af0fd47515b978454d3fe2f875deeb8e81bff9f563",
+      "status": "変更なし",
+      "title": "1株当たりの配当金額Ｂ−現物分配により資産の移転をした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/13.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea9952a4e7b795d3b86ca6bc85c5da49d5c9ab5aef0ece22789836b032ddebc7.html",
+      "sha256": "ea9952a4e7b795d3b86ca6bc85c5da49d5c9ab5aef0ece22789836b032ddebc7",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C−適格現物分配により資産の移転を受けた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/14.htm"
+    },
+    {
+      "file": "archive/objects/67/674201e2b1346221462cd6b76cde685d3e6e442d6e1bae83feceab4012d9fcf5.html",
+      "sha256": "674201e2b1346221462cd6b76cde685d3e6e442d6e1bae83feceab4012d9fcf5",
+      "status": "変更なし",
+      "title": "1株当たりの利益金額C－グループ通算制度における損益通算等の適用がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/07/15.htm"
+    },
+    {
+      "file": "archive/objects/c2/c24503787b0f149ade7d8e6259772e6920541e4c453e2c2d5de0cd6d1ad09b29.html",
+      "sha256": "c24503787b0f149ade7d8e6259772e6920541e4c453e2c2d5de0cd6d1ad09b29",
+      "status": "変更なし",
+      "title": "評価会社が受け取った生命保険金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/01.htm"
+    },
+    {
+      "file": "archive/objects/67/67ad9049afd5eeb9c0cb2760a84381739fb209d68d337ec6e974b4cfe12990cc.html",
+      "sha256": "67ad9049afd5eeb9c0cb2760a84381739fb209d68d337ec6e974b4cfe12990cc",
+      "status": "変更なし",
+      "title": "欠損法人の負債に計上する保険差益に対応する法人税額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/02.htm"
+    },
+    {
+      "file": "archive/objects/34/346d6a98965e8a213fbc8a9a45a6f4aeecd55d613a2a1ba9b131c77c9b5694c2.html",
+      "sha256": "346d6a98965e8a213fbc8a9a45a6f4aeecd55d613a2a1ba9b131c77c9b5694c2",
+      "status": "変更なし",
+      "title": "売買目的で保有する有価証券の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/03.htm"
+    },
+    {
+      "file": "archive/objects/fe/fed924666cdff6679685a4bc7ffccf6b5e19c5894138f1fd5268c0165b7fdb6f.html",
+      "sha256": "fed924666cdff6679685a4bc7ffccf6b5e19c5894138f1fd5268c0165b7fdb6f",
+      "status": "変更なし",
+      "title": "評価会社が支払った弔慰金の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/04.htm"
+    },
+    {
+      "file": "archive/objects/b1/b17f36dc4059503581c78ff09a2d49732963ba3302841e07ba0b9b70916ed2fb.html",
+      "sha256": "b17f36dc4059503581c78ff09a2d49732963ba3302841e07ba0b9b70916ed2fb",
+      "status": "変更なし",
+      "title": "金利スワップ（デリバティブ）の純資産価額計算上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/05.htm"
+    },
+    {
+      "file": "archive/objects/1f/1feddcf27a4dac10545d9984109a46e59979d1b6b9d3435d98745f79a5df67e4.html",
+      "sha256": "1feddcf27a4dac10545d9984109a46e59979d1b6b9d3435d98745f79a5df67e4",
+      "status": "変更なし",
+      "title": "匿名組合契約に係る権利の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/08/06.htm"
+    },
+    {
+      "file": "archive/objects/79/79f1b28594ee16991952c6ce934daee01767d356f8f1c04911d9ab24d98ae9e2.html",
+      "sha256": "79f1b28594ee16991952c6ce934daee01767d356f8f1c04911d9ab24d98ae9e2",
+      "status": "変更なし",
+      "title": "新株引受権等が発生している場合の価額修正の要否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/09/01.htm"
+    },
+    {
+      "file": "archive/objects/28/2814031dcba314c5678b0947ae33d989cfab77395b38ca64c933773c6078a2f8.html",
+      "sha256": "2814031dcba314c5678b0947ae33d989cfab77395b38ca64c933773c6078a2f8",
+      "status": "変更なし",
+      "title": "判定の基礎となる「株式等」の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/01.htm"
+    },
+    {
+      "file": "archive/objects/79/7944a3a9fd7d413a0371be1b2e2f9930cb0e47cd337613dc44c59a85b061301c.html",
+      "sha256": "7944a3a9fd7d413a0371be1b2e2f9930cb0e47cd337613dc44c59a85b061301c",
+      "status": "変更なし",
+      "title": "受取配当金等収受割合が負数となる場合の計算方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/10/02.htm"
+    },
+    {
+      "file": "archive/objects/e5/e5e1198dec6741f241883e4c99ebacd8b22161050fe559aa3af5736f1763b49a.html",
+      "sha256": "e5e1198dec6741f241883e4c99ebacd8b22161050fe559aa3af5736f1763b49a",
+      "status": "変更なし",
+      "title": "「比準要素数1の会社」の判定の際の端数処理｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/hyoka/11/01.htm"
+    }
+  ],
+  "total": 16946
+}

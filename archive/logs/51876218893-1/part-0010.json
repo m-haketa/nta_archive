@@ -1,0 +1,1413 @@
+{
+  "pending": 14936,
+  "results": [
+    {
+      "file": "archive/objects/1a/1a6ea23dcd5e98181e98da032def5aee309fe254b0b0b2d3063cb19dbe8ea8b3.html",
+      "sha256": "1a6ea23dcd5e98181e98da032def5aee309fe254b0b0b2d3063cb19dbe8ea8b3",
+      "status": "変更なし",
+      "title": "土地区画整理事業に係る仮清算金の受領後、換地処分前に仮換地の譲渡があった場合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/09.htm"
+    },
+    {
+      "file": "archive/objects/8a/8ab49eb8e11f8667c8c101ca87c618059e57d3baf44c05ee3719c5db2fca34b7.html",
+      "sha256": "8ab49eb8e11f8667c8c101ca87c618059e57d3baf44c05ee3719c5db2fca34b7",
+      "status": "変更なし",
+      "title": "土地区画整理事業に伴う清算金に対する課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/10.htm"
+    },
+    {
+      "file": "archive/objects/32/32fe64908a3290fb50b9f8901157bb665ac3872117795a84faa1c976f26fb4a9.html",
+      "sha256": "32fe64908a3290fb50b9f8901157bb665ac3872117795a84faa1c976f26fb4a9",
+      "status": "変更なし",
+      "title": "減価補償金を交付すべきこととなる土地区画整理事業における建物の補償金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/11.htm"
+    },
+    {
+      "file": "archive/objects/db/db8501646b5e94bd2a9da482da9b2b78e7012d15f3d4c37d874da494a67f92e2.html",
+      "sha256": "db8501646b5e94bd2a9da482da9b2b78e7012d15f3d4c37d874da494a67f92e2",
+      "status": "変更なし",
+      "title": "第二種市街地再開発事業における残地買収｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/12.htm"
+    },
+    {
+      "file": "archive/objects/98/98ff47a7c3c53a11a66e4672b4a103c248370ed1ca72436f7655de4c90f676f3.html",
+      "sha256": "98ff47a7c3c53a11a66e4672b4a103c248370ed1ca72436f7655de4c90f676f3",
+      "status": "変更なし",
+      "title": "第一種市街地再開発事業における補償金に対する課税時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/13.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6fae2fdd77c9148eca0fadd64074ede79477990bcd314cd45b9fcb9b8d1a205.html",
+      "sha256": "c6fae2fdd77c9148eca0fadd64074ede79477990bcd314cd45b9fcb9b8d1a205",
+      "status": "変更なし",
+      "title": "第一種市街地再開発事業において「権利変換を希望しない旨の申出」をして取得した補償金に係る買取り等の申出の日及び先行取得｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/14.htm"
+    },
+    {
+      "file": "archive/objects/bd/bdc0fb18fdc005c0c2654fa561612f987e3324ee877045c05ee9ac7443caa71c.html",
+      "sha256": "bdc0fb18fdc005c0c2654fa561612f987e3324ee877045c05ee9ac7443caa71c",
+      "status": "変更なし",
+      "title": "土地区画整理事業の施行地区内において第一種市街地再開発事業が施行される場合の「やむを得ない事情」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/15.htm"
+    },
+    {
+      "file": "archive/objects/43/438059648e5ff5010c9c40baeb719458b9e47b00159948dccae78bdbab0e5f1f.html",
+      "sha256": "438059648e5ff5010c9c40baeb719458b9e47b00159948dccae78bdbab0e5f1f",
+      "status": "変更なし",
+      "title": "借家権者が第一種市街地再開発事業の施行に伴い施設建築物の権利床を取得する場合の租税特別措置法第33条の3の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/16.htm"
+    },
+    {
+      "file": "archive/objects/9a/9ae9348a4d6ef0161b0268bc15f36436d2a4e5e27ce7da9b2c87d44ab02dcdbb.html",
+      "sha256": "9ae9348a4d6ef0161b0268bc15f36436d2a4e5e27ce7da9b2c87d44ab02dcdbb",
+      "status": "変更なし",
+      "title": "対価補償金を借地権の更改料に充てた場合の租税特別措置法第33条の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/17.htm"
+    },
+    {
+      "file": "archive/objects/89/8991080068978d2f77a7307d48512fffa1371988764134bdd8abdd2a76cf2640.html",
+      "sha256": "8991080068978d2f77a7307d48512fffa1371988764134bdd8abdd2a76cf2640",
+      "status": "変更なし",
+      "title": "交換により取得した資産を代替資産とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/18.htm"
+    },
+    {
+      "file": "archive/objects/15/15e9d3feb4d4b2e7267a778566f9ea832203117e80b6dd70b99d7bf5afd478f9.html",
+      "sha256": "15e9d3feb4d4b2e7267a778566f9ea832203117e80b6dd70b99d7bf5afd478f9",
+      "status": "変更なし",
+      "title": "同一の資産を代替資産及び買換資産とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/19.htm"
+    },
+    {
+      "file": "archive/objects/40/403f221818ec00aea9080cc0f536266a148dda5c0876958657312a60809259d9.html",
+      "sha256": "403f221818ec00aea9080cc0f536266a148dda5c0876958657312a60809259d9",
+      "status": "変更なし",
+      "title": "種類の異なる代替資産を2以上取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/20.htm"
+    },
+    {
+      "file": "archive/objects/76/76c6f0c07d35a546e6a29f4c70ee04620617420afe20cd9e081c8e2b80eb1e72.html",
+      "sha256": "76c6f0c07d35a546e6a29f4c70ee04620617420afe20cd9e081c8e2b80eb1e72",
+      "status": "変更なし",
+      "title": "一の効用を有する一組の資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/21.htm"
+    },
+    {
+      "file": "archive/objects/16/16352c5da85330c696100e10efb99d45e468c55fd889bb78116630b58849f872.html",
+      "sha256": "16352c5da85330c696100e10efb99d45e468c55fd889bb78116630b58849f872",
+      "status": "変更なし",
+      "title": "前年中に建物を取り壊している場合の土地の買取りと一組法｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/22.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf10f40391e1861b6da82abfaf042e6737a2f528c419ffad261badc8f0b9ad07.html",
+      "sha256": "bf10f40391e1861b6da82abfaf042e6737a2f528c419ffad261badc8f0b9ad07",
+      "status": "変更なし",
+      "title": "代替資産を取得しなかった場合の修正申告期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/23.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc6f7c269465c462359b8b7ec7caa5fb503c72805728d2d20b85b639733dcacb.html",
+      "sha256": "cc6f7c269465c462359b8b7ec7caa5fb503c72805728d2d20b85b639733dcacb",
+      "status": "変更なし",
+      "title": "減価補償金を交付すべきこととなる土地区画整理事業において公共施設用地の買取りの対価と換地処分に伴う建物移転補償金を取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/24.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb1d5f7742e646bbe8bc8fe7848143e399ab7e9c6f03c088e644a200f63fa9b5.html",
+      "sha256": "bb1d5f7742e646bbe8bc8fe7848143e399ab7e9c6f03c088e644a200f63fa9b5",
+      "status": "変更なし",
+      "title": "買取りの申出を受けた者から収用対象資産を相続により取得した者の「買取りの申出のあった日」｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/25.htm"
+    },
+    {
+      "file": "archive/objects/b5/b5c2768a551ab89bd7160dc6566b189c59799d8318cf89d8b6d4c6cc6249a4fe.html",
+      "sha256": "b5c2768a551ab89bd7160dc6566b189c59799d8318cf89d8b6d4c6cc6249a4fe",
+      "status": "変更なし",
+      "title": "国土利用計画法の届出を要する場合の「6か月」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/26.htm"
+    },
+    {
+      "file": "archive/objects/63/6333ffb4a5467438714e91f2bc0b6be3ba7cddc0a2dee21b1328e1c50cc2c309.html",
+      "sha256": "6333ffb4a5467438714e91f2bc0b6be3ba7cddc0a2dee21b1328e1c50cc2c309",
+      "status": "変更なし",
+      "title": "借地の一部が法人へ転貸されている場合に一括個人名義で契約した借地補償金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/27.htm"
+    },
+    {
+      "file": "archive/objects/60/60594a93cc2efb5205f72e3d6e3ee46ba4367c98746c46c7956d1ed61a0b0330.html",
+      "sha256": "60594a93cc2efb5205f72e3d6e3ee46ba4367c98746c46c7956d1ed61a0b0330",
+      "status": "変更なし",
+      "title": "土地の使用に代わる買取りの請求に基づく土地の買取り｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/28.htm"
+    },
+    {
+      "file": "archive/objects/0d/0da18d4ad4402ee848ab0d3bd18ac26276a16c33fce98fdc010e8ce1d8472392.html",
+      "sha256": "0da18d4ad4402ee848ab0d3bd18ac26276a16c33fce98fdc010e8ce1d8472392",
+      "status": "変更なし",
+      "title": "地域地区の用途制限により従前用途の建物を建築できない場合の残地の買収｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/29.htm"
+    },
+    {
+      "file": "archive/objects/86/86c729fb164636e401f403aae4679c2c29810c9f6918c2ed3ae0950b3506b962.html",
+      "sha256": "86c729fb164636e401f403aae4679c2c29810c9f6918c2ed3ae0950b3506b962",
+      "status": "変更なし",
+      "title": "私道になっていた土地が残地として買収された場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/30.htm"
+    },
+    {
+      "file": "archive/objects/36/36501798db9db738c92a5d8fd7a4b39d2eb3b97b6ba2ca26a12863de2fb85f0a.html",
+      "sha256": "36501798db9db738c92a5d8fd7a4b39d2eb3b97b6ba2ca26a12863de2fb85f0a",
+      "status": "変更なし",
+      "title": "土地収用法第95条第3項により補償金の一部が供託された場合の収入金額と収入時期等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/31.htm"
+    },
+    {
+      "file": "archive/objects/c8/c88a70e8d58a8a57ca30e089ef2451979b21a64a1cb2a070338e9d1bd5bef827.html",
+      "sha256": "c88a70e8d58a8a57ca30e089ef2451979b21a64a1cb2a070338e9d1bd5bef827",
+      "status": "変更なし",
+      "title": "収用事業に必要な土砂の譲渡と収用証明書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/32.htm"
+    },
+    {
+      "file": "archive/objects/2d/2de5ec088c4ca3ee0ff5239e5cb27da99d3552b67baa370c1be61857ff77424d.html",
+      "sha256": "2de5ec088c4ca3ee0ff5239e5cb27da99d3552b67baa370c1be61857ff77424d",
+      "status": "変更なし",
+      "title": "土地等の使用に伴う損失の補償金を対価補償金とみなす場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/33.htm"
+    },
+    {
+      "file": "archive/objects/0b/0bb4502b69872bd6c744e4de9ee4439c42c8061547ef2c71259c2931f6034a38.html",
+      "sha256": "0bb4502b69872bd6c744e4de9ee4439c42c8061547ef2c71259c2931f6034a38",
+      "status": "変更なし",
+      "title": "収益補償金のうち任意の額を対価補償金へ振り替えることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/34.htm"
+    },
+    {
+      "file": "archive/objects/11/1184ee09b76fe60860208506c7c383b6137df814254bc6d7d0ff6dd7984e3fdd.html",
+      "sha256": "1184ee09b76fe60860208506c7c383b6137df814254bc6d7d0ff6dd7984e3fdd",
+      "status": "変更なし",
+      "title": "土地に係る収益補償金を建物の対価補償金へ振替えることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/35.htm"
+    },
+    {
+      "file": "archive/objects/87/877438d3282482b2f39d77eb78051971f8e55c403959004ec2127b3f766dd05b.html",
+      "sha256": "877438d3282482b2f39d77eb78051971f8e55c403959004ec2127b3f766dd05b",
+      "status": "変更なし",
+      "title": "権利変換を希望しない旨の申出をしないで取得した補償金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/36.htm"
+    },
+    {
+      "file": "archive/objects/98/98c4e9493f752b1a5f9731f4f0c82ced2e356f065937cef6cbf2e4ecf30d17b9.html",
+      "sha256": "98c4e9493f752b1a5f9731f4f0c82ced2e356f065937cef6cbf2e4ecf30d17b9",
+      "status": "変更なし",
+      "title": "第二種市街地再開発事業のために譲渡した資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/37.htm"
+    },
+    {
+      "file": "archive/objects/95/9539f03a40cf198a052f7e24a318aba2b013c42e84001ca3b3c583be51fa4dfa.html",
+      "sha256": "9539f03a40cf198a052f7e24a318aba2b013c42e84001ca3b3c583be51fa4dfa",
+      "status": "変更なし",
+      "title": "一組法による代替資産(墓地と墓石)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/38.htm"
+    },
+    {
+      "file": "archive/objects/3c/3c720a715cfc13403de3992210d8701a84fca37275a4939ae4350848bc2a0f4a.html",
+      "sha256": "3c720a715cfc13403de3992210d8701a84fca37275a4939ae4350848bc2a0f4a",
+      "status": "変更なし",
+      "title": "立木補償金でアパートを取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/39.htm"
+    },
+    {
+      "file": "archive/objects/33/330a56cfd8cf2aaf1ff60c6a54a93365bcb4840e29dc49007f3ec5cf3eb9cf1f.html",
+      "sha256": "330a56cfd8cf2aaf1ff60c6a54a93365bcb4840e29dc49007f3ec5cf3eb9cf1f",
+      "status": "変更なし",
+      "title": "前年に取得した対償地を代替資産とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/40.htm"
+    },
+    {
+      "file": "archive/objects/8f/8ff8c01ad70f2b1b80cac1bb4e05cd4af0f91fc377a3b1c3c60af9b70685e7a5.html",
+      "sha256": "8ff8c01ad70f2b1b80cac1bb4e05cd4af0f91fc377a3b1c3c60af9b70685e7a5",
+      "status": "変更なし",
+      "title": "被相続人が先行取得した農地を相続人の代替資産とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/41.htm"
+    },
+    {
+      "file": "archive/objects/79/79e5ac6f558fa3e9126e6e93d4a19476704ed00a293c49ec73d235b5a7727fc0.html",
+      "sha256": "79e5ac6f558fa3e9126e6e93d4a19476704ed00a293c49ec73d235b5a7727fc0",
+      "status": "変更なし",
+      "title": "権利変換期日前での申告の可否及び被相続人が先行取得した資産を代替資産とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/42.htm"
+    },
+    {
+      "file": "archive/objects/80/80d316ef90c78b9165031d91fdd07ecbad170f229a8db99b6641ebb3d808fc29.html",
+      "sha256": "80d316ef90c78b9165031d91fdd07ecbad170f229a8db99b6641ebb3d808fc29",
+      "status": "変更なし",
+      "title": "補償金の支払請求をした日の判定(6か月の判定)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/43.htm"
+    },
+    {
+      "file": "archive/objects/e4/e47594224f91273b717d0e99a2eb0a2b4a29113d7c0240ebdcd8b659c1e66b1e.html",
+      "sha256": "e47594224f91273b717d0e99a2eb0a2b4a29113d7c0240ebdcd8b659c1e66b1e",
+      "status": "変更なし",
+      "title": "収用等の場合の特別控除と課税の繰延べの関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/44.htm"
+    },
+    {
+      "file": "archive/objects/44/4434c4784ad9aac5501181d02f177c71380814c7bd684b6cd8ccedb865d11647.html",
+      "sha256": "4434c4784ad9aac5501181d02f177c71380814c7bd684b6cd8ccedb865d11647",
+      "status": "変更なし",
+      "title": "所得税法第58条と租税特別措置法第33条の4との適用関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/45.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba47f8a6911cdd4b1fc0ff42d70e1a2f56c7b244bb406ff737cdab816a7cdb81.html",
+      "sha256": "ba47f8a6911cdd4b1fc0ff42d70e1a2f56c7b244bb406ff737cdab816a7cdb81",
+      "status": "変更なし",
+      "title": "後発的な事情により事業計画の変更があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/46.htm"
+    },
+    {
+      "file": "archive/objects/a1/a1ebaeb80fc753b4cb2a23135fb8e5fe208cb76ecc8ae7bef1a778dfe63750b1.html",
+      "sha256": "a1ebaeb80fc753b4cb2a23135fb8e5fe208cb76ecc8ae7bef1a778dfe63750b1",
+      "status": "変更なし",
+      "title": "特掲事業の施設と特掲事業以外の施設が併設される場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/47.htm"
+    },
+    {
+      "file": "archive/objects/f3/f3e56349cf5e746ff8a2cc3f2fc55cfe170e992d3631ed90563d980a4ded8221.html",
+      "sha256": "f3e56349cf5e746ff8a2cc3f2fc55cfe170e992d3631ed90563d980a4ded8221",
+      "status": "変更なし",
+      "title": "土地区画整理事業の換地処分により清算金を取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/48.htm"
+    },
+    {
+      "file": "archive/objects/73/73142180be8af2b902406cce6c00001dcaa46596e99a047558c2d000210365e7.html",
+      "sha256": "73142180be8af2b902406cce6c00001dcaa46596e99a047558c2d000210365e7",
+      "status": "変更なし",
+      "title": "「買取り等の申出のあった日」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/49.htm"
+    },
+    {
+      "file": "archive/objects/58/58315fa242acc4c541dc374e7aa62cc6dafefa6db11d198da8d3c26e38c0bda6.html",
+      "sha256": "58315fa242acc4c541dc374e7aa62cc6dafefa6db11d198da8d3c26e38c0bda6",
+      "status": "変更なし",
+      "title": "道路事業によりその隣接地の嵩上げ工事のために支払われた建物移転補償金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/50.htm"
+    },
+    {
+      "file": "archive/objects/18/18a0a0524f92b23a3d3a38f0d01f655710ad397c175848532303aa979a1b2a53.html",
+      "sha256": "18a0a0524f92b23a3d3a38f0d01f655710ad397c175848532303aa979a1b2a53",
+      "status": "変更なし",
+      "title": "義務的修正申告における租税特別措置法第33条の4と第35条の適用関係について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/51.htm"
+    },
+    {
+      "file": "archive/objects/3c/3caf91cf8d27352395dfaa41e9349118c88628b7eeac4d1459973320176a3972.html",
+      "sha256": "3caf91cf8d27352395dfaa41e9349118c88628b7eeac4d1459973320176a3972",
+      "status": "変更なし",
+      "title": "第一種市街地再開発事業における「やむを得ない事情により都市再開発法第71条第1項の申出をしたと認められる場合」の判断｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/52.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d87157649175ff9b434028549dea71bb72e4f831e14639b952aefd4ad04ce77.html",
+      "sha256": "3d87157649175ff9b434028549dea71bb72e4f831e14639b952aefd4ad04ce77",
+      "status": "変更なし",
+      "title": "「最初に買取り等の申出のあった日」から６か月経過後に資産の引渡しがあった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/14/53.htm"
+    },
+    {
+      "file": "archive/objects/f7/f7d23318e8752e8fdb27428ee67b09e6a11fbf32b88f98ef1f52a65921f492d7.html",
+      "sha256": "f7d23318e8752e8fdb27428ee67b09e6a11fbf32b88f98ef1f52a65921f492d7",
+      "status": "変更なし",
+      "title": "土地区画整理事業として行う公共施設の整備のために土地を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/15/01.htm"
+    },
+    {
+      "file": "archive/objects/bc/bc330187c8945cd6a9993566e1da2864aeb803e662bd46e2b6127db24cb42a73.html",
+      "sha256": "bc330187c8945cd6a9993566e1da2864aeb803e662bd46e2b6127db24cb42a73",
+      "status": "変更なし",
+      "title": "租税特別措置法第37条の適用を受けたが、買換資産を取得しなかった場合の租税特別措置法第34条の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/15/02.htm"
+    },
+    {
+      "file": "archive/objects/0d/0de83b6925106b88693e161b9c58252acac04cab71d951c510edc6d4051fe187.html",
+      "sha256": "0de83b6925106b88693e161b9c58252acac04cab71d951c510edc6d4051fe187",
+      "status": "変更なし",
+      "title": "古都保存法第12条第1項の規定により土地等が買い取られる場合の租税特別措置法第34条の2,000万円控除の特例における「一の事業」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/15/03.htm"
+    },
+    {
+      "file": "archive/objects/93/93e0d5e3541352b785fd3b05e8b6fa2b3fc49201135c81e0cb0d1a2e12164d72.html",
+      "sha256": "93e0d5e3541352b785fd3b05e8b6fa2b3fc49201135c81e0cb0d1a2e12164d72",
+      "status": "変更なし",
+      "title": "文化財保護法により史跡として指定された土地の上に存する立木又は耕作権を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/15/04.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab371f8bf3883d9051e8512de66f08db784748fcde04fe394d0c5a8cc55bc50b.html",
+      "sha256": "ab371f8bf3883d9051e8512de66f08db784748fcde04fe394d0c5a8cc55bc50b",
+      "status": "変更なし",
+      "title": "地方公共団体等が行う「宅地の造成」の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/01.htm"
+    },
+    {
+      "file": "archive/objects/72/72fe04fd25dccd5bc26b0b5882fd32f26cae3204801e2398cd2f61ad0cf05c91.html",
+      "sha256": "72fe04fd25dccd5bc26b0b5882fd32f26cae3204801e2398cd2f61ad0cf05c91",
+      "status": "変更なし",
+      "title": "賃貸している土地の底地が住宅の建替用地として買収された場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/02.htm"
+    },
+    {
+      "file": "archive/objects/24/24dea680beaf714bcfd5529e8a6c4f1b3767445d92332fc76bed1957e38e190a.html",
+      "sha256": "24dea680beaf714bcfd5529e8a6c4f1b3767445d92332fc76bed1957e38e190a",
+      "status": "変更なし",
+      "title": "収用等の場合の課税の特例と特定住宅地造成事業等の場合の特別控除の特例とが競合する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/03.htm"
+    },
+    {
+      "file": "archive/objects/37/37943720120b882c606d75d6ba3f71802f37daf527b2db2d5c39d05973d53899.html",
+      "sha256": "37943720120b882c606d75d6ba3f71802f37daf527b2db2d5c39d05973d53899",
+      "status": "変更なし",
+      "title": "一団地の住宅経営のための用地買収の対償に充てるための買取り｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/04.htm"
+    },
+    {
+      "file": "archive/objects/b6/b6d628779c1c5fe9d40d34be37135939a8728f4e1330d103bd811c60854da06f.html",
+      "sha256": "b6d628779c1c5fe9d40d34be37135939a8728f4e1330d103bd811c60854da06f",
+      "status": "変更なし",
+      "title": "建物の取壊し補償の対償に充てるための土地等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/05.htm"
+    },
+    {
+      "file": "archive/objects/36/3651cb6ccb01a9208d8074ffd32ff9d203140109e9804e9bb5fb6e342849ebc3.html",
+      "sha256": "3651cb6ccb01a9208d8074ffd32ff9d203140109e9804e9bb5fb6e342849ebc3",
+      "status": "変更なし",
+      "title": "貸付地が収用対償地として買い取られた場合において小作人が受け取る離作料に対する課税の特例の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/06.htm"
+    },
+    {
+      "file": "archive/objects/67/671b81be8b3314e2b40f53ef7e29d1be3b02c68d4ba4f4bdd7cf1638dabbd237.html",
+      "sha256": "671b81be8b3314e2b40f53ef7e29d1be3b02c68d4ba4f4bdd7cf1638dabbd237",
+      "status": "変更なし",
+      "title": "不動産業者が所有する棚卸資産が収用され、その対償に充てるために買収した土地と租税特別措置法第34条の2の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/07.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b98d47fe95c1ec5ca4e14614b19e44737a78c5e73815ac967ee69e8b7f14dd5.html",
+      "sha256": "2b98d47fe95c1ec5ca4e14614b19e44737a78c5e73815ac967ee69e8b7f14dd5",
+      "status": "変更なし",
+      "title": "残地補償の対償に充てるための土地等の買取りに係る特例の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/08.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f2f182bdbafbd73a6f80703101405e9fd12298531a01e653bedbbef7d8a911b.html",
+      "sha256": "0f2f182bdbafbd73a6f80703101405e9fd12298531a01e653bedbbef7d8a911b",
+      "status": "変更なし",
+      "title": "国有地の収用に伴う対償地買収｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/10.htm"
+    },
+    {
+      "file": "archive/objects/cd/cd3d0afd33b34e6c0bbf34c1a5a6d35d105a3190b5d2de8058f314b31f1806f6.html",
+      "sha256": "cd3d0afd33b34e6c0bbf34c1a5a6d35d105a3190b5d2de8058f314b31f1806f6",
+      "status": "変更なし",
+      "title": "都市計画事業に準ずる事業として行う一団地の住宅施設のための買取りと収用の対償に充てるための土地の買取りとの関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/11.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba844ae40bca48a20af2822a88952a6b3fc8bbf0ec9372bd7e03b83cc718f946.html",
+      "sha256": "ba844ae40bca48a20af2822a88952a6b3fc8bbf0ec9372bd7e03b83cc718f946",
+      "status": "変更なし",
+      "title": "収用対償地に充てる土地を不動産業者に買い取らせた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/12.htm"
+    },
+    {
+      "file": "archive/objects/da/da1abafaadc33def3df10bfffaff0a04b888863e24b238949cbaa74cc4b48eb2.html",
+      "sha256": "da1abafaadc33def3df10bfffaff0a04b888863e24b238949cbaa74cc4b48eb2",
+      "status": "変更なし",
+      "title": "耕作権が三者契約により収用の対償に充てるために買い取られる場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/13.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e0607e34bdf53752cb9f9ea67b155a90a12409031f8c007b636cdadd3df1842.html",
+      "sha256": "8e0607e34bdf53752cb9f9ea67b155a90a12409031f8c007b636cdadd3df1842",
+      "status": "変更なし",
+      "title": "非居住者が有する土地の収用等に伴う対償地の取得(源泉所得税に相当する金額の扱い)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/14.htm"
+    },
+    {
+      "file": "archive/objects/73/73568fb0f8622059a7a106c3a41edb17060df6b823f6dc8a2308c56402ca5ff1.html",
+      "sha256": "73568fb0f8622059a7a106c3a41edb17060df6b823f6dc8a2308c56402ca5ff1",
+      "status": "変更なし",
+      "title": "租税特別措置法施行令第22条の8第5項に規定する「一団の土地」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/15.htm"
+    },
+    {
+      "file": "archive/objects/3a/3aa81fd13eabdcc22461521915bfe54525858e5863d0510ea5b34e2510342f17.html",
+      "sha256": "3aa81fd13eabdcc22461521915bfe54525858e5863d0510ea5b34e2510342f17",
+      "status": "変更なし",
+      "title": "公有地の拡大の推進に関する法律の協議に基づく買取り(譲渡制限期間経過後の譲渡)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/16.htm"
+    },
+    {
+      "file": "archive/objects/67/67b221ce6cde5582bf95f8747ab5040318b3eaa978d67b4b60bb4c936295e7f6.html",
+      "sha256": "67b221ce6cde5582bf95f8747ab5040318b3eaa978d67b4b60bb4c936295e7f6",
+      "status": "変更なし",
+      "title": "公有地の拡大の推進に関する法律による買取りの対象となる資産(借地権)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/17.htm"
+    },
+    {
+      "file": "archive/objects/77/77e564af7f65d9afaf1fb4ca8571c4266faf5fe8f725684688332c12539acdf6.html",
+      "sha256": "77e564af7f65d9afaf1fb4ca8571c4266faf5fe8f725684688332c12539acdf6",
+      "status": "変更なし",
+      "title": "公有地の拡大の推進に関する法律に基づく買取りと事業認定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/18.htm"
+    },
+    {
+      "file": "archive/objects/a6/a66bddddcadccafb95a3b4ca573867b33065acbf12118b50e23432ef0521055c.html",
+      "sha256": "a66bddddcadccafb95a3b4ca573867b33065acbf12118b50e23432ef0521055c",
+      "status": "変更なし",
+      "title": "公有地の拡大の推進に関する法律第6条第1項の規定による土地の買取り｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/16/19.htm"
+    },
+    {
+      "file": "archive/objects/d6/d6d7d13b46b5c0595bea10af760169675245d398820c6fffe32fc35ec406a554.html",
+      "sha256": "d6d7d13b46b5c0595bea10af760169675245d398820c6fffe32fc35ec406a554",
+      "status": "変更なし",
+      "title": "未許可農地を転売した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/17/01.htm"
+    },
+    {
+      "file": "archive/objects/c2/c271adae388aa29f9bf6e80e1656ca34e11b354f5f39cf19495409ba359245b0.html",
+      "sha256": "c271adae388aa29f9bf6e80e1656ca34e11b354f5f39cf19495409ba359245b0",
+      "status": "変更なし",
+      "title": "特定の事業用資産の買換えの特例と800万円特別控除の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/17/02.htm"
+    },
+    {
+      "file": "archive/objects/df/df0cd886e7c905f4034a852f5a7761ef494b7584791bf2a1b4c93c18b4945b9f.html",
+      "sha256": "df0cd886e7c905f4034a852f5a7761ef494b7584791bf2a1b4c93c18b4945b9f",
+      "status": "変更なし",
+      "title": "農村地域への産業の導入に関する実施計画が定められる前に譲渡契約を締結した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/17/03.htm"
+    },
+    {
+      "file": "archive/objects/2e/2eda0e130584fe52cd20fe46e67226fd24edcf14168f2a4e499412de148a6836.html",
+      "sha256": "2eda0e130584fe52cd20fe46e67226fd24edcf14168f2a4e499412de148a6836",
+      "status": "変更なし",
+      "title": "イギリスから帰国した居住者がイギリス国内で居住の用に供していた資産を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/01.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdb6fe5874309855fc731dc4865a90f8b40d27519df2ce39b8df961814fc7fe4.html",
+      "sha256": "fdb6fe5874309855fc731dc4865a90f8b40d27519df2ce39b8df961814fc7fe4",
+      "status": "変更なし",
+      "title": "同一年中に居住用財産を2回譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/02.htm"
+    },
+    {
+      "file": "archive/objects/41/41e22c6d67d3d25d2ebaf265ca3c5cffa23b27f9f5cfdaf770b3cd83ec48281e.html",
+      "sha256": "41e22c6d67d3d25d2ebaf265ca3c5cffa23b27f9f5cfdaf770b3cd83ec48281e",
+      "status": "変更なし",
+      "title": "居住の用に供している家屋を2以上有する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/03.htm"
+    },
+    {
+      "file": "archive/objects/3c/3cbf6773157699a0c02f992fa273d37ced732005c35b42b62c8937af7b188d21.html",
+      "sha256": "3cbf6773157699a0c02f992fa273d37ced732005c35b42b62c8937af7b188d21",
+      "status": "変更なし",
+      "title": "3年に1回の適用と租税特別措置法関係通達35-4の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/04.htm"
+    },
+    {
+      "file": "archive/objects/be/be4271d1e6c30e420bcbed6d8f474a54cac9085ac35a19d5dfc9ddfbfeaff55a.html",
+      "sha256": "be4271d1e6c30e420bcbed6d8f474a54cac9085ac35a19d5dfc9ddfbfeaff55a",
+      "status": "変更なし",
+      "title": "相続人が譲渡する被相続人の居住用財産｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/05.htm"
+    },
+    {
+      "file": "archive/objects/96/96d3a1855003c94c8d28ea01f37a1fdeffb6572f3d67637ac53aa156a12aa2c4.html",
+      "sha256": "96d3a1855003c94c8d28ea01f37a1fdeffb6572f3d67637ac53aa156a12aa2c4",
+      "status": "変更なし",
+      "title": "扶養親族の居住の用に供している相続家屋｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/06.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa9cb234085c977a10d78c91bc51d701d997268de7a5bd23476d08dc9e492366.html",
+      "sha256": "aa9cb234085c977a10d78c91bc51d701d997268de7a5bd23476d08dc9e492366",
+      "status": "変更なし",
+      "title": "共有で所有している家屋とその敷地を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/07.htm"
+    },
+    {
+      "file": "archive/objects/46/46ad1e8b8ccbcd5643f06d96075043103e400e0c69af89ca96a2b9f255a5023f.html",
+      "sha256": "46ad1e8b8ccbcd5643f06d96075043103e400e0c69af89ca96a2b9f255a5023f",
+      "status": "変更なし",
+      "title": "居住用家屋の所有者とその敷地の所有者が異なる場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/08.htm"
+    },
+    {
+      "file": "archive/objects/2a/2af61081339366fe3acd9cd890c8e2b6757ed75c8196c29e061fb56ba63e5a73.html",
+      "sha256": "2af61081339366fe3acd9cd890c8e2b6757ed75c8196c29e061fb56ba63e5a73",
+      "status": "変更なし",
+      "title": "生計を一にする親族の居住の用に供していた家屋を譲渡した場合の租税特別措置法関係通達31の3-6(4)の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/09.htm"
+    },
+    {
+      "file": "archive/objects/4d/4dcb70bb2185b88578da8965fec4e9b2172405a4215e54e95114201f46f57464.html",
+      "sha256": "4dcb70bb2185b88578da8965fec4e9b2172405a4215e54e95114201f46f57464",
+      "status": "変更なし",
+      "title": "居住用家屋を取り壊し、跡地に区画形質の変更を加えて譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/10.htm"
+    },
+    {
+      "file": "archive/objects/0a/0a318fe222ff235b158d75221a909144874ea4c793b5081a90e6a60f75e9a9af.html",
+      "sha256": "0a318fe222ff235b158d75221a909144874ea4c793b5081a90e6a60f75e9a9af",
+      "status": "変更なし",
+      "title": "家屋の所有期間が異なる場合における居住用財産の軽減税率の特例の適用範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/11.htm"
+    },
+    {
+      "file": "archive/objects/30/309cc96eb6131544d6e6f2a95ae6194c2cf5ad1c2d0946bf7dac1735e20c4a5c.html",
+      "sha256": "309cc96eb6131544d6e6f2a95ae6194c2cf5ad1c2d0946bf7dac1735e20c4a5c",
+      "status": "変更なし",
+      "title": "一定期間内に買換資産の一部を贈与した場合における居住用財産の買換えの特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/12.htm"
+    },
+    {
+      "file": "archive/objects/c1/c1618e15fe5b4f240dc0e658e6ebf55e32b1cfd61b848ac59ed04649fd4ac75c.html",
+      "sha256": "c1618e15fe5b4f240dc0e658e6ebf55e32b1cfd61b848ac59ed04649fd4ac75c",
+      "status": "変更なし",
+      "title": "租税特別措置法第36条の2第1項に規定する買換資産の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/13.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1f76e604713429d16eeb2e47637481a6365815c78d7b365580d2131f8e9f771.html",
+      "sha256": "d1f76e604713429d16eeb2e47637481a6365815c78d7b365580d2131f8e9f771",
+      "status": "変更なし",
+      "title": "居住用家屋が過去に店舗併用住宅として利用されていたものである場合における租税特別措置法第36条の6の居住期間要件の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/14.htm"
+    },
+    {
+      "file": "archive/objects/e9/e90191392f85648728c8d1771f72b39c6bbd528db17e7818ef0bb42e4f190fb7.html",
+      "sha256": "e90191392f85648728c8d1771f72b39c6bbd528db17e7818ef0bb42e4f190fb7",
+      "status": "変更なし",
+      "title": "共有の居住用土地建物を譲渡した場合の居住用財産の買換えの特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/15.htm"
+    },
+    {
+      "file": "archive/objects/f0/f0befdc176a397e018ed8783630e345abb83bcca9e016a55647dffec30b1a93b.html",
+      "sha256": "f0befdc176a397e018ed8783630e345abb83bcca9e016a55647dffec30b1a93b",
+      "status": "変更なし",
+      "title": "やむを得ない事情により租税特別措置法第36条の2の買換資産の取得が遅れた場合の租税特別措置法第36条の3第2項に規定する修正申告期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/16.htm"
+    },
+    {
+      "file": "archive/objects/5d/5d8a802ed9fe222e212f325429fd32a646711d37f6268bf46a9d13397b7eb75b.html",
+      "sha256": "5d8a802ed9fe222e212f325429fd32a646711d37f6268bf46a9d13397b7eb75b",
+      "status": "変更なし",
+      "title": "居住用財産の譲渡所得の特別控除の特例の適用の撤回の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/17.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b320703f0fb8d9413340a4bcb41750d4b081c69c635ff0eafd28a8fc3687d8d.html",
+      "sha256": "8b320703f0fb8d9413340a4bcb41750d4b081c69c635ff0eafd28a8fc3687d8d",
+      "status": "変更なし",
+      "title": "居住用財産の譲渡契約を締結した者が所有権移転登記及び代金決済を行う前に死亡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/18.htm"
+    },
+    {
+      "file": "archive/objects/29/2948b3983673915a9327e9f80eba560831e724f40f96487fd2b45caea7bcff1d.html",
+      "sha256": "2948b3983673915a9327e9f80eba560831e724f40f96487fd2b45caea7bcff1d",
+      "status": "変更なし",
+      "title": "家屋と土地の所有者が異なる場合で家屋について譲渡益が算出されないときの居住用財産の譲渡所得の特別控除と住宅借入金等特別控除の関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/19.htm"
+    },
+    {
+      "file": "archive/objects/f9/f9d9fb3693ff8957c9a2ee46ed8e7bba230f533f104c22ee83101c0d4f1a6c86.html",
+      "sha256": "f9d9fb3693ff8957c9a2ee46ed8e7bba230f533f104c22ee83101c0d4f1a6c86",
+      "status": "変更なし",
+      "title": "買換資産を居住の用に供した後に譲渡した場合の租税特別措置法第41条の5第4項の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/20.htm"
+    },
+    {
+      "file": "archive/objects/f8/f86edcae0db277a82c93b9959ab2c25c12bd253c5a4e7d9ed06ca20b36990990.html",
+      "sha256": "f86edcae0db277a82c93b9959ab2c25c12bd253c5a4e7d9ed06ca20b36990990",
+      "status": "変更なし",
+      "title": "被相続人居住用家屋の敷地を分筆後、同年中に全てを譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/21.htm"
+    },
+    {
+      "file": "archive/objects/ac/acfc81d9d3437a3fab3ef4c75a6f2e2ad79bfb0f8b41a0f1802fa94c075bb18a.html",
+      "sha256": "acfc81d9d3437a3fab3ef4c75a6f2e2ad79bfb0f8b41a0f1802fa94c075bb18a",
+      "status": "変更なし",
+      "title": "被相続人居住用家屋以外の建物等を取り壊さない場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/22.htm"
+    },
+    {
+      "file": "archive/objects/11/1190767c378826229e5c6ab78ac971371cfe0bc00171bbb7ffe061d273645d54.html",
+      "sha256": "1190767c378826229e5c6ab78ac971371cfe0bc00171bbb7ffe061d273645d54",
+      "status": "変更なし",
+      "title": "相続時に地震に対する安全性に係る規定等を満たしている場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/23.htm"
+    },
+    {
+      "file": "archive/objects/02/02b9a7215edd8eb86d164e569ac9db1cf571b92ab686e375111f9bdf27c72f49.html",
+      "sha256": "02b9a7215edd8eb86d164e569ac9db1cf571b92ab686e375111f9bdf27c72f49",
+      "status": "変更なし",
+      "title": "売買契約後に被相続人居住用家屋が取り壊される場合（契約日ベースで申告する場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/25.htm"
+    },
+    {
+      "file": "archive/objects/f3/f35787020bd249e2800f0bad67e301d9f97c3ce5782d6a3d513aa96397e8e362.html",
+      "sha256": "f35787020bd249e2800f0bad67e301d9f97c3ce5782d6a3d513aa96397e8e362",
+      "status": "変更なし",
+      "title": "用途上不可分の関係にある２以上の建築物を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/26.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0f18b12db33df8df8c936248c1ddd4b5f85dbbf21b2e627eeafbfc29428dacf.html",
+      "sha256": "c0f18b12db33df8df8c936248c1ddd4b5f85dbbf21b2e627eeafbfc29428dacf",
+      "status": "変更なし",
+      "title": "被相続人居住用家屋の敷地等の判定をする場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/27.htm"
+    },
+    {
+      "file": "archive/objects/f6/f650a7ce05add6b8e12ddfb715a40e6f42a8ab33c6878a7318bb3aca5c2c7e6f.html",
+      "sha256": "f650a7ce05add6b8e12ddfb715a40e6f42a8ab33c6878a7318bb3aca5c2c7e6f",
+      "status": "変更なし",
+      "title": "相続により取得した共有名義の家屋を取り壊し、その家屋の敷地を譲渡した場合の被相続人の居住用財産に係る譲渡所得の特別控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/28.htm"
+    },
+    {
+      "file": "archive/objects/d8/d827847d4bfb7f305722b23d6e63e69ff6400186006536554f97f7b6dd4e16b1.html",
+      "sha256": "d827847d4bfb7f305722b23d6e63e69ff6400186006536554f97f7b6dd4e16b1",
+      "status": "変更なし",
+      "title": "被相続人居住用家屋と被相続人居住用家屋の敷地等をそれぞれ別の相続等により取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/18/29.htm"
+    },
+    {
+      "file": "archive/objects/18/18a908a5ff798d2a3344b7805648672ccefa2fd71a79c2c50bd9785135c72691.html",
+      "sha256": "18a908a5ff798d2a3344b7805648672ccefa2fd71a79c2c50bd9785135c72691",
+      "status": "変更なし",
+      "title": "事業用資産に該当するかどうかの判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/01.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b09b5820eeb42cc8f623c16ac915a733db78a7076ee7af29b5933de35247100.html",
+      "sha256": "7b09b5820eeb42cc8f623c16ac915a733db78a7076ee7af29b5933de35247100",
+      "status": "変更なし",
+      "title": "租税特別措置法第37条の5第1項の表の第2号に規定する買換資産(床面積の判定)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/03.htm"
+    },
+    {
+      "file": "archive/objects/a7/a7b96481a96acb79b964007533d6a5398c42222ca16b2a003d85b0a8f92cc5e0.html",
+      "sha256": "a7b96481a96acb79b964007533d6a5398c42222ca16b2a003d85b0a8f92cc5e0",
+      "status": "変更なし",
+      "title": "宅地造成後譲渡した場合の事業用資産の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/04.htm"
+    },
+    {
+      "file": "archive/objects/37/378dbec5230ea9f1710fd35dd15c021e3c8a9e37fcc8f4b71509f9e07c72938f.html",
+      "sha256": "378dbec5230ea9f1710fd35dd15c021e3c8a9e37fcc8f4b71509f9e07c72938f",
+      "status": "変更なし",
+      "title": "租税特別措置法第37条第2項に規定する買換取得資産である土地の面積制限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/05.htm"
+    },
+    {
+      "file": "archive/objects/d2/d27f30c8f8872f2608cf40697e0dc38a0532dbac55bcbe18db51d36396e1b119.html",
+      "sha256": "d27f30c8f8872f2608cf40697e0dc38a0532dbac55bcbe18db51d36396e1b119",
+      "status": "変更なし",
+      "title": "買換資産の取得期間の延長｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/06.htm"
+    },
+    {
+      "file": "archive/objects/71/71be06aec9f655bc534a3dc409e14b27073d7899d97aee49c248aa055b4f26ca.html",
+      "sha256": "71be06aec9f655bc534a3dc409e14b27073d7899d97aee49c248aa055b4f26ca",
+      "status": "変更なし",
+      "title": "租税特別措置法第37条の2による修正申告書の提出期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/07.htm"
+    },
+    {
+      "file": "archive/objects/dd/dded990aefe41a5e3c7f7d7679afc5c6a90bd46a64ba117e3de89d0de878cefb.html",
+      "sha256": "dded990aefe41a5e3c7f7d7679afc5c6a90bd46a64ba117e3de89d0de878cefb",
+      "status": "変更なし",
+      "title": "買換資産を取得する予定であった者が、買換資産を全く取得しないまま死亡した場合の修正申告期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/08.htm"
+    },
+    {
+      "file": "archive/objects/12/12e13a4d2bf65f36cb5b3e9aa8c771c134efdec4a7388bb163ea9b69e3b319f7.html",
+      "sha256": "12e13a4d2bf65f36cb5b3e9aa8c771c134efdec4a7388bb163ea9b69e3b319f7",
+      "status": "変更なし",
+      "title": "エレベーター付建物のうちエレベーターのみを買換資産とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/09.htm"
+    },
+    {
+      "file": "archive/objects/40/40eb904d8749e66158a39698e26f9013c08a85698b8c17f19800f167c56d7f54.html",
+      "sha256": "40eb904d8749e66158a39698e26f9013c08a85698b8c17f19800f167c56d7f54",
+      "status": "変更なし",
+      "title": "表の第1号の「農業」の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/10.htm"
+    },
+    {
+      "file": "archive/objects/08/080edf2301186c36f34e69bbd6b8433a24eed08c2d8773f3914f02e496db4050.html",
+      "sha256": "080edf2301186c36f34e69bbd6b8433a24eed08c2d8773f3914f02e496db4050",
+      "status": "変更なし",
+      "title": "被相続人の事業用資産を相続した者が譲渡した場合の「事業用資産」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/14.htm"
+    },
+    {
+      "file": "archive/objects/46/46e13fad74f7ce82cb33bb81159fcc47ef42c18ee489c623b95fb8cbaa06180a.html",
+      "sha256": "46e13fad74f7ce82cb33bb81159fcc47ef42c18ee489c623b95fb8cbaa06180a",
+      "status": "変更なし",
+      "title": "土石の採取をする土地を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/15.htm"
+    },
+    {
+      "file": "archive/objects/c2/c2b0cf3937ebbc34caba79557cb3bf0e74e4bae4d3fb7a3dd490d1d749ac83e7.html",
+      "sha256": "c2b0cf3937ebbc34caba79557cb3bf0e74e4bae4d3fb7a3dd490d1d749ac83e7",
+      "status": "変更なし",
+      "title": "買換資産の取得期間の延長とやむを得ない事情｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/16.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2562ca2cf74e179e7d9e4c245e5ba09a3787638918e23d82088f25fcbefca94.html",
+      "sha256": "a2562ca2cf74e179e7d9e4c245e5ba09a3787638918e23d82088f25fcbefca94",
+      "status": "変更なし",
+      "title": "月極めの貸駐車場の用に供される土地を買換資産（租税特別措置法第37条第1項の表の第3号の下欄）とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/17.htm"
+    },
+    {
+      "file": "archive/objects/6f/6fddc694d27b6a54c6fd054d2746d76f49465ed35b8c7d0666784546ed5ac551.html",
+      "sha256": "6fddc694d27b6a54c6fd054d2746d76f49465ed35b8c7d0666784546ed5ac551",
+      "status": "変更なし",
+      "title": "租税特別措置法第35条の２と旧租税特別措置法第37条の９の適用関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/19/18.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b6edcafe5beaf3e8e3c156353a99d830a2672bcaad17db044b10cab82188a7f.html",
+      "sha256": "0b6edcafe5beaf3e8e3c156353a99d830a2672bcaad17db044b10cab82188a7f",
+      "status": "変更なし",
+      "title": "第1次相続の申告期限前に第2次相続が開始した場合の特例を適用できる譲渡の期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/01.htm"
+    },
+    {
+      "file": "archive/objects/1e/1e311d09d7756da2015785677bbeeac88fe24cdfcc565378e46b4da3627e25cf.html",
+      "sha256": "1e311d09d7756da2015785677bbeeac88fe24cdfcc565378e46b4da3627e25cf",
+      "status": "変更なし",
+      "title": "相続税の修正申告があった場合における譲渡所得の取得費加算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/03.htm"
+    },
+    {
+      "file": "archive/objects/51/51e6eb73663992ebfc281c15b5b80f0d5f6143e52a8f4cb8e8b95bbaf62dd99e.html",
+      "sha256": "51e6eb73663992ebfc281c15b5b80f0d5f6143e52a8f4cb8e8b95bbaf62dd99e",
+      "status": "変更なし",
+      "title": "相続開始時点で売買契約中であった不動産の譲渡についての相続税額の取得費加算の特例の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/04.htm"
+    },
+    {
+      "file": "archive/objects/12/122d74e654b040da64d3ad285b27e97992eea27d9d006c331f54afe475a5573d.html",
+      "sha256": "122d74e654b040da64d3ad285b27e97992eea27d9d006c331f54afe475a5573d",
+      "status": "変更なし",
+      "title": "被相続人の死亡により信託の受益者となった相続人が、信託の終了に伴い信託財産であった非上場株式を取得してその発行会社に譲渡した場合における租税特別措置法第９条の７及び第39条の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/05.htm"
+    },
+    {
+      "file": "archive/objects/28/28464b1cdfb9238a63f327c905e12b7912903f976d2707ffbaf21aa15ff93f74.html",
+      "sha256": "28464b1cdfb9238a63f327c905e12b7912903f976d2707ffbaf21aa15ff93f74",
+      "status": "変更なし",
+      "title": "取得費加算の特例の適用に係る譲渡資産について、相続により取得した株式のほかに贈与により取得した株式もある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/06.htm"
+    },
+    {
+      "file": "archive/objects/8c/8c4ea88f69837a681f075bf54f59dad20c2b2c092869b663c6988d21bcd5e43f.html",
+      "sha256": "8c4ea88f69837a681f075bf54f59dad20c2b2c092869b663c6988d21bcd5e43f",
+      "status": "変更なし",
+      "title": "同一年中に取得した相続時精算課税適用財産が複数ある場合における譲渡所得の取得費加算（令和６年１月１日以後の贈与により取得した場合の取扱い）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/07.htm"
+    },
+    {
+      "file": "archive/objects/70/709c16dd3726a84e3559f82b26e1f808ad8a0a41a75255632d22494fc81441f4.html",
+      "sha256": "709c16dd3726a84e3559f82b26e1f808ad8a0a41a75255632d22494fc81441f4",
+      "status": "変更なし",
+      "title": "加算対象贈与財産のうち「相続の開始前３年以内に取得した財産以外の財産」を譲渡した場合における譲渡所得の取得費加算（令和９年１月１日後に相続が開始した場合の取扱い）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/20/08.htm"
+    },
+    {
+      "file": "archive/objects/a3/a3d947558cdb57d0a526524e36858bec1394c666004f8575655adc60c1bcae3f.html",
+      "sha256": "a3d947558cdb57d0a526524e36858bec1394c666004f8575655adc60c1bcae3f",
+      "status": "変更なし",
+      "title": "債務承継がある場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/01.htm"
+    },
+    {
+      "file": "archive/objects/c1/c1f3dbd06ec0a0dbbbed2b41b7b78ae615ddc8c11cd4926d0fad88126c28eddd.html",
+      "sha256": "c1f3dbd06ec0a0dbbbed2b41b7b78ae615ddc8c11cd4926d0fad88126c28eddd",
+      "status": "変更なし",
+      "title": "無配株等やゴルフ会員権を寄附した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/02.htm"
+    },
+    {
+      "file": "archive/objects/34/34cccc36024010234ab62e3e7f1293d81a96ea0bf33b92c59edd828ad21659b6.html",
+      "sha256": "34cccc36024010234ab62e3e7f1293d81a96ea0bf33b92c59edd828ad21659b6",
+      "status": "変更なし",
+      "title": "遠隔地に所在する不動産を社会福祉法人に寄附した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/03.htm"
+    },
+    {
+      "file": "archive/objects/09/09ec5b475aa22f94bac8817decb2cbe714c9834d5d5f8516c09971bc5098280f.html",
+      "sha256": "09ec5b475aa22f94bac8817decb2cbe714c9834d5d5f8516c09971bc5098280f",
+      "status": "変更なし",
+      "title": "寄附財産が受贈法人等の公益目的事業の用に直接供されているかどうかの判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/04.htm"
+    },
+    {
+      "file": "archive/objects/e3/e3d58c5d15c7ee19f17e0dbee5a8cabed7c2aca4fcf78aaecde3eed3be6f1965.html",
+      "sha256": "e3d58c5d15c7ee19f17e0dbee5a8cabed7c2aca4fcf78aaecde3eed3be6f1965",
+      "status": "変更なし",
+      "title": "寄附株式の分割により取得した新株を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/05.htm"
+    },
+    {
+      "file": "archive/objects/ea/ea5e12d0bf5f3c90cc911214390dc6ffb3df31d58fa2a323d62af037c0f7a89e.html",
+      "sha256": "ea5e12d0bf5f3c90cc911214390dc6ffb3df31d58fa2a323d62af037c0f7a89e",
+      "status": "変更なし",
+      "title": "寄附者等に対する特別の利益の供与があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/06.htm"
+    },
+    {
+      "file": "archive/objects/d2/d2ada482e74ebb602dac0acd06a6953724fb269321c81011ab1f3d0c12067ed3.html",
+      "sha256": "d2ada482e74ebb602dac0acd06a6953724fb269321c81011ab1f3d0c12067ed3",
+      "status": "変更なし",
+      "title": "非課税承認を受けた寄附財産を譲渡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/07.htm"
+    },
+    {
+      "file": "archive/objects/d1/d183f2c345ffe82fa27c242753aad4d61dc893458007f84f0e15e09569bc101b.html",
+      "sha256": "d183f2c345ffe82fa27c242753aad4d61dc893458007f84f0e15e09569bc101b",
+      "status": "変更なし",
+      "title": "農地を寄附した場合の寄附年月日｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/08.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf2c988158a0d83502720faf485ff5e80985b39fd6b4b96dd38608ade5cc8153.html",
+      "sha256": "bf2c988158a0d83502720faf485ff5e80985b39fd6b4b96dd38608ade5cc8153",
+      "status": "変更なし",
+      "title": "法人の機関の構成が親族等制限規定に抵触する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/09.htm"
+    },
+    {
+      "file": "archive/objects/d6/d692a86dbad4d4a9c0974357c67b0daf2a4e7b2723986ca4d75bc907998497c6.html",
+      "sha256": "d692a86dbad4d4a9c0974357c67b0daf2a4e7b2723986ca4d75bc907998497c6",
+      "status": "変更なし",
+      "title": "非課税承認が取り消された場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/21/10.htm"
+    },
+    {
+      "file": "archive/objects/3a/3ac1a8a815dc78d19dfd209d73d7adbaafdc82d61ef1857ed2a284f055c8ee2a.html",
+      "sha256": "3ac1a8a815dc78d19dfd209d73d7adbaafdc82d61ef1857ed2a284f055c8ee2a",
+      "status": "変更なし",
+      "title": "特約の付された株券貸借取引に係る特約権料等の課税上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/01.htm"
+    },
+    {
+      "file": "archive/objects/be/be77cf31ad8a2f3fa1f2043b385b3916d7513bfe659686affcdedfee12332f35.html",
+      "sha256": "be77cf31ad8a2f3fa1f2043b385b3916d7513bfe659686affcdedfee12332f35",
+      "status": "変更なし",
+      "title": "店頭デリバティブ取引の義務の履行により特定口座内保管上場株式等を証券会社に譲渡する場合等の課税上の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/02.htm"
+    },
+    {
+      "file": "archive/objects/26/26ee315a75ba091a03c6c9e982cc115c5a18fda0ab3854152ef7350af291c2b1.html",
+      "sha256": "26ee315a75ba091a03c6c9e982cc115c5a18fda0ab3854152ef7350af291c2b1",
+      "status": "変更なし",
+      "title": "税制不適格のストック・オプションの行使により取得した株式を譲渡した場合の取得価額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/03.htm"
+    },
+    {
+      "file": "archive/objects/94/94632d172ef4092aa5b37cbe03d786811e5968dd301c7216856edb37acd2b833.html",
+      "sha256": "94632d172ef4092aa5b37cbe03d786811e5968dd301c7216856edb37acd2b833",
+      "status": "変更なし",
+      "title": "商品先物取引に係る充用有価証券を商品取引員が換価処分した場合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/04.htm"
+    },
+    {
+      "file": "archive/objects/a0/a054f2f8620c7239df76ae06bb00a30f98190121ce67a66b742d3b8a28e609ad.html",
+      "sha256": "a054f2f8620c7239df76ae06bb00a30f98190121ce67a66b742d3b8a28e609ad",
+      "status": "変更なし",
+      "title": "投資一任口座（ラップ口座）における株取引の所得区分｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/05.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e1874386c0c57141f84a2d207ab01a0a07ed66dbe96e90b0b1a0faecff273a8.html",
+      "sha256": "2e1874386c0c57141f84a2d207ab01a0a07ed66dbe96e90b0b1a0faecff273a8",
+      "status": "変更なし",
+      "title": "エンジェル税制の適用対象となる株式会社と特例有限会社｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/06.htm"
+    },
+    {
+      "file": "archive/objects/78/785efef8e6b4f3d5ae0e541d210bc5dfc9939078885996e9fdc00ab225c7be48.html",
+      "sha256": "785efef8e6b4f3d5ae0e541d210bc5dfc9939078885996e9fdc00ab225c7be48",
+      "status": "変更なし",
+      "title": "再生計画に基づき社債の一部が消滅した場合等の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/09.htm"
+    },
+    {
+      "file": "archive/objects/f0/f0dece78bd832a229c53a8b8842862c4f9517df397ebe26d32a8471d740e6eca.html",
+      "sha256": "f0dece78bd832a229c53a8b8842862c4f9517df397ebe26d32a8471d740e6eca",
+      "status": "変更なし",
+      "title": "特定譲渡制限付株式（リストリクテッド・ストック）に係る譲渡制限期間中の取得費の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/22/10.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3e0cfc8c7463aeb6756b95291e9f94a5b637ed869797a60b258ab4cd11a85eb.html",
+      "sha256": "d3e0cfc8c7463aeb6756b95291e9f94a5b637ed869797a60b258ab4cd11a85eb",
+      "status": "変更なし",
+      "title": "国外転出課税制度における適用資産について株式交換や株式移転などが生じた場合の納税猶予の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/joto/23/01.htm"
+    },
+    {
+      "file": "archive/objects/94/9434d1ee4baf3ca751aef1d222264c24be4aef976f486daa9a3f20aa755a36c0.html",
+      "sha256": "9434d1ee4baf3ca751aef1d222264c24be4aef976f486daa9a3f20aa755a36c0",
+      "status": "変更なし",
+      "title": "新規掲載事例一覧｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shinki.htm"
+    },
+    {
+      "file": "archive/objects/7a/7aeb67f678d01ffd0f6dd3be05e99f5bf2853f9984068be49342a13641f4b3b7.html",
+      "sha256": "7aeb67f678d01ffd0f6dd3be05e99f5bf2853f9984068be49342a13641f4b3b7",
+      "status": "変更なし",
+      "title": "山林の伐採、譲渡が事業に該当するかどうかの判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/01/01.htm"
+    },
+    {
+      "file": "archive/objects/12/12f5b7aaab3d1c9bd8f5b5430399fd5b33a84e3d5e93c80328f7b7216e0be463.html",
+      "sha256": "12f5b7aaab3d1c9bd8f5b5430399fd5b33a84e3d5e93c80328f7b7216e0be463",
+      "status": "変更なし",
+      "title": "会社員が行う建物の貸付けの取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/01.htm"
+    },
+    {
+      "file": "archive/objects/e3/e3189bf815d322987219f005e63657103cc346b3c15b1c951cd9dac2d9b1501d.html",
+      "sha256": "e3189bf815d322987219f005e63657103cc346b3c15b1c951cd9dac2d9b1501d",
+      "status": "変更なし",
+      "title": "事業者の事業用固定資産の売却｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/02.htm"
+    },
+    {
+      "file": "archive/objects/02/02517aeb423727687209b6a9291031a1c6f3d476d9ee98d632170d4137a142aa.html",
+      "sha256": "02517aeb423727687209b6a9291031a1c6f3d476d9ee98d632170d4137a142aa",
+      "status": "変更なし",
+      "title": "譲渡担保が実行された場合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/03.htm"
+    },
+    {
+      "file": "archive/objects/3b/3b1fdaa5a1f0b4efd6dd8b5eed448fd4baa94cf7b3c6a05ca8ddfaaa710c327b.html",
+      "sha256": "3b1fdaa5a1f0b4efd6dd8b5eed448fd4baa94cf7b3c6a05ca8ddfaaa710c327b",
+      "status": "変更なし",
+      "title": "商品を融通し合う場合の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/04.htm"
+    },
+    {
+      "file": "archive/objects/07/075783f2f8746b7da18bac59a45178323cc28c75e8ac2f101fbf6e5c7fe6302f.html",
+      "sha256": "075783f2f8746b7da18bac59a45178323cc28c75e8ac2f101fbf6e5c7fe6302f",
+      "status": "変更なし",
+      "title": "ゴルフ会員権の所有者の債務と当該会員権の預託金部分とを相殺した場合の消費税の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/05.htm"
+    },
+    {
+      "file": "archive/objects/89/8935dfa40d5cf31fc250d5c67cdf65112df29180ec9badc12c34b8ae56b3606f.html",
+      "sha256": "8935dfa40d5cf31fc250d5c67cdf65112df29180ec9badc12c34b8ae56b3606f",
+      "status": "変更なし",
+      "title": "建物賃貸借に係る保証金から差し引く原状回復工事費用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/06.htm"
+    },
+    {
+      "file": "archive/objects/b5/b5288e4f3a05dde803181c98d6bfe5cd990cc950e008360ef580e5f5bd3416a6.html",
+      "sha256": "b5288e4f3a05dde803181c98d6bfe5cd990cc950e008360ef580e5f5bd3416a6",
+      "status": "変更なし",
+      "title": "給与負担金（給料及び旅費、日当の実費負担）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/07.htm"
+    },
+    {
+      "file": "archive/objects/96/960cb1d7b604afb4c8c3c1a140a09c980def399d5b684c9ea610e7d972e7b531.html",
+      "sha256": "960cb1d7b604afb4c8c3c1a140a09c980def399d5b684c9ea610e7d972e7b531",
+      "status": "変更なし",
+      "title": "「労働者派遣」に係る労働者派遣料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/08.htm"
+    },
+    {
+      "file": "archive/objects/df/dfee886fe219403b875dabeb255f3b5c585a7fb642055ff175cc3cf3f0a710ae.html",
+      "sha256": "dfee886fe219403b875dabeb255f3b5c585a7fb642055ff175cc3cf3f0a710ae",
+      "status": "変更なし",
+      "title": "消費者が集めたスタンプを商品券と引換えた場合の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/09.htm"
+    },
+    {
+      "file": "archive/objects/b4/b4cbb6574d18883e37a137f9c9a5885b901eaeafecaa5ea05fc6fb4a2165f75d.html",
+      "sha256": "b4cbb6574d18883e37a137f9c9a5885b901eaeafecaa5ea05fc6fb4a2165f75d",
+      "status": "変更なし",
+      "title": "百貨店等が顧客サービスとして発行するお買物券等の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/10.htm"
+    },
+    {
+      "file": "archive/objects/bf/bfe527f3aa2af424c4c9ff220002350cd00b1702a56eb9ff9eb4b8a0ce63e040.html",
+      "sha256": "bfe527f3aa2af424c4c9ff220002350cd00b1702a56eb9ff9eb4b8a0ce63e040",
+      "status": "変更なし",
+      "title": "ホテルの客のタクシー代の立替払｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/11.htm"
+    },
+    {
+      "file": "archive/objects/62/62d7200d04305d85eac3ac1a06ccf6b36a361b15251206e2f890f226bc367892.html",
+      "sha256": "62d7200d04305d85eac3ac1a06ccf6b36a361b15251206e2f890f226bc367892",
+      "status": "変更なし",
+      "title": "実費弁償金の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/12.htm"
+    },
+    {
+      "file": "archive/objects/74/74dd27ab5a9efa14ee71714ebce104bd0c14c5e729694a355d324f3f3cf12270.html",
+      "sha256": "74dd27ab5a9efa14ee71714ebce104bd0c14c5e729694a355d324f3f3cf12270",
+      "status": "変更なし",
+      "title": "印刷業者が郵便葉書に印刷を行う場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/13.htm"
+    },
+    {
+      "file": "archive/objects/9f/9fef337d3062ff2fe12c47dabf27310d41dc83ed2a80673926df1ac4e40b250b.html",
+      "sha256": "9fef337d3062ff2fe12c47dabf27310d41dc83ed2a80673926df1ac4e40b250b",
+      "status": "変更なし",
+      "title": "早期完済割引料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/14.htm"
+    },
+    {
+      "file": "archive/objects/97/974ed9ffb6bd001a5677a5366c4acb87ccd2b687977549a947d71331b3aed3e7.html",
+      "sha256": "974ed9ffb6bd001a5677a5366c4acb87ccd2b687977549a947d71331b3aed3e7",
+      "status": "変更なし",
+      "title": "土地に設定された抵当権の譲渡｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/15.htm"
+    },
+    {
+      "file": "archive/objects/37/378d558cb0ef3a93e47734823529b3024960b74659eec69ec21eb5f1e9cd365a.html",
+      "sha256": "378d558cb0ef3a93e47734823529b3024960b74659eec69ec21eb5f1e9cd365a",
+      "status": "変更なし",
+      "title": "土地信託と消費税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/16.htm"
+    },
+    {
+      "file": "archive/objects/b5/b5e07030c7ef813bb041d09a7614b3dd2018753506b8b488590e5d5d8eb821ac.html",
+      "sha256": "b5e07030c7ef813bb041d09a7614b3dd2018753506b8b488590e5d5d8eb821ac",
+      "status": "変更なし",
+      "title": "不動産の引渡しに伴い登記をしなかった場合の固定資産税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/17.htm"
+    },
+    {
+      "file": "archive/objects/80/80f2a01831f96e01b34cc5457c42952cde59284c3f4d8cbefc72fffeb5a31d6b.html",
+      "sha256": "80f2a01831f96e01b34cc5457c42952cde59284c3f4d8cbefc72fffeb5a31d6b",
+      "status": "変更なし",
+      "title": "個人事業者が所有するゴルフ会員権の譲渡｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/19.htm"
+    },
+    {
+      "file": "archive/objects/57/579a75873141dbf980a938b18c7b559f30bf52d52be895f4c26f7e8943202fae.html",
+      "sha256": "579a75873141dbf980a938b18c7b559f30bf52d52be895f4c26f7e8943202fae",
+      "status": "変更なし",
+      "title": "事業用及び家事用の両方に使用している資産を売却した場合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/20.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c0cc3e2716bfee695bfa8356dbc714a81085825053d63cd4dff4af40b518454.html",
+      "sha256": "6c0cc3e2716bfee695bfa8356dbc714a81085825053d63cd4dff4af40b518454",
+      "status": "変更なし",
+      "title": "陳列棚の無償取得｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/21.htm"
+    },
+    {
+      "file": "archive/objects/3a/3ab60aeda125ceaab6ec85269f045e7f61370b0f0d8adc681482c90ab5739f1e.html",
+      "sha256": "3ab60aeda125ceaab6ec85269f045e7f61370b0f0d8adc681482c90ab5739f1e",
+      "status": "変更なし",
+      "title": "テナントから領収するビルの共益費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/22.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6226287206575cfbe28cb21e90e80811199b58210163039bdbc3aac92feb86e.html",
+      "sha256": "c6226287206575cfbe28cb21e90e80811199b58210163039bdbc3aac92feb86e",
+      "status": "変更なし",
+      "title": "違約入居者から受け取る割増賃貸料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/23.htm"
+    },
+    {
+      "file": "archive/objects/52/5206be966e75c4506f3a54fe4515afaa7b5f5d0ec80f11037839c43f577a4036.html",
+      "sha256": "5206be966e75c4506f3a54fe4515afaa7b5f5d0ec80f11037839c43f577a4036",
+      "status": "変更なし",
+      "title": "共同販売促進費の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/24.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1158584e912bda40e5da2326f68ee5ce3b3d21d4c1555ecd8c9d92982049d2e.html",
+      "sha256": "f1158584e912bda40e5da2326f68ee5ce3b3d21d4c1555ecd8c9d92982049d2e",
+      "status": "変更なし",
+      "title": "共同施設に係る特別負担金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/25.htm"
+    },
+    {
+      "file": "archive/objects/e0/e05041f000db27b65f26db388b74b3e36da3719e4e3492b404e335d4a571a835.html",
+      "sha256": "e05041f000db27b65f26db388b74b3e36da3719e4e3492b404e335d4a571a835",
+      "status": "変更なし",
+      "title": "マンション管理組合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/26.htm"
+    },
+    {
+      "file": "archive/objects/0c/0c361afcdc034e79b878bfe9f9d8b9fa78929bcb4fa18c992ddc1ea72463f676.html",
+      "sha256": "0c361afcdc034e79b878bfe9f9d8b9fa78929bcb4fa18c992ddc1ea72463f676",
+      "status": "変更なし",
+      "title": "定例総会等の費用を賄うために徴収する特別参加費｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/27.htm"
+    },
+    {
+      "file": "archive/objects/23/23b66c16de04e94695e2c9c57e8e4ba9576c7794bb31829f0032d282ea903ab8.html",
+      "sha256": "23b66c16de04e94695e2c9c57e8e4ba9576c7794bb31829f0032d282ea903ab8",
+      "status": "変更なし",
+      "title": "経営指導料、フランチャイズ手数料等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/28.htm"
+    },
+    {
+      "file": "archive/objects/ef/efef202c20d39f9dc4c40b28575a23074348b19024d867dd437a2f48ac50ad3b.html",
+      "sha256": "efef202c20d39f9dc4c40b28575a23074348b19024d867dd437a2f48ac50ad3b",
+      "status": "変更なし",
+      "title": "生命保険料の引去手数料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/29.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f2d23d88c8dc6307824d86ae4da265a75e1c2a4d31d8246cd51725ca6904118.html",
+      "sha256": "3f2d23d88c8dc6307824d86ae4da265a75e1c2a4d31d8246cd51725ca6904118",
+      "status": "変更なし",
+      "title": "お布施、戒名料、玉串料等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/30.htm"
+    },
+    {
+      "file": "archive/objects/5f/5ff31fa4ecf7263b108004b0fe90e87f282cff1ea484c6dda0a717ca4719ba73.html",
+      "sha256": "5ff31fa4ecf7263b108004b0fe90e87f282cff1ea484c6dda0a717ca4719ba73",
+      "status": "変更なし",
+      "title": "チップの支払｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/31.htm"
+    },
+    {
+      "file": "archive/objects/fd/fdf4d67d0f6ca6aa4dc4494aebf24583da6ad6e04baa73de6ff7d365bf14b304.html",
+      "sha256": "fdf4d67d0f6ca6aa4dc4494aebf24583da6ad6e04baa73de6ff7d365bf14b304",
+      "status": "変更なし",
+      "title": "株式の発行、併合又は分割の場合における1株未満の端株の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/32.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2f767e51b92c458912f68933e9eaea93d0675b19767c1e828bac591d1570e6c.html",
+      "sha256": "a2f767e51b92c458912f68933e9eaea93d0675b19767c1e828bac591d1570e6c",
+      "status": "変更なし",
+      "title": "未経過固定資産税等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/33.htm"
+    },
+    {
+      "file": "archive/objects/da/dafedef933f972e4af514308f93b3abfcc60513804bbcf9217a864bf62121ebb.html",
+      "sha256": "dafedef933f972e4af514308f93b3abfcc60513804bbcf9217a864bf62121ebb",
+      "status": "変更なし",
+      "title": "他社が主催するパック旅行を仕入れて販売する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/34.htm"
+    },
+    {
+      "file": "archive/objects/2e/2eb8b2c083bac52cd6ce70c2a75163d01467704aa4b81895c696ae1c4f089da7.html",
+      "sha256": "2eb8b2c083bac52cd6ce70c2a75163d01467704aa4b81895c696ae1c4f089da7",
+      "status": "変更なし",
+      "title": "自己株式の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/35.htm"
+    },
+    {
+      "file": "archive/objects/70/7009c1ba21853c6d1aff8fd4b2f3d7e91cb1803b6580dc04a94023aaf54a93e1.html",
+      "sha256": "7009c1ba21853c6d1aff8fd4b2f3d7e91cb1803b6580dc04a94023aaf54a93e1",
+      "status": "変更なし",
+      "title": "売買とされるPFI事業について（消費税の取扱い）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/36.htm"
+    },
+    {
+      "file": "archive/objects/4f/4f1cef0066ed598a6eae08a0b716a6b2589366143e3b29787cab068d7393f559.html",
+      "sha256": "4f1cef0066ed598a6eae08a0b716a6b2589366143e3b29787cab068d7393f559",
+      "status": "変更なし",
+      "title": "所有権移転外ファイナンス・リース取引に係る残存リース料の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/37.htm"
+    },
+    {
+      "file": "archive/objects/1a/1ac6f19123b7a48337b26a8c88fc6f099c900a4aeddd259e37b94d9ff9ed6e81.html",
+      "sha256": "1ac6f19123b7a48337b26a8c88fc6f099c900a4aeddd259e37b94d9ff9ed6e81",
+      "status": "変更なし",
+      "title": "所有権移転外ファイナンス・リース取引における残価保証等の場合の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/38.htm"
+    },
+    {
+      "file": "archive/objects/24/247d34ca5d263aacdae1339babbf12c9954ff70b729fe746ac57c4b9aa30cc8e.html",
+      "sha256": "247d34ca5d263aacdae1339babbf12c9954ff70b729fe746ac57c4b9aa30cc8e",
+      "status": "変更なし",
+      "title": "所有権移転外ファイナンス・リース取引における転リース取引の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/39.htm"
+    },
+    {
+      "file": "archive/objects/34/34b177a6c21411ae4336ab5629ba84b999a45b786c3c4105394f4203a4979582.html",
+      "sha256": "34b177a6c21411ae4336ab5629ba84b999a45b786c3c4105394f4203a4979582",
+      "status": "変更なし",
+      "title": "各種ホテルが提供する食事付き宿泊プラン｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/40.htm"
+    },
+    {
+      "file": "archive/objects/74/74eb8e93a990770cbe084f97662f594e455037873165572b69c0ca39987f809d.html",
+      "sha256": "74eb8e93a990770cbe084f97662f594e455037873165572b69c0ca39987f809d",
+      "status": "変更なし",
+      "title": "中古車販売における未経過自動車税等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/41.htm"
+    },
+    {
+      "file": "archive/objects/66/6685723dc0c44a4c42dfb6a08612aa71e84000a798ebe1065129ad3500e64952.html",
+      "sha256": "6685723dc0c44a4c42dfb6a08612aa71e84000a798ebe1065129ad3500e64952",
+      "status": "変更なし",
+      "title": "会社員が自宅に設置した太陽光発電設備による余剰電力の売却｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/42.htm"
+    },
+    {
+      "file": "archive/objects/4b/4be7f02286cf36509def50ce9abd504184764da7ae97cc4f75a3a4e5e80b623c.html",
+      "sha256": "4be7f02286cf36509def50ce9abd504184764da7ae97cc4f75a3a4e5e80b623c",
+      "status": "変更なし",
+      "title": "土地の収用に伴い消滅する借地権に係る補償金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/43.htm"
+    },
+    {
+      "file": "archive/objects/1c/1cfe1f0a19a4532038b354966cfcd4f458fea3d3f1d394292b342a9945171360.html",
+      "sha256": "1cfe1f0a19a4532038b354966cfcd4f458fea3d3f1d394292b342a9945171360",
+      "status": "変更なし",
+      "title": "政治資金パーティーと適格請求書について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/02/44.htm"
+    },
+    {
+      "file": "archive/objects/67/67b15da42751e063b74e23a05a37f1909dcca22ca5295ecfd15d69462e068347.html",
+      "sha256": "67b15da42751e063b74e23a05a37f1909dcca22ca5295ecfd15d69462e068347",
+      "status": "変更なし",
+      "title": "平成20年3月31日以前に契約した所有権移転外ファイナンス・リース取引 に係る規定損害金等の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/03/01.htm"
+    },
+    {
+      "file": "archive/objects/e4/e465a2da109da3223b0a21c3ac060926186521f948280bcb1508c1c913349ac1.html",
+      "sha256": "e465a2da109da3223b0a21c3ac060926186521f948280bcb1508c1c913349ac1",
+      "status": "変更なし",
+      "title": "国外に支払う技術使用料、技術指導料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/01.htm"
+    },
+    {
+      "file": "archive/objects/be/be49d48ffc5a560125ddd5663b4db0db8118a42c019ac3399a27995f1677a5f3.html",
+      "sha256": "be49d48ffc5a560125ddd5663b4db0db8118a42c019ac3399a27995f1677a5f3",
+      "status": "変更なし",
+      "title": "海外工事に対する人材派遣｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/02.htm"
+    },
+    {
+      "file": "archive/objects/b3/b39a7cdb4bedad4bca1f8396ac1a76078544a6a1f9674173327ec9c8d0bd54b6.html",
+      "sha256": "b39a7cdb4bedad4bca1f8396ac1a76078544a6a1f9674173327ec9c8d0bd54b6",
+      "status": "変更なし",
+      "title": "金投資口座の内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/03.htm"
+    },
+    {
+      "file": "archive/objects/b6/b6e446e4d556a74fd924d3f62323cd20b9b9db96c1ca1c7bd3a091c2fb413e69.html",
+      "sha256": "b6e446e4d556a74fd924d3f62323cd20b9b9db96c1ca1c7bd3a091c2fb413e69",
+      "status": "変更なし",
+      "title": "広告請負に係る内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/04.htm"
+    },
+    {
+      "file": "archive/objects/18/188ecf31b25fbc779d0c7b48f54be874d719851d56026abda9b813591a355f4e.html",
+      "sha256": "188ecf31b25fbc779d0c7b48f54be874d719851d56026abda9b813591a355f4e",
+      "status": "変更なし",
+      "title": "国内資産の国外販売及び輸入に係る課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/05.htm"
+    },
+    {
+      "file": "archive/objects/b4/b488fc03cd9ae18138efefb1682b30f5e369ecf5bcc8cc0bc1cc0ede97070df7.html",
+      "sha256": "b488fc03cd9ae18138efefb1682b30f5e369ecf5bcc8cc0bc1cc0ede97070df7",
+      "status": "変更なし",
+      "title": "弁理士が国外の弁理士に立替払をする料金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/06.htm"
+    },
+    {
+      "file": "archive/objects/f2/f2e3b7c867ebe0a55d4fbe1b40584247392d8a6f97b08b0dbc13b5b8e8cc2f33.html",
+      "sha256": "f2e3b7c867ebe0a55d4fbe1b40584247392d8a6f97b08b0dbc13b5b8e8cc2f33",
+      "status": "変更なし",
+      "title": "保税作業に使用した外国貨物の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/07.htm"
+    },
+    {
+      "file": "archive/objects/77/771990025a3544b54151c041a34f63ad89574b496d79a26196ae6b3bc7566016.html",
+      "sha256": "771990025a3544b54151c041a34f63ad89574b496d79a26196ae6b3bc7566016",
+      "status": "変更なし",
+      "title": "外国から資産を賃借する場合の内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/08.htm"
+    },
+    {
+      "file": "archive/objects/ca/cac4c8977e00bf29763dd566d41a0a899243380266a91925c84f8b7c9a953304.html",
+      "sha256": "cac4c8977e00bf29763dd566d41a0a899243380266a91925c84f8b7c9a953304",
+      "status": "変更なし",
+      "title": "所有権移転外ファイナンス・リース取引の内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/09.htm"
+    },
+    {
+      "file": "archive/objects/d4/d4a5de22c23c91af1601bb0afdf5f5926767b07bd5d1542b185e302a34b02a0e.html",
+      "sha256": "d4a5de22c23c91af1601bb0afdf5f5926767b07bd5d1542b185e302a34b02a0e",
+      "status": "変更なし",
+      "title": "海外からのソフトウェアの借入れ｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/10.htm"
+    },
+    {
+      "file": "archive/objects/21/21f84dcce4180d2751c3cd54623a7d30617d9d8edc8d7a886d0bcbf7af7710ae.html",
+      "sha256": "21f84dcce4180d2751c3cd54623a7d30617d9d8edc8d7a886d0bcbf7af7710ae",
+      "status": "変更なし",
+      "title": "看板広告に係る内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/11.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a51dee9c3898f7f08be043b1b5af98c3c096d863bce7747566eb368d9c2caf1.html",
+      "sha256": "9a51dee9c3898f7f08be043b1b5af98c3c096d863bce7747566eb368d9c2caf1",
+      "status": "変更なし",
+      "title": "海外プラント工事に係る助言・監督業務の下請｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/12.htm"
+    },
+    {
+      "file": "archive/objects/c9/c92ec41972224c0a99100151ad69184fa4b2db20b6e74f3db2e68616b009a160.html",
+      "sha256": "c92ec41972224c0a99100151ad69184fa4b2db20b6e74f3db2e68616b009a160",
+      "status": "変更なし",
+      "title": "株券の発行がない株式の譲渡に係る内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/13.htm"
+    },
+    {
+      "file": "archive/objects/74/7461a568c107a0c29ace284452301c2e8f81c68c8e14e3b72319bab4e8542e41.html",
+      "sha256": "7461a568c107a0c29ace284452301c2e8f81c68c8e14e3b72319bab4e8542e41",
+      "status": "変更なし",
+      "title": "海外旅行の添乗員の派遣に係る内外判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/14.htm"
+    },
+    {
+      "file": "archive/objects/7e/7e1b903dea71c158c235509fe064f399fdaaaca4a5ff7d62d6ee63009fc97867.html",
+      "sha256": "7e1b903dea71c158c235509fe064f399fdaaaca4a5ff7d62d6ee63009fc97867",
+      "status": "変更なし",
+      "title": "振替機関及びこれに類する外国の機関について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/04/15.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b4d96e5432e9e7e12195ecf3eb6a03dd83b1c4f11e5d1f8023993a9ee2e8355.html",
+      "sha256": "8b4d96e5432e9e7e12195ecf3eb6a03dd83b1c4f11e5d1f8023993a9ee2e8355",
+      "status": "変更なし",
+      "title": "道路占用料｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/05/01.htm"
+    },
+    {
+      "file": "archive/objects/9c/9cedce55b4615fde5e22755fdf44c3ebdb7f8a9027a9b915a51a02651e40fc21.html",
+      "sha256": "9cedce55b4615fde5e22755fdf44c3ebdb7f8a9027a9b915a51a02651e40fc21",
+      "status": "変更なし",
+      "title": "土地の賃貸借により行われる採石等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shohi/05/02.htm"
+    }
+  ],
+  "total": 16946
+}

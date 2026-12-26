@@ -6068,7 +6068,11 @@
   "https://www.nta.go.jp/law/bunshokaito/zoyo/06_1.htm": {
     "file": "archive/objects/cb/cb1d822a3b7c1f43743faac9832f2967c48e09141fb7ba28f16ab2ad2468d768.html",
     "sha256": "cb1d822a3b7c1f43743faac9832f2967c48e09141fb7ba28f16ab2ad2468d768",
-    "title": "贈与税｜国税庁"
+    "title": "贈与税｜国税庁",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:55:25 GMT",
+      "If-None-Match": "\"2e78-6626a4b0725d8\""
+    }
   },
   "https://www.nta.go.jp/law/bunshokaito/zoyo/070226/another.htm": {
     "file": "archive/objects/db/db58f8c5c8b0f2df66878c333c0bff614bc1992ed10bf458ce442be8892a632b.html",
@@ -6172,7 +6176,11 @@
   "https://www.nta.go.jp/law/bunshokaito/zoyo/991018/01.htm": {
     "file": "archive/objects/cc/ccc00d1e1d0b84422cce04be27df529032822e13d48567b4298773228cc4fcbc.html",
     "sha256": "ccc00d1e1d0b84422cce04be27df529032822e13d48567b4298773228cc4fcbc",
-    "title": "人身傷害補償保険金に係る所得税、相続税及び贈与税の取扱い等について（法令解釈通達）｜国税庁"
+    "title": "人身傷害補償保険金に係る所得税、相続税及び贈与税の取扱い等について（法令解釈通達）｜国税庁",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:55:24 GMT",
+      "If-None-Match": "\"128b-6626a4afb6220\""
+    }
   },
   "https://www.nta.go.jp/law/bunshokaito/zoyo/991018/01.pdf": {
     "file": "archive/objects/5e/5edc2f1677e18c3ea66704b5cbad769082c8e50f79c6893459a92e0a121b90c9.pdf",
@@ -6447,7 +6455,11 @@
   "https://www.nta.go.jp/law/jimu-unei/hojin/050428/00.htm": {
     "file": "archive/objects/fa/fab39b8a513de1e75302c3e735e05c30232c7b05f30c1dc5bcb574eeecf27231.html",
     "sha256": "fab39b8a513de1e75302c3e735e05c30232c7b05f30c1dc5bcb574eeecf27231",
-    "title": "連結法人に係る移転価格事務運営要領の制定について（事務運営指針）｜国税庁"
+    "title": "連結法人に係る移転価格事務運営要領の制定について（事務運営指針）｜国税庁",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:55:22 GMT",
+      "If-None-Match": "\"20ac-6626a4ae067e0\""
+    }
   },
   "https://www.nta.go.jp/law/jimu-unei/hojin/050428/01.htm": {
     "file": "archive/objects/a6/a6628669b7af4e9743ffdd4b98de7fe966cedf98790359972c8fd8c1eab537da.html",
@@ -48453,12 +48465,12 @@
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/kaisei_a.htm": {
-    "file": "archive/objects/d1/d168b1a54967c534ec1ea26ddbabfdf26f65f588ac3bdaca4ae7d8333a1ca5ae.html",
-    "sha256": "d168b1a54967c534ec1ea26ddbabfdf26f65f588ac3bdaca4ae7d8333a1ca5ae",
+    "file": "archive/objects/7f/7f7970247be7a43b8848fdef2535a05c9ac828ac8ac7ecfac3c535f321c0e5f5.html",
+    "sha256": "7f7970247be7a43b8848fdef2535a05c9ac828ac8ac7ecfac3c535f321c0e5f5",
     "title": "法人税法　一部改正通達｜国税庁",
     "validators": {
-      "If-Modified-Since": "Tue, 15 Dec 2026 08:30:03 GMT",
-      "If-None-Match": "\"2da8-662a7f6ff8fa0\""
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "\"2e48-6637122158590\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/r0109/01.htm": {
@@ -60639,12 +60651,12 @@
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/kaisei_a.htm": {
-    "file": "archive/objects/79/795aafc956eebc63bdf8fa556338bd551cb29493445cfe69164f542132418d7f.html",
-    "sha256": "795aafc956eebc63bdf8fa556338bd551cb29493445cfe69164f542132418d7f",
+    "file": "archive/objects/c8/c8bdb15430ec7aff7c3002ca4d17587eb0025af1897f95930a11a2f5d6ecef90.html",
+    "sha256": "c8bdb15430ec7aff7c3002ca4d17587eb0025af1897f95930a11a2f5d6ecef90",
     "title": "所得税法　一部改正通達｜国税庁",
     "validators": {
-      "If-Modified-Since": "Tue, 15 Dec 2026 08:30:03 GMT",
-      "If-None-Match": "\"4052-662a7f6fd1ab8\""
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "\"4108-6637122129790\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/hyoka/kaisei/000424/01.htm": {
@@ -126974,12 +126986,12 @@
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/syouhi.htm": {
-    "file": "archive/objects/9e/9e3bf96cc569c663dfac71d9a3f5e135966db361c1df53ba006c42d049aa2141.html",
-    "sha256": "9e3bf96cc569c663dfac71d9a3f5e135966db361c1df53ba006c42d049aa2141",
+    "file": "archive/objects/73/73d2ec4fbd354fd4bb8170bf83fae0e702833ab072bfad28368a76b1ffabe877.html",
+    "sha256": "73d2ec4fbd354fd4bb8170bf83fae0e702833ab072bfad28368a76b1ffabe877",
     "title": "間接税関係 個別通達目次｜国税庁",
     "validators": {
-      "If-Modified-Since": "Fri, 18 Dec 2026 08:30:13 GMT",
-      "If-None-Match": "\"4cfd-662e4511db1b0\""
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "\"4cfd-6637122116ac8\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/tabaco100511/index.htm": {
@@ -152147,12 +152159,12 @@
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/menu.htm": {
-    "file": "archive/objects/ae/ae3cfa43653699d1d1d197dba8025e578ce45fa950936ce188ce9855ef32660a.html",
-    "sha256": "ae3cfa43653699d1d1d197dba8025e578ce45fa950936ce188ce9855ef32660a",
+    "file": "archive/objects/c4/c45eb841ee957119bc5a7ced55d00a0c335992d7b73ed8b7c3a263105921a340.html",
+    "sha256": "c45eb841ee957119bc5a7ced55d00a0c335992d7b73ed8b7c3a263105921a340",
     "title": "法令解釈通達｜国税庁",
     "validators": {
-      "If-Modified-Since": "Thu, 24 Dec 2026 08:30:08 GMT",
-      "If-None-Match": "\"4887-6635d03e2cad8\""
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "\"4887-66371220d1950\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/pdf/4511-1.pdf": {

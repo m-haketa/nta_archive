@@ -1,0 +1,1406 @@
+{
+  "pending": 14334,
+  "results": [
+    {
+      "file": "archive/objects/30/30aafc0aeaee6d665e1c9b969b361e94a46d094f72b4d6625bc01cee2f822dc8.html",
+      "sha256": "30aafc0aeaee6d665e1c9b969b361e94a46d094f72b4d6625bc01cee2f822dc8",
+      "status": "変更なし",
+      "title": "退職所得がある場合の配偶者特別控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/05/85.htm"
+    },
+    {
+      "file": "archive/objects/04/04aeddb06ce1919cb5f985517f1affec3b788934998d918f1545833bacfb8f6f.html",
+      "sha256": "04aeddb06ce1919cb5f985517f1affec3b788934998d918f1545833bacfb8f6f",
+      "status": "変更なし",
+      "title": "入院時に病院へ支払った保証金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/05/86.htm"
+    },
+    {
+      "file": "archive/objects/8a/8add9311bbc82a7c07fff1c905fb45d7fe746609bc72f76ef9ac7e0c7d9eb076.html",
+      "sha256": "8add9311bbc82a7c07fff1c905fb45d7fe746609bc72f76ef9ac7e0c7d9eb076",
+      "status": "変更なし",
+      "title": "発明者の相続人が支払を受ける職務発明報酬｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/05a/01.htm"
+    },
+    {
+      "file": "archive/objects/f5/f57002761fcc8e3c4d4667f3f03d6f7b02e799054e77f97141c3c19274a7a440.html",
+      "sha256": "f57002761fcc8e3c4d4667f3f03d6f7b02e799054e77f97141c3c19274a7a440",
+      "status": "変更なし",
+      "title": "編曲の報酬は変動所得に該当するか｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/05a/02.htm"
+    },
+    {
+      "file": "archive/objects/52/5205e0aa7a66c4ea83bcdbdf259718d20ab08a58b2f75f4492af1ae984446f4f.html",
+      "sha256": "5205e0aa7a66c4ea83bcdbdf259718d20ab08a58b2f75f4492af1ae984446f4f",
+      "status": "変更なし",
+      "title": "米国自営業者税は外国税額控除の対象となるか｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/01.htm"
+    },
+    {
+      "file": "archive/objects/90/90918696f81eef467fd5401d5b26bcf8033b3c1d71b6f0e091da85ad7f22dbb7.html",
+      "sha256": "90918696f81eef467fd5401d5b26bcf8033b3c1d71b6f0e091da85ad7f22dbb7",
+      "status": "変更なし",
+      "title": "災害により引き続き居住できなかった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/02.htm"
+    },
+    {
+      "file": "archive/objects/06/065f3023dcc8494095b4f30506783ac9f3a0327de2fb2ece65b689fa799ed451.html",
+      "sha256": "065f3023dcc8494095b4f30506783ac9f3a0327de2fb2ece65b689fa799ed451",
+      "status": "変更なし",
+      "title": "床面積の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/03.htm"
+    },
+    {
+      "file": "archive/objects/6b/6bace53c317c9e2b8858efbd9162835aae13c349597d589bced0252e9b6f350d.html",
+      "sha256": "6bace53c317c9e2b8858efbd9162835aae13c349597d589bced0252e9b6f350d",
+      "status": "変更なし",
+      "title": "マンションのリフォーム｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/04.htm"
+    },
+    {
+      "file": "archive/objects/a2/a23212636664b36b492340bb41a35685d0c88ce5a82e28eadbee231e1fb3d371.html",
+      "sha256": "a23212636664b36b492340bb41a35685d0c88ce5a82e28eadbee231e1fb3d371",
+      "status": "変更なし",
+      "title": "増改築等に際して行う給排水設備の取替え｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/05.htm"
+    },
+    {
+      "file": "archive/objects/56/565fc2a24c96d72e9ef0df70ac0d18f2afc451db7281bf97179706b20ab12b08.html",
+      "sha256": "565fc2a24c96d72e9ef0df70ac0d18f2afc451db7281bf97179706b20ab12b08",
+      "status": "変更なし",
+      "title": "増改築等の金額の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/06.htm"
+    },
+    {
+      "file": "archive/objects/7a/7aaf056e98e9659a48f764eedbcd6f1598218d14cf8bfb2ca8f8237ca7f42cce.html",
+      "sha256": "7aaf056e98e9659a48f764eedbcd6f1598218d14cf8bfb2ca8f8237ca7f42cce",
+      "status": "変更なし",
+      "title": "親が所有する家屋について増改築をした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/07.htm"
+    },
+    {
+      "file": "archive/objects/d2/d279dd5551c918a52a927506bd5a5b8b5e7ac6c6affcdcc5eeb31e5103ad27c7.html",
+      "sha256": "d279dd5551c918a52a927506bd5a5b8b5e7ac6c6affcdcc5eeb31e5103ad27c7",
+      "status": "変更なし",
+      "title": "基準利率に達しない使用者からの借入金等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/08.htm"
+    },
+    {
+      "file": "archive/objects/04/0419cc7882fae9e23c61272412bd19788c2961254661e10fb9a9f6b9c7861872.html",
+      "sha256": "0419cc7882fae9e23c61272412bd19788c2961254661e10fb9a9f6b9c7861872",
+      "status": "変更なし",
+      "title": "共済会等からの社内融資が使用者からの借入金とされる要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/09.htm"
+    },
+    {
+      "file": "archive/objects/6e/6e45308a29806d59bf4b0a73d1be95ab6c4c42c44646c5d383fcbc4637ebb485.html",
+      "sha256": "6e45308a29806d59bf4b0a73d1be95ab6c4c42c44646c5d383fcbc4637ebb485",
+      "status": "変更なし",
+      "title": "繰上返済等をした場合の償還期間｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/10.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a61a8efa176c7bab80b973487679ce30fbc55957947110b723c7efef6f88b1d.html",
+      "sha256": "7a61a8efa176c7bab80b973487679ce30fbc55957947110b723c7efef6f88b1d",
+      "status": "変更なし",
+      "title": "借入金等を借り換えた場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/11.htm"
+    },
+    {
+      "file": "archive/objects/d2/d2b96843205cb95febe62df929b5a9783e52afbf7f8c8377f006001ea0a223b5.html",
+      "sha256": "d2b96843205cb95febe62df929b5a9783e52afbf7f8c8377f006001ea0a223b5",
+      "status": "変更なし",
+      "title": "債権譲渡があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/12.htm"
+    },
+    {
+      "file": "archive/objects/2c/2cef3a59a1903c295318d79d5b1561cea522aa13bc3383bc415954469350476b.html",
+      "sha256": "2cef3a59a1903c295318d79d5b1561cea522aa13bc3383bc415954469350476b",
+      "status": "変更なし",
+      "title": "相続により取得した住宅に係る借入金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/13.htm"
+    },
+    {
+      "file": "archive/objects/f3/f3e5e6952c5f2b9e1466483b15ac5a9d31e8bf1fd473635dba6ae236661d908e.html",
+      "sha256": "f3e5e6952c5f2b9e1466483b15ac5a9d31e8bf1fd473635dba6ae236661d908e",
+      "status": "変更なし",
+      "title": "底地の購入に係る借入金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/14.htm"
+    },
+    {
+      "file": "archive/objects/11/11264e80d6ce58c09826aee97175c76f7a61d034de76a0bbe3e9a9f7e9bb9dd3.html",
+      "sha256": "11264e80d6ce58c09826aee97175c76f7a61d034de76a0bbe3e9a9f7e9bb9dd3",
+      "status": "変更なし",
+      "title": "家屋等の取得等の対価の額と共用部分の取得対価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/15.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec996b24056b3d1fc6f7e2325b9f613ecf9b7db96cdc316f8d778de26b2ac8b3.html",
+      "sha256": "ec996b24056b3d1fc6f7e2325b9f613ecf9b7db96cdc316f8d778de26b2ac8b3",
+      "status": "変更なし",
+      "title": "門や塀等の取得対価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/16.htm"
+    },
+    {
+      "file": "archive/objects/52/52703d7e08f938d41ae706e502ec586040d4e1ca20d1d435e39a027398bbfea6.html",
+      "sha256": "52703d7e08f938d41ae706e502ec586040d4e1ca20d1d435e39a027398bbfea6",
+      "status": "変更なし",
+      "title": "居住の用に供する部分の敷地の面積｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/17.htm"
+    },
+    {
+      "file": "archive/objects/87/87e911036d9f593e9dd3074dfc81cdc2a9e78ae2bfcae44fd0be98d330f5981b.html",
+      "sha256": "87e911036d9f593e9dd3074dfc81cdc2a9e78ae2bfcae44fd0be98d330f5981b",
+      "status": "変更なし",
+      "title": "敷地の持分と家屋の持分が異なる場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/18.htm"
+    },
+    {
+      "file": "archive/objects/49/49f55eedb3e58f5265fc88c9868342395572c0b6daeff9c109a368be99fac873.html",
+      "sha256": "49f55eedb3e58f5265fc88c9868342395572c0b6daeff9c109a368be99fac873",
+      "status": "変更なし",
+      "title": "利息や割賦事務手数料等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/19.htm"
+    },
+    {
+      "file": "archive/objects/29/2935f4439b1922ffce835d93589da8802ed08f7dc23af81012cbad99f4edc38c.html",
+      "sha256": "2935f4439b1922ffce835d93589da8802ed08f7dc23af81012cbad99f4edc38c",
+      "status": "変更なし",
+      "title": "住宅借入金等特別控除の適用を受けていた者が死亡した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/20.htm"
+    },
+    {
+      "file": "archive/objects/5a/5afe5747f08c12cc0e12b099295d5a15b6474f5c991adadac7ff772de84ff630.html",
+      "sha256": "5afe5747f08c12cc0e12b099295d5a15b6474f5c991adadac7ff772de84ff630",
+      "status": "変更なし",
+      "title": "住宅取得等資金の贈与に係る相続時精算課税の特例等を受けた場合の住宅借入金等特別控除の対象となる住宅借入金等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/21.htm"
+    },
+    {
+      "file": "archive/objects/6b/6bfaada36a3775a4a4f1f6d485255768d683b8b34e715fcd63add807b8eb9713.html",
+      "sha256": "6bfaada36a3775a4a4f1f6d485255768d683b8b34e715fcd63add807b8eb9713",
+      "status": "変更なし",
+      "title": "店舗併用住宅を新築した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/22.htm"
+    },
+    {
+      "file": "archive/objects/77/77f60510b0b50a956f706a17666a807d8be64fb03cf1effe87b704630e633003.html",
+      "sha256": "77f60510b0b50a956f706a17666a807d8be64fb03cf1effe87b704630e633003",
+      "status": "変更なし",
+      "title": "居住用財産の譲渡所得の特別控除の特例等の適用を受ける場合の修正申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/23.htm"
+    },
+    {
+      "file": "archive/objects/aa/aaf75db782d0b753e1867676423eb62d3d4adf0ae03c5f49832f0969923fed5e.html",
+      "sha256": "aaf75db782d0b753e1867676423eb62d3d4adf0ae03c5f49832f0969923fed5e",
+      "status": "変更なし",
+      "title": "年末残高等証明書が年末調整に間に合わない場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/24.htm"
+    },
+    {
+      "file": "archive/objects/53/53ec9645ac140ef6ca6e7f6b14291e1addb536f3476024b619aa5fb48f5f09df.html",
+      "sha256": "53ec9645ac140ef6ca6e7f6b14291e1addb536f3476024b619aa5fb48f5f09df",
+      "status": "変更なし",
+      "title": "政党等寄附金特別控除と寄附金控除の選択替え｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/25.htm"
+    },
+    {
+      "file": "archive/objects/88/88371edc94fa3a89e15bdd2cd1e54f50b35d6ab221b5f7b882a560c13ee485c2.html",
+      "sha256": "88371edc94fa3a89e15bdd2cd1e54f50b35d6ab221b5f7b882a560c13ee485c2",
+      "status": "変更なし",
+      "title": "財産分与により住宅を取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/26.htm"
+    },
+    {
+      "file": "archive/objects/e4/e44e9c58db5b0dead9a2529631948f2978fc47249266571766b86e3dd30bd7ce.html",
+      "sha256": "e44e9c58db5b0dead9a2529631948f2978fc47249266571766b86e3dd30bd7ce",
+      "status": "変更なし",
+      "title": "調理室、浴室などの床又は壁の模様替｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/27.htm"
+    },
+    {
+      "file": "archive/objects/cd/cd5d77f712ce49cd91c2f754169745c58e162122a6dfa541ad6cdc6bf6b1005f.html",
+      "sha256": "cd5d77f712ce49cd91c2f754169745c58e162122a6dfa541ad6cdc6bf6b1005f",
+      "status": "変更なし",
+      "title": "トタンぶきの屋根を瓦ぶきにした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/28.htm"
+    },
+    {
+      "file": "archive/objects/57/57febc50b9667e8bdfd4ef9e9fc740c0f118ba8a210a82982ed3068818d883b8.html",
+      "sha256": "57febc50b9667e8bdfd4ef9e9fc740c0f118ba8a210a82982ed3068818d883b8",
+      "status": "変更なし",
+      "title": "居住用部分のみを対象とする借入金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/29.htm"
+    },
+    {
+      "file": "archive/objects/85/85122b90cff88d9ded484650c91a846b28d99bc181e88602fa76663f68f5ea2d.html",
+      "sha256": "85122b90cff88d9ded484650c91a846b28d99bc181e88602fa76663f68f5ea2d",
+      "status": "変更なし",
+      "title": "独立行政法人都市再生機構の分譲住宅の割賦金総額に含まれる利息等に相当する金額の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/30.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e50046c8a70db7dfc14fb8c5ad8df2e09ca4643ab874541aeaef316bcb137b1.html",
+      "sha256": "2e50046c8a70db7dfc14fb8c5ad8df2e09ca4643ab874541aeaef316bcb137b1",
+      "status": "変更なし",
+      "title": "新築の日前2年以内に取得した土地等の先行取得に係る借入金(家屋に抵当権の設定がない借入金)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/32.htm"
+    },
+    {
+      "file": "archive/objects/57/57b5f7377aeb173b224305ba11a0b234a9918554d6e4c7d977d4dca4603df088.html",
+      "sha256": "57b5f7377aeb173b224305ba11a0b234a9918554d6e4c7d977d4dca4603df088",
+      "status": "変更なし",
+      "title": "据置期間がある場合の償還期間等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/33.htm"
+    },
+    {
+      "file": "archive/objects/a4/a417f39406902421b90d2dcd235b1a27e3a2ce1949b97ecf60492f4f1df025cc.html",
+      "sha256": "a417f39406902421b90d2dcd235b1a27e3a2ce1949b97ecf60492f4f1df025cc",
+      "status": "変更なし",
+      "title": "共有住宅の取得対価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/34.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2c6e7e8a99413a7e5a9ac53880b480b4b54e6ecf5b27bfed04320baabd3a5fd.html",
+      "sha256": "e2c6e7e8a99413a7e5a9ac53880b480b4b54e6ecf5b27bfed04320baabd3a5fd",
+      "status": "変更なし",
+      "title": "底地の取得及び取得対価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/35.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6f8b7b278a8a0e3b41e95938bfe1b434ff879718550bf8f3cbb51738e26adf7.html",
+      "sha256": "c6f8b7b278a8a0e3b41e95938bfe1b434ff879718550bf8f3cbb51738e26adf7",
+      "status": "変更なし",
+      "title": "共有の家屋を連帯債務により取得した場合の借入金の額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/36.htm"
+    },
+    {
+      "file": "archive/objects/79/7974720c5ff380b36095af667290f34e324e07b148a392177aaab3c5b6009865.html",
+      "sha256": "7974720c5ff380b36095af667290f34e324e07b148a392177aaab3c5b6009865",
+      "status": "変更なし",
+      "title": "連帯債務により家屋を取得し単独所有とした場合の借入金の額の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/37.htm"
+    },
+    {
+      "file": "archive/objects/a9/a9e8f0b320707a36c41270c2c81554710e7e2edf2052fc7437417167d618245c.html",
+      "sha256": "a9e8f0b320707a36c41270c2c81554710e7e2edf2052fc7437417167d618245c",
+      "status": "変更なし",
+      "title": "合計所得金額2,000万円の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/38.htm"
+    },
+    {
+      "file": "archive/objects/b2/b28e06467ad89e1ec1ba76a2bb6bbf67688e3b6b0302c59db788964560a2e0d8.html",
+      "sha256": "b28e06467ad89e1ec1ba76a2bb6bbf67688e3b6b0302c59db788964560a2e0d8",
+      "status": "変更なし",
+      "title": "住宅借入金等特別控除と居住用財産の買換え等の場合の譲渡損失の損益通算及び繰越控除に係る添付書類の兼用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/39.htm"
+    },
+    {
+      "file": "archive/objects/0a/0aab723966574689c47f7d840d2cfe8b056ead173a4e686f5e590b858cd17f78.html",
+      "sha256": "0aab723966574689c47f7d840d2cfe8b056ead173a4e686f5e590b858cd17f78",
+      "status": "変更なし",
+      "title": "肉用牛の5％課税の適用を受ける場合の住宅借入金等特別控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/40.htm"
+    },
+    {
+      "file": "archive/objects/4a/4a5ed21f58dfd1a2d31d4951ce4aada7354e9ee1e68af935fce0489ec9c0104f.html",
+      "sha256": "4a5ed21f58dfd1a2d31d4951ce4aada7354e9ee1e68af935fce0489ec9c0104f",
+      "status": "変更なし",
+      "title": "社会保険診療報酬の所得計算の特例と中小事業者が機械等を取得した場合の所得税額の特別控除との適用関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/41.htm"
+    },
+    {
+      "file": "archive/objects/36/3682c224500be87492a9a445b9482b8b2ec4eb5c0aceb3b97db9d9c57baf42e3.html",
+      "sha256": "3682c224500be87492a9a445b9482b8b2ec4eb5c0aceb3b97db9d9c57baf42e3",
+      "status": "変更なし",
+      "title": "青年海外協力隊に現職参加させた場合の住宅借入金等特別控除の再適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/42.htm"
+    },
+    {
+      "file": "archive/objects/12/12baae950bbc0e8286765b041e40889ff4ca2317f938a0fdbb7e32a1075e9e31.html",
+      "sha256": "12baae950bbc0e8286765b041e40889ff4ca2317f938a0fdbb7e32a1075e9e31",
+      "status": "変更なし",
+      "title": "借換えをした住宅借入金について再度借換えをした場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/43.htm"
+    },
+    {
+      "file": "archive/objects/22/221d00838d4c2b6bd8f6d9ca52839402b3404230dd6078be9e70409940341340.html",
+      "sha256": "221d00838d4c2b6bd8f6d9ca52839402b3404230dd6078be9e70409940341340",
+      "status": "変更なし",
+      "title": "居住を開始した年の途中で転勤命令により転居し、その後に再居住した場合の住宅借入金等特別控除の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/44.htm"
+    },
+    {
+      "file": "archive/objects/0a/0abcd498b07f7c4c7732a0f969c80d6af324fb4f4412419bcbc124d2159a8165.html",
+      "sha256": "0abcd498b07f7c4c7732a0f969c80d6af324fb4f4412419bcbc124d2159a8165",
+      "status": "変更なし",
+      "title": "所得制限により住宅借入金等特別控除の適用がなかった期間がある場合の再適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/45.htm"
+    },
+    {
+      "file": "archive/objects/22/2288c87617f45a68b308cee652c14e857731119060006399b52b347e96564aa0.html",
+      "sha256": "2288c87617f45a68b308cee652c14e857731119060006399b52b347e96564aa0",
+      "status": "変更なし",
+      "title": "転任の命令に伴う転居その他これに準ずるやむを得ない事由｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/46.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d9e12734982cad9d077c58255accd3fbd5f7842740dff7b09188024367bac21.html",
+      "sha256": "2d9e12734982cad9d077c58255accd3fbd5f7842740dff7b09188024367bac21",
+      "status": "変更なし",
+      "title": "転勤命令後、家族が後から転居した場合の再適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/47.htm"
+    },
+    {
+      "file": "archive/objects/b2/b2e0692f63348acb2e9262e1fc487fe6b96b3c1ee176d353126640dc316af4d6.html",
+      "sha256": "b2e0692f63348acb2e9262e1fc487fe6b96b3c1ee176d353126640dc316af4d6",
+      "status": "変更なし",
+      "title": "家族のみが再居住した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/48.htm"
+    },
+    {
+      "file": "archive/objects/9e/9eba2fcdf3727460392973acfc7b70c9f60c42d90e4d4e01302f279f3966227f.html",
+      "sha256": "9eba2fcdf3727460392973acfc7b70c9f60c42d90e4d4e01302f279f3966227f",
+      "status": "変更なし",
+      "title": "家屋を賃貸の用に供していた場合の例示｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/49.htm"
+    },
+    {
+      "file": "archive/objects/18/188b675940e01f19c3246736bdd42cdaa060430ce3158330da4dfde9d55d63f2.html",
+      "sha256": "188b675940e01f19c3246736bdd42cdaa060430ce3158330da4dfde9d55d63f2",
+      "status": "変更なし",
+      "title": "同一年内に転居・再居住した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/50.htm"
+    },
+    {
+      "file": "archive/objects/50/502e6f0a6b6830c07dc004454a3b17a45045ad5e3ba2c029aba8719b3c1a4231.html",
+      "sha256": "502e6f0a6b6830c07dc004454a3b17a45045ad5e3ba2c029aba8719b3c1a4231",
+      "status": "変更なし",
+      "title": "再居住を複数回行った場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/51.htm"
+    },
+    {
+      "file": "archive/objects/c3/c390c71482168dc9785a238b2b6836aa349d28ad7110346420f490129dec2a7d.html",
+      "sha256": "c390c71482168dc9785a238b2b6836aa349d28ad7110346420f490129dec2a7d",
+      "status": "変更なし",
+      "title": "住宅借入金等特別控除の再適用を受けるための手続1(転居前における手続)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/52.htm"
+    },
+    {
+      "file": "archive/objects/78/7886db842758e58eba15a13c1775c1687ecbca90e414592086e1a790d54a5776.html",
+      "sha256": "7886db842758e58eba15a13c1775c1687ecbca90e414592086e1a790d54a5776",
+      "status": "変更なし",
+      "title": "住宅借入金等特別控除の再適用を受けるための手続2(再び居住の用に供したときの手続)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/53.htm"
+    },
+    {
+      "file": "archive/objects/34/3417ed4b578ab082e7898908d6dda5364fc02a59339ad72655440d7591a0ec76.html",
+      "sha256": "3417ed4b578ab082e7898908d6dda5364fc02a59339ad72655440d7591a0ec76",
+      "status": "変更なし",
+      "title": "再居住の直後に増改築等を行った場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/54.htm"
+    },
+    {
+      "file": "archive/objects/a2/a23114bfed26ce7aa94c98a224f3ba861afc01a4419632f43f6c16cc3f775953.html",
+      "sha256": "a23114bfed26ce7aa94c98a224f3ba861afc01a4419632f43f6c16cc3f775953",
+      "status": "変更なし",
+      "title": "住宅の取得に併せて購入したカーテン等の取得対価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/56.htm"
+    },
+    {
+      "file": "archive/objects/b5/b5aceaddc387c81fb64be8eb4cf8a8dccc4d0234146b25125c3d2e37f63a9435.html",
+      "sha256": "b5aceaddc387c81fb64be8eb4cf8a8dccc4d0234146b25125c3d2e37f63a9435",
+      "status": "変更なし",
+      "title": "居住する前に行った自己の所有する住宅の増改築等工事｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/62.htm"
+    },
+    {
+      "file": "archive/objects/c6/c669fc815fee9f31455f31a625fe0456f2b36bb11ef7e3b216f241005f254ca1.html",
+      "sha256": "c669fc815fee9f31455f31a625fe0456f2b36bb11ef7e3b216f241005f254ca1",
+      "status": "変更なし",
+      "title": "共有持分を追加取得した場合の住宅借入金等特別控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/63.htm"
+    },
+    {
+      "file": "archive/objects/8c/8c017d27297771caa1037b30428796deb21667a20d76a135e9583e7e5fdf5c2b.html",
+      "sha256": "8c017d27297771caa1037b30428796deb21667a20d76a135e9583e7e5fdf5c2b",
+      "status": "変更なし",
+      "title": "韓国の法人から支払を受ける役員報酬に係る外国税額控除の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/64.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b3d10ed9eac98c8c2604b62a5cfc6b514c635984f0f5aa296b4c3ec0c950d88.html",
+      "sha256": "7b3d10ed9eac98c8c2604b62a5cfc6b514c635984f0f5aa296b4c3ec0c950d88",
+      "status": "変更なし",
+      "title": "家屋が災害により居住できなくなった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/65.htm"
+    },
+    {
+      "file": "archive/objects/68/68f0bc9391c6ec922c6c13cf997f8ae33b5e98eeaf3b22e8bf7d7124fe71f30d.html",
+      "sha256": "68f0bc9391c6ec922c6c13cf997f8ae33b5e98eeaf3b22e8bf7d7124fe71f30d",
+      "status": "変更なし",
+      "title": "高齢者等居住改修工事等（バリアフリー改修工事）の補助金等の額が未確定の場合の住宅特定改修特別税額控除額の計算について｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/06/66.htm"
+    },
+    {
+      "file": "archive/objects/90/9074c9a3c49f58aa4206f1135ad4cf35aaa5448de3b9ce48ac85a76a3d07a3bc.html",
+      "sha256": "9074c9a3c49f58aa4206f1135ad4cf35aaa5448de3b9ce48ac85a76a3d07a3bc",
+      "status": "変更なし",
+      "title": "確定申告で申告しなかった上場株式等の利子及び配当を修正申告により申告することの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/01.htm"
+    },
+    {
+      "file": "archive/objects/de/deacc11a387fb6927c7d8c44fc1d0f55dbabe59cafc40eb0a522658fc49b026c.html",
+      "sha256": "deacc11a387fb6927c7d8c44fc1d0f55dbabe59cafc40eb0a522658fc49b026c",
+      "status": "変更なし",
+      "title": "白色事業専従者が他に給与所得を有する場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/02.htm"
+    },
+    {
+      "file": "archive/objects/c8/c84e4b010abfb60abcce1cf1aebc2bfea5e6d210793a0f6f9efcd7a3d045b2c7.html",
+      "sha256": "c84e4b010abfb60abcce1cf1aebc2bfea5e6d210793a0f6f9efcd7a3d045b2c7",
+      "status": "変更なし",
+      "title": "青色申告特別控除（10万円）と確定申告の要否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/03.htm"
+    },
+    {
+      "file": "archive/objects/e3/e334597a6a2dcf0897be3f1b79dca79a7367fd286bb0d18503cc18765064f0e5.html",
+      "sha256": "e334597a6a2dcf0897be3f1b79dca79a7367fd286bb0d18503cc18765064f0e5",
+      "status": "変更なし",
+      "title": "青色申告特別控除（55万円）と確定申告の要否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/04.htm"
+    },
+    {
+      "file": "archive/objects/32/32fb41b0e1008a73e61194c049c95e1f4a78b3aa43ef51867c2921c4040326c3.html",
+      "sha256": "32fb41b0e1008a73e61194c049c95e1f4a78b3aa43ef51867c2921c4040326c3",
+      "status": "変更なし",
+      "title": "業務的規模の不動産所得と赤字の事業所得がある場合の青色申告特別控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/05.htm"
+    },
+    {
+      "file": "archive/objects/95/95a01e4e33fdc92a776195573784f0fec42fab61ee0be4af5264a072af824125.html",
+      "sha256": "95a01e4e33fdc92a776195573784f0fec42fab61ee0be4af5264a072af824125",
+      "status": "変更なし",
+      "title": "還付請求の消滅時効の起算日｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/14.htm"
+    },
+    {
+      "file": "archive/objects/68/687a1b0b0911f551102095c2b44ed0592179c7094fe0306fe8565d99668b2cd4.html",
+      "sha256": "687a1b0b0911f551102095c2b44ed0592179c7094fe0306fe8565d99668b2cd4",
+      "status": "変更なし",
+      "title": "民法上の相続人が不存在の場合の準確定申告の手続｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/15.htm"
+    },
+    {
+      "file": "archive/objects/3c/3ce3a87c750b7b397875f1d2d9750d8ac5cfe52b21754308cbd1f1cdc3e9cf8d.html",
+      "sha256": "3ce3a87c750b7b397875f1d2d9750d8ac5cfe52b21754308cbd1f1cdc3e9cf8d",
+      "status": "変更なし",
+      "title": "源泉徴収の対象とされない給与収入がある場合の確定申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/16.htm"
+    },
+    {
+      "file": "archive/objects/35/35718a7662286241f749e7f06d1034eb898d59aacd85302541dc1ca770704f0f.html",
+      "sha256": "35718a7662286241f749e7f06d1034eb898d59aacd85302541dc1ca770704f0f",
+      "status": "変更なし",
+      "title": "源泉徴収の対象とされない年金収入がある場合の確定申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/07/17.htm"
+    },
+    {
+      "file": "archive/objects/0c/0ce4fe8aa2b6e436873412b2261490f75745713acf8537f1dc5eca143b210b67.html",
+      "sha256": "0ce4fe8aa2b6e436873412b2261490f75745713acf8537f1dc5eca143b210b67",
+      "status": "変更なし",
+      "title": "民法第255条の規定により共有持分を取得した場合の相続税の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/01/01.htm"
+    },
+    {
+      "file": "archive/objects/82/82451566ca1c3ef8a0e7abe7ef0dd586ab49093c315a833a12a77abf596e635c.html",
+      "sha256": "82451566ca1c3ef8a0e7abe7ef0dd586ab49093c315a833a12a77abf596e635c",
+      "status": "変更なし",
+      "title": "家附の継子と相続税法第15条第2項の相続人｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/01/02.htm"
+    },
+    {
+      "file": "archive/objects/de/ded623d58fe38f9922226ed768464266b0e50d458e2ba62bf491d5f403cc6b48.html",
+      "sha256": "ded623d58fe38f9922226ed768464266b0e50d458e2ba62bf491d5f403cc6b48",
+      "status": "変更なし",
+      "title": "被相続人の準確定申告に係る還付金等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/01.htm"
+    },
+    {
+      "file": "archive/objects/40/40b015137a978c2173ed3445be6283388276befcea000a506a0a45c255efc886.html",
+      "sha256": "40b015137a978c2173ed3445be6283388276befcea000a506a0a45c255efc886",
+      "status": "変更なし",
+      "title": "所有権留保契約に基づいて割賦購入された住宅を相続により取得した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/02.htm"
+    },
+    {
+      "file": "archive/objects/b1/b13000f398db6b6339d4df932d609483dee48cb6f5657fc79b7cbb98b55ef91b.html",
+      "sha256": "b13000f398db6b6339d4df932d609483dee48cb6f5657fc79b7cbb98b55ef91b",
+      "status": "変更なし",
+      "title": "支払期日未到来の既経過家賃と相続財産｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/03.htm"
+    },
+    {
+      "file": "archive/objects/c4/c4031444c0e3a834ea27b23dc419b8cfc35f9242c9ddffd58843b9f99a4e8032.html",
+      "sha256": "c4031444c0e3a834ea27b23dc419b8cfc35f9242c9ddffd58843b9f99a4e8032",
+      "status": "変更なし",
+      "title": "確定申告書提出後に死亡した被相続人に係る還付加算金の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/04.htm"
+    },
+    {
+      "file": "archive/objects/00/002fa1202b9273ebb83ae82e6e31467bfe1f568fbed43e9f717d6b18f31a59fe.html",
+      "sha256": "002fa1202b9273ebb83ae82e6e31467bfe1f568fbed43e9f717d6b18f31a59fe",
+      "status": "変更なし",
+      "title": "財団たる医療法人に対する残余財産分配請求権の相続性｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/05.htm"
+    },
+    {
+      "file": "archive/objects/32/323f7a20edd5004cc28c27775f4a652229c53c5a14b80cb2708facfd7485b539.html",
+      "sha256": "323f7a20edd5004cc28c27775f4a652229c53c5a14b80cb2708facfd7485b539",
+      "status": "変更なし",
+      "title": "連生終身保険における高度障害保険金等の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/06.htm"
+    },
+    {
+      "file": "archive/objects/ac/ac530f99379e40a83947f539ab9266ca8fd113f9ce35dbd4fd5026152e0e0a3b.html",
+      "sha256": "ac530f99379e40a83947f539ab9266ca8fd113f9ce35dbd4fd5026152e0e0a3b",
+      "status": "変更なし",
+      "title": "ハワイ州に所在するコンドミニアムの合有不動産権を相続税の課税対象とすることの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/07.htm"
+    },
+    {
+      "file": "archive/objects/03/0334dcc0b74566302dad1767e5054fd4578f6916302a16fb10d19f67c9e30896.html",
+      "sha256": "0334dcc0b74566302dad1767e5054fd4578f6916302a16fb10d19f67c9e30896",
+      "status": "変更なし",
+      "title": "未支給の国民年金に係る相続税の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/09.htm"
+    },
+    {
+      "file": "archive/objects/37/377fcd79cb2639ebb2b9ff224efef308ae17a1b13c95721ad4e8dc463a2deddb.html",
+      "sha256": "377fcd79cb2639ebb2b9ff224efef308ae17a1b13c95721ad4e8dc463a2deddb",
+      "status": "変更なし",
+      "title": "国家公務員の殉職によりその遺族に授与された賞じゅつ金の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/10.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2f30aaf6bf293ea39fe8c67f2c78abe65bbc918f3bf0929c040e1243621e715.html",
+      "sha256": "e2f30aaf6bf293ea39fe8c67f2c78abe65bbc918f3bf0929c040e1243621e715",
+      "status": "変更なし",
+      "title": "相互会社が株式会社に組織変更した場合の相続税の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/11.htm"
+    },
+    {
+      "file": "archive/objects/27/27db82ec7ff1318c769961a92d8eb35409fe4e7538f4321ae49756c50e707c46.html",
+      "sha256": "27db82ec7ff1318c769961a92d8eb35409fe4e7538f4321ae49756c50e707c46",
+      "status": "変更なし",
+      "title": "相続開始時点で売買契約中であった不動産に係る相続税の課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/02/12.htm"
+    },
+    {
+      "file": "archive/objects/80/80dce426e177766b0263ce226037ae1d9f5f049afcef1d2febab743e17ea49f3.html",
+      "sha256": "80dce426e177766b0263ce226037ae1d9f5f049afcef1d2febab743e17ea49f3",
+      "status": "変更なし",
+      "title": "特別夫婦年金保険に係る課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/01.htm"
+    },
+    {
+      "file": "archive/objects/88/884ba15aa05f606d65dab6727eeee96cfc388fe1cf24c0e4058afdc16a8c1fa6.html",
+      "sha256": "884ba15aa05f606d65dab6727eeee96cfc388fe1cf24c0e4058afdc16a8c1fa6",
+      "status": "変更なし",
+      "title": "人身傷害補償保険の後遺障害保険金を定期金により受け取っていた者が死亡した場合に支払われる一時金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/02.htm"
+    },
+    {
+      "file": "archive/objects/d5/d523e027c6b307c4b4fdf841d83c12df3b4c9b9ce4f858a746686c8dd97efa85.html",
+      "sha256": "d523e027c6b307c4b4fdf841d83c12df3b4c9b9ce4f858a746686c8dd97efa85",
+      "status": "変更なし",
+      "title": "建物更生共済契約に係る課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/05.htm"
+    },
+    {
+      "file": "archive/objects/40/401dddafa0f7f2f93638209762e0fefd5740948f0ca583d6dd9718c6ff98612a.html",
+      "sha256": "401dddafa0f7f2f93638209762e0fefd5740948f0ca583d6dd9718c6ff98612a",
+      "status": "変更なし",
+      "title": "生前に退職している被相続人の死亡により元の勤務先から支払いを受ける特別弔慰金等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/06.htm"
+    },
+    {
+      "file": "archive/objects/22/22d5e7cfeda5e95a33bf6530f8800baf900613c96e9ebdae83a53220bae890b3.html",
+      "sha256": "22d5e7cfeda5e95a33bf6530f8800baf900613c96e9ebdae83a53220bae890b3",
+      "status": "変更なし",
+      "title": "被相続人の死亡退職に伴い遺族補償金として支給された金額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/07.htm"
+    },
+    {
+      "file": "archive/objects/47/474c7a585bd89eb0cceae20994d4a042a92cc9f0b709e7a2c5c78d29e6d88627.html",
+      "sha256": "474c7a585bd89eb0cceae20994d4a042a92cc9f0b709e7a2c5c78d29e6d88627",
+      "status": "変更なし",
+      "title": "失踪宣告が行われたことに伴い死亡退職金の支払いがあった場合の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/08.htm"
+    },
+    {
+      "file": "archive/objects/5c/5cd69a72ca3d0c109ca3d0e30e6f759fc1e611929e822f9966de9c3266adb5ea.html",
+      "sha256": "5cd69a72ca3d0c109ca3d0e30e6f759fc1e611929e822f9966de9c3266adb5ea",
+      "status": "変更なし",
+      "title": "死亡退職金の課税時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/09.htm"
+    },
+    {
+      "file": "archive/objects/76/76d739b48b42cb7218564d81547f2f094bb4ef89b126e1ea4505c94eb3fcd0c1.html",
+      "sha256": "76d739b48b42cb7218564d81547f2f094bb4ef89b126e1ea4505c94eb3fcd0c1",
+      "status": "変更なし",
+      "title": "死亡退職金を辞退した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/10.htm"
+    },
+    {
+      "file": "archive/objects/ae/ae93acd901e3792272ae17c532294d1daa379fb3f747fc540a139e2e83336806.html",
+      "sha256": "ae93acd901e3792272ae17c532294d1daa379fb3f747fc540a139e2e83336806",
+      "status": "変更なし",
+      "title": "遺言に基づき遺産の換価代金で公益信託を設定した場合の相続税及び譲渡所得の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/03/11.htm"
+    },
+    {
+      "file": "archive/objects/21/21f7a6d9ccc899fc627cf45eb1e5c86732dc2176af37a6e3085b99d991ef1819.html",
+      "sha256": "21f7a6d9ccc899fc627cf45eb1e5c86732dc2176af37a6e3085b99d991ef1819",
+      "status": "変更なし",
+      "title": "町内会に寄附した相続財産｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/04/01.htm"
+    },
+    {
+      "file": "archive/objects/09/090d87d0fd4f50224f5550e59563e3eca69dd499200d900f9737a9dbf57fab11.html",
+      "sha256": "090d87d0fd4f50224f5550e59563e3eca69dd499200d900f9737a9dbf57fab11",
+      "status": "変更なし",
+      "title": "庭内神しの敷地等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/04/02.htm"
+    },
+    {
+      "file": "archive/objects/42/42105cd4a31e852bd667c67915f79935ce88ed807a724bc29819313f6a86bf00.html",
+      "sha256": "42105cd4a31e852bd667c67915f79935ce88ed807a724bc29819313f6a86bf00",
+      "status": "変更なし",
+      "title": "加害者が死亡した場合における損害賠償金についての債務控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/01.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd0e9ea3c18dd1e248cf9cc2a0dc31f01bfe80cb7067d37d25eb2704ed19c66d.html",
+      "sha256": "bd0e9ea3c18dd1e248cf9cc2a0dc31f01bfe80cb7067d37d25eb2704ed19c66d",
+      "status": "変更なし",
+      "title": "被相続人が雇用していた従業員を相続開始後に解雇し退職金を支払った場合の債務控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/02.htm"
+    },
+    {
+      "file": "archive/objects/10/10eb3f9f2c01efe28e837e40b7d8dff14fd58d59bb19c7942ac44a9fcd30187e.html",
+      "sha256": "10eb3f9f2c01efe28e837e40b7d8dff14fd58d59bb19c7942ac44a9fcd30187e",
+      "status": "変更なし",
+      "title": "合名会社等の無限責任社員の会社債務についての債務控除の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/03.htm"
+    },
+    {
+      "file": "archive/objects/96/96295398f9a56af8600a4e3f83c90edbb9a9b15840f7bf4cf5a62d55af79169b.html",
+      "sha256": "96295398f9a56af8600a4e3f83c90edbb9a9b15840f7bf4cf5a62d55af79169b",
+      "status": "変更なし",
+      "title": "限定承認をした後に退職手当金が支給された場合の債務控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/05/04.htm"
+    },
+    {
+      "file": "archive/objects/a1/a155a49b20e5411882044aea29746081db13dc2b1834c91b49ab84e3956e0ac1.html",
+      "sha256": "a155a49b20e5411882044aea29746081db13dc2b1834c91b49ab84e3956e0ac1",
+      "status": "変更なし",
+      "title": "外国人である被相続人の日本人妻と相続税法第15条第2項に規定する法定相続人｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/01.htm"
+    },
+    {
+      "file": "archive/objects/28/289f9c5f1c9c21a99ff407363691962fda5ba88fece1f90c4ff17e912dcd42a4.html",
+      "sha256": "289f9c5f1c9c21a99ff407363691962fda5ba88fece1f90c4ff17e912dcd42a4",
+      "status": "変更なし",
+      "title": "代襲相続権の有無（1）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/02.htm"
+    },
+    {
+      "file": "archive/objects/48/48cf384c9366d09c0ea5fbfd693c5f62d9a8afd380f706fd86a040197f2f4a03.html",
+      "sha256": "48cf384c9366d09c0ea5fbfd693c5f62d9a8afd380f706fd86a040197f2f4a03",
+      "status": "変更なし",
+      "title": "相続税法第15条第3項の規定により実子とみなされる養子の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/03.htm"
+    },
+    {
+      "file": "archive/objects/3e/3ed5ba11d6457aaf568ff932c12358c8b4897a4cb29d45e7f1c384b314e71e77.html",
+      "sha256": "3ed5ba11d6457aaf568ff932c12358c8b4897a4cb29d45e7f1c384b314e71e77",
+      "status": "変更なし",
+      "title": "養子縁組前に出生した養子の子の代襲相続権の有無｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/04.htm"
+    },
+    {
+      "file": "archive/objects/85/85dc75d223d0af3d73f8606d63231d6d89db9c071b72a0dc9a5c9ff881972f5d.html",
+      "sha256": "85dc75d223d0af3d73f8606d63231d6d89db9c071b72a0dc9a5c9ff881972f5d",
+      "status": "変更なし",
+      "title": "代襲相続権の有無（2）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/05.htm"
+    },
+    {
+      "file": "archive/objects/07/075c150b7253cdd3ea375105e48111f4dbebe3da2631343835391b0d3a9315ad.html",
+      "sha256": "075c150b7253cdd3ea375105e48111f4dbebe3da2631343835391b0d3a9315ad",
+      "status": "変更なし",
+      "title": "代襲相続権の有無（3）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/06/06.htm"
+    },
+    {
+      "file": "archive/objects/98/98fcaadff4c999c435032273020ef93e046c6d80aa6882d14218596a1a217964.html",
+      "sha256": "98fcaadff4c999c435032273020ef93e046c6d80aa6882d14218596a1a217964",
+      "status": "変更なし",
+      "title": "相続を放棄した代襲相続人に遺贈財産がある場合の相続税の2割加算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/01.htm"
+    },
+    {
+      "file": "archive/objects/52/52cf5caaef588ebf638590dd8073e498d758d2f5650904b023457e938a40226a.html",
+      "sha256": "52cf5caaef588ebf638590dd8073e498d758d2f5650904b023457e938a40226a",
+      "status": "変更なし",
+      "title": "相続税法第18条の解釈｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/02.htm"
+    },
+    {
+      "file": "archive/objects/36/36568deb748caa2bac408cc7cdec18e14bd0f31784536a3caafe169192b1a3e6.html",
+      "sha256": "36568deb748caa2bac408cc7cdec18e14bd0f31784536a3caafe169192b1a3e6",
+      "status": "変更なし",
+      "title": "被相続人の直系卑属でない者が養子となっている場合の相続税の2割加算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/03.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa5ab457b07559bf37891928c506bbf87fd26693d7f4e6f261c25ddaea67e9ac.html",
+      "sha256": "aa5ab457b07559bf37891928c506bbf87fd26693d7f4e6f261c25ddaea67e9ac",
+      "status": "変更なし",
+      "title": "被相続人の直系卑属である者が養子となっている場合の相続税の2割加算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/07/04.htm"
+    },
+    {
+      "file": "archive/objects/82/826497c3f3acd49a74c98be31f29ef98451deab0d7b1a484272e9673e06451da.html",
+      "sha256": "826497c3f3acd49a74c98be31f29ef98451deab0d7b1a484272e9673e06451da",
+      "status": "変更なし",
+      "title": "無制限納税義務者に係る未成年者控除の控除不足額を制限納税義務者である未成年者から控除することの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/01.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b8cf297aee027527470f7335ed4894f92d9edd8e39411cb66b2732eed810cd2.html",
+      "sha256": "4b8cf297aee027527470f7335ed4894f92d9edd8e39411cb66b2732eed810cd2",
+      "status": "変更なし",
+      "title": "配偶者に対する相続税額の軽減の規定の適用を受ける場合の「相続分不存在証明書」の適否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/03.htm"
+    },
+    {
+      "file": "archive/objects/d6/d642a2e93a19b552dce77a542bb3c2715cef39c1b80964c474bf36346a11af1d.html",
+      "sha256": "d642a2e93a19b552dce77a542bb3c2715cef39c1b80964c474bf36346a11af1d",
+      "status": "変更なし",
+      "title": "米国籍を有する納税義務者が相続税の申告書に添付する印鑑証明書｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/04.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f8632a7ffbe29b512d22e31e07458560966e9a725bca1946f7b4085493d6524.html",
+      "sha256": "3f8632a7ffbe29b512d22e31e07458560966e9a725bca1946f7b4085493d6524",
+      "status": "変更なし",
+      "title": "隠蔽又は仮装に係る財産があった場合の配偶者に対する相続税額の軽減｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/08/05.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8403a1b51cdfabee0a87a6bc507ee6120e7490ad3ca0db64305b07c647e2f80.html",
+      "sha256": "e8403a1b51cdfabee0a87a6bc507ee6120e7490ad3ca0db64305b07c647e2f80",
+      "status": "変更なし",
+      "title": "変額年金保険契約に基づく年金に関する権利の評価｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/09/01.htm"
+    },
+    {
+      "file": "archive/objects/a8/a87466ffeb1fe7d590a812f6a923c4169ae93196eb6bed37f3a72362b19853d5.html",
+      "sha256": "a87466ffeb1fe7d590a812f6a923c4169ae93196eb6bed37f3a72362b19853d5",
+      "status": "変更なし",
+      "title": "年金支給による退職金の評価及び遺族年金｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/09/02.htm"
+    },
+    {
+      "file": "archive/objects/22/22f0c59cdfc220c02910e872e1720d693b94415f5beb844fe5effc3f08f29875.html",
+      "sha256": "22f0c59cdfc220c02910e872e1720d693b94415f5beb844fe5effc3f08f29875",
+      "status": "変更なし",
+      "title": "相続開始の年に被相続人から贈与を受けた宅地に係る小規模宅地等の特例の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/01.htm"
+    },
+    {
+      "file": "archive/objects/f8/f8954b533d61f044d6e92b4afac0050c83e9fdbe86f386d911c04905498947a8.html",
+      "sha256": "f8954b533d61f044d6e92b4afac0050c83e9fdbe86f386d911c04905498947a8",
+      "status": "変更なし",
+      "title": "小規模宅地等の特例の対象となる私道｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/02.htm"
+    },
+    {
+      "file": "archive/objects/6d/6dbdf518b12a8106ed9d18e85fe926a5df5c7fd2103d15a99a31a911dbb51db5.html",
+      "sha256": "6dbdf518b12a8106ed9d18e85fe926a5df5c7fd2103d15a99a31a911dbb51db5",
+      "status": "変更なし",
+      "title": "共有家屋(貸家)の敷地の用に供されていた宅地等についての小規模宅地等の特例の選択｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/03.htm"
+    },
+    {
+      "file": "archive/objects/08/082b1e75391c2ba87c3729b226fbb4f1ee1fde3f220e377ec76ce0514a3bcfe5.html",
+      "sha256": "082b1e75391c2ba87c3729b226fbb4f1ee1fde3f220e377ec76ce0514a3bcfe5",
+      "status": "変更なし",
+      "title": "遺留分減殺に伴う修正申告及び更正の請求における小規模宅地等の選択替えの可否（令和元年7月1日前に開始した相続）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/04.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a952f22f553886e60fc43e5240495e40616497253bab587db72ac0399e2e6ee.html",
+      "sha256": "3a952f22f553886e60fc43e5240495e40616497253bab587db72ac0399e2e6ee",
+      "status": "変更なし",
+      "title": "小規模宅地等の特例の対象となる「被相続人等の居住の用に供されていた宅地等」の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/05.htm"
+    },
+    {
+      "file": "archive/objects/dc/dcc44b89e00d80472a219e6acbd6b36c441778b8f06d7cd315153c4fe04f85a9.html",
+      "sha256": "dcc44b89e00d80472a219e6acbd6b36c441778b8f06d7cd315153c4fe04f85a9",
+      "status": "変更なし",
+      "title": "入院により空家となっていた建物の敷地についての小規模宅地等の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/06.htm"
+    },
+    {
+      "file": "archive/objects/85/856433a61a86d97ba06039373ef33c1a7c6507a9f34bd87c06ca319d8b55f574.html",
+      "sha256": "856433a61a86d97ba06039373ef33c1a7c6507a9f34bd87c06ca319d8b55f574",
+      "status": "変更なし",
+      "title": "特定居住用宅地等の要件の一つである「相続開始時から申告期限まで引き続き当該建物に居住していること」の意義｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/08.htm"
+    },
+    {
+      "file": "archive/objects/91/9170a1e4809fdec2a85b3efdaef38b426b66eced49cabd6a549c68ae7eb6e34d.html",
+      "sha256": "9170a1e4809fdec2a85b3efdaef38b426b66eced49cabd6a549c68ae7eb6e34d",
+      "status": "変更なし",
+      "title": "特定同族会社に貸し付けられていた建物が相続税の申告期限までに建て替えられた場合の小規模宅地等の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/09.htm"
+    },
+    {
+      "file": "archive/objects/58/5868184550cba4c4df24dc15540e0e4990c526319ba7f08ae1974e7fbe9190f1.html",
+      "sha256": "5868184550cba4c4df24dc15540e0e4990c526319ba7f08ae1974e7fbe9190f1",
+      "status": "変更なし",
+      "title": "小規模宅地等の特例の適用を受けることができる者の範囲(人格のない社団)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/10.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb132b8d7378df24799eadeba546dd004f8def4e97f64a9149b09f41af05dd9e.html",
+      "sha256": "cb132b8d7378df24799eadeba546dd004f8def4e97f64a9149b09f41af05dd9e",
+      "status": "変更なし",
+      "title": "小規模宅地等の特例の対象となる宅地等の範囲(財産管理人の事業)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/11.htm"
+    },
+    {
+      "file": "archive/objects/67/6778806f13261a6f83e7faf9690fe4fcea0a27c339401c861394dd2b2483e66e.html",
+      "sha256": "6778806f13261a6f83e7faf9690fe4fcea0a27c339401c861394dd2b2483e66e",
+      "status": "変更なし",
+      "title": "相続人の共有する土地が被相続人等の居住の用と貸家の敷地の用に供されていた場合の小規模宅地等の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/12.htm"
+    },
+    {
+      "file": "archive/objects/ec/ecd74fbeb9421f8c82e916dbebfdb4258587faf9ad2588a4766fc680d555368a.html",
+      "sha256": "ecd74fbeb9421f8c82e916dbebfdb4258587faf9ad2588a4766fc680d555368a",
+      "status": "変更なし",
+      "title": "単身赴任中の相続人が取得した被相続人の居住用宅地等についての小規模宅地等の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/14.htm"
+    },
+    {
+      "file": "archive/objects/66/66fba9ce8b4982f0b602222ea09f25b95d5a7fd75f4ab2290b2a017badaace85.html",
+      "sha256": "66fba9ce8b4982f0b602222ea09f25b95d5a7fd75f4ab2290b2a017badaace85",
+      "status": "変更なし",
+      "title": "老人ホームへの入所により空家となっていた建物の敷地についての小規模宅地等の特例（平成26年1月1日以後に相続又は遺贈により取得する場合の取扱い）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/15.htm"
+    },
+    {
+      "file": "archive/objects/49/49248c3618c8eb940518b45917e7da51ac7b1210bbbe98688d03391a2e0afc7e.html",
+      "sha256": "49248c3618c8eb940518b45917e7da51ac7b1210bbbe98688d03391a2e0afc7e",
+      "status": "変更なし",
+      "title": "老人ホームに入所していた被相続人が要介護認定の申請中に死亡した場合の小規模宅地等の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/16.htm"
+    },
+    {
+      "file": "archive/objects/52/52286e63c4c59af13daf2bb96829955079f440370057c80e9fe13e2ba0922231.html",
+      "sha256": "52286e63c4c59af13daf2bb96829955079f440370057c80e9fe13e2ba0922231",
+      "status": "変更なし",
+      "title": "遺留分侵害額の請求に伴い取得した宅地に係る小規模宅地等の特例の適用の可否（令和元年7月1日以後に開始した相続）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/17.htm"
+    },
+    {
+      "file": "archive/objects/d3/d3dbbbd9d3a72a9699c0ca0a183c60a8254c6ac6909365f544dc587aa7597ef6.html",
+      "sha256": "d3dbbbd9d3a72a9699c0ca0a183c60a8254c6ac6909365f544dc587aa7597ef6",
+      "status": "変更なし",
+      "title": "法人所有建物の建替え中に相続開始した場合の小規模宅地の特例の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/10/18.htm"
+    },
+    {
+      "file": "archive/objects/4e/4e341b79c35f85b13f46d562810c044e976a5a7ddc0615f92bd69267f25a502f.html",
+      "sha256": "4e341b79c35f85b13f46d562810c044e976a5a7ddc0615f92bd69267f25a502f",
+      "status": "変更なし",
+      "title": "認定死亡と相続開始があったことを知った日｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/01.htm"
+    },
+    {
+      "file": "archive/objects/02/0212bc97a924e84997bccf3d1d7864d1524b62565ad274b496fcc502695bc1e2.html",
+      "sha256": "0212bc97a924e84997bccf3d1d7864d1524b62565ad274b496fcc502695bc1e2",
+      "status": "変更なし",
+      "title": "被相続人が外国人である場合の未分割遺産に対する課税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/02.htm"
+    },
+    {
+      "file": "archive/objects/76/7684b438ba21902bddbb80157537b22277c2b99f4a38de0b9b389d4e6a30a1b6.html",
+      "sha256": "7684b438ba21902bddbb80157537b22277c2b99f4a38de0b9b389d4e6a30a1b6",
+      "status": "変更なし",
+      "title": "共同相続人の1人が遺産分割の調停において相続財産を取得しないことが確定した場合の相続税法第32条第1項の規定に基づく更正の請求｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/03.htm"
+    },
+    {
+      "file": "archive/objects/4e/4ed1a15b85bba83d01151f692b8823147d64926a884c5242dd3fb5af6faa01b5.html",
+      "sha256": "4ed1a15b85bba83d01151f692b8823147d64926a884c5242dd3fb5af6faa01b5",
+      "status": "変更なし",
+      "title": "暦年課税の適用を受けた贈与財産について評価誤りが判明した場合の相続税の課税価格に加算される財産の価額｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/11/04.htm"
+    },
+    {
+      "file": "archive/objects/95/95f6fce2753bba465a8295afa20a08b4924078483c4cf7b8df8f7150cf155129.html",
+      "sha256": "95f6fce2753bba465a8295afa20a08b4924078483c4cf7b8df8f7150cf155129",
+      "status": "変更なし",
+      "title": "相続財産の寄附を受けた公益法人が当該財産の売却代金を法人の事業の用に供した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/12/01.htm"
+    },
+    {
+      "file": "archive/objects/e7/e75f3a3cff5985b13141f62065ca55cb7f5e5f6c4acbfefaeb93eed996363a02.html",
+      "sha256": "e75f3a3cff5985b13141f62065ca55cb7f5e5f6c4acbfefaeb93eed996363a02",
+      "status": "変更なし",
+      "title": "相続開始後に相続財産である山林について宅地開発を行い道路部分を市に贈与した場合の租税特別措置法第70条の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/12/02.htm"
+    },
+    {
+      "file": "archive/objects/dd/dd60fe45afa62d180193507ed9e925a0c0bba0d41808fa16e10f4e39107dfb48.html",
+      "sha256": "dd60fe45afa62d180193507ed9e925a0c0bba0d41808fa16e10f4e39107dfb48",
+      "status": "変更なし",
+      "title": "遺産の換価分割のための相続登記と贈与税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/13/01.htm"
+    },
+    {
+      "file": "archive/objects/eb/eb0b264126f6649bca914b391f3d57c5d181d38317210a1eead088555730291e.html",
+      "sha256": "eb0b264126f6649bca914b391f3d57c5d181d38317210a1eead088555730291e",
+      "status": "変更なし",
+      "title": "社会保険診療報酬の所得計算の特例の適用を受けた青色申告事業主が配偶者に支給した専従者給与と贈与税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/01.htm"
+    },
+    {
+      "file": "archive/objects/d4/d46f51121f1deaa04b296b542e3d85c99f4cac249dd493c1b81202eb17e5255d.html",
+      "sha256": "d46f51121f1deaa04b296b542e3d85c99f4cac249dd493c1b81202eb17e5255d",
+      "status": "変更なし",
+      "title": "使用貸借に係る農地の離作料と贈与税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/02.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab935541dc62e3622f492a24321beb71fb435dbbb4c3f8ff882b0b8565d18e47.html",
+      "sha256": "ab935541dc62e3622f492a24321beb71fb435dbbb4c3f8ff882b0b8565d18e47",
+      "status": "変更なし",
+      "title": "遺言書の内容と異なる遺産の分割と贈与税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/03.htm"
+    },
+    {
+      "file": "archive/objects/67/67b5ed9ce29adc5ecaff948d5862cd1ab30e7708426baa3359afbd711eef7b3b.html",
+      "sha256": "67b5ed9ce29adc5ecaff948d5862cd1ab30e7708426baa3359afbd711eef7b3b",
+      "status": "変更なし",
+      "title": "父所有の家屋に子が増築した場合の贈与税の課税関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/04.htm"
+    },
+    {
+      "file": "archive/objects/81/8157c6c0df10d65b56b4d358b6eeaa425e922f6bd70bd775a1d8da13f6e0a8e4.html",
+      "sha256": "8157c6c0df10d65b56b4d358b6eeaa425e922f6bd70bd775a1d8da13f6e0a8e4",
+      "status": "変更なし",
+      "title": "生命保険契約について契約者変更があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/05.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab9524e327b5b61c7607757a3f272fe0f4450802a9798e18193ab479cdb8fd36.html",
+      "sha256": "ab9524e327b5b61c7607757a3f272fe0f4450802a9798e18193ab479cdb8fd36",
+      "status": "変更なし",
+      "title": "医療法人の出資持分の変更があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/06.htm"
+    },
+    {
+      "file": "archive/objects/b7/b7937ccf44bc1f7acb06494fb2697b776c81c302b72006ed9d804a8c7f95d04e.html",
+      "sha256": "b7937ccf44bc1f7acb06494fb2697b776c81c302b72006ed9d804a8c7f95d04e",
+      "status": "変更なし",
+      "title": "夫婦財産契約と贈与税｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/07.htm"
+    },
+    {
+      "file": "archive/objects/9a/9ab6d45aaaa8a7fa5216adb91f24eeacb3515ad3b8d1e76a0085533efa022d30.html",
+      "sha256": "9ab6d45aaaa8a7fa5216adb91f24eeacb3515ad3b8d1e76a0085533efa022d30",
+      "status": "変更なし",
+      "title": "賃貸アパートの贈与に係る負担付贈与通達の適用関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/14/08.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f9018a4b1937eba35dd4d5588a7339e12fd00a6aa626ab3184fd2d53b3cd275.html",
+      "sha256": "3f9018a4b1937eba35dd4d5588a7339e12fd00a6aa626ab3184fd2d53b3cd275",
+      "status": "変更なし",
+      "title": "特定障害者扶養信託契約の「特定障害者の居住の用に供する不動産」の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/01.htm"
+    },
+    {
+      "file": "archive/objects/71/71e5a7aeae762607a4abb4e1fe3574d75f385c85ee348b310231b17fd627324b.html",
+      "sha256": "71e5a7aeae762607a4abb4e1fe3574d75f385c85ee348b310231b17fd627324b",
+      "status": "変更なし",
+      "title": "特定障害者扶養信託契約に係る財産を一部払い出し受益者のための居住用不動産を取得することの可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/02.htm"
+    },
+    {
+      "file": "archive/objects/78/78b8dd1c8cc69881d5acf7a9548d2351a3a21d6b3a56e10f58c31059fa1a898c.html",
+      "sha256": "78b8dd1c8cc69881d5acf7a9548d2351a3a21d6b3a56e10f58c31059fa1a898c",
+      "status": "変更なし",
+      "title": "特定障害者扶養信託契約の信託財産の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/03.htm"
+    },
+    {
+      "file": "archive/objects/ed/ed5cd36e2f411912955e0188cafe98008e6d08e555ef1b70a8d59cf410652fa4.html",
+      "sha256": "ed5cd36e2f411912955e0188cafe98008e6d08e555ef1b70a8d59cf410652fa4",
+      "status": "変更なし",
+      "title": "障害者非課税信託申告書を提出した後に特定障害者に該当しないこととなった場合の贈与税の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/15/04.htm"
+    },
+    {
+      "file": "archive/objects/37/372b8a5849d368dcebb26b61a8ddd624bae99c49fdf36df1b3622f251fbb4689.html",
+      "sha256": "372b8a5849d368dcebb26b61a8ddd624bae99c49fdf36df1b3622f251fbb4689",
+      "status": "変更なし",
+      "title": "贈与により取得したものとみなされる保険金で配偶者が居住用不動産を取得した場合の贈与税の配偶者控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/01.htm"
+    },
+    {
+      "file": "archive/objects/22/225223bf57890cf6065fffc082541012ecc9fab938e9670eaf32f90aa1d41dc3.html",
+      "sha256": "225223bf57890cf6065fffc082541012ecc9fab938e9670eaf32f90aa1d41dc3",
+      "status": "変更なし",
+      "title": "贈与を受けた土地の上に他人が建物を建築し、その建物に当該土地の受贈者が居住した場合の贈与税の配偶者控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/02.htm"
+    },
+    {
+      "file": "archive/objects/b5/b5647121514547e9c44ef9e73982e924d4d7830dd88dc951853de04821fa9bc0.html",
+      "sha256": "b5647121514547e9c44ef9e73982e924d4d7830dd88dc951853de04821fa9bc0",
+      "status": "変更なし",
+      "title": "贈与税の配偶者控除の対象となる居住用不動産の範囲(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/03.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c48c6b421e8f60f13958070102429d0ca6cd04aa19512f6031db03d75374499.html",
+      "sha256": "2c48c6b421e8f60f13958070102429d0ca6cd04aa19512f6031db03d75374499",
+      "status": "変更なし",
+      "title": "贈与税の配偶者控除の対象となる居住用不動産の範囲(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/04.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c0a45a0ca61fe05175a8aab7316dbe865ebc5b2a24e95855e64baca03669a72.html",
+      "sha256": "2c0a45a0ca61fe05175a8aab7316dbe865ebc5b2a24e95855e64baca03669a72",
+      "status": "変更なし",
+      "title": "日本国籍を有しない者が受ける贈与税の配偶者控除に係る贈与税の申告書の添付書類｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/05.htm"
+    },
+    {
+      "file": "archive/objects/3b/3b6bcc2de5b84d8f48664f7ef1be02684ad4b95cd4fc56e5d4798f973635ee2e.html",
+      "sha256": "3b6bcc2de5b84d8f48664f7ef1be02684ad4b95cd4fc56e5d4798f973635ee2e",
+      "status": "変更なし",
+      "title": "低額譲受けによる利益相当額についての贈与税の配偶者控除の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/06.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b8f4cacaf471180635611674d6024a14179d26f7302de5fad638a07be8bc42f.html",
+      "sha256": "7b8f4cacaf471180635611674d6024a14179d26f7302de5fad638a07be8bc42f",
+      "status": "変更なし",
+      "title": "贈与税の配偶者控除の適用を受ける場合における居住用不動産の居住の用に供する時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16/07.htm"
+    },
+    {
+      "file": "archive/objects/55/55b6edf3321ac8d96bc1c9eaf3613f4ba75b36596e791b8bd0566894ee6cf2e0.html",
+      "sha256": "55b6edf3321ac8d96bc1c9eaf3613f4ba75b36596e791b8bd0566894ee6cf2e0",
+      "status": "変更なし",
+      "title": "国外財産の贈与を受けた場合の相続時精算課税の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/01.htm"
+    },
+    {
+      "file": "archive/objects/97/9751fece170c540715dc7bc21af237c446768a9e817394cbcf95d26ac81f38af.html",
+      "sha256": "9751fece170c540715dc7bc21af237c446768a9e817394cbcf95d26ac81f38af",
+      "status": "変更なし",
+      "title": "相続時精算課税における相続税の納付義務の承継等｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/02.htm"
+    },
+    {
+      "file": "archive/objects/b1/b18ea2d9d8ea4e7a2502e07f297dfde0a9deb9ae3266727154d57e616b676b5f.html",
+      "sha256": "b18ea2d9d8ea4e7a2502e07f297dfde0a9deb9ae3266727154d57e616b676b5f",
+      "status": "変更なし",
+      "title": "承継相続人が特定贈与者より先に死亡した場合の再承継｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/03.htm"
+    },
+    {
+      "file": "archive/objects/65/650f9d37fba1a1c78dd5b9b870890be1a74bf54de3d0fa872678521ed12b652a.html",
+      "sha256": "650f9d37fba1a1c78dd5b9b870890be1a74bf54de3d0fa872678521ed12b652a",
+      "status": "変更なし",
+      "title": "受贈者が外国に居住している場合の相続時精算課税の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/04.htm"
+    },
+    {
+      "file": "archive/objects/1d/1d7f3b58c8f2bbb6e4c9d95fbbc51bb480b520bb23e50caf8b362c9f500abcb5.html",
+      "sha256": "1d7f3b58c8f2bbb6e4c9d95fbbc51bb480b520bb23e50caf8b362c9f500abcb5",
+      "status": "変更なし",
+      "title": "相続時精算課税適用者の相続人が特定贈与者である父母のみの場合の納税に係る権利義務の承継｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/05.htm"
+    },
+    {
+      "file": "archive/objects/08/08751e062e760f2269a4f607d91c68d232dedd2bd281ee4627d65f4a9675af4e.html",
+      "sha256": "08751e062e760f2269a4f607d91c68d232dedd2bd281ee4627d65f4a9675af4e",
+      "status": "変更なし",
+      "title": "少額贈与の申告書への記載の要否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/08.htm"
+    },
+    {
+      "file": "archive/objects/95/95c5379d9618dc1c5f0fbd59fc11f7aa43a849e943a108a5b9d0c121a186a603.html",
+      "sha256": "95c5379d9618dc1c5f0fbd59fc11f7aa43a849e943a108a5b9d0c121a186a603",
+      "status": "変更なし",
+      "title": "期限後申告になったことによる相続時精算課税に係る贈与税の特別控除額の翌年以降への繰越し｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/09.htm"
+    },
+    {
+      "file": "archive/objects/fa/fad4bcadc577c6c1b5eebf48c2402a1d3fe47eb9eb91cffb7d7d0c164bd3017f.html",
+      "sha256": "fad4bcadc577c6c1b5eebf48c2402a1d3fe47eb9eb91cffb7d7d0c164bd3017f",
+      "status": "変更なし",
+      "title": "相続時精算課税適用財産について評価誤り等が判明し修正申告を行う場合の特別控除の適用（令和５年12月31日以前の贈与の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/10.htm"
+    },
+    {
+      "file": "archive/objects/a7/a7b514385ff6a309f07cc3e5a299635ee6d2731bc15e6ab6f51a77c36fa81565.html",
+      "sha256": "a7b514385ff6a309f07cc3e5a299635ee6d2731bc15e6ab6f51a77c36fa81565",
+      "status": "変更なし",
+      "title": "特定贈与者から贈与を受けた財産について遺留分侵害額の請求に基づき支払うべき金銭の額が確定した場合の課税価格の計算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/11.htm"
+    },
+    {
+      "file": "archive/objects/23/23d0176dc0755a25e37ec545d562c39d0af725665f382f496cb576220c1df5da.html",
+      "sha256": "23d0176dc0755a25e37ec545d562c39d0af725665f382f496cb576220c1df5da",
+      "status": "変更なし",
+      "title": "相続時精算課税適用者に係る相続税額の加算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/12.htm"
+    },
+    {
+      "file": "archive/objects/99/99408f77a001b8f34d045f6645dd05b3a7a295cba6b75af3df43fb7561a746eb.html",
+      "sha256": "99408f77a001b8f34d045f6645dd05b3a7a295cba6b75af3df43fb7561a746eb",
+      "status": "変更なし",
+      "title": "相続時精算課税適用財産について評価誤り等が判明した場合の相続税の課税価格に加算される財産の価額（令和５年12月31日以前の贈与の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/13.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2830977670e6385a8b8f2043a78f8a940f6a6f773c5f323de1a95e85aced24b.html",
+      "sha256": "e2830977670e6385a8b8f2043a78f8a940f6a6f773c5f323de1a95e85aced24b",
+      "status": "変更なし",
+      "title": "未分割の場合の課税価格（相続時精算課税適用財産がある場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/14.htm"
+    },
+    {
+      "file": "archive/objects/f2/f2dc85fd854968214967180017c062b49d555e23433fe92b97ccc71d2a0d523b.html",
+      "sha256": "f2dc85fd854968214967180017c062b49d555e23433fe92b97ccc71d2a0d523b",
+      "status": "変更なし",
+      "title": "相続時精算課税選択届出書を単独で提出した後に贈与税の期限後申告書を提出する場合の相続時精算課税の適用の可否（令和６年１月１日以後の贈与の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/15.htm"
+    },
+    {
+      "file": "archive/objects/49/490b08464ddbc8a53f135790ef610b3be7819891b43d5863ecf60a05efabe408.html",
+      "sha256": "490b08464ddbc8a53f135790ef610b3be7819891b43d5863ecf60a05efabe408",
+      "status": "変更なし",
+      "title": "相続時精算課税に係る贈与により取得した財産について申告漏れ等が判明し修正申告を行う場合の特別控除の適用（令和６年１月１日以後の贈与の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/16.htm"
+    },
+    {
+      "file": "archive/objects/9b/9b67d66a4570e8f6a52b30f2a1b9e474cb9810502ed74a999153e4a6f38536c9.html",
+      "sha256": "9b67d66a4570e8f6a52b30f2a1b9e474cb9810502ed74a999153e4a6f38536c9",
+      "status": "変更なし",
+      "title": "特定贈与者が贈与をした年の中途に死亡した場合の相続税及び贈与税の課税価格に加算等される贈与財産の価額（令和６年１月１日以後に２人以上の特定贈与者からの贈与があった場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/17.htm"
+    },
+    {
+      "file": "archive/objects/2a/2a9b4b59d2fcf0d45d9f733f1e763033eb1459cc715fbe358de30f6994f7c486.html",
+      "sha256": "2a9b4b59d2fcf0d45d9f733f1e763033eb1459cc715fbe358de30f6994f7c486",
+      "status": "変更なし",
+      "title": "相続時精算課税に係る贈与により取得した財産について贈与税の除斥期間経過後に評価誤り等が判明した場合の相続税の課税価格に加算される金額（令和６年１月１日以後の贈与の場合）｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/18.htm"
+    },
+    {
+      "file": "archive/objects/5f/5f660eda3cbaa9d8232b6eff9f4abf86677deacf511b0ed2031a9261d9d23307.html",
+      "sha256": "5f660eda3cbaa9d8232b6eff9f4abf86677deacf511b0ed2031a9261d9d23307",
+      "status": "変更なし",
+      "title": "特定贈与者よりも先に相続時精算課税適用者が死亡し、その相続人が特定贈与者の一親等の血族等以外の者である場合の相続税の２割加算｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16a/19.htm"
+    },
+    {
+      "file": "archive/objects/51/514edb91e8800d1942247c9029bbad76bf1cda23a82b22757cd92a3eb4cf49fd.html",
+      "sha256": "514edb91e8800d1942247c9029bbad76bf1cda23a82b22757cd92a3eb4cf49fd",
+      "status": "変更なし",
+      "title": "贈与税に係る外国税額控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/16b/01.htm"
+    },
+    {
+      "file": "archive/objects/8e/8ed3d03a05d2a7910a7ba4504ab7b33fcdc2acb9b50e0685ee993c3c773c9b4d.html",
+      "sha256": "8ed3d03a05d2a7910a7ba4504ab7b33fcdc2acb9b50e0685ee993c3c773c9b4d",
+      "status": "変更なし",
+      "title": "贈与により取得したものとみなされる生命保険金を住宅取得資金に充てた場合の住宅取得等資金の贈与の特例の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/01.htm"
+    },
+    {
+      "file": "archive/objects/ec/ec39643f64bf90f9e8ba76db1ec739613a194fbf0507d47edd326f008e460e27.html",
+      "sha256": "ec39643f64bf90f9e8ba76db1ec739613a194fbf0507d47edd326f008e460e27",
+      "status": "変更なし",
+      "title": "住宅取得等資金の贈与を受けた者が年の中途で出国した場合の住宅取得等資金の贈与の特例の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/02.htm"
+    },
+    {
+      "file": "archive/objects/1a/1a165e7a186ecebe18bb4b84754966bc09734c0b71e7f0a65384b52f67e568ba.html",
+      "sha256": "1a165e7a186ecebe18bb4b84754966bc09734c0b71e7f0a65384b52f67e568ba",
+      "status": "変更なし",
+      "title": "受贈した金銭を一般定期借地権に係る権利金又は保証金に充てた場合の住宅取得等資金の贈与の特例の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/03.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f102fd8483b082261541cb5ec3dccb44138c666433c03030aebdf4f5c00289b.html",
+      "sha256": "0f102fd8483b082261541cb5ec3dccb44138c666433c03030aebdf4f5c00289b",
+      "status": "変更なし",
+      "title": "住宅用家屋の新築等の対価又は増改築等の費用の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/05.htm"
+    },
+    {
+      "file": "archive/objects/f7/f798696f18811ff8406b477cae3b279d99c0cb2f740c9bc394e757dce1b9f696.html",
+      "sha256": "f798696f18811ff8406b477cae3b279d99c0cb2f740c9bc394e757dce1b9f696",
+      "status": "変更なし",
+      "title": "住宅用家屋を新築するための土地の購入資金に充てるために金銭の贈与を受けた場合における住宅取得等資金の贈与の特例の適用の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/06.htm"
+    },
+    {
+      "file": "archive/objects/1a/1ad3793f09de1fdf873f7d2689681ddb0a84d640daa530d0b13d7d3c58b1e8bd.html",
+      "sha256": "1ad3793f09de1fdf873f7d2689681ddb0a84d640daa530d0b13d7d3c58b1e8bd",
+      "status": "変更なし",
+      "title": "店舗兼住宅を取得した場合の床面積要件｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/07.htm"
+    },
+    {
+      "file": "archive/objects/66/66264483dfbcba4b1ea45efefeefbb81a5412b60b558b7a306e653eaa8dc95df.html",
+      "sha256": "66264483dfbcba4b1ea45efefeefbb81a5412b60b558b7a306e653eaa8dc95df",
+      "status": "変更なし",
+      "title": "住宅取得等資金の贈与と住宅借入金等特別控除との関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/08.htm"
+    },
+    {
+      "file": "archive/objects/61/61765524863b84a7ed2b5b6c260867e02ea18a6fe03ae3817338562c17274083.html",
+      "sha256": "61765524863b84a7ed2b5b6c260867e02ea18a6fe03ae3817338562c17274083",
+      "status": "変更なし",
+      "title": "贈与を受けた金銭を共有持分の追加取得の対価に充てた場合の住宅取得等資金の贈与の特例の可否｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/17/09.htm"
+    },
+    {
+      "file": "archive/objects/52/52b70d97286dfbe1d036142b52ca269e27e959193aeda2d29c0c45c2793f2403.html",
+      "sha256": "52b70d97286dfbe1d036142b52ca269e27e959193aeda2d29c0c45c2793f2403",
+      "status": "変更なし",
+      "title": "納税猶予の対象となる農地(2)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/01.htm"
+    },
+    {
+      "file": "archive/objects/79/79015a7091df87c958d322d69f07a983a04c55eb3dc97a18b2e4d8261fea1cc6.html",
+      "sha256": "79015a7091df87c958d322d69f07a983a04c55eb3dc97a18b2e4d8261fea1cc6",
+      "status": "変更なし",
+      "title": "調整水田に対する納税猶予の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/02.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1a2a2ca629273131cae5cba540a3175bb792435de8a3ee616c3598aefac6347.html",
+      "sha256": "d1a2a2ca629273131cae5cba540a3175bb792435de8a3ee616c3598aefac6347",
+      "status": "変更なし",
+      "title": "相続税の納税猶予の適用を受けることができる農業相続人｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/03.htm"
+    },
+    {
+      "file": "archive/objects/1c/1c7690d0ecc52db473687a9ca69da086dab7f784e46643e654b518216d41a33c.html",
+      "sha256": "1c7690d0ecc52db473687a9ca69da086dab7f784e46643e654b518216d41a33c",
+      "status": "変更なし",
+      "title": "修正申告等による増差税額の納税猶予の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/04.htm"
+    },
+    {
+      "file": "archive/objects/9d/9df43542580f38e98844128b2f7d6497e47593d92b79fbf6ae4afe87c43646b1.html",
+      "sha256": "9df43542580f38e98844128b2f7d6497e47593d92b79fbf6ae4afe87c43646b1",
+      "status": "変更なし",
+      "title": "特例農地等の一部を市に寄附した場合の100分の20の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/05.htm"
+    },
+    {
+      "file": "archive/objects/ad/adaf2c0c4333b7661f6f2d27cee01e1713962f2d8107a8092ed92f27ae7ea211.html",
+      "sha256": "adaf2c0c4333b7661f6f2d27cee01e1713962f2d8107a8092ed92f27ae7ea211",
+      "status": "変更なし",
+      "title": "特例農地等について農業経営基盤強化促進法第7条第2号に掲げる事業（農地売渡信託等事業）による信託契約を締結した場合の納税猶予期限の確定｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/06.htm"
+    },
+    {
+      "file": "archive/objects/b4/b4755c009a84f0bba86967218ac9e62082ae66e4154441132cade9f92384529e.html",
+      "sha256": "b4755c009a84f0bba86967218ac9e62082ae66e4154441132cade9f92384529e",
+      "status": "変更なし",
+      "title": "農業の用に供されていた農地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/07.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab56970e83cf7815c9cf9cfc833e3fcd5af31fc171721f9a6cd09266888ff27b.html",
+      "sha256": "ab56970e83cf7815c9cf9cfc833e3fcd5af31fc171721f9a6cd09266888ff27b",
+      "status": "変更なし",
+      "title": "納税猶予の適用を受ける場合の贈与者の農業に従事していた期間｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/08.htm"
+    },
+    {
+      "file": "archive/objects/d5/d53203fd3c8a900edd608379964eda516e58036eee20cde8a3999aebacb88e35.html",
+      "sha256": "d53203fd3c8a900edd608379964eda516e58036eee20cde8a3999aebacb88e35",
+      "status": "変更なし",
+      "title": "納付すべき相続税額が算出されない配偶者についての納税猶予の適用｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/09.htm"
+    },
+    {
+      "file": "archive/objects/99/996a600d2ab0b4a9627978ae55786561083ba40432af7f80b4674bb7ff873000.html",
+      "sha256": "996a600d2ab0b4a9627978ae55786561083ba40432af7f80b4674bb7ff873000",
+      "status": "変更なし",
+      "title": "相続税の特例農地等の一部について地役権が設定された場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/10.htm"
+    },
+    {
+      "file": "archive/objects/b0/b0e4bccdb4416f87349c8ef62520c0deafeeb352a68097b553cc036b47cc720a.html",
+      "sha256": "b0e4bccdb4416f87349c8ef62520c0deafeeb352a68097b553cc036b47cc720a",
+      "status": "変更なし",
+      "title": "特例適用農地の譲渡代金の一部について代替農地の取得の見積承認申請があった場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/11.htm"
+    },
+    {
+      "file": "archive/objects/80/803f1cc01a83aa9ce5b1a9baedf463633bf6021919c24ff07a44aa2aa6c0ed17.html",
+      "sha256": "803f1cc01a83aa9ce5b1a9baedf463633bf6021919c24ff07a44aa2aa6c0ed17",
+      "status": "変更なし",
+      "title": "特定農業団体に対し農作業の一部を委託した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/12.htm"
+    },
+    {
+      "file": "archive/objects/47/477bf98590aef3174a7399ff7478ce8da7177aab2a54da06ff1aa1874f5694cc.html",
+      "sha256": "477bf98590aef3174a7399ff7478ce8da7177aab2a54da06ff1aa1874f5694cc",
+      "status": "変更なし",
+      "title": "納税猶予の対象となる農地(1)｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/13.htm"
+    },
+    {
+      "file": "archive/objects/02/02a49d296c70847b2f13a96b440f2b546c68685748ab2f99cb130aafea4098d8.html",
+      "sha256": "02a49d296c70847b2f13a96b440f2b546c68685748ab2f99cb130aafea4098d8",
+      "status": "変更なし",
+      "title": "土地区画整理事業に係る土地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/14.htm"
+    },
+    {
+      "file": "archive/objects/5e/5ef1837e144f9dfca6e59f55722b148d813d8c63ec285558c0b9ecb4f0e1532c.html",
+      "sha256": "5ef1837e144f9dfca6e59f55722b148d813d8c63ec285558c0b9ecb4f0e1532c",
+      "status": "変更なし",
+      "title": "納税猶予の特例の適用を受けた休耕地をその後転用した場合｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/15.htm"
+    },
+    {
+      "file": "archive/objects/0d/0d0e2ca148d8c1e3f903b52caf1ba2864dc7f9081fb9bf1c9678664e35ceb8dd.html",
+      "sha256": "0d0e2ca148d8c1e3f903b52caf1ba2864dc7f9081fb9bf1c9678664e35ceb8dd",
+      "status": "変更なし",
+      "title": "市民菜園として貸し付けている農地｜国税庁",
+      "url": "https://www.nta.go.jp/law/shitsugi/sozoku/18/16.htm"
+    }
+  ],
+  "total": 16946
+}
