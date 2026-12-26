@@ -1,0 +1,1413 @@
+{
+  "pending": 5745,
+  "results": [
+    {
+      "file": "archive/objects/f7/f7f1279995bbc9a3ab41eb78c5c9e2e9f34acd252b541b7eaf33c06375aea464.pdf",
+      "sha256": "f7f1279995bbc9a3ab41eb78c5c9e2e9f34acd252b541b7eaf33c06375aea464",
+      "status": "変更なし",
+      "title": "youshiki_121.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_121.pdf"
+    },
+    {
+      "file": "archive/objects/94/949b04b320d8e551a8d8d2587d93bcf2edb19e419dd25dea761a10fa2410b33e.pdf",
+      "sha256": "949b04b320d8e551a8d8d2587d93bcf2edb19e419dd25dea761a10fa2410b33e",
+      "status": "変更なし",
+      "title": "youryou_121.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youryou_121.pdf"
+    },
+    {
+      "file": "archive/objects/ea/eaefcb56765f1d6df35ce00ea18edc565a92dbb82435fca5024bf04a2fdf563b.pdf",
+      "sha256": "eaefcb56765f1d6df35ce00ea18edc565a92dbb82435fca5024bf04a2fdf563b",
+      "status": "変更なし",
+      "title": "youshiki_122.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_122.pdf"
+    },
+    {
+      "file": "archive/objects/55/551e85903e1e9df62a0f0190add5ba27eabe5b9e4227bb4d53ef1cf0cb1f1f12.pdf",
+      "sha256": "551e85903e1e9df62a0f0190add5ba27eabe5b9e4227bb4d53ef1cf0cb1f1f12",
+      "status": "変更なし",
+      "title": "youryou_122.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youryou_122.pdf"
+    },
+    {
+      "file": "archive/objects/3a/3a22cd15706478f82d98d2f7fde846c7c1494e1db83e13d3fbc35e5fa810b4dd.pdf",
+      "sha256": "3a22cd15706478f82d98d2f7fde846c7c1494e1db83e13d3fbc35e5fa810b4dd",
+      "status": "変更なし",
+      "title": "youshiki_123.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_123.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7a064ab02379e896008e2c56adaba526dedfa8a139124ccbd1375a0051ef9b66.pdf",
+      "sha256": "7a064ab02379e896008e2c56adaba526dedfa8a139124ccbd1375a0051ef9b66",
+      "status": "変更なし",
+      "title": "youryou_123.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youryou_123.pdf"
+    },
+    {
+      "file": "archive/objects/c0/c03f79b8107328ef9a93c266659d0b04c057126b5c7e2d0f7b503f346a775194.pdf",
+      "sha256": "c03f79b8107328ef9a93c266659d0b04c057126b5c7e2d0f7b503f346a775194",
+      "status": "変更なし",
+      "title": "youshiki_124.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_124.pdf"
+    },
+    {
+      "file": "archive/objects/bb/bbb1a7e880cca4b7d4efa34155c678e2f31714425687a4dddfebab14534f0173.pdf",
+      "sha256": "bbb1a7e880cca4b7d4efa34155c678e2f31714425687a4dddfebab14534f0173",
+      "status": "変更なし",
+      "title": "youryou_124.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youryou_124.pdf"
+    },
+    {
+      "file": "archive/objects/cb/cb70eb95f8ce41f94f34c10204e17508a715cc1c590de97428854b11ba236e87.pdf",
+      "sha256": "cb70eb95f8ce41f94f34c10204e17508a715cc1c590de97428854b11ba236e87",
+      "status": "変更なし",
+      "title": "youshiki_078.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_078.pdf"
+    },
+    {
+      "file": "archive/objects/ab/ab9b8da58d6afb55bc01a1254e2acda15d76d5cefc0c712c9b06093f016451cb.pdf",
+      "sha256": "ab9b8da58d6afb55bc01a1254e2acda15d76d5cefc0c712c9b06093f016451cb",
+      "status": "変更なし",
+      "title": "youryou_094.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youryou_094.pdf"
+    },
+    {
+      "file": "archive/objects/dd/dda746993965127ad2b3fb8a66340d896652b6b7ffe93d32ca823a7f6f1b6593.pdf",
+      "sha256": "dda746993965127ad2b3fb8a66340d896652b6b7ffe93d32ca823a7f6f1b6593",
+      "status": "変更なし",
+      "title": "youryou_096.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youryou_096.pdf"
+    },
+    {
+      "file": "archive/objects/b1/b111c87770d861eb5b9e99961583898e958a86c2605d92b33c4e6a09c5d0a4f3.pdf",
+      "sha256": "b111c87770d861eb5b9e99961583898e958a86c2605d92b33c4e6a09c5d0a4f3",
+      "status": "変更なし",
+      "title": "youshiki_079.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/951225/pdf/youshiki_079.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0af7d850c38ac66dc66655d7f97ffa9e96c43a1f49ea91f7e77be711765da46e.html",
+      "sha256": "0af7d850c38ac66dc66655d7f97ffa9e96c43a1f49ea91f7e77be711765da46e",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/260831/index.htm"
+    },
+    {
+      "file": "archive/objects/fa/fa6f43c1a5bea6ec30453fb5620b624f32a8d48c18de11d13df93dc241a20a32.html",
+      "sha256": "fa6f43c1a5bea6ec30453fb5620b624f32a8d48c18de11d13df93dc241a20a32",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正等について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/260630/index.htm"
+    },
+    {
+      "file": "archive/objects/d9/d9da478ff6469ef452af76137064d1d02528378e93a9ec16b1c2ea6acdee573f.html",
+      "sha256": "d9da478ff6469ef452af76137064d1d02528378e93a9ec16b1c2ea6acdee573f",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/202306/index.htm"
+    },
+    {
+      "file": "archive/objects/68/68928c7406daad6a6ad38167aedda1c103cfcd763be82c88b100f1bb6e0b037a.html",
+      "sha256": "68928c7406daad6a6ad38167aedda1c103cfcd763be82c88b100f1bb6e0b037a",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/1806xx/index.htm"
+    },
+    {
+      "file": "archive/objects/e5/e5d5e319213dc41241b33b83e1f09a8b5b84eae8db4ec2ffeec84b3b72b3043c.html",
+      "sha256": "e5d5e319213dc41241b33b83e1f09a8b5b84eae8db4ec2ffeec84b3b72b3043c",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/160624/01.htm"
+    },
+    {
+      "file": "archive/objects/13/13820d86845ddea49ea008db18f4cf93cacfbfd1f5dc4e86880a1b8899618ce9.html",
+      "sha256": "13820d86845ddea49ea008db18f4cf93cacfbfd1f5dc4e86880a1b8899618ce9",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/141027/01.htm"
+    },
+    {
+      "file": "archive/objects/b9/b98f8be47de4f510afe9052f85259bb92fbc7c712ddb21b48697e88c307d8cd0.html",
+      "sha256": "b98f8be47de4f510afe9052f85259bb92fbc7c712ddb21b48697e88c307d8cd0",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/140627/01.htm"
+    },
+    {
+      "file": "archive/objects/3f/3f3b4652a551b3b2ca49178d10a6f27abb63a9d963fab0581e3d22d3a5a7e1eb.html",
+      "sha256": "3f3b4652a551b3b2ca49178d10a6f27abb63a9d963fab0581e3d22d3a5a7e1eb",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/120201/01.htm"
+    },
+    {
+      "file": "archive/objects/c6/c67f752b4dd0337c351b10c4686bcdd6fdb1b46f0e4b531b68c04ecf1b02fb29.html",
+      "sha256": "c67f752b4dd0337c351b10c4686bcdd6fdb1b46f0e4b531b68c04ecf1b02fb29",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/100510/01.htm"
+    },
+    {
+      "file": "archive/objects/51/5144c9f513499003ee62c8722a0c1ca76eb18a6ec07d2ba348e0e1a97ef7a6b3.html",
+      "sha256": "5144c9f513499003ee62c8722a0c1ca76eb18a6ec07d2ba348e0e1a97ef7a6b3",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei011219/01.htm"
+    },
+    {
+      "file": "archive/objects/08/089330dbaf532a13e6028c02cbd272f028033212d569fa893b002d405363161b.html",
+      "sha256": "089330dbaf532a13e6028c02cbd272f028033212d569fa893b002d405363161b",
+      "status": "変更なし",
+      "title": "「消費税関係申告書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei001214/01.htm"
+    },
+    {
+      "file": "archive/objects/5c/5c8e491ea4ecbaf4e1f3adf0e821282648c4e0ae066d48bbcbea705ea664f1dd.html",
+      "sha256": "5c8e491ea4ecbaf4e1f3adf0e821282648c4e0ae066d48bbcbea705ea664f1dd",
+      "status": "変更なし",
+      "title": "「消費税法の改正等に伴う印紙税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/190701/01.htm"
+    },
+    {
+      "file": "archive/objects/92/923f0537ca22e34117f256bb8e2fa8e0377d6044ec1a416dd7cbc0e7e58d90da.html",
+      "sha256": "923f0537ca22e34117f256bb8e2fa8e0377d6044ec1a416dd7cbc0e7e58d90da",
+      "status": "変更なし",
+      "title": "「消費税法の改正等に伴う印紙税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/140121/01.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b4136d011ffc7732109b90002c59a3b6807e2f403d77614df29ab38897685f4.html",
+      "sha256": "7b4136d011ffc7732109b90002c59a3b6807e2f403d77614df29ab38897685f4",
+      "status": "変更なし",
+      "title": "「消費税法の改正等に伴う印紙税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/040219/01.htm"
+    },
+    {
+      "file": "archive/objects/da/dad7f5160ac2d2a3a2b7860208c2813c7e50e13186c095f711aa45863ba9cb15.pdf",
+      "sha256": "dad7f5160ac2d2a3a2b7860208c2813c7e50e13186c095f711aa45863ba9cb15",
+      "status": "変更なし",
+      "title": "yousiki.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/840221/pdf/yousiki.pdf"
+    },
+    {
+      "file": "archive/objects/47/47859457f6a67810952a8880f6de0395bf7500cea0184561588badf32a04c78f.html",
+      "sha256": "47859457f6a67810952a8880f6de0395bf7500cea0184561588badf32a04c78f",
+      "status": "変更なし",
+      "title": "「日米相互防衛援助協定の規定に基づく揮発油税及び地方揮発油税の免除の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/201221/01.htm"
+    },
+    {
+      "file": "archive/objects/19/19561919f6ab8e32c96c5e5a6204b57f77736c475b7323803827bd0beb74eef5.html",
+      "sha256": "19561919f6ab8e32c96c5e5a6204b57f77736c475b7323803827bd0beb74eef5",
+      "status": "変更なし",
+      "title": "第3　印紙納付法の一部改正関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/810119/02.htm"
+    },
+    {
+      "file": "archive/objects/0f/0fc99ade39e802362f27c7f0ba6325a15e80d33b79fdd7c00049f3df43036ea4.pdf",
+      "sha256": "0fc99ade39e802362f27c7f0ba6325a15e80d33b79fdd7c00049f3df43036ea4",
+      "status": "変更なし",
+      "title": "yousiki.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/760526/pdf/yousiki.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8efbd8948d0e6adb7c47a82944134b04c118e1f70d54ecd5b55c4e71700a25b6.pdf",
+      "sha256": "8efbd8948d0e6adb7c47a82944134b04c118e1f70d54ecd5b55c4e71700a25b6",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/691118/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/98/98736d9e78a15c83c2f1bd8325cb0d243fe3ebe32a7ec675fbe15988bf3e7a52.pdf",
+      "sha256": "98736d9e78a15c83c2f1bd8325cb0d243fe3ebe32a7ec675fbe15988bf3e7a52",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/691118/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/24/24d3379be45770687d05ea890d5dbd2c68af291b336d177a93b98a42b5b84804.html",
+      "sha256": "24d3379be45770687d05ea890d5dbd2c68af291b336d177a93b98a42b5b84804",
+      "status": "変更なし",
+      "title": "「揮発油その他の石油類の数量測定に流量計を使用する場合の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/240500/01.htm"
+    },
+    {
+      "file": "archive/objects/f4/f4e13765a7b74632bbd500d0aa10157d12b80c41b79ac1e31efebb232b962ee9.html",
+      "sha256": "f4e13765a7b74632bbd500d0aa10157d12b80c41b79ac1e31efebb232b962ee9",
+      "status": "変更なし",
+      "title": "「揮発油その他の石油類の数量測定に流量計を使用する場合の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/190701/02.htm"
+    },
+    {
+      "file": "archive/objects/cd/cd490f77c8092354db37a88bdd843234abab280edbc5833d1a0923bd8d0e5d52.html",
+      "sha256": "cd490f77c8092354db37a88bdd843234abab280edbc5833d1a0923bd8d0e5d52",
+      "status": "変更なし",
+      "title": "「揮発油その他の石油類の数量測定に流量計を使用する場合の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/020331/01.htm"
+    },
+    {
+      "file": "archive/objects/66/668a1f45a5b54eeca62449ab2fc19eba8fe889454079031b56ede1c6781417bc.html",
+      "sha256": "668a1f45a5b54eeca62449ab2fc19eba8fe889454079031b56ede1c6781417bc",
+      "status": "変更なし",
+      "title": "「揮発油その他の石油類の数量測定に流量計を使用する場合の取扱いについて」（法令解釈通達）の一部改正について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/990331/kihatu.htm"
+    },
+    {
+      "file": "archive/objects/bb/bb7b3c7845fc1b4bd5ef1efb3d10f77bfdfb46f02701e140745da3c56bffbe01.pdf",
+      "sha256": "bb7b3c7845fc1b4bd5ef1efb3d10f77bfdfb46f02701e140745da3c56bffbe01",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/670118/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a6/a679c74dfaf7933faabf33d8725ce6d6870e59207192344df3f2a460a5954d1b.html",
+      "sha256": "a679c74dfaf7933faabf33d8725ce6d6870e59207192344df3f2a460a5954d1b",
+      "status": "変更なし",
+      "title": "「災害被害者に対する租税の減免、徴収猶予等に関する法律（間接国税関係）の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/081028/01.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad1d46390c95916a30bcee23d431d3252059e6565d9e88a59ad4b62f037a7b6f.pdf",
+      "sha256": "ad1d46390c95916a30bcee23d431d3252059e6565d9e88a59ad4b62f037a7b6f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/96/9699e0d355a0c24a241cfbeba187e9338b64889f4f138927303796c76e7ce633.pdf",
+      "sha256": "9699e0d355a0c24a241cfbeba187e9338b64889f4f138927303796c76e7ce633",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6b2f7c738099182143d568c482d1fa8f18e3cd3642ce989ed8c0baa841da9184.pdf",
+      "sha256": "6b2f7c738099182143d568c482d1fa8f18e3cd3642ce989ed8c0baa841da9184",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/70/70d3f650824871372e8a15fa6b6746bbec6ffd6a2334c58c6bc4021077d35527.pdf",
+      "sha256": "70d3f650824871372e8a15fa6b6746bbec6ffd6a2334c58c6bc4021077d35527",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/59/59bb87c9029e2fb3b5d020c44a0240bd87f37265081a71aca1b223a48959e016.pdf",
+      "sha256": "59bb87c9029e2fb3b5d020c44a0240bd87f37265081a71aca1b223a48959e016",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0dd4f528d5b1a7e7ef7caf5958a3de347c29846d8fde2abb77535c07952b84ff.pdf",
+      "sha256": "0dd4f528d5b1a7e7ef7caf5958a3de347c29846d8fde2abb77535c07952b84ff",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8a9a166c994f7388ed71b81e835ed6ad47792064d59f08c53faece9281c05fcb.pdf",
+      "sha256": "8a9a166c994f7388ed71b81e835ed6ad47792064d59f08c53faece9281c05fcb",
+      "status": "変更なし",
+      "title": "06-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/06-02.pdf"
+    },
+    {
+      "file": "archive/objects/34/34152a39bb8a205e74680f03074635c0091fa4f7d12a31386c0994182a210939.pdf",
+      "sha256": "34152a39bb8a205e74680f03074635c0091fa4f7d12a31386c0994182a210939",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/fb/fbb7b42e379e0b6e358736344675b8b6c6dbbfd08b7660eb5db0b5ada453d686.pdf",
+      "sha256": "fbb7b42e379e0b6e358736344675b8b6c6dbbfd08b7660eb5db0b5ada453d686",
+      "status": "変更なし",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d8947ec29457c9ddce909b9ef5636f5923943498b97bc6ca3ff6d5b9a10c70f.pdf",
+      "sha256": "2d8947ec29457c9ddce909b9ef5636f5923943498b97bc6ca3ff6d5b9a10c70f",
+      "status": "変更なし",
+      "title": "08-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/08-02.pdf"
+    },
+    {
+      "file": "archive/objects/65/65000965c50474b0658e56531a1908e7ec9fd8c3e6dd2f10ef4422a21408d084.pdf",
+      "sha256": "65000965c50474b0658e56531a1908e7ec9fd8c3e6dd2f10ef4422a21408d084",
+      "status": "変更なし",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d379d93092d95cda8be40c2f79cfc5e3afeaab2864b8d555221f247b604a2441.pdf",
+      "sha256": "d379d93092d95cda8be40c2f79cfc5e3afeaab2864b8d555221f247b604a2441",
+      "status": "変更なし",
+      "title": "09-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/09-02.pdf"
+    },
+    {
+      "file": "archive/objects/53/5306a274e2bd9c5a175de98d0f6ad73e2785c6d7959bd94c831fe5163a97aa03.pdf",
+      "sha256": "5306a274e2bd9c5a175de98d0f6ad73e2785c6d7959bd94c831fe5163a97aa03",
+      "status": "変更なし",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/10.pdf"
+    },
+    {
+      "file": "archive/objects/15/1570c543576dddd22174da33a99c1a705bd43b75d63894a5b2e1f460573dd084.pdf",
+      "sha256": "1570c543576dddd22174da33a99c1a705bd43b75d63894a5b2e1f460573dd084",
+      "status": "変更なし",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/11.pdf"
+    },
+    {
+      "file": "archive/objects/84/8460af86449c67883a223b04ae30f11da1bc38484f5d1aff0a5c82a37796b85b.pdf",
+      "sha256": "8460af86449c67883a223b04ae30f11da1bc38484f5d1aff0a5c82a37796b85b",
+      "status": "変更なし",
+      "title": "11-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/11-02.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d1bd7ea8ece83ccf1eac5cf70a08d78da264fad3e246bf8f41f2e7e7bc413c1.pdf",
+      "sha256": "2d1bd7ea8ece83ccf1eac5cf70a08d78da264fad3e246bf8f41f2e7e7bc413c1",
+      "status": "変更なし",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/12.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0cb86d3f68f73f6b1b1ebc6b0170c27d33453c7810fc095a89f20012aa71e122.pdf",
+      "sha256": "0cb86d3f68f73f6b1b1ebc6b0170c27d33453c7810fc095a89f20012aa71e122",
+      "status": "変更なし",
+      "title": "12-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/12-02.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7a97bf0ee94f29138a65bd70a912f7ae2da69e7a41a2f6d832d97134e659db59.pdf",
+      "sha256": "7a97bf0ee94f29138a65bd70a912f7ae2da69e7a41a2f6d832d97134e659db59",
+      "status": "変更なし",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/13.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8c696c24fba984e531b9f155b053e342c05883b27b26803235c07eeb08e4901c.pdf",
+      "sha256": "8c696c24fba984e531b9f155b053e342c05883b27b26803235c07eeb08e4901c",
+      "status": "変更なし",
+      "title": "13-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/600927/pdf/13-02.pdf"
+    },
+    {
+      "file": "archive/objects/10/100c1043106b8a7fb98092511071f5875d328f3e544e9463bd0c3b2d5ac2d8ef.html",
+      "sha256": "100c1043106b8a7fb98092511071f5875d328f3e544e9463bd0c3b2d5ac2d8ef",
+      "status": "変更なし",
+      "title": "「駐留軍用揮発油に対する揮発油税及び地方揮発油税の免除等の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/kaisei/150629/index.htm"
+    },
+    {
+      "file": "archive/objects/37/37a81b13782753f2a3ee5a1a4e30cf6b705c5e5871a2b520903d1f180058ef6c.pdf",
+      "sha256": "37a81b13782753f2a3ee5a1a4e30cf6b705c5e5871a2b520903d1f180058ef6c",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/64/64b0bbacd810ba3774c5e06908798886e0285cdf9f9c3743d72c48744b1b03b6.pdf",
+      "sha256": "64b0bbacd810ba3774c5e06908798886e0285cdf9f9c3743d72c48744b1b03b6",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/34/34e3d88940d331bda4370c1104d33f7b0d192af6cfa70e08a4bc29f5893b77ec.pdf",
+      "sha256": "34e3d88940d331bda4370c1104d33f7b0d192af6cfa70e08a4bc29f5893b77ec",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0c47328369be56774bf0382d42ee7f19c00d05772dab38445bcc6585fe24ec36.pdf",
+      "sha256": "0c47328369be56774bf0382d42ee7f19c00d05772dab38445bcc6585fe24ec36",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/06/06a2e4f125601c03b1bda31cce90454f9af58a3be2ad1855f3e7448bf1b1ec6a.pdf",
+      "sha256": "06a2e4f125601c03b1bda31cce90454f9af58a3be2ad1855f3e7448bf1b1ec6a",
+      "status": "変更なし",
+      "title": "04-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/04-02.pdf"
+    },
+    {
+      "file": "archive/objects/4e/4e053c0eb738b45ba8e7acbbd1afe8ab796dd0b2985a9982f8ffe1b30caaf998.pdf",
+      "sha256": "4e053c0eb738b45ba8e7acbbd1afe8ab796dd0b2985a9982f8ffe1b30caaf998",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/98/9858c0de241352acffffd8ab04e5e2518e6eb086ab4eb9326d54e588f0730c75.pdf",
+      "sha256": "9858c0de241352acffffd8ab04e5e2518e6eb086ab4eb9326d54e588f0730c75",
+      "status": "変更なし",
+      "title": "05-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/05-02.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4bb5bbb4ad4f6f515afafb0ab75785c284082f42a1f9941ac9c3cb160e9207f7.pdf",
+      "sha256": "4bb5bbb4ad4f6f515afafb0ab75785c284082f42a1f9941ac9c3cb160e9207f7",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/590122/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0ae28efe939b82d8e2dac004badeacbf9e353c75de9fec65fbbb0b0b5219017e.pdf",
+      "sha256": "0ae28efe939b82d8e2dac004badeacbf9e353c75de9fec65fbbb0b0b5219017e",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/131217/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/18/18ed320b7ae8aa8ea7e075cd280ee9bca3bd3b824b8a7933391b4bef6a84e8a5.pdf",
+      "sha256": "18ed320b7ae8aa8ea7e075cd280ee9bca3bd3b824b8a7933391b4bef6a84e8a5",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/131217/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/60/6003a4b165499c6e50c0c7ff3a9d9d4b52ecea807b11d2ddc9518ba2889ab410.pdf",
+      "sha256": "6003a4b165499c6e50c0c7ff3a9d9d4b52ecea807b11d2ddc9518ba2889ab410",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/131217/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/e3/e3a4fd49289d9265336b1f70624c57b39aa5023be58b3b31e909c9b82972e1a6.html",
+      "sha256": "e3a4fd49289d9265336b1f70624c57b39aa5023be58b3b31e909c9b82972e1a6",
+      "status": "変更なし",
+      "title": "「租税条約に関する特例届出書に係る上場株式等の配当等に関する事項等を光ディスク等により提供する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/240426/index.htm"
+    },
+    {
+      "file": "archive/objects/68/6864550a749e1cd2e6258703d86e9381c182ba9dab6415b54ecf46c36b8799e8.html",
+      "sha256": "6864550a749e1cd2e6258703d86e9381c182ba9dab6415b54ecf46c36b8799e8",
+      "status": "変更なし",
+      "title": "「租税条約に関する特例届出書に係る上場株式等の配当等に関する事項等を光ディスク等により提供する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/161115/index.htm"
+    },
+    {
+      "file": "archive/objects/aa/aa13ba650b90daf833f8e11558b4f0500470a11f5d06de33fa5e6848ca61902d.html",
+      "sha256": "aa13ba650b90daf833f8e11558b4f0500470a11f5d06de33fa5e6848ca61902d",
+      "status": "変更なし",
+      "title": "「租税条約に関する特例届出書に係る上場株式等の配当等に関する事項等を光ディスク等により提供する場合の標準規格等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/160613/index.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee3cba340cd1afe7c4e905edfe09636c317dff4cc3cb6adbd62dfdf0063a4718.pdf",
+      "sha256": "ee3cba340cd1afe7c4e905edfe09636c317dff4cc3cb6adbd62dfdf0063a4718",
+      "status": "変更なし",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/130628/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/19/191eae9df1414987e2b668478ea6463e9e6946e8adceaf3efd2efe1bee0aa0d8.html",
+      "sha256": "191eae9df1414987e2b668478ea6463e9e6946e8adceaf3efd2efe1bee0aa0d8",
+      "status": "変更なし",
+      "title": "「届出事項（非課税口座開設届出書に記載された事項等）を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/261000/index.htm"
+    },
+    {
+      "file": "archive/objects/83/83f7e7805610b67af131f4210bcc15af6cd2f688e50b103f6624e081da65df52.html",
+      "sha256": "83f7e7805610b67af131f4210bcc15af6cd2f688e50b103f6624e081da65df52",
+      "status": "変更なし",
+      "title": "「届出事項（非課税口座開設届出書に記載された事項等）を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/250700/index.htm"
+    },
+    {
+      "file": "archive/objects/59/59e45d8e01a9015649eba2a2561a14fdc4561ad1faf425458bc359eaaa8860ac.html",
+      "sha256": "59e45d8e01a9015649eba2a2561a14fdc4561ad1faf425458bc359eaaa8860ac",
+      "status": "変更なし",
+      "title": "「届出事項（非課税口座開設届出書に記載された事項等）を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/2406xx/index.htm"
+    },
+    {
+      "file": "archive/objects/8c/8c87a944c2b812aaf74675054eaf3132029332663ce01796cb1870c854627dba.html",
+      "sha256": "8c87a944c2b812aaf74675054eaf3132029332663ce01796cb1870c854627dba",
+      "status": "変更なし",
+      "title": "「届出事項（非課税口座開設届出書に記載された事項等）を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/230831/index.htm"
+    },
+    {
+      "file": "archive/objects/ef/efe2553fbd242639717b0110ecf71ded20ee409d02d164bbaf6163e3fab98f1d.html",
+      "sha256": "efe2553fbd242639717b0110ecf71ded20ee409d02d164bbaf6163e3fab98f1d",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/210315/index.htm"
+    },
+    {
+      "file": "archive/objects/c9/c987693f47456d79c0225a2d70cbb2a161113dcea0dfe6aae8eaeea5fcbf2d3f.html",
+      "sha256": "c987693f47456d79c0225a2d70cbb2a161113dcea0dfe6aae8eaeea5fcbf2d3f",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/190628/index.htm"
+    },
+    {
+      "file": "archive/objects/85/85a4ce8dccd171ea91bc3d1199460b1b3ad1c415150491ff8ce7b959dd15a7a7.html",
+      "sha256": "85a4ce8dccd171ea91bc3d1199460b1b3ad1c415150491ff8ce7b959dd15a7a7",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/180615/index.htm"
+    },
+    {
+      "file": "archive/objects/42/42e2c3a6bfd3e66c57d7b5bd5facb4ed55eff6a0507799904bdfd0535d7284e3.html",
+      "sha256": "42e2c3a6bfd3e66c57d7b5bd5facb4ed55eff6a0507799904bdfd0535d7284e3",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/170929/index.htm"
+    },
+    {
+      "file": "archive/objects/a7/a7078e8a99f7149b3dbc25af88712d9d267a3f7c0d12911d940185f1612ccc6e.html",
+      "sha256": "a7078e8a99f7149b3dbc25af88712d9d267a3f7c0d12911d940185f1612ccc6e",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/170224/index.htm"
+    },
+    {
+      "file": "archive/objects/bf/bfc422a135c1cfb60c6da00eff25a98636856adff8394f0cb314a2916b40bfe5.html",
+      "sha256": "bfc422a135c1cfb60c6da00eff25a98636856adff8394f0cb314a2916b40bfe5",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/150603/01.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf0ccd028502efa6eed41f5902876c20c323da210cf783f3659bfe1bfca86d5d.html",
+      "sha256": "bf0ccd028502efa6eed41f5902876c20c323da210cf783f3659bfe1bfca86d5d",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/141203/01.htm"
+    },
+    {
+      "file": "archive/objects/dc/dcfa81c4f164fe24ca6d2c79dc8033454bc1e0d063a54f6129fc890205093111.html",
+      "sha256": "dcfa81c4f164fe24ca6d2c79dc8033454bc1e0d063a54f6129fc890205093111",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/140626/01.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc1919adf9e4816fedb9f27e77d9153087926bdcad05779690417b2960e28c08.html",
+      "sha256": "cc1919adf9e4816fedb9f27e77d9153087926bdcad05779690417b2960e28c08",
+      "status": "変更なし",
+      "title": "「非課税適用確認書の交付申請書に記載された事項等を提供する場合におけるレコードの内容及び記録要領等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/140331/index.htm"
+    },
+    {
+      "file": "archive/objects/c6/c6a35d8c2b599f0d8145d00db88a8de263c7a81b2ec07c51bff0e3c31f3dacc3.html",
+      "sha256": "c6a35d8c2b599f0d8145d00db88a8de263c7a81b2ec07c51bff0e3c31f3dacc3",
+      "status": "変更なし",
+      "title": "「消費税法等の施行に伴う源泉所得税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/140305/index.htm"
+    },
+    {
+      "file": "archive/objects/34/3484f9bf265e965e5d3cee868ea79e2c1478c8d35b7d17e348b75daccece647a.html",
+      "sha256": "3484f9bf265e965e5d3cee868ea79e2c1478c8d35b7d17e348b75daccece647a",
+      "status": "変更なし",
+      "title": "「深夜勤務に伴う夜食の現物支給に代えて支給する金銭に対する所得税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/gensen/kaisei/260331/index.htm"
+    },
+    {
+      "file": "archive/objects/72/729b1b9025d7d8b3b41ccf7a750fafe028b536f05dc07019fdf2146a8f6d50f8.html",
+      "sha256": "729b1b9025d7d8b3b41ccf7a750fafe028b536f05dc07019fdf2146a8f6d50f8",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/260626/index.htm"
+    },
+    {
+      "file": "archive/objects/cc/ccbcccfded022e13990c03562b3c583798c6d42e7ea0e76eb9fb3cbc1ceb8567.html",
+      "sha256": "ccbcccfded022e13990c03562b3c583798c6d42e7ea0e76eb9fb3cbc1ceb8567",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2506xx/index.htm"
+    },
+    {
+      "file": "archive/objects/80/8013ae9c9fed2ad75aaa4ccda187797219abd909f8f814c6ae29535c51f3f703.html",
+      "sha256": "8013ae9c9fed2ad75aaa4ccda187797219abd909f8f814c6ae29535c51f3f703",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2406xx/index.htm"
+    },
+    {
+      "file": "archive/objects/08/088363473e37fb4cff4a03ac8e5dd357c01260002a5394315727749f8fbcef08.html",
+      "sha256": "088363473e37fb4cff4a03ac8e5dd357c01260002a5394315727749f8fbcef08",
+      "status": "変更なし",
+      "title": "「租税特別措置法（山林所得・譲渡所得関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/230907/index.htm"
+    },
+    {
+      "file": "archive/objects/99/9974981031d23db9b0573439576de161254315bca0de0cfceb3e2fc562414a34.html",
+      "sha256": "9974981031d23db9b0573439576de161254315bca0de0cfceb3e2fc562414a34",
+      "status": "変更なし",
+      "title": "「租税特別措置法（山林所得・譲渡所得関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2207xx/index.htm"
+    },
+    {
+      "file": "archive/objects/91/91b40e4f706f0a460ca899692ad67e39ccfb81bed0023034063a6d520415f925.html",
+      "sha256": "91b40e4f706f0a460ca899692ad67e39ccfb81bed0023034063a6d520415f925",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/2107xx/index.htm"
+    },
+    {
+      "file": "archive/objects/6c/6cfe6902aaf1763242a65841383e3b675704fd7e4df5b866a7eaabb3bb5dc4ff.html",
+      "sha256": "6cfe6902aaf1763242a65841383e3b675704fd7e4df5b866a7eaabb3bb5dc4ff",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/190628/index.htm"
+    },
+    {
+      "file": "archive/objects/aa/aac536f16394c3707c824f5267dbdd7a1c70757dd2aa4efb7fcd696874696927.html",
+      "sha256": "aac536f16394c3707c824f5267dbdd7a1c70757dd2aa4efb7fcd696874696927",
+      "status": "変更なし",
+      "title": "「租税特別措置法（山林所得・譲渡所得関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/15627/index.htm"
+    },
+    {
+      "file": "archive/objects/79/79940abe5c38b1352a910f602729013e555ba5090cc6d09f881e0fceb2668cdf.html",
+      "sha256": "79940abe5c38b1352a910f602729013e555ba5090cc6d09f881e0fceb2668cdf",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/140703/index.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe22d5fc9d73b66e978abc29861cf7bd81bcb4ce98552f7072538a13ce2e9a94.html",
+      "sha256": "fe22d5fc9d73b66e978abc29861cf7bd81bcb4ce98552f7072538a13ce2e9a94",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/130701/index.htm"
+    },
+    {
+      "file": "archive/objects/6d/6d8b7f2fe52fc46f11422fc21072ed5997365c328a1e1cc76cd602f330c5d081.pdf",
+      "sha256": "6d8b7f2fe52fc46f11422fc21072ed5997365c328a1e1cc76cd602f330c5d081",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/970401/01.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8cb8323c76904b9b00d47abe3736d6d31667f7cd2abde9ea084f460eaac62a31.pdf",
+      "sha256": "8cb8323c76904b9b00d47abe3736d6d31667f7cd2abde9ea084f460eaac62a31",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/970401/02.pdf"
+    },
+    {
+      "file": "archive/objects/ad/ad0098eea813dbc78768e05fdfe7caf6289655d35ceb0c454f1df16e48dc3eff.pdf",
+      "sha256": "ad0098eea813dbc78768e05fdfe7caf6289655d35ceb0c454f1df16e48dc3eff",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/970401-2/01.pdf"
+    },
+    {
+      "file": "archive/objects/63/63b28e9b590d4ec9861060b6e2cd7406f23c2e4622d5ab57385396e11e3ef0b2.pdf",
+      "sha256": "63b28e9b590d4ec9861060b6e2cd7406f23c2e4622d5ab57385396e11e3ef0b2",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/970401-2/02.pdf"
+    },
+    {
+      "file": "archive/objects/41/41d455adb290e2867a3599e32bfc5c0a8561044cfbe755d1e75e106446a34d2e.html",
+      "sha256": "41d455adb290e2867a3599e32bfc5c0a8561044cfbe755d1e75e106446a34d2e",
+      "status": "変更なし",
+      "title": "「租税特別措置法（株式等に係る譲渡所得等関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/050627/01.htm"
+    },
+    {
+      "file": "archive/objects/b9/b98da5ebbbf167668725efb0274f2fcfcb5c304be7bab0bf6607b10b996b9294.html",
+      "sha256": "b98da5ebbbf167668725efb0274f2fcfcb5c304be7bab0bf6607b10b996b9294",
+      "status": "変更なし",
+      "title": "「租税特別措置法(山林所得・譲渡所得関係)の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/031212/01.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c412b9414acd25e0750535841fd215239472fdccc4a5176fdeebed49278ad26.html",
+      "sha256": "9c412b9414acd25e0750535841fd215239472fdccc4a5176fdeebed49278ad26",
+      "status": "変更なし",
+      "title": "「租税特別措置法（山林所得・譲渡所得関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/001129/01.htm"
+    },
+    {
+      "file": "archive/objects/b4/b47d32f06f44a0125aa45fd7a342c2ed9b1c4ae4a796821d99467e6560a76dc0.html",
+      "sha256": "b47d32f06f44a0125aa45fd7a342c2ed9b1c4ae4a796821d99467e6560a76dc0",
+      "status": "変更なし",
+      "title": "「阪神・淡路大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部改正に伴う所得税（譲渡所得関係）の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/981203/index.htm"
+    },
+    {
+      "file": "archive/objects/e5/e55b728a6f0373b89891140ae4ef167513de4d27793b6cd74ef3a9a02f321cb2.pdf",
+      "sha256": "e55b728a6f0373b89891140ae4ef167513de4d27793b6cd74ef3a9a02f321cb2",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/730615/01.pdf"
+    },
+    {
+      "file": "archive/objects/ce/ce43ef342b08552b3cd4325ad514aa86daff06fbba7d085e4e81266fccaf0ac6.html",
+      "sha256": "ce43ef342b08552b3cd4325ad514aa86daff06fbba7d085e4e81266fccaf0ac6",
+      "status": "変更なし",
+      "title": "別紙1｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/720622/02.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a23c11ecb18bdbff2368af46e36b20f297544d0d41a89f64b52f7ca68f34e91.html",
+      "sha256": "3a23c11ecb18bdbff2368af46e36b20f297544d0d41a89f64b52f7ca68f34e91",
+      "status": "変更なし",
+      "title": "別紙2｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/720622/03.htm"
+    },
+    {
+      "file": "archive/objects/65/65fa2ae79b3e0ca8c2b3ee98594460360cdf884b4c4cb2332ec503e4d9efd052.html",
+      "sha256": "65fa2ae79b3e0ca8c2b3ee98594460360cdf884b4c4cb2332ec503e4d9efd052",
+      "status": "変更なし",
+      "title": "別紙3｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/joto-sanrin/720622/04.htm"
+    },
+    {
+      "file": "archive/objects/a5/a5de09d39d7dba4db924af07ef38393274fa5067034196f83562b473471cd0de.html",
+      "sha256": "a5de09d39d7dba4db924af07ef38393274fa5067034196f83562b473471cd0de",
+      "status": "変更なし",
+      "title": "住宅ローン債権の流動化スキーム｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/990927/04.htm"
+    },
+    {
+      "file": "archive/objects/5d/5da1d794e7c0a60078d99d52335fefccc3b34e8d54ae151c6e203761a4e095e3.html",
+      "sha256": "5da1d794e7c0a60078d99d52335fefccc3b34e8d54ae151c6e203761a4e095e3",
+      "status": "変更なし",
+      "title": "｢新型コロナウイルス感染症等の影響に対応するための国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/220701/01.htm"
+    },
+    {
+      "file": "archive/objects/a1/a1bbe6564bd2ae3bfa273e12120b2ea3dcc193ecb5669dc749795c54c588c711.html",
+      "sha256": "a1bbe6564bd2ae3bfa273e12120b2ea3dcc193ecb5669dc749795c54c588c711",
+      "status": "変更なし",
+      "title": "｢新型コロナウイルス感染症等の影響に対応するための国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/210702_02/01.htm"
+    },
+    {
+      "file": "archive/objects/91/91a546cfcb8db2155463ab3455c60327b40529eacf6d904538c229d48fa9423e.html",
+      "sha256": "91a546cfcb8db2155463ab3455c60327b40529eacf6d904538c229d48fa9423e",
+      "status": "変更なし",
+      "title": "「新型コロナウイルス感染症に関連して使用人等が使用者から支給を受ける見舞金の所得税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/210702_03/01.htm"
+    },
+    {
+      "file": "archive/objects/59/598a659668399326f05efc06b3cfbe56009abc94c347133e94912f2e0476bbb1.pdf",
+      "sha256": "598a659668399326f05efc06b3cfbe56009abc94c347133e94912f2e0476bbb1",
+      "status": "変更なし",
+      "title": "besshi01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/160729/pdf/besshi01.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0a0d8cc63614e35ce71c2db20551eece79e1064647c299ddf997328e51d36181.pdf",
+      "sha256": "0a0d8cc63614e35ce71c2db20551eece79e1064647c299ddf997328e51d36181",
+      "status": "変更なし",
+      "title": "besshi02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/160729/pdf/besshi02.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4039ee0ca0ff319ec6bd497a98f634119e9c2af38154bfcd0941825bcf610d4.pdf",
+      "sha256": "b4039ee0ca0ff319ec6bd497a98f634119e9c2af38154bfcd0941825bcf610d4",
+      "status": "変更なし",
+      "title": "besshi03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/160729/pdf/besshi03.pdf"
+    },
+    {
+      "file": "archive/objects/7b/7b28f8e19c7a777bca8c1aa3b643071cd8fd4064e073b4e6fe1291b8cfdc7345.pdf",
+      "sha256": "7b28f8e19c7a777bca8c1aa3b643071cd8fd4064e073b4e6fe1291b8cfdc7345",
+      "status": "変更なし",
+      "title": "shohiyo_shotokuzei.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/160729/pdf/shohiyo_shotokuzei.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4b9feb9b74971527685faf83ac9d6c4b27e8de234cb3f2738f3f5c30f69b0643.html",
+      "sha256": "4b9feb9b74971527685faf83ac9d6c4b27e8de234cb3f2738f3f5c30f69b0643",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/2606/01.htm"
+    },
+    {
+      "file": "archive/objects/a6/a636d44c16a31534f918bfc5dbea34c4f531f24a0740114a85f7f6c4f68bd398.html",
+      "sha256": "a636d44c16a31534f918bfc5dbea34c4f531f24a0740114a85f7f6c4f68bd398",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/250619/01.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d2ee22fe0ec92e3d74b1bda3dde2d751dc63ea6a39ac6a4568483f4c21ab227.html",
+      "sha256": "3d2ee22fe0ec92e3d74b1bda3dde2d751dc63ea6a39ac6a4568483f4c21ab227",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/231006/01.htm"
+    },
+    {
+      "file": "archive/objects/93/93a8c2a247158332de618fafda55587905caafd15ed04b7f27a412d89607c36c.html",
+      "sha256": "93a8c2a247158332de618fafda55587905caafd15ed04b7f27a412d89607c36c",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/230908/01.htm"
+    },
+    {
+      "file": "archive/objects/69/69bc8b88acc1b05627793049fbee716b70c713752196856e92b3ea66668dd364.html",
+      "sha256": "69bc8b88acc1b05627793049fbee716b70c713752196856e92b3ea66668dd364",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/220701/02.htm"
+    },
+    {
+      "file": "archive/objects/f5/f551f440b7f833362e2bc83100dfccce7b6c95c726c4859ece8e9e244228d117.html",
+      "sha256": "f551f440b7f833362e2bc83100dfccce7b6c95c726c4859ece8e9e244228d117",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/210702_01/01.htm"
+    },
+    {
+      "file": "archive/objects/d2/d22cb975bc142a6125ba731d1466dd2893367566514b520f711ae6e33063b62b.html",
+      "sha256": "d22cb975bc142a6125ba731d1466dd2893367566514b520f711ae6e33063b62b",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/190628/01.htm"
+    },
+    {
+      "file": "archive/objects/ed/edcf74360d8a3846203f6d43b44b25b3183958db8141032220820a2d5a5991ff.html",
+      "sha256": "edcf74360d8a3846203f6d43b44b25b3183958db8141032220820a2d5a5991ff",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/181219/01.htm"
+    },
+    {
+      "file": "archive/objects/20/20c887ff654932ef78ead98dcc3cd45e2d3dca4177c01b0096a7235856f6f39c.html",
+      "sha256": "20c887ff654932ef78ead98dcc3cd45e2d3dca4177c01b0096a7235856f6f39c",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/170704/01.htm"
+    },
+    {
+      "file": "archive/objects/d8/d80c7fc2331dc818e3d3ed4f82535bf297649fb80934d8e0d6b54e504b8c1941.html",
+      "sha256": "d80c7fc2331dc818e3d3ed4f82535bf297649fb80934d8e0d6b54e504b8c1941",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/160630/01.htm"
+    },
+    {
+      "file": "archive/objects/55/55ac53924c2b2194af795373d64e338f6b1d5589da8deb6b99f2a37aa8c4ef6c.html",
+      "sha256": "55ac53924c2b2194af795373d64e338f6b1d5589da8deb6b99f2a37aa8c4ef6c",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/150630/01.htm"
+    },
+    {
+      "file": "archive/objects/00/00c8d497dc57f9eb50f1f09ee5da31d44c6a74e0100b636618dc172601fdbabc.html",
+      "sha256": "00c8d497dc57f9eb50f1f09ee5da31d44c6a74e0100b636618dc172601fdbabc",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/140630/index.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c28b73487e69af3cb41401f227cadf12fd5856a3c60ea1286515fc8f492ab47.html",
+      "sha256": "4c28b73487e69af3cb41401f227cadf12fd5856a3c60ea1286515fc8f492ab47",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/130627/index.htm"
+    },
+    {
+      "file": "archive/objects/34/343827cfe04080f39fabeb1d46df7d4951d690964dc5b279a8db1f7e12d6f498.html",
+      "sha256": "343827cfe04080f39fabeb1d46df7d4951d690964dc5b279a8db1f7e12d6f498",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/120912/index.htm"
+    },
+    {
+      "file": "archive/objects/6b/6b58559fa98cf7f154e3b19e1682cec8f71b17d619e0f0aff2a19b8dfb19c23d.html",
+      "sha256": "6b58559fa98cf7f154e3b19e1682cec8f71b17d619e0f0aff2a19b8dfb19c23d",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/120420/index.htm"
+    },
+    {
+      "file": "archive/objects/58/58aa0256202ba4c2200033b1940c8675dce1c28a970f3b2d3f64a780e74b13b0.html",
+      "sha256": "58aa0256202ba4c2200033b1940c8675dce1c28a970f3b2d3f64a780e74b13b0",
+      "status": "変更なし",
+      "title": "「東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律関係通達（所得税編）の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/120203/index.htm"
+    },
+    {
+      "file": "archive/objects/42/42a02da58c91804e98ecb890bf7c539b555b5fab3e950ef58346598c476c2525.pdf",
+      "sha256": "42a02da58c91804e98ecb890bf7c539b555b5fab3e950ef58346598c476c2525",
+      "status": "変更なし",
+      "title": "besshi01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/110606/pdf/besshi01.pdf"
+    },
+    {
+      "file": "archive/objects/f4/f484f78ae24caffb736070572acfb00ceb101ab0017be0e1ace4bb6bc913c176.pdf",
+      "sha256": "f484f78ae24caffb736070572acfb00ceb101ab0017be0e1ace4bb6bc913c176",
+      "status": "変更なし",
+      "title": "besshi02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/110606/pdf/besshi02.pdf"
+    },
+    {
+      "file": "archive/objects/ea/eae179a1e9189b737e5c08aaaada6e3149acd8a9f74be01328535d344137e6b7.pdf",
+      "sha256": "eae179a1e9189b737e5c08aaaada6e3149acd8a9f74be01328535d344137e6b7",
+      "status": "変更なし",
+      "title": "besshi03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/110606/pdf/besshi03.pdf"
+    },
+    {
+      "file": "archive/objects/33/331ddafd2072475817d2bc332b2b4b241830230c39dca512fc408c2a1456de36.pdf",
+      "sha256": "331ddafd2072475817d2bc332b2b4b241830230c39dca512fc408c2a1456de36",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/101020/01.pdf"
+    },
+    {
+      "file": "archive/objects/8b/8b85158f3e972191d29d9419ccc865c6ecff1fcecd2658e4b75dd2cc9935e0bf.html",
+      "sha256": "8b85158f3e972191d29d9419ccc865c6ecff1fcecd2658e4b75dd2cc9935e0bf",
+      "status": "変更なし",
+      "title": "「大工、左官、とび職等の受ける報酬に係る所得税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/100618/index.htm"
+    },
+    {
+      "file": "archive/objects/aa/aae27dbf1844c9b997306ab2f0992ce0ffdaa6624b84b1aeb9ac8e95adfb6c9f.pdf",
+      "sha256": "aae27dbf1844c9b997306ab2f0992ce0ffdaa6624b84b1aeb9ac8e95adfb6c9f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/031226/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/11/11e1088675792923c282f7653f7410b2d2ca1979c48bbe39abf9ce6dbff8f8f5.pdf",
+      "sha256": "11e1088675792923c282f7653f7410b2d2ca1979c48bbe39abf9ce6dbff8f8f5",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/031226/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/43/4397be5a3d8a3a7862fa525a60a7fe88152a8894ad6c10056d1e63e988cf6eae.pdf",
+      "sha256": "4397be5a3d8a3a7862fa525a60a7fe88152a8894ad6c10056d1e63e988cf6eae",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/031226-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f9f35998e3044825f6101bf5d37817145ff1a6596d9eadab3112bcc90078be3c.pdf",
+      "sha256": "f9f35998e3044825f6101bf5d37817145ff1a6596d9eadab3112bcc90078be3c",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/031226-2/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/21/213ab9140de9d227072c8d9cbdf694f52a8b9edd997ec378550fcadcde10b95a.pdf",
+      "sha256": "213ab9140de9d227072c8d9cbdf694f52a8b9edd997ec378550fcadcde10b95a",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/020625/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f9aa58bda5919dff5c8943672199241d9b77ad95768e7b0cc3dfe5399a9a25fc.pdf",
+      "sha256": "f9aa58bda5919dff5c8943672199241d9b77ad95768e7b0cc3dfe5399a9a25fc",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/020625/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/00/003f2bdd464a9ce1b2552123c477de4ff61389ca21766cde1c424aced92bcbad.pdf",
+      "sha256": "003f2bdd464a9ce1b2552123c477de4ff61389ca21766cde1c424aced92bcbad",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/010703/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/30/30910b9d2ca14c8fcc40cfbe689829abfe50dbcfe0f7b31e5541637aa1146dd3.pdf",
+      "sha256": "30910b9d2ca14c8fcc40cfbe689829abfe50dbcfe0f7b31e5541637aa1146dd3",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/010703/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/a9/a96c0483550fef53ef547e4cf4c8dbef2a13667b88b2491ea85a95c39e41baf8.pdf",
+      "sha256": "a96c0483550fef53ef547e4cf4c8dbef2a13667b88b2491ea85a95c39e41baf8",
+      "status": "変更なし",
+      "title": "03_404.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/03/03_404.pdf"
+    },
+    {
+      "file": "archive/objects/53/53e80b3983af1e2852da2e4fd45da5a82e93aea6af66395aecb1025abc0bc6f9.pdf",
+      "sha256": "53e80b3983af1e2852da2e4fd45da5a82e93aea6af66395aecb1025abc0bc6f9",
+      "status": "変更なし",
+      "title": "03_406.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/03/03_406.pdf"
+    },
+    {
+      "file": "archive/objects/30/3055221e08a3fe3ba5d09fe45a3bf8dd8b4b61dbc1728ca68806dc263e619b11.pdf",
+      "sha256": "3055221e08a3fe3ba5d09fe45a3bf8dd8b4b61dbc1728ca68806dc263e619b11",
+      "status": "変更なし",
+      "title": "10_808.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/10/10_808.pdf"
+    },
+    {
+      "file": "archive/objects/3a/3ae8fd8a03aa27829c5519d1cbd6b9eec33a2054b51d92d87356a5378a591a8f.pdf",
+      "sha256": "3ae8fd8a03aa27829c5519d1cbd6b9eec33a2054b51d92d87356a5378a591a8f",
+      "status": "変更なし",
+      "title": "12_002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_002.pdf"
+    },
+    {
+      "file": "archive/objects/40/40567f1d24a6e11a66806965ccbe7277b3b4502c37aaf96c9f4f86f85bd215cf.pdf",
+      "sha256": "40567f1d24a6e11a66806965ccbe7277b3b4502c37aaf96c9f4f86f85bd215cf",
+      "status": "変更なし",
+      "title": "12_004.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_004.pdf"
+    },
+    {
+      "file": "archive/objects/ae/aec126b5eef8b2e5a71e4e934828b70095f41790fa0cb6da5626b7fb641553ad.pdf",
+      "sha256": "aec126b5eef8b2e5a71e4e934828b70095f41790fa0cb6da5626b7fb641553ad",
+      "status": "変更なし",
+      "title": "12_006.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_006.pdf"
+    },
+    {
+      "file": "archive/objects/f1/f160065e7f1f6e6770bd5cedc9d626baa750ad70b9eae7d86958a85aed34099d.pdf",
+      "sha256": "f160065e7f1f6e6770bd5cedc9d626baa750ad70b9eae7d86958a85aed34099d",
+      "status": "変更なし",
+      "title": "12_008.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_008.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2f033a451cb879609fb290f32947785777e00c613489ad532c3f5e1868ce2ba2.pdf",
+      "sha256": "2f033a451cb879609fb290f32947785777e00c613489ad532c3f5e1868ce2ba2",
+      "status": "変更なし",
+      "title": "12_010.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_010.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a103e09a326331be5d0d14f99fd30cda9be3a9517aae14d5b08170e880326718.pdf",
+      "sha256": "a103e09a326331be5d0d14f99fd30cda9be3a9517aae14d5b08170e880326718",
+      "status": "変更なし",
+      "title": "12_012.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_012.pdf"
+    },
+    {
+      "file": "archive/objects/18/18a5f413f99600d48c484c5cf71140682ea8f30ad49b92911bf2ba878ea354a4.pdf",
+      "sha256": "18a5f413f99600d48c484c5cf71140682ea8f30ad49b92911bf2ba878ea354a4",
+      "status": "変更なし",
+      "title": "12_014.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_014.pdf"
+    },
+    {
+      "file": "archive/objects/b6/b604a882a93f4ee26bfca25638a7056a7e9d8c077b8e9ad044d07b3a38caa277.pdf",
+      "sha256": "b604a882a93f4ee26bfca25638a7056a7e9d8c077b8e9ad044d07b3a38caa277",
+      "status": "変更なし",
+      "title": "12_021.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_021.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b0e213eea48d730eaf8aa816688570d8831710840cd9a8b28e39531ea38a4e91.pdf",
+      "sha256": "b0e213eea48d730eaf8aa816688570d8831710840cd9a8b28e39531ea38a4e91",
+      "status": "変更なし",
+      "title": "12_021-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_021-1.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f255a6ec5e5aed6a4c7a65fdadb6facbd346e20e3a3260c7c78caa93f90d8666.pdf",
+      "sha256": "f255a6ec5e5aed6a4c7a65fdadb6facbd346e20e3a3260c7c78caa93f90d8666",
+      "status": "変更なし",
+      "title": "12_021-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_021-2.pdf"
+    },
+    {
+      "file": "archive/objects/6d/6d1e7c99f33c2a4f2a8da8f85b1aafce7989759b701bd8efe14fb49cd5d67b2d.pdf",
+      "sha256": "6d1e7c99f33c2a4f2a8da8f85b1aafce7989759b701bd8efe14fb49cd5d67b2d",
+      "status": "変更なし",
+      "title": "12_023.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_023.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4be3e62310b6da16c1294e0407b3e02bdb38a91eb2dce40773bb54871b8013dd.pdf",
+      "sha256": "4be3e62310b6da16c1294e0407b3e02bdb38a91eb2dce40773bb54871b8013dd",
+      "status": "変更なし",
+      "title": "12_025.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_025.pdf"
+    },
+    {
+      "file": "archive/objects/45/452d38946fb4746a8de7cae871a920b7e91918c0a0b0b8450d62a8cce728b860.pdf",
+      "sha256": "452d38946fb4746a8de7cae871a920b7e91918c0a0b0b8450d62a8cce728b860",
+      "status": "変更なし",
+      "title": "12_027.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_027.pdf"
+    },
+    {
+      "file": "archive/objects/6e/6e75450ef6131cf1e22b4b70a93a3c756b38ae6ced406c1bd70c1be040568e1a.pdf",
+      "sha256": "6e75450ef6131cf1e22b4b70a93a3c756b38ae6ced406c1bd70c1be040568e1a",
+      "status": "変更なし",
+      "title": "12_031.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_031.pdf"
+    },
+    {
+      "file": "archive/objects/fd/fd19180c7ba51b21e9220f69ee28988fd76ffeeb7b4bbd3df08c77f9b4f9cc21.pdf",
+      "sha256": "fd19180c7ba51b21e9220f69ee28988fd76ffeeb7b4bbd3df08c77f9b4f9cc21",
+      "status": "変更なし",
+      "title": "12_033.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_033.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0bc4bcfe1f1941a1155e94d0570fd14f2e90823d5a75073e746d9aa90cb132ad.pdf",
+      "sha256": "0bc4bcfe1f1941a1155e94d0570fd14f2e90823d5a75073e746d9aa90cb132ad",
+      "status": "変更なし",
+      "title": "12_035.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_035.pdf"
+    },
+    {
+      "file": "archive/objects/07/073fbdca23538436835a2b1092ade5a440fe0cdb50a675e8ad141c7539c95e7e.pdf",
+      "sha256": "073fbdca23538436835a2b1092ade5a440fe0cdb50a675e8ad141c7539c95e7e",
+      "status": "変更なし",
+      "title": "12_037.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d05ea0b53f681b48bf2b91c245f1158d62c532b1710a9e00969a40b69653b15b.pdf",
+      "sha256": "d05ea0b53f681b48bf2b91c245f1158d62c532b1710a9e00969a40b69653b15b",
+      "status": "変更なし",
+      "title": "12_037-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-1.pdf"
+    },
+    {
+      "file": "archive/objects/9b/9b0b10fea953e0adf58d8338061ebf73db24f87122c2f68d835fa08c79d66a74.pdf",
+      "sha256": "9b0b10fea953e0adf58d8338061ebf73db24f87122c2f68d835fa08c79d66a74",
+      "status": "変更なし",
+      "title": "12_037-02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-02.pdf"
+    },
+    {
+      "file": "archive/objects/24/246f1f8d098b7f0028fec5366672c3112186a9735e3023f4c15167d8228235e8.pdf",
+      "sha256": "246f1f8d098b7f0028fec5366672c3112186a9735e3023f4c15167d8228235e8",
+      "status": "変更なし",
+      "title": "12_037-03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-03.pdf"
+    },
+    {
+      "file": "archive/objects/a5/a5721fefcbfc276fbffcbff77329249a36a979a375e40bbd59d21c6e377b1537.pdf",
+      "sha256": "a5721fefcbfc276fbffcbff77329249a36a979a375e40bbd59d21c6e377b1537",
+      "status": "変更なし",
+      "title": "12_037-04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-04.pdf"
+    },
+    {
+      "file": "archive/objects/75/75712ae4b4acdcf13a4306d15a30e32b5575265f080f15081c62d099642902aa.pdf",
+      "sha256": "75712ae4b4acdcf13a4306d15a30e32b5575265f080f15081c62d099642902aa",
+      "status": "変更なし",
+      "title": "12_039.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_039.pdf"
+    },
+    {
+      "file": "archive/objects/33/33da3df4cc92b95c434cf13517543194f67ec6c6dc21955f09c675da80efa2a1.pdf",
+      "sha256": "33da3df4cc92b95c434cf13517543194f67ec6c6dc21955f09c675da80efa2a1",
+      "status": "変更なし",
+      "title": "12_039-16.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_039-16.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d31b8bb1f8cc566360b62e9b8e6405aff6528d2e9e76cec5a3b6318167218d84.pdf",
+      "sha256": "d31b8bb1f8cc566360b62e9b8e6405aff6528d2e9e76cec5a3b6318167218d84",
+      "status": "変更なし",
+      "title": "12_041.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_041.pdf"
+    },
+    {
+      "file": "archive/objects/af/af0aa84fce68c4913f009b9040818d08ea9bf6698c11db94ffeb571f96bdfc5d.pdf",
+      "sha256": "af0aa84fce68c4913f009b9040818d08ea9bf6698c11db94ffeb571f96bdfc5d",
+      "status": "変更なし",
+      "title": "12_043.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_043.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0aed97e9655dc4c93bda4e0c391c0365729180fb8ee8a70f2ba4f90b6e9c176c.pdf",
+      "sha256": "0aed97e9655dc4c93bda4e0c391c0365729180fb8ee8a70f2ba4f90b6e9c176c",
+      "status": "変更なし",
+      "title": "12_043-01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_043-01.pdf"
+    },
+    {
+      "file": "archive/objects/66/66afde8bd5c089147f6365ae6d59cc19a147f9b863bb6d1ce5a1ee2367e7039f.pdf",
+      "sha256": "66afde8bd5c089147f6365ae6d59cc19a147f9b863bb6d1ce5a1ee2367e7039f",
+      "status": "変更なし",
+      "title": "12_045.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_045.pdf"
+    },
+    {
+      "file": "archive/objects/ef/ef64deb5040a419331a22e637613c58797bec60f65b064e41e595e142ad5d901.pdf",
+      "sha256": "ef64deb5040a419331a22e637613c58797bec60f65b064e41e595e142ad5d901",
+      "status": "変更なし",
+      "title": "12_302.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_302.pdf"
+    },
+    {
+      "file": "archive/objects/91/911f29d71e35766def9013eb0bf21439814016278a43ff13059af69440d2ed6e.pdf",
+      "sha256": "911f29d71e35766def9013eb0bf21439814016278a43ff13059af69440d2ed6e",
+      "status": "変更なし",
+      "title": "12_304.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_304.pdf"
+    },
+    {
+      "file": "archive/objects/82/829189ae2451ebb1873013674d29a98660c6be471ae722e1631d5aa7d2e7b814.pdf",
+      "sha256": "829189ae2451ebb1873013674d29a98660c6be471ae722e1631d5aa7d2e7b814",
+      "status": "変更なし",
+      "title": "12_306.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_306.pdf"
+    },
+    {
+      "file": "archive/objects/37/37c30fcb47004215e50e7a1f940c3514cb51daeb469f4de4877bb47347854cba.pdf",
+      "sha256": "37c30fcb47004215e50e7a1f940c3514cb51daeb469f4de4877bb47347854cba",
+      "status": "変更なし",
+      "title": "12_002b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_002b.pdf"
+    },
+    {
+      "file": "archive/objects/cd/cdc94243549c9dbd7ff15a2946bac53d725ccbd1313c07189c08bb0d5a79e3ca.pdf",
+      "sha256": "cdc94243549c9dbd7ff15a2946bac53d725ccbd1313c07189c08bb0d5a79e3ca",
+      "status": "変更なし",
+      "title": "12_004b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_004b.pdf"
+    },
+    {
+      "file": "archive/objects/e0/e0fbbcf3416d911ea5066318c917a34622be8830ace21052f9eee73fbd9c089e.pdf",
+      "sha256": "e0fbbcf3416d911ea5066318c917a34622be8830ace21052f9eee73fbd9c089e",
+      "status": "変更なし",
+      "title": "12_006B.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_006B.pdf"
+    },
+    {
+      "file": "archive/objects/46/46cbaec44c30248b81197a387353f8ec7909fc6d0b7ec2e60bd1a37a11e31208.pdf",
+      "sha256": "46cbaec44c30248b81197a387353f8ec7909fc6d0b7ec2e60bd1a37a11e31208",
+      "status": "変更なし",
+      "title": "12_012B.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_012B.pdf"
+    },
+    {
+      "file": "archive/objects/39/39d687e45d94994d47978ea98e64e6e36b778a84c0601e37386489c3ff10995b.pdf",
+      "sha256": "39d687e45d94994d47978ea98e64e6e36b778a84c0601e37386489c3ff10995b",
+      "status": "変更なし",
+      "title": "12_014b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_014b.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d078b9799b37287c4f26ac3f92ad0ddf05ca43b348bd63a3b045b78d630b928.pdf",
+      "sha256": "2d078b9799b37287c4f26ac3f92ad0ddf05ca43b348bd63a3b045b78d630b928",
+      "status": "変更なし",
+      "title": "12_019.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_019.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6b46df8d613033425035a5656e575147634c6c64edbeaa4b434673621111ece9.pdf",
+      "sha256": "6b46df8d613033425035a5656e575147634c6c64edbeaa4b434673621111ece9",
+      "status": "変更なし",
+      "title": "12_021b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_021b.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7c02325732ce53a2c5c64703ee97aebb8e36e7e2651ba576b07af6cfac07622b.pdf",
+      "sha256": "7c02325732ce53a2c5c64703ee97aebb8e36e7e2651ba576b07af6cfac07622b",
+      "status": "変更なし",
+      "title": "12_033B.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_033B.pdf"
+    },
+    {
+      "file": "archive/objects/2e/2e8986a4b66b66573a467fc47b881b48b3b11619702d3e873791f9a96322e86f.pdf",
+      "sha256": "2e8986a4b66b66573a467fc47b881b48b3b11619702d3e873791f9a96322e86f",
+      "status": "変更なし",
+      "title": "12_035b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_035b.pdf"
+    },
+    {
+      "file": "archive/objects/52/5230bbefd201f4beaa39303e2bacbf127fa59587f8ff0825975ecd5a596ebac8.pdf",
+      "sha256": "5230bbefd201f4beaa39303e2bacbf127fa59587f8ff0825975ecd5a596ebac8",
+      "status": "変更なし",
+      "title": "12_037b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037b.pdf"
+    },
+    {
+      "file": "archive/objects/ac/ac2be7c15e385a870f0ebc4d3a651a520ffcb7948bfe050e2d5f698652b2e03a.pdf",
+      "sha256": "ac2be7c15e385a870f0ebc4d3a651a520ffcb7948bfe050e2d5f698652b2e03a",
+      "status": "変更なし",
+      "title": "12_037-1B.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-1B.pdf"
+    },
+    {
+      "file": "archive/objects/01/01a282fe94cabc6b44ede0b59e8b48e6926cf4b53949486785d8187cde7205e2.pdf",
+      "sha256": "01a282fe94cabc6b44ede0b59e8b48e6926cf4b53949486785d8187cde7205e2",
+      "status": "変更なし",
+      "title": "12_037-02B.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-02B.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e7830a199a7eb15c754f4aaf693c7e1ce381da57847e39f2f4f1b2c2dcf7273a.pdf",
+      "sha256": "e7830a199a7eb15c754f4aaf693c7e1ce381da57847e39f2f4f1b2c2dcf7273a",
+      "status": "変更なし",
+      "title": "12_037-03b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-03b.pdf"
+    },
+    {
+      "file": "archive/objects/52/52b7ebc87feb050f5d7434d1af72598acbec2bdfe64a2db9ce6a57a0adf87d1f.pdf",
+      "sha256": "52b7ebc87feb050f5d7434d1af72598acbec2bdfe64a2db9ce6a57a0adf87d1f",
+      "status": "変更なし",
+      "title": "12_037-04B.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_037-04B.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e7848520b39264b0a37b01d0a01428e9041deda220b8a2566bed7aa63f9cdc5e.pdf",
+      "sha256": "e7848520b39264b0a37b01d0a01428e9041deda220b8a2566bed7aa63f9cdc5e",
+      "status": "変更なし",
+      "title": "12_039b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_039b.pdf"
+    },
+    {
+      "file": "archive/objects/50/50ba93cae62cf7b32c7de174d98e908ce3d2d69ca06c79c00594a55bbfba588e.pdf",
+      "sha256": "50ba93cae62cf7b32c7de174d98e908ce3d2d69ca06c79c00594a55bbfba588e",
+      "status": "変更なし",
+      "title": "12_041b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_041b.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8e261a460ecb870ca217bf7afe1cad88eca850b899a963d7f784503dbc0b8938.pdf",
+      "sha256": "8e261a460ecb870ca217bf7afe1cad88eca850b899a963d7f784503dbc0b8938",
+      "status": "変更なし",
+      "title": "12_043b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_043b.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2f8143a6eec902a2a09e29d17637fa658fea392f39fcccd5d13709274d74ce5c.pdf",
+      "sha256": "2f8143a6eec902a2a09e29d17637fa658fea392f39fcccd5d13709274d74ce5c",
+      "status": "変更なし",
+      "title": "12_045b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_045b.pdf"
+    },
+    {
+      "file": "archive/objects/4b/4b77551164dd0a7b5785db6c45aaa9d3bd7756931e999c71c952646d57dafea0.pdf",
+      "sha256": "4b77551164dd0a7b5785db6c45aaa9d3bd7756931e999c71c952646d57dafea0",
+      "status": "変更なし",
+      "title": "12_302b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_302b.pdf"
+    },
+    {
+      "file": "archive/objects/6a/6a55b3d9f4ee2e4fbc3b68ead87514b1ea4acbebda9c5456750b3697ff0e6afb.pdf",
+      "sha256": "6a55b3d9f4ee2e4fbc3b68ead87514b1ea4acbebda9c5456750b3697ff0e6afb",
+      "status": "変更なし",
+      "title": "12_304b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_304b.pdf"
+    },
+    {
+      "file": "archive/objects/14/145082932d98b1e47439c9d8b56d7d3ff95f6272d31f346e0a5e8744ddc86429.pdf",
+      "sha256": "145082932d98b1e47439c9d8b56d7d3ff95f6272d31f346e0a5e8744ddc86429",
+      "status": "変更なし",
+      "title": "12_306b.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/001115/pdf/12/12_306b.pdf"
+    }
+  ],
+  "total": 16948
+}

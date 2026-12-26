@@ -1,0 +1,1413 @@
+{
+  "pending": 4941,
+  "results": [
+    {
+      "file": "archive/objects/f8/f8732f05cda274d82b5832d1a40c25a3f42e2d64671b26e19c8a0fcb37187ccb.html",
+      "sha256": "f8732f05cda274d82b5832d1a40c25a3f42e2d64671b26e19c8a0fcb37187ccb",
+      "status": "変更なし",
+      "title": "〔措置法第40条第17項関係〕 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/800423/21.htm"
+    },
+    {
+      "file": "archive/objects/a5/a54db73ca80b33413c25454c9143edb32cce061202881f8c2190118838642ac0.html",
+      "sha256": "a54db73ca80b33413c25454c9143edb32cce061202881f8c2190118838642ac0",
+      "status": "変更なし",
+      "title": "〔措置法第40条第18項関係〕 ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/800423/21_2.htm"
+    },
+    {
+      "file": "archive/objects/d4/d4245b094d1137cb71e29b947b3aa8fce7200287a3ffbda0d21064814d59667e.html",
+      "sha256": "d4245b094d1137cb71e29b947b3aa8fce7200287a3ffbda0d21064814d59667e",
+      "status": "変更なし",
+      "title": "(附則)｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/800423/22.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8f6708457bdc5d959c8f4374c629ff750363d6d55bcf28a6f02a107a524edd0.html",
+      "sha256": "e8f6708457bdc5d959c8f4374c629ff750363d6d55bcf28a6f02a107a524edd0",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/260629/01.htm"
+    },
+    {
+      "file": "archive/objects/e2/e25549aae26a2578b914523954557226079b29083f9f53543119d27642e9a1fe.html",
+      "sha256": "e25549aae26a2578b914523954557226079b29083f9f53543119d27642e9a1fe",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/0025005-061/01.htm"
+    },
+    {
+      "file": "archive/objects/f6/f6829fe0f9005686d0b9b8e05c04addaf367e6cec75643f70f193ad8fb747a2d.html",
+      "sha256": "f6829fe0f9005686d0b9b8e05c04addaf367e6cec75643f70f193ad8fb747a2d",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/0020006-137/01.htm"
+    },
+    {
+      "file": "archive/objects/9e/9ef2e9f36ed57bc73cb8a38e62e92c6846014737e8716e1494efc5b0d46f4c73.html",
+      "sha256": "9ef2e9f36ed57bc73cb8a38e62e92c6846014737e8716e1494efc5b0d46f4c73",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/0019006-218/01.htm"
+    },
+    {
+      "file": "archive/objects/ed/edb7ff35307bc958648d9c9fa93d81d6c052c32fc3bd5ad3581fce7e5281055a.html",
+      "sha256": "edb7ff35307bc958648d9c9fa93d81d6c052c32fc3bd5ad3581fce7e5281055a",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/0018007_022/01.htm"
+    },
+    {
+      "file": "archive/objects/9e/9e1ade22e9042090f60b255a5ed16599fb2e2f4b34f7b87678b69f63eba4cdc4.html",
+      "sha256": "9e1ade22e9042090f60b255a5ed16599fb2e2f4b34f7b87678b69f63eba4cdc4",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/170619_4/01.htm"
+    },
+    {
+      "file": "archive/objects/55/55a34661afce2fb59697da9cdf78677bc558d68f0fe738360836b217269f5996.html",
+      "sha256": "55a34661afce2fb59697da9cdf78677bc558d68f0fe738360836b217269f5996",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/140626/01.htm"
+    },
+    {
+      "file": "archive/objects/61/619c6f766dfa534fc1c6593a8b0a827c62b0d56f603f45cabfe73ad29d044e62.html",
+      "sha256": "619c6f766dfa534fc1c6593a8b0a827c62b0d56f603f45cabfe73ad29d044e62",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/130620/01.htm"
+    },
+    {
+      "file": "archive/objects/5f/5f181320a8dd8d42f18cbba7a25c7f4fee6e292462d2a68e69f6f74e8ea98087.html",
+      "sha256": "5f181320a8dd8d42f18cbba7a25c7f4fee6e292462d2a68e69f6f74e8ea98087",
+      "status": "変更なし",
+      "title": "「租税特別措置法（相続税法の特例関係）の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/100617/index.htm"
+    },
+    {
+      "file": "archive/objects/66/669afcc6acd82b01b8173a9320f8738d30de9366bf40988aea014f6a8107402e.html",
+      "sha256": "669afcc6acd82b01b8173a9320f8738d30de9366bf40988aea014f6a8107402e",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/081219/01.htm"
+    },
+    {
+      "file": "archive/objects/bd/bdf426c3a803c68a6260ab7914e9e0d4f98f4d3dfd436ae26c601170061c9b9d.html",
+      "sha256": "bdf426c3a803c68a6260ab7914e9e0d4f98f4d3dfd436ae26c601170061c9b9d",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/080708/01.htm"
+    },
+    {
+      "file": "archive/objects/27/271d813b17653b55390d5623e32c514c8ce6e6e085ebfab8f8789a533d0db000.html",
+      "sha256": "271d813b17653b55390d5623e32c514c8ce6e6e085ebfab8f8789a533d0db000",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/070608/01.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b1c3799992c72962ba076e4f0a67a19219ed623fda26446e09753e900edb051.html",
+      "sha256": "7b1c3799992c72962ba076e4f0a67a19219ed623fda26446e09753e900edb051",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/040114/01.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c30dac2774e3402df5d7ff15cbdf09a3e3bdb1e7f2bc8c2bed7e4540201777e.html",
+      "sha256": "4c30dac2774e3402df5d7ff15cbdf09a3e3bdb1e7f2bc8c2bed7e4540201777e",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/030609/01.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a7b8a825bb40c155b52753d090c2bbe85860da3bae12edd38af5e66c47c9177.html",
+      "sha256": "9a7b8a825bb40c155b52753d090c2bbe85860da3bae12edd38af5e66c47c9177",
+      "status": "変更なし",
+      "title": "「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/020528/01.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb5c45f8d3c20d2533c138a53cc5546ee7a5abd17269d2c07165e77ae7459fc5.html",
+      "sha256": "cb5c45f8d3c20d2533c138a53cc5546ee7a5abd17269d2c07165e77ae7459fc5",
+      "status": "変更なし",
+      "title": "『「租税特別措置法第40条第1項後段の規定による譲渡所得等の非課税の取扱いについて」の一部改正について（法令解釈通達）』｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/kaisei/991224/01.htm"
+    },
+    {
+      "file": "archive/objects/4f/4f66bf54063c95c3ac3ace60f2d496bfdf9398e76d36edf151cb27656a794fc3.pdf",
+      "sha256": "4f66bf54063c95c3ac3ace60f2d496bfdf9398e76d36edf151cb27656a794fc3",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/151005/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/ce/cec3fd33ee67ca675eea1f89da8c2860afac06df58d4a49012a0aae4d1792b3a.pdf",
+      "sha256": "cec3fd33ee67ca675eea1f89da8c2860afac06df58d4a49012a0aae4d1792b3a",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/151005/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/a7/a796533005784b2829b2a448a5a2ea154b6a86c758b398be0d68e6e0bd38ee10.pdf",
+      "sha256": "a796533005784b2829b2a448a5a2ea154b6a86c758b398be0d68e6e0bd38ee10",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/151005/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/96/96cdb1c56ff8f5b1ba77f67e6e7151e1560330c0ed079e00175021c0cd608d76.pdf",
+      "sha256": "96cdb1c56ff8f5b1ba77f67e6e7151e1560330c0ed079e00175021c0cd608d76",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/151005/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d0b8e5140157755c278bfd8b87e90130087afe31abb6fa488ec25d0de935fbac.pdf",
+      "sha256": "d0b8e5140157755c278bfd8b87e90130087afe31abb6fa488ec25d0de935fbac",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/151005/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6ff72c1919de6a60a671a4f761007ec3153252b3de3e0d65aab36bb89ae2601d.html",
+      "sha256": "6ff72c1919de6a60a671a4f761007ec3153252b3de3e0d65aab36bb89ae2601d",
+      "status": "変更なし",
+      "title": "「『法人番号の公表同意書』等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei2012xx/01.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b6d1bd4fec29a5aa03bcc803da1bb4fc8f6a4451ef59855f9140d4f60d0c7c5.html",
+      "sha256": "0b6d1bd4fec29a5aa03bcc803da1bb4fc8f6a4451ef59855f9140d4f60d0c7c5",
+      "status": "変更なし",
+      "title": "「『法人番号の公表同意書』等の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei1912/01.htm"
+    },
+    {
+      "file": "archive/objects/1c/1cba207db5e777c031d2902e47013453801bd2c258c3d46c6ea622ce170d6495.html",
+      "sha256": "1cba207db5e777c031d2902e47013453801bd2c258c3d46c6ea622ce170d6495",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei180316/01.htm"
+    },
+    {
+      "file": "archive/objects/07/07c6cf7b8b34e897b0c2d9bb774c1bed3a5aa203985d5bb1d60cf526c5f9b669.pdf",
+      "sha256": "07c6cf7b8b34e897b0c2d9bb774c1bed3a5aa203985d5bb1d60cf526c5f9b669",
+      "status": "変更なし",
+      "title": "kokuzeityo-syoteibunsekihou.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/kokuzeityo-syoteibunsekihou.pdf"
+    },
+    {
+      "file": "archive/objects/7f/7f96f2499749780a32c4243eba18629678b11c2379725fa700fa59ccb90857f3.pdf",
+      "sha256": "7f96f2499749780a32c4243eba18629678b11c2379725fa700fa59ccb90857f3",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/d4/d44048ce7e7fb328793cb202ddb6e0f850b8fa1ae52a6ee4f7b0f510ca5d0a7c.pdf",
+      "sha256": "d44048ce7e7fb328793cb202ddb6e0f850b8fa1ae52a6ee4f7b0f510ca5d0a7c",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/23/23caa33b2596fdeb6955e3bdd3fb0a783e388dd566f229e886a74e524bc18e1f.pdf",
+      "sha256": "23caa33b2596fdeb6955e3bdd3fb0a783e388dd566f229e886a74e524bc18e1f",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/73/73d609505cfc914d514244a473239d18507336807728ef5f180618974ff6a210.pdf",
+      "sha256": "73d609505cfc914d514244a473239d18507336807728ef5f180618974ff6a210",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/96/9613bfc2d96ff6b2e18602c16086ae38fdb241ad5ccefa4d95507218b64cebf4.pdf",
+      "sha256": "9613bfc2d96ff6b2e18602c16086ae38fdb241ad5ccefa4d95507218b64cebf4",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/b7/b7b20a1b45e3c69bd1ae0aed42072dae3e81ae0baae0d7ba7d320eea3c0f5137.pdf",
+      "sha256": "b7b20a1b45e3c69bd1ae0aed42072dae3e81ae0baae0d7ba7d320eea3c0f5137",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/16/1601d5db110e07bbc15f35a8632455d5dc965e1f7e1fb818d0b690b9637688bc.pdf",
+      "sha256": "1601d5db110e07bbc15f35a8632455d5dc965e1f7e1fb818d0b690b9637688bc",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/a9/a9da739b1f6c33cf8cb14daddf6e1e050c2dc438d1784c6a3f580b9580cfa0ef.pdf",
+      "sha256": "a9da739b1f6c33cf8cb14daddf6e1e050c2dc438d1784c6a3f580b9580cfa0ef",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/3a/3a983068bf5b5848871bc8b413e5eb544f7a40e83fc57e05fa09f04de9e02f47.pdf",
+      "sha256": "3a983068bf5b5848871bc8b413e5eb544f7a40e83fc57e05fa09f04de9e02f47",
+      "status": "変更なし",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/57/57e7f11aab4262c7fcdcc5a9c0fb7467cff8c427b49c4c4023cb1cbee23f6076.pdf",
+      "sha256": "57e7f11aab4262c7fcdcc5a9c0fb7467cff8c427b49c4c4023cb1cbee23f6076",
+      "status": "変更なし",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/74/749c84fe82cc29cd3f5023f30d3236240abf059f05c3e6fa3304e1aa65feec02.pdf",
+      "sha256": "749c84fe82cc29cd3f5023f30d3236240abf059f05c3e6fa3304e1aa65feec02",
+      "status": "変更なし",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/10.pdf"
+    },
+    {
+      "file": "archive/objects/93/932e75307ec8a879cc50ceffd48ff71338e0f470a02f94888be286dda636978e.pdf",
+      "sha256": "932e75307ec8a879cc50ceffd48ff71338e0f470a02f94888be286dda636978e",
+      "status": "変更なし",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/11.pdf"
+    },
+    {
+      "file": "archive/objects/29/29e1d90906d3bf327b4b7130e3a3d13b3eb72cdfb622c3f3b4bf06931290e9f8.pdf",
+      "sha256": "29e1d90906d3bf327b4b7130e3a3d13b3eb72cdfb622c3f3b4bf06931290e9f8",
+      "status": "変更なし",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/12.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b3c623364d43a8d73282b5deff3a2ec2678a306f65e993d909e3a56c19639698.pdf",
+      "sha256": "b3c623364d43a8d73282b5deff3a2ec2678a306f65e993d909e3a56c19639698",
+      "status": "変更なし",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/13.pdf"
+    },
+    {
+      "file": "archive/objects/43/43b96784d0aba6660b4547d479b9216d748d7e23cb219d7bd8c1550cdecba950.pdf",
+      "sha256": "43b96784d0aba6660b4547d479b9216d748d7e23cb219d7bd8c1550cdecba950",
+      "status": "変更なし",
+      "title": "14.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/14.pdf"
+    },
+    {
+      "file": "archive/objects/ca/ca170b8bd9647bc3fe7ba360a818b08ceb0a36b2d2b697540965a950e6baa971.pdf",
+      "sha256": "ca170b8bd9647bc3fe7ba360a818b08ceb0a36b2d2b697540965a950e6baa971",
+      "status": "変更なし",
+      "title": "15.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/15.pdf"
+    },
+    {
+      "file": "archive/objects/24/2409119f3f67563750390bc3c16942e58c0981f307b6b0d4677960c626d3b8b1.pdf",
+      "sha256": "2409119f3f67563750390bc3c16942e58c0981f307b6b0d4677960c626d3b8b1",
+      "status": "変更なし",
+      "title": "16.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/16.pdf"
+    },
+    {
+      "file": "archive/objects/38/3832cc9c6c74b58590d720eae3ced9b25069819ae258dfc657b13c19dfb2d156.pdf",
+      "sha256": "3832cc9c6c74b58590d720eae3ced9b25069819ae258dfc657b13c19dfb2d156",
+      "status": "変更なし",
+      "title": "17.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/17.pdf"
+    },
+    {
+      "file": "archive/objects/48/4814b3c426daee2becdd3da9518f202aeb3e67083cfddf08362a8673101fc0fc.pdf",
+      "sha256": "4814b3c426daee2becdd3da9518f202aeb3e67083cfddf08362a8673101fc0fc",
+      "status": "変更なし",
+      "title": "18.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/18.pdf"
+    },
+    {
+      "file": "archive/objects/f6/f63a571fbd8c5624312a4c6f01d481feafdd03fc4e3d4894ebcd863721d80b4a.pdf",
+      "sha256": "f63a571fbd8c5624312a4c6f01d481feafdd03fc4e3d4894ebcd863721d80b4a",
+      "status": "変更なし",
+      "title": "19.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/19.pdf"
+    },
+    {
+      "file": "archive/objects/a8/a8af08c9fa922e5b8316d38ed3835f8ca7ff9a0b6b78066d2aa124cb4ac83c60.pdf",
+      "sha256": "a8af08c9fa922e5b8316d38ed3835f8ca7ff9a0b6b78066d2aa124cb4ac83c60",
+      "status": "変更なし",
+      "title": "20.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/20.pdf"
+    },
+    {
+      "file": "archive/objects/bd/bde454e85a4bf5b110da51526929b825a9bf475a45f1f49e7e3a091b7fa5fee7.pdf",
+      "sha256": "bde454e85a4bf5b110da51526929b825a9bf475a45f1f49e7e3a091b7fa5fee7",
+      "status": "変更なし",
+      "title": "21.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/21.pdf"
+    },
+    {
+      "file": "archive/objects/78/7858b7fc8a37dfc8afdb9d36d2664f4b86c6e3255517eb2d050fbcd4bf21d954.pdf",
+      "sha256": "7858b7fc8a37dfc8afdb9d36d2664f4b86c6e3255517eb2d050fbcd4bf21d954",
+      "status": "変更なし",
+      "title": "101.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/101.pdf"
+    },
+    {
+      "file": "archive/objects/ea/eadd8735ec72e4e8dd2e2d9ffe1e6c950575ebb263b5c4bb151fe33410b43815.pdf",
+      "sha256": "eadd8735ec72e4e8dd2e2d9ffe1e6c950575ebb263b5c4bb151fe33410b43815",
+      "status": "変更なし",
+      "title": "201.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/201.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f945b014b93e922a14b6cb79e45c597d9b18ddbfacbc1d60384a9db16c6f397d.pdf",
+      "sha256": "f945b014b93e922a14b6cb79e45c597d9b18ddbfacbc1d60384a9db16c6f397d",
+      "status": "変更なし",
+      "title": "202.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/202.pdf"
+    },
+    {
+      "file": "archive/objects/66/66eada3b5f978fb0ca3d17cc5afc6cc91bc8ec21f190a3d0ec56c171ec631d23.pdf",
+      "sha256": "66eada3b5f978fb0ca3d17cc5afc6cc91bc8ec21f190a3d0ec56c171ec631d23",
+      "status": "変更なし",
+      "title": "203.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/203.pdf"
+    },
+    {
+      "file": "archive/objects/11/112079f8a2c9fbc30a8d2aa0dda72f64e195b89049e43e85e5f7bbcee65caa8d.pdf",
+      "sha256": "112079f8a2c9fbc30a8d2aa0dda72f64e195b89049e43e85e5f7bbcee65caa8d",
+      "status": "変更なし",
+      "title": "204.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/204.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0bcfa0b5d510c595b09fcf03c9004bc6e93c0ad4237d0fb6d3e4378babaff78f.pdf",
+      "sha256": "0bcfa0b5d510c595b09fcf03c9004bc6e93c0ad4237d0fb6d3e4378babaff78f",
+      "status": "変更なし",
+      "title": "205.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/205.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0f8226db83c52ff26226a4b9b0d53f93cee45f2565ef7f4299dee4d11a6a1501.pdf",
+      "sha256": "0f8226db83c52ff26226a4b9b0d53f93cee45f2565ef7f4299dee4d11a6a1501",
+      "status": "変更なし",
+      "title": "206.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/206.pdf"
+    },
+    {
+      "file": "archive/objects/d3/d35f3a3c90b22e7e6342cb1db9e29fde36145077f656d003c762ab28d06064ee.pdf",
+      "sha256": "d35f3a3c90b22e7e6342cb1db9e29fde36145077f656d003c762ab28d06064ee",
+      "status": "変更なし",
+      "title": "207.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/207.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9edbd212870f9464c5ba79672a86b19262b72c6a67659b332d81d5fe64e1ede3.pdf",
+      "sha256": "9edbd212870f9464c5ba79672a86b19262b72c6a67659b332d81d5fe64e1ede3",
+      "status": "変更なし",
+      "title": "211.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/211.pdf"
+    },
+    {
+      "file": "archive/objects/34/3498ca4b12ec5f900ee4df00a000f83e03c0a05f767503a163d67e10f189b67d.pdf",
+      "sha256": "3498ca4b12ec5f900ee4df00a000f83e03c0a05f767503a163d67e10f189b67d",
+      "status": "変更なし",
+      "title": "221.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/221.pdf"
+    },
+    {
+      "file": "archive/objects/ea/ea9ca6e702bc02c465627a37ae2cf5a86fe1bab64c3081a38b7640ee4ae4d5ac.pdf",
+      "sha256": "ea9ca6e702bc02c465627a37ae2cf5a86fe1bab64c3081a38b7640ee4ae4d5ac",
+      "status": "変更なし",
+      "title": "231.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/231.pdf"
+    },
+    {
+      "file": "archive/objects/f5/f5d49fe8ef9908718e4f596e98a62150be6a081e686c6b22d9e71beae86f9e20.pdf",
+      "sha256": "f5d49fe8ef9908718e4f596e98a62150be6a081e686c6b22d9e71beae86f9e20",
+      "status": "変更なし",
+      "title": "fl01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl01.pdf"
+    },
+    {
+      "file": "archive/objects/55/558dac571db1c22cda40d439699902d7c0a19babb7573134d9e38a70774901e8.pdf",
+      "sha256": "558dac571db1c22cda40d439699902d7c0a19babb7573134d9e38a70774901e8",
+      "status": "変更なし",
+      "title": "fl02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl02.pdf"
+    },
+    {
+      "file": "archive/objects/00/00bc6bd52b5edb43f6cfec3f8d0169fecae7a2ca4d0e46dbd8e24eda771b0f2e.pdf",
+      "sha256": "00bc6bd52b5edb43f6cfec3f8d0169fecae7a2ca4d0e46dbd8e24eda771b0f2e",
+      "status": "変更なし",
+      "title": "fl03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl03.pdf"
+    },
+    {
+      "file": "archive/objects/84/84b29a50a09063be98a0bc7b38c364f36df8d65f6e43154bf43492167541f081.pdf",
+      "sha256": "84b29a50a09063be98a0bc7b38c364f36df8d65f6e43154bf43492167541f081",
+      "status": "変更なし",
+      "title": "fl04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl04.pdf"
+    },
+    {
+      "file": "archive/objects/83/835a38dff7354608002a3c00b7a7da5b4fcdbce6b14afffe105f692251627ddb.pdf",
+      "sha256": "835a38dff7354608002a3c00b7a7da5b4fcdbce6b14afffe105f692251627ddb",
+      "status": "変更なし",
+      "title": "fl05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/070622/pdf/fl05.pdf"
+    },
+    {
+      "file": "archive/objects/04/0440d496dc1b9448a4833209ef4065e0ae2a267cc96db7ff05ba303e6230a539.html",
+      "sha256": "0440d496dc1b9448a4833209ef4065e0ae2a267cc96db7ff05ba303e6230a539",
+      "status": "変更なし",
+      "title": "国税庁所定分析法の一部を改正する訓令（令和６年９月３日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei240828/01.htm"
+    },
+    {
+      "file": "archive/objects/24/24db8ac40d065ba78265b228536030dc7c99e95706187fd12dae59625aa122bd.html",
+      "sha256": "24db8ac40d065ba78265b228536030dc7c99e95706187fd12dae59625aa122bd",
+      "status": "変更なし",
+      "title": "国税庁所定分析法の一部を改正する訓令（令和4年6月24日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei220624/02.htm"
+    },
+    {
+      "file": "archive/objects/9b/9bd173353e15e55d340b77368b80df7f14e0d3811833c9d713179861a3ed4dfb.html",
+      "sha256": "9bd173353e15e55d340b77368b80df7f14e0d3811833c9d713179861a3ed4dfb",
+      "status": "変更なし",
+      "title": "国税庁所定分析法の一部を改正する訓令（令和2年6月24日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei200624/01.htm"
+    },
+    {
+      "file": "archive/objects/df/df74e44a5b60dea1adbc78aa8a52d10bf7bdac14b2003ad93ad921e513302dde.html",
+      "sha256": "df74e44a5b60dea1adbc78aa8a52d10bf7bdac14b2003ad93ad921e513302dde",
+      "status": "変更なし",
+      "title": "国税庁所定分析法の一部を改正する訓令（平成29年3月9日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei170309/01.htm"
+    },
+    {
+      "file": "archive/objects/a2/a2e2cf3a6ae735bcc6f4c68931b13a9a7ff7f457c7769edbcab43b47263e31cf.html",
+      "sha256": "a2e2cf3a6ae735bcc6f4c68931b13a9a7ff7f457c7769edbcab43b47263e31cf",
+      "status": "変更なし",
+      "title": "国税庁所定分析法の一部を改正する訓令（平成24年2月2日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei120202/01.htm"
+    },
+    {
+      "file": "archive/objects/d6/d6c8b461852e64cd7459c821a8efb553b35babb2eb4a83355382694e13a066cb.html",
+      "sha256": "d6c8b461852e64cd7459c821a8efb553b35babb2eb4a83355382694e13a066cb",
+      "status": "変更なし",
+      "title": "国税庁所定分析法の全部を改正する訓令（平成19年6月22日）｜国税庁所定分析法改正訓令｜その他　個別通達目次｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei070622/01.htm"
+    },
+    {
+      "file": "archive/objects/5b/5b8220d07060d649c801f97508b30264cbc6790d4e2b971aa932f1153b5e02eb.html",
+      "sha256": "5b8220d07060d649c801f97508b30264cbc6790d4e2b971aa932f1153b5e02eb",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei260911/01.htm"
+    },
+    {
+      "file": "archive/objects/a2/a26c8d2f8d052e639a363442ebb87b3e33b2f453b2ebd4427f2d31694e81e05c.html",
+      "sha256": "a26c8d2f8d052e639a363442ebb87b3e33b2f453b2ebd4427f2d31694e81e05c",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei220624/01.htm"
+    },
+    {
+      "file": "archive/objects/a1/a18d8c075917fdfb6a64c988d85523998f3837b59978e341229b8b61c0f42b92.html",
+      "sha256": "a18d8c075917fdfb6a64c988d85523998f3837b59978e341229b8b61c0f42b92",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei2104xx/01.htm"
+    },
+    {
+      "file": "archive/objects/3d/3df45a18bc7c8148ac7093a895a20f180e648209df41b32d7eb18976bbcbbb2b.html",
+      "sha256": "3df45a18bc7c8148ac7093a895a20f180e648209df41b32d7eb18976bbcbbb2b",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei1912xx/01.htm"
+    },
+    {
+      "file": "archive/objects/49/49033b308a22639625117136373b90c243a4806d608f3ba795444a9f57198b00.html",
+      "sha256": "49033b308a22639625117136373b90c243a4806d608f3ba795444a9f57198b00",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei171219/01.htm"
+    },
+    {
+      "file": "archive/objects/d9/d9b7a78f0ccbc822368f191d0cbe886352a08fbf542068f03ef2610f1ad9b199.html",
+      "sha256": "d9b7a78f0ccbc822368f191d0cbe886352a08fbf542068f03ef2610f1ad9b199",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei151125/01.htm"
+    },
+    {
+      "file": "archive/objects/5c/5cf909adbff544b306c6f86c499ee1a11a3a1273ee4cd07c09021293658a5891.html",
+      "sha256": "5cf909adbff544b306c6f86c499ee1a11a3a1273ee4cd07c09021293658a5891",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei071221/01.htm"
+    },
+    {
+      "file": "archive/objects/56/5629baded1194c2a48237bbae3636ed298a17a33f0a8ea732cc7564f082b0665.html",
+      "sha256": "5629baded1194c2a48237bbae3636ed298a17a33f0a8ea732cc7564f082b0665",
+      "status": "変更なし",
+      "title": "「国税電子申告・納税システムに関する届出書等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/kaisei051226/01.htm"
+    },
+    {
+      "file": "archive/objects/23/23ac911765477c156c4e5e046d80bb190eed3fcf2f61483a8cc24938f63c92c9.pdf",
+      "sha256": "23ac911765477c156c4e5e046d80bb190eed3fcf2f61483a8cc24938f63c92c9",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/030626/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/88/88f9c93df28b0fe033e28378bf215032b42f81cb4c3275e7b80b5d3116fe3eeb.pdf",
+      "sha256": "88f9c93df28b0fe033e28378bf215032b42f81cb4c3275e7b80b5d3116fe3eeb",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/030626/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/c2/c2ce7079b50ecd608c99eb401ccd0a8c86d2d56dfad2752d42358e19b4835f2f.pdf",
+      "sha256": "c2ce7079b50ecd608c99eb401ccd0a8c86d2d56dfad2752d42358e19b4835f2f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/01.pdf"
+    },
+    {
+      "file": "archive/objects/16/16e6dd293524a45d7483dab8fdd8c58fff51cc56f4096ad4f503a05b003697f8.pdf",
+      "sha256": "16e6dd293524a45d7483dab8fdd8c58fff51cc56f4096ad4f503a05b003697f8",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/02.pdf"
+    },
+    {
+      "file": "archive/objects/90/9047be16ac0bc0adccfe114c987f54f5ab370d64f22bfb7bf338f8264fdcac3f.pdf",
+      "sha256": "9047be16ac0bc0adccfe114c987f54f5ab370d64f22bfb7bf338f8264fdcac3f",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/03.pdf"
+    },
+    {
+      "file": "archive/objects/17/1747eb3e78c8a7c43f9013b9eedf778bef968364cf7f09ca8c17f5aa85c32a0c.pdf",
+      "sha256": "1747eb3e78c8a7c43f9013b9eedf778bef968364cf7f09ca8c17f5aa85c32a0c",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/04.pdf"
+    },
+    {
+      "file": "archive/objects/ee/eea34042495ba8f74ed152ac3dddbd25cd4a9f43e9f0423b7b1c602c7ec8fc4a.pdf",
+      "sha256": "eea34042495ba8f74ed152ac3dddbd25cd4a9f43e9f0423b7b1c602c7ec8fc4a",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/05.pdf"
+    },
+    {
+      "file": "archive/objects/53/53dd7188154b973515355b5c657769ea12f186e67f449a1d206aae6be914057c.pdf",
+      "sha256": "53dd7188154b973515355b5c657769ea12f186e67f449a1d206aae6be914057c",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/06.pdf"
+    },
+    {
+      "file": "archive/objects/e4/e479a501d033e3925b9beed774502f2bba0806e69df29d624e110574ae4c631e.pdf",
+      "sha256": "e479a501d033e3925b9beed774502f2bba0806e69df29d624e110574ae4c631e",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/07.pdf"
+    },
+    {
+      "file": "archive/objects/22/22cfd50edb7141eafcf3ad944e0ba826e1a7a35023c9a0ec3146a6460bb4e372.pdf",
+      "sha256": "22cfd50edb7141eafcf3ad944e0ba826e1a7a35023c9a0ec3146a6460bb4e372",
+      "status": "変更なし",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/08.pdf"
+    },
+    {
+      "file": "archive/objects/0a/0a55291e3e822fda98864178424a1fd2ff6eaf6bdbeb9941fe0c437461461457.pdf",
+      "sha256": "0a55291e3e822fda98864178424a1fd2ff6eaf6bdbeb9941fe0c437461461457",
+      "status": "変更なし",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/09.pdf"
+    },
+    {
+      "file": "archive/objects/78/78c5a270c1e2bef00e6b9a263d0454626998b6f0a5cf53004bc7167cc902bb0f.pdf",
+      "sha256": "78c5a270c1e2bef00e6b9a263d0454626998b6f0a5cf53004bc7167cc902bb0f",
+      "status": "変更なし",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/10.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6b1f358897127b2d8266d3d9cb76f912f1f9b48eef1f0115ca6aaac88183cb83.pdf",
+      "sha256": "6b1f358897127b2d8266d3d9cb76f912f1f9b48eef1f0115ca6aaac88183cb83",
+      "status": "変更なし",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/11.pdf"
+    },
+    {
+      "file": "archive/objects/30/30f176c5a12f2187e4386d0efbd254c4e1c321dc08aa5e7732863fff68be6335.pdf",
+      "sha256": "30f176c5a12f2187e4386d0efbd254c4e1c321dc08aa5e7732863fff68be6335",
+      "status": "変更なし",
+      "title": "12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/12.pdf"
+    },
+    {
+      "file": "archive/objects/15/15b17e24a0991463462c4863f2eeeebc8c5d7a4776fe3987f5b800585062f42b.pdf",
+      "sha256": "15b17e24a0991463462c4863f2eeeebc8c5d7a4776fe3987f5b800585062f42b",
+      "status": "変更なし",
+      "title": "13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404-2/13.pdf"
+    },
+    {
+      "file": "archive/objects/62/62939d02789730da9fcdcd9b8ae8c7744f638e44b0cb34a501dd04e4433cd788.pdf",
+      "sha256": "62939d02789730da9fcdcd9b8ae8c7744f638e44b0cb34a501dd04e4433cd788",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d7/d7cbb14ac77d11223c12e68ad9941d006f43b1c18e900fb2a0f16ef5599f5f1a.pdf",
+      "sha256": "d7cbb14ac77d11223c12e68ad9941d006f43b1c18e900fb2a0f16ef5599f5f1a",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9ec9bd2ff7d299b6871e1d8cb07bfa782137aef0df09d682833f26691faadac6.pdf",
+      "sha256": "9ec9bd2ff7d299b6871e1d8cb07bfa782137aef0df09d682833f26691faadac6",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/960404/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7ce5d37e5004cf4727739f3fff1fac3bccd4e9187798644abf3d1ea59b82d249.pdf",
+      "sha256": "7ce5d37e5004cf4727739f3fff1fac3bccd4e9187798644abf3d1ea59b82d249",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/950511-2/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7ac0e114a55b03ce1b0d44484ad973fdcaa2d760ed72c2aa7de8b8d4b06b1289.pdf",
+      "sha256": "7ac0e114a55b03ce1b0d44484ad973fdcaa2d760ed72c2aa7de8b8d4b06b1289",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/950511-2/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/5b/5ba211ecfb114db0776f56b9978d01ff2baae66f196ed80ad071bea8d59f04ca.pdf",
+      "sha256": "5ba211ecfb114db0776f56b9978d01ff2baae66f196ed80ad071bea8d59f04ca",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/950511-2/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/ec/eceaa3cb75f3d9b2c29c931111cdfac510f534384104dddb9829ab727e9f3b0e.html",
+      "sha256": "eceaa3cb75f3d9b2c29c931111cdfac510f534384104dddb9829ab727e9f3b0e",
+      "status": "変更なし",
+      "title": "「耐用年数の適用等に関する取扱通達」の制定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/zenbun/01.htm"
+    },
+    {
+      "file": "archive/objects/05/05561084515be59edece526f05705bcef73a87fdd71d93c6e9babb4597fe4ba2.html",
+      "sha256": "05561084515be59edece526f05705bcef73a87fdd71d93c6e9babb4597fe4ba2",
+      "status": "変更なし",
+      "title": "第1節　通　則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_01.htm"
+    },
+    {
+      "file": "archive/objects/20/20b66e0cd73025894bb4c1bba8e945030b68ad00121de8597f0b06d89bf5b045.html",
+      "sha256": "20b66e0cd73025894bb4c1bba8e945030b68ad00121de8597f0b06d89bf5b045",
+      "status": "変更なし",
+      "title": "第2節　建物関係共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_02.htm"
+    },
+    {
+      "file": "archive/objects/9f/9ff87ade39004e2092a995d0e1a8873df6aba99db9cbfb620fd462b3acda70f4.html",
+      "sha256": "9ff87ade39004e2092a995d0e1a8873df6aba99db9cbfb620fd462b3acda70f4",
+      "status": "変更なし",
+      "title": "第3節　構築物関係共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_03.htm"
+    },
+    {
+      "file": "archive/objects/28/2866d2191a2b566c1cb69ef6fd1c69f746ff38b00dc597b4c9a004300d8959f0.html",
+      "sha256": "2866d2191a2b566c1cb69ef6fd1c69f746ff38b00dc597b4c9a004300d8959f0",
+      "status": "変更なし",
+      "title": "第4節　機械及び装置関係共通事項｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_04.htm"
+    },
+    {
+      "file": "archive/objects/70/706f91e02fc7e5359e5b13b8cbbe6498095c703ffb17dde1bf712e254ce1fa3c.html",
+      "sha256": "706f91e02fc7e5359e5b13b8cbbe6498095c703ffb17dde1bf712e254ce1fa3c",
+      "status": "変更なし",
+      "title": "第5節　中古資産の耐用年数｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_05.htm"
+    },
+    {
+      "file": "archive/objects/86/86a4038948b4b0dc57fb06a9147b47c6cb429a7e2dbc48a0607df3858a04b51d.html",
+      "sha256": "86a4038948b4b0dc57fb06a9147b47c6cb429a7e2dbc48a0607df3858a04b51d",
+      "status": "変更なし",
+      "title": "第6節　耐用年数の短縮｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_06.htm"
+    },
+    {
+      "file": "archive/objects/84/84954f55776d1bade1144583838598adee12898d0387a6867fc01a3d4265fda9.html",
+      "sha256": "84954f55776d1bade1144583838598adee12898d0387a6867fc01a3d4265fda9",
+      "status": "変更なし",
+      "title": "第7節　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/01/01_07.htm"
+    },
+    {
+      "file": "archive/objects/d1/d1a7a07a0a32a41d96f46a3c95e81e6c0d91c96b03ce16568264b11c47076714.html",
+      "sha256": "d1a7a07a0a32a41d96f46a3c95e81e6c0d91c96b03ce16568264b11c47076714",
+      "status": "変更なし",
+      "title": "第1節　建物｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_01.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0238ce8683f0dff8ffb645df476ffce77ecc04538521952cb2c0c8eb616351c.html",
+      "sha256": "c0238ce8683f0dff8ffb645df476ffce77ecc04538521952cb2c0c8eb616351c",
+      "status": "変更なし",
+      "title": "第2節　建物附属設備｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_02.htm"
+    },
+    {
+      "file": "archive/objects/4f/4fefe4e752e845933ddb0b9fe08d26b88969b62f8556c2c4f09c53028d93dcfe.html",
+      "sha256": "4fefe4e752e845933ddb0b9fe08d26b88969b62f8556c2c4f09c53028d93dcfe",
+      "status": "変更なし",
+      "title": "第3節 構築物｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_03.htm"
+    },
+    {
+      "file": "archive/objects/e4/e46007dd8b6ce2830fdb5a097c81950616b31c7c5dd83e031c29956a80f18015.html",
+      "sha256": "e46007dd8b6ce2830fdb5a097c81950616b31c7c5dd83e031c29956a80f18015",
+      "status": "変更なし",
+      "title": "第4節　船舶｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_04.htm"
+    },
+    {
+      "file": "archive/objects/3a/3abfb38a8da96dbb474b66fa26c31e224d104e9f49c019dce6c235198c10b09a.html",
+      "sha256": "3abfb38a8da96dbb474b66fa26c31e224d104e9f49c019dce6c235198c10b09a",
+      "status": "変更なし",
+      "title": "第5節　車両及び運搬具｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_05.htm"
+    },
+    {
+      "file": "archive/objects/00/009e1420e86a9d8290c4cbe712a6c197cab6a665739311e67b3c6e81ba6d723c.html",
+      "sha256": "009e1420e86a9d8290c4cbe712a6c197cab6a665739311e67b3c6e81ba6d723c",
+      "status": "変更なし",
+      "title": "第6節　工具｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_06.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2f814ec3691ac7945fd17aea78bea0989e166db69cf580363970aa4576ec7fe.html",
+      "sha256": "e2f814ec3691ac7945fd17aea78bea0989e166db69cf580363970aa4576ec7fe",
+      "status": "変更なし",
+      "title": "第7節　器具及び備品｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_07.htm"
+    },
+    {
+      "file": "archive/objects/7a/7a1ee9bf9095e0b7c5eeb99a14486fa00407933db6b1d60cb133f49ffcee4c97.html",
+      "sha256": "7a1ee9bf9095e0b7c5eeb99a14486fa00407933db6b1d60cb133f49ffcee4c97",
+      "status": "変更なし",
+      "title": "第8節　機械及び装置｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_08.htm"
+    },
+    {
+      "file": "archive/objects/23/239283245ae718a0f94acd6e77e1b57ffec77abef8953633eb604dcc29a257ad.html",
+      "sha256": "239283245ae718a0f94acd6e77e1b57ffec77abef8953633eb604dcc29a257ad",
+      "status": "変更なし",
+      "title": "第9節　公害防止用減価償却資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_09.htm"
+    },
+    {
+      "file": "archive/objects/79/7995be574653a21bb041d3d40de8c8a7ac5610a257a22076d3cec117a6ded047.html",
+      "sha256": "7995be574653a21bb041d3d40de8c8a7ac5610a257a22076d3cec117a6ded047",
+      "status": "変更なし",
+      "title": "第10節　開発研究用減価償却資産｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/02/02_10.htm"
+    },
+    {
+      "file": "archive/objects/da/daa21a0fb4cdf9dd7e27d446dbdb27b1eec250f4fa9856b5fbdbe7e1d7a4d881.html",
+      "sha256": "daa21a0fb4cdf9dd7e27d446dbdb27b1eec250f4fa9856b5fbdbe7e1d7a4d881",
+      "status": "変更なし",
+      "title": "第3章　増加償却｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/03/03_01.htm"
+    },
+    {
+      "file": "archive/objects/06/06093b06630b8cd2c92b574e7c630190e85511f13d299fd993f85fd43273a44f.html",
+      "sha256": "06093b06630b8cd2c92b574e7c630190e85511f13d299fd993f85fd43273a44f",
+      "status": "変更なし",
+      "title": "第1節　対象資産の範囲、残存価額等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/04/04_01.htm"
+    },
+    {
+      "file": "archive/objects/81/819571dba58c251644f65493df66029e09b185214439a5b96ad393e79bbac805.html",
+      "sha256": "819571dba58c251644f65493df66029e09b185214439a5b96ad393e79bbac805",
+      "status": "変更なし",
+      "title": "第2節　特別な償却率の算定式｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/04/04_02.htm"
+    },
+    {
+      "file": "archive/objects/35/352da85a61484cf9fa2765729aa3987246ee0a591f865d3bef73a81305a67be4.html",
+      "sha256": "352da85a61484cf9fa2765729aa3987246ee0a591f865d3bef73a81305a67be4",
+      "status": "変更なし",
+      "title": "第3節　特別な償却率の認定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/04/04_03.htm"
+    },
+    {
+      "file": "archive/objects/8f/8f669c834a0e37440d762e7a6b8a400941ed6d83b2e6309752ff84447cf588c7.html",
+      "sha256": "8f669c834a0e37440d762e7a6b8a400941ed6d83b2e6309752ff84447cf588c7",
+      "status": "変更なし",
+      "title": "第5章　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/05/05_01.htm"
+    },
+    {
+      "file": "archive/objects/64/64a0104a3563f75555a12bffc48861d39acd550c817693adbdeb0de0370bfb56.html",
+      "sha256": "64a0104a3563f75555a12bffc48861d39acd550c817693adbdeb0de0370bfb56",
+      "status": "変更なし",
+      "title": "附則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fusoku/01.htm"
+    },
+    {
+      "file": "archive/objects/6e/6e33d4f7e558e4444aa65523d571812a62f89d708cd2ba540de634f95e6ec1bd.html",
+      "sha256": "6e33d4f7e558e4444aa65523d571812a62f89d708cd2ba540de634f95e6ec1bd",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/01.htm"
+    },
+    {
+      "file": "archive/objects/25/25f8e0950053dad5629ee987b420d917fdacf5b20872a4fcdd99f4da6ed099b9.html",
+      "sha256": "25f8e0950053dad5629ee987b420d917fdacf5b20872a4fcdd99f4da6ed099b9",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/02.htm"
+    },
+    {
+      "file": "archive/objects/a0/a05c513270da0776cb72bd1ab993e8c8064380b69f76617ddfc07f6aad31d6b4.html",
+      "sha256": "a05c513270da0776cb72bd1ab993e8c8064380b69f76617ddfc07f6aad31d6b4",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/03.htm"
+    },
+    {
+      "file": "archive/objects/72/72a0cf20678a7cc78b9f17823d7c7aeb2a664942595e075ab68647de22b07e25.html",
+      "sha256": "72a0cf20678a7cc78b9f17823d7c7aeb2a664942595e075ab68647de22b07e25",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/04.htm"
+    },
+    {
+      "file": "archive/objects/78/7852288a871ce909d0b80898710a973172aff6f9bb74fe2bd574a2750a075efd.html",
+      "sha256": "7852288a871ce909d0b80898710a973172aff6f9bb74fe2bd574a2750a075efd",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/05_01.htm"
+    },
+    {
+      "file": "archive/objects/ba/ba9ff5b80f02d6e96bd82a90c7f402c657e5e64d9343feaa1fbdc5adadfd2459.html",
+      "sha256": "ba9ff5b80f02d6e96bd82a90c7f402c657e5e64d9343feaa1fbdc5adadfd2459",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/06.htm"
+    },
+    {
+      "file": "archive/objects/d7/d7183f28592f5aca19239e54c2b7f53bd408a83ee1135ffd0ee43eb0921cde28.html",
+      "sha256": "d7183f28592f5aca19239e54c2b7f53bd408a83ee1135ffd0ee43eb0921cde28",
+      "status": "変更なし",
+      "title": "旧定率法未償却残額表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/07_01.htm"
+    },
+    {
+      "file": "archive/objects/9c/9cfe649f078014d264f668b09671a153411c4e0bd4c10bb1a9a25c6ab7ac0837.html",
+      "sha256": "9cfe649f078014d264f668b09671a153411c4e0bd4c10bb1a9a25c6ab7ac0837",
+      "status": "変更なし",
+      "title": "定率法未償却残額表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/07_02.htm"
+    },
+    {
+      "file": "archive/objects/0a/0aab80613dd57c083c792b34e51e261c072686accc03f567753efada1f331092.html",
+      "sha256": "0aab80613dd57c083c792b34e51e261c072686accc03f567753efada1f331092",
+      "status": "変更なし",
+      "title": "定率法未償却残額表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/07_03.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c8c7866f673c3d25c1990290539301e3e98cc484cc6df5893593ee33a652320.html",
+      "sha256": "9c8c7866f673c3d25c1990290539301e3e98cc484cc6df5893593ee33a652320",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/08_01.htm"
+    },
+    {
+      "file": "archive/objects/20/209de105d342386537f3c684010d604babbb45373c52b5986278254388e2bc85.html",
+      "sha256": "209de105d342386537f3c684010d604babbb45373c52b5986278254388e2bc85",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/09.htm"
+    },
+    {
+      "file": "archive/objects/9c/9c53f91dc8fbd1dfa3c5d8e7e2e92d6fca984ee8f34d37ed968561482902fe09.html",
+      "sha256": "9c53f91dc8fbd1dfa3c5d8e7e2e92d6fca984ee8f34d37ed968561482902fe09",
+      "status": "変更なし",
+      "title": "耐用年数の適用等に関する取扱通達の付表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sonota/700525/fuhyou/10.htm"
+    },
+    {
+      "file": "archive/objects/b7/b7ef2127fc39e9836262ff370af03e1495b0359c27b8506baa194eb813416d56.html",
+      "sha256": "b7ef2127fc39e9836262ff370af03e1495b0359c27b8506baa194eb813416d56",
+      "status": "変更なし",
+      "title": "租税特別措置法（相続税法の特例関係）の取扱いについて（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/02.htm"
+    },
+    {
+      "file": "archive/objects/14/1408608454b9fe8370150524ab39079978bc74503565527e76fcdb325c082ad9.html",
+      "sha256": "1408608454b9fe8370150524ab39079978bc74503565527e76fcdb325c082ad9",
+      "status": "変更なし",
+      "title": "〔措置法第69条の4《小規模宅地等についての相続税の課税価格の計算の特例》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/69_4/01.htm"
+    },
+    {
+      "file": "archive/objects/93/93ac044784123c75df7046ee185b56216a0926d1a08f5f338d4695ffcd001f1e.html",
+      "sha256": "93ac044784123c75df7046ee185b56216a0926d1a08f5f338d4695ffcd001f1e",
+      "status": "変更なし",
+      "title": "〔措置法第69条の5((特定計画山林についての相続税の課税価格の計算の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/69_5/01.htm"
+    },
+    {
+      "file": "archive/objects/81/81af787fc6abf0d7af0db67c5f0f8959fa34a6c4b203b9a506e0303c52ed951b.html",
+      "sha256": "81af787fc6abf0d7af0db67c5f0f8959fa34a6c4b203b9a506e0303c52ed951b",
+      "status": "変更なし",
+      "title": "〔措置法第69条の6((特定土地等及び特定株式等に係る相続税の課税価格の計算の特例))及び第69条の7((特定土地等及び特定株式等に係る贈与税の課税価格の計算の特例))共通関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/69_6/01.htm"
+    },
+    {
+      "file": "archive/objects/dc/dccbb256f3e1da42908d8cb9442adc286e0942fc282e4daf97a9928ed018cca1.html",
+      "sha256": "dccbb256f3e1da42908d8cb9442adc286e0942fc282e4daf97a9928ed018cca1",
+      "status": "変更なし",
+      "title": "〔措置法第70条第1項《国等に対して相続財産を贈与した場合の相続税の非課税等》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_1/01.htm"
+    },
+    {
+      "file": "archive/objects/e7/e7ed20b3153875bfc29a3e1db69d65bbf11288140469bbb28a0fd5b7d188a811.html",
+      "sha256": "e7ed20b3153875bfc29a3e1db69d65bbf11288140469bbb28a0fd5b7d188a811",
+      "status": "変更なし",
+      "title": "〔措置法第70条第3項《公益信託の信託財産として相続財産を支出した場合の相続税の非課税》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_3/01.htm"
+    },
+    {
+      "file": "archive/objects/46/46eae0c45c39cd5788d64a6d1e58f5f715d5c54cf4f7399dc3fda8be7d5ad6a1.html",
+      "sha256": "46eae0c45c39cd5788d64a6d1e58f5f715d5c54cf4f7399dc3fda8be7d5ad6a1",
+      "status": "変更なし",
+      "title": "〔措置法第70条の2((直系尊属から住宅取得等資金の贈与を受けた場合の贈与税の非課税))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_3/04.htm"
+    },
+    {
+      "file": "archive/objects/60/60fe275ad7314d04e4522769e7264ab8c11583a70bd68dc366e9a5fd1d3dc6b0.html",
+      "sha256": "60fe275ad7314d04e4522769e7264ab8c11583a70bd68dc366e9a5fd1d3dc6b0",
+      "status": "変更なし",
+      "title": "〔措置法第70条の2の2((直系尊属から教育資金の一括贈与を受けた場合の贈与税の非課税))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_2/02.htm"
+    },
+    {
+      "file": "archive/objects/19/198005a7e9522714a9ebec79787f502814fad55c5d679c2ac90cc1a173b7b1b1.html",
+      "sha256": "198005a7e9522714a9ebec79787f502814fad55c5d679c2ac90cc1a173b7b1b1",
+      "status": "変更なし",
+      "title": "〔措置法第70条の3《特定の贈与者から住宅取得等資金の贈与を受けた場合の相続時精算課税の特例》関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_3/02.htm"
+    },
+    {
+      "file": "archive/objects/20/20e60b0a814f08f464603cf70994def36afab3ab17626b6044fc02a1b4f9be58.html",
+      "sha256": "20e60b0a814f08f464603cf70994def36afab3ab17626b6044fc02a1b4f9be58",
+      "status": "変更なし",
+      "title": "〔措置法第70条の３の３((相続時精算課税に係る土地又は建物の価額の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_3/05.htm"
+    },
+    {
+      "file": "archive/objects/a7/a763cf80c6d1b6cb55a0f43d9b5d31f629d747190cd95da1166fbf7fbbac260a.html",
+      "sha256": "a763cf80c6d1b6cb55a0f43d9b5d31f629d747190cd95da1166fbf7fbbac260a",
+      "status": "変更なし",
+      "title": "〔旧措置法第70条の3の3((特定の贈与者から特定同族株式等の贈与を受けた場合の相続時精算課税の特例))・旧措置法第70条の3の4((特定同族株式等の贈与を受けた場合の相続時精算課税に係る贈与税の特別控除の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_3/03.htm"
+    },
+    {
+      "file": "archive/objects/05/0586199d0d752d2e24ce0b6844f5a27051d707efeef853b94b27371543504722.html",
+      "sha256": "0586199d0d752d2e24ce0b6844f5a27051d707efeef853b94b27371543504722",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_01.htm"
+    },
+    {
+      "file": "archive/objects/57/57119e58ea5c57524f81cd3e93ca81f6867d80456b6849396ce535626a3a72c2.html",
+      "sha256": "57119e58ea5c57524f81cd3e93ca81f6867d80456b6849396ce535626a3a72c2",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_02.htm"
+    },
+    {
+      "file": "archive/objects/3c/3cf1ab9969afd349b2ff2e256fbaff1c79fc0a2097d7f5277704e3d0c8f9b4d1.html",
+      "sha256": "3cf1ab9969afd349b2ff2e256fbaff1c79fc0a2097d7f5277704e3d0c8f9b4d1",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_03.htm"
+    },
+    {
+      "file": "archive/objects/6c/6c047dda22b705a5a1b7ece5e57f726ba2bd6c68218584b91c24eb1e1102d9b8.html",
+      "sha256": "6c047dda22b705a5a1b7ece5e57f726ba2bd6c68218584b91c24eb1e1102d9b8",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_04.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab1f2f99c2207b1332fbc3b51dd38fe7c0c78c581c5a52b876fd5dc4bffa5e7b.html",
+      "sha256": "ab1f2f99c2207b1332fbc3b51dd38fe7c0c78c581c5a52b876fd5dc4bffa5e7b",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_05.htm"
+    },
+    {
+      "file": "archive/objects/f1/f1b9dd1481f02002d3e10f1bee44cc33b063da965ffcbffb385d84374ca8891f.html",
+      "sha256": "f1b9dd1481f02002d3e10f1bee44cc33b063da965ffcbffb385d84374ca8891f",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_06.htm"
+    },
+    {
+      "file": "archive/objects/44/444ce2bed3e479b35183aa75bcd17c71b0935e179bf0451bf2bea1195e9aa537.html",
+      "sha256": "444ce2bed3e479b35183aa75bcd17c71b0935e179bf0451bf2bea1195e9aa537",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_07.htm"
+    },
+    {
+      "file": "archive/objects/b7/b7ee90944ec9e2901285d732eb1d30ee80d69a73c5d61c92db40a13a69845418.html",
+      "sha256": "b7ee90944ec9e2901285d732eb1d30ee80d69a73c5d61c92db40a13a69845418",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_08.htm"
+    },
+    {
+      "file": "archive/objects/5c/5ca4a6e059d8e5da67b328e746f4e1c2a4b7486793e4b700565f423ad942fd45.html",
+      "sha256": "5ca4a6e059d8e5da67b328e746f4e1c2a4b7486793e4b700565f423ad942fd45",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_09.htm"
+    },
+    {
+      "file": "archive/objects/e3/e37c1919af90582a17210ebc4c95ae29c0fd6eab1eb2cbb15baa0cb0ef34a589.html",
+      "sha256": "e37c1919af90582a17210ebc4c95ae29c0fd6eab1eb2cbb15baa0cb0ef34a589",
+      "status": "変更なし",
+      "title": "［措置法第70条の4((農地等を贈与した場合の贈与税の納税猶予及び免除))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/01_10.htm"
+    },
+    {
+      "file": "archive/objects/39/391c16faf13df687cbb87ad590d91617d0ed6029b5a5bdd74471a93d2bf54980.html",
+      "sha256": "391c16faf13df687cbb87ad590d91617d0ed6029b5a5bdd74471a93d2bf54980",
+      "status": "変更なし",
+      "title": "［措置法第70条の4の2((贈与税の納税猶予を適用している場合の特定貸付けの特例))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_4/02_01.htm"
+    },
+    {
+      "file": "archive/objects/69/69ddcdce886691f0954a3fd8f5ee6c2d7e591a0dea811c8f3df3ecb2a16765b7.html",
+      "sha256": "69ddcdce886691f0954a3fd8f5ee6c2d7e591a0dea811c8f3df3ecb2a16765b7",
+      "status": "変更なし",
+      "title": "［措置法第70条の5((農地等の贈与者が死亡した場合の相続税の課税の特例))関係]｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_5/01.htm"
+    },
+    {
+      "file": "archive/objects/a4/a44f149e896225d1cda0e681a18763d8c48ee06da71acbcab52b4efb9877e0ff.html",
+      "sha256": "a44f149e896225d1cda0e681a18763d8c48ee06da71acbcab52b4efb9877e0ff",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_01.htm"
+    },
+    {
+      "file": "archive/objects/4f/4f4bcb90f03e7abbac8799beb346ee6e0d3030b471e26d78034dc630583d068f.html",
+      "sha256": "4f4bcb90f03e7abbac8799beb346ee6e0d3030b471e26d78034dc630583d068f",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_02.htm"
+    },
+    {
+      "file": "archive/objects/95/95487e3517c29b832fa1c64df160f2c986610897d3968f7766c5fd4ea926fc55.html",
+      "sha256": "95487e3517c29b832fa1c64df160f2c986610897d3968f7766c5fd4ea926fc55",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_03.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe256bf2146e1b0f0c4c6b19ade7c1f105e121641f7515fe915b69a74998397f.html",
+      "sha256": "fe256bf2146e1b0f0c4c6b19ade7c1f105e121641f7515fe915b69a74998397f",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_04.htm"
+    },
+    {
+      "file": "archive/objects/04/04b72297366a5dc222dd982234e188d103a30e30604e08c359b148e3c441b55a.html",
+      "sha256": "04b72297366a5dc222dd982234e188d103a30e30604e08c359b148e3c441b55a",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_05.htm"
+    },
+    {
+      "file": "archive/objects/8e/8e18e64435bf3cad40016daaf6fd488194b40b56ce501b2510b389c6110cda5f.html",
+      "sha256": "8e18e64435bf3cad40016daaf6fd488194b40b56ce501b2510b389c6110cda5f",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_06.htm"
+    },
+    {
+      "file": "archive/objects/a1/a1169a556a09a60045b881ae3fd69b706310347e531fbd596fa62e52e0210a46.html",
+      "sha256": "a1169a556a09a60045b881ae3fd69b706310347e531fbd596fa62e52e0210a46",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_07.htm"
+    },
+    {
+      "file": "archive/objects/3c/3c9ed985a10c4cd5aca0dab565210f543503c1dbdfaa1d8f2243ed39aa6b5837.html",
+      "sha256": "3c9ed985a10c4cd5aca0dab565210f543503c1dbdfaa1d8f2243ed39aa6b5837",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_08.htm"
+    },
+    {
+      "file": "archive/objects/d0/d0a9ed4c9705895bde7dfe7736543957301cec0e06ac2340a0c1709f21f98e54.html",
+      "sha256": "d0a9ed4c9705895bde7dfe7736543957301cec0e06ac2340a0c1709f21f98e54",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_09.htm"
+    },
+    {
+      "file": "archive/objects/93/93f2d55b5aec4cb138bce4c05fa6618cf09ec082a4a6911f47efb378fb6c1fd9.html",
+      "sha256": "93f2d55b5aec4cb138bce4c05fa6618cf09ec082a4a6911f47efb378fb6c1fd9",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_10.htm"
+    },
+    {
+      "file": "archive/objects/4a/4a0c5ce9b1377cd84cf833ffe6152dae5c1e7f85ac9173af490d93b804ee4b2c.html",
+      "sha256": "4a0c5ce9b1377cd84cf833ffe6152dae5c1e7f85ac9173af490d93b804ee4b2c",
+      "status": "変更なし",
+      "title": "［措置法第70条の6((農地等についての相続税の納税猶予及び免除等))関係］｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/01_11.htm"
+    },
+    {
+      "file": "archive/objects/ca/cabb00d07f3e015ffb5df425bf0ae408fba368cd589f2732eccdd4ab5822ab75.html",
+      "sha256": "cabb00d07f3e015ffb5df425bf0ae408fba368cd589f2732eccdd4ab5822ab75",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の2((相続税の納税猶予を適用している場合の特定貸付けの特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/02_01.htm"
+    },
+    {
+      "file": "archive/objects/f3/f3a0f0c8e0dbb784cc42df7160c73c4f89d5fd4aa286d9770a4f19b0c6ce3dba.html",
+      "sha256": "f3a0f0c8e0dbb784cc42df7160c73c4f89d5fd4aa286d9770a4f19b0c6ce3dba",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の2((相続税の納税猶予を適用している場合の特定貸付けの特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/02_02.htm"
+    },
+    {
+      "file": "archive/objects/ec/eccb6cd8248f1cfb3e2ad776d3eb02958af5837386d126c2268868d835ae5617.html",
+      "sha256": "eccb6cd8248f1cfb3e2ad776d3eb02958af5837386d126c2268868d835ae5617",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の3((特定貸付けを行った農地又は採草放牧地についての相続税の課税の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/03_01.htm"
+    },
+    {
+      "file": "archive/objects/83/835941dc472ebe9caa4d2436e2529a2cc0cf01b78b69975b2faa30f7bf7d28ba.html",
+      "sha256": "835941dc472ebe9caa4d2436e2529a2cc0cf01b78b69975b2faa30f7bf7d28ba",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の4((相続税の納税猶予を適用している場合の都市農地の貸付けの特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/04_02.htm"
+    },
+    {
+      "file": "archive/objects/f4/f425e97e7fdf3960cf15e4086ad65d0c33ac6f89f2e47d0de0808f05c970a0c5.html",
+      "sha256": "f425e97e7fdf3960cf15e4086ad65d0c33ac6f89f2e47d0de0808f05c970a0c5",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の5((認定都市農地貸付け又は農園用地貸付けを行った農地についての相続税の課税の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/05_01.htm"
+    },
+    {
+      "file": "archive/objects/58/5831db1b207c55e3777d2d6fd6ebf5d7648c94bd0d3479ab2d200ded44a57188.html",
+      "sha256": "5831db1b207c55e3777d2d6fd6ebf5d7648c94bd0d3479ab2d200ded44a57188",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の6((山林についての相続税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/04_01.htm"
+    },
+    {
+      "file": "archive/objects/0c/0cda1de19be4e8007ae9afb19dbfa21776af50a54167526a1d8dcc712077bc2f.html",
+      "sha256": "0cda1de19be4e8007ae9afb19dbfa21776af50a54167526a1d8dcc712077bc2f",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の7((特定の美術品についての相続税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/07.htm"
+    },
+    {
+      "file": "archive/objects/68/68ef7c21e5508bf0cba48166d6747fca24c09704948b8e68b367497f472c28fb.html",
+      "sha256": "68ef7c21e5508bf0cba48166d6747fca24c09704948b8e68b367497f472c28fb",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の8((個人の事業用資産についての贈与税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/08.htm"
+    },
+    {
+      "file": "archive/objects/a4/a47a72231c91b2a43af6d093738ed09e966abae52daa2ea101f5f6ea68536f03.html",
+      "sha256": "a47a72231c91b2a43af6d093738ed09e966abae52daa2ea101f5f6ea68536f03",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の9((個人の事業用資産の贈与者が死亡した場合の相続税の課税の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/09.htm"
+    },
+    {
+      "file": "archive/objects/71/71c1a833f866c92ae8487f2129c148d88047d207cc8381c25cd3a633be2cb74f.html",
+      "sha256": "71c1a833f866c92ae8487f2129c148d88047d207cc8381c25cd3a633be2cb74f",
+      "status": "変更なし",
+      "title": "〔措置法第70条の6の10((個人の事業用資産についての相続税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_6/10.htm"
+    },
+    {
+      "file": "archive/objects/8d/8d7f2bc614464a03d8582cb8f3f7491ed55a350f1604e887c165b082acf95972.html",
+      "sha256": "8d7f2bc614464a03d8582cb8f3f7491ed55a350f1604e887c165b082acf95972",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7((非上場株式等についての贈与税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/01.htm"
+    },
+    {
+      "file": "archive/objects/24/24a1bde13e9e872ec46dc5bf7cb3d994d8bd1e789cf689a25995eac874ab93c5.html",
+      "sha256": "24a1bde13e9e872ec46dc5bf7cb3d994d8bd1e789cf689a25995eac874ab93c5",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の2((非上場株式等についての相続税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/02.htm"
+    },
+    {
+      "file": "archive/objects/5f/5f9c7406a5d44ba1e1f8f877223f858067cfa9d7406db171771144ba24f9c680.html",
+      "sha256": "5f9c7406a5d44ba1e1f8f877223f858067cfa9d7406db171771144ba24f9c680",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の3((非上場株式等の贈与者が死亡した場合の相続税の課税の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/03.htm"
+    },
+    {
+      "file": "archive/objects/d9/d96101617208ee8627c568606f52396d65e4631edb01d71d102ed334924fe5ab.html",
+      "sha256": "d96101617208ee8627c568606f52396d65e4631edb01d71d102ed334924fe5ab",
+      "status": "変更なし",
+      "title": "措置法第70条の7の4 非上場株式等の贈与者が死亡した場合の相続税の納税猶予及び免除 関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/04.htm"
+    },
+    {
+      "file": "archive/objects/17/17aeb47a464c165c9ca872e0cd3e4cb02c6112bc05bff4cd22a3a7ffb660d6bc.html",
+      "sha256": "17aeb47a464c165c9ca872e0cd3e4cb02c6112bc05bff4cd22a3a7ffb660d6bc",
+      "status": "変更なし",
+      "title": "措置法第70条の7の5((非上場株式等についての贈与税の納税猶予及び免除の特例))関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/04_1.htm"
+    },
+    {
+      "file": "archive/objects/f0/f06f34d97d1f3989394986b137b17f7b6d6b6d755ce13ae6bce5a0d0c3d4aaab.html",
+      "sha256": "f06f34d97d1f3989394986b137b17f7b6d6b6d755ce13ae6bce5a0d0c3d4aaab",
+      "status": "変更なし",
+      "title": "措置法第70条の7の6((非上場株式等についての相続税の納税猶予及び免除の特例))関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/04_2.htm"
+    },
+    {
+      "file": "archive/objects/b7/b7ef96526f4c6e049765d173d3322d0bb7bc24d9b249ca740c9a403508e30da2.html",
+      "sha256": "b7ef96526f4c6e049765d173d3322d0bb7bc24d9b249ca740c9a403508e30da2",
+      "status": "変更なし",
+      "title": "措置法第70条の7の7((非上場株式等の特例贈与者が死亡した場合の相続税の課税の特例))関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/04_3.htm"
+    },
+    {
+      "file": "archive/objects/ba/baafce1b813e0987b234fd79fde7f9dd4d197d66ee1337ef26e49f64126a35fc.html",
+      "sha256": "baafce1b813e0987b234fd79fde7f9dd4d197d66ee1337ef26e49f64126a35fc",
+      "status": "変更なし",
+      "title": "措置法第70条の7の8((非上場株式等の特例贈与者が死亡した場合の相続税の納税猶予及び免除の特例))関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/04_4.htm"
+    },
+    {
+      "file": "archive/objects/32/324d98d1764f432cd779420665eea24854ba8c2f22f52e109329872d65c6d87c.html",
+      "sha256": "324d98d1764f432cd779420665eea24854ba8c2f22f52e109329872d65c6d87c",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の9((医療法人の持分に係る経済的利益についての贈与税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/05_1.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c8365b36f20a8cbadf7279da51b8421d202ff3b1d9783c9dd3b2ebe8a30d92a.html",
+      "sha256": "4c8365b36f20a8cbadf7279da51b8421d202ff3b1d9783c9dd3b2ebe8a30d92a",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の10((医療法人の持分に係る経済的利益についての贈与税の税額控除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/06.htm"
+    },
+    {
+      "file": "archive/objects/34/3444d9617e565cd34c09f938ea33e65b91919c61e437f23ac7012ff7633a0b59.html",
+      "sha256": "3444d9617e565cd34c09f938ea33e65b91919c61e437f23ac7012ff7633a0b59",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の11((個人の死亡に伴い贈与又は遺贈があったものとみなされる場合の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/07.htm"
+    },
+    {
+      "file": "archive/objects/c3/c31783c4a1011d957ddb1f31e0144f7863a58cf07712e012b95e33c20efde86f.html",
+      "sha256": "c31783c4a1011d957ddb1f31e0144f7863a58cf07712e012b95e33c20efde86f",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の12((医療法人の持分についての相続税の納税猶予及び免除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/08.htm"
+    },
+    {
+      "file": "archive/objects/8b/8b40e0c8e4534c8e6837c74a46c1476d13579c3076205e0a079b1860dcda7a9c.html",
+      "sha256": "8b40e0c8e4534c8e6837c74a46c1476d13579c3076205e0a079b1860dcda7a9c",
+      "status": "変更なし",
+      "title": "〔措置法第70条の7の13((医療法人の持分についての相続税の税額控除))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/09.htm"
+    },
+    {
+      "file": "archive/objects/7f/7f99464ecbb67e26aa386a4b34062c2f35187cc85a046ac60f7c537e98258b89.html",
+      "sha256": "7f99464ecbb67e26aa386a4b34062c2f35187cc85a046ac60f7c537e98258b89",
+      "status": "変更なし",
+      "title": "〔措置法第70条の12 ((相続税の物納の特例))関係〕｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/05.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad938f40b4f8e26f5dd9fb61f55a2b11182d1e9102e86abf50b15cc20dfd2651.html",
+      "sha256": "ad938f40b4f8e26f5dd9fb61f55a2b11182d1e9102e86abf50b15cc20dfd2651",
+      "status": "変更なし",
+      "title": "附則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/080708/70_7/fusoku.htm"
+    },
+    {
+      "file": "archive/objects/c5/c5ad242225dd1e65d4c2eede68ed6865f257dfdc583253435c6befcf2eec9013.html",
+      "sha256": "c5ad242225dd1e65d4c2eede68ed6865f257dfdc583253435c6befcf2eec9013",
+      "status": "変更なし",
+      "title": "「租税特別措置法（相続税法の特例関係）の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/161228/index.htm"
+    },
+    {
+      "file": "archive/objects/e4/e4e21664610bdbaa2e0b06a6378b95e91839e028dc97bba9d68855b9c7d6120f.html",
+      "sha256": "e4e21664610bdbaa2e0b06a6378b95e91839e028dc97bba9d68855b9c7d6120f",
+      "status": "変更なし",
+      "title": "相続税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/160624_01/01.htm"
+    },
+    {
+      "file": "archive/objects/a6/a6f92c9a5ba97fa4f0ee238c89e3fe8a675ac4d5c856d9d016dd2d6f5543bd72.html",
+      "sha256": "a6f92c9a5ba97fa4f0ee238c89e3fe8a675ac4d5c856d9d016dd2d6f5543bd72",
+      "status": "変更なし",
+      "title": "「相続税法基本通達等」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/141218/index.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb2af5f61e5cb94521736230abfaaf806c1770907c4c204b6d0ad1ee465d3450.html",
+      "sha256": "cb2af5f61e5cb94521736230abfaaf806c1770907c4c204b6d0ad1ee465d3450",
+      "status": "変更なし",
+      "title": "「相続税法基本通達等」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/140630/01.htm"
+    },
+    {
+      "file": "archive/objects/4c/4cd151265befe84f0b57dfaa0d18475088448bd7ce335e4dce3b8c78690d1358.html",
+      "sha256": "4cd151265befe84f0b57dfaa0d18475088448bd7ce335e4dce3b8c78690d1358",
+      "status": "変更なし",
+      "title": "「租税特別措置法（相続税法の特例関係）の取扱いについて」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/131129/index.htm"
+    }
+  ],
+  "total": 16948
+}
