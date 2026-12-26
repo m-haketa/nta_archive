@@ -48131,6 +48131,42 @@
       "If-None-Match": "W/\"5c336-6626a2ba39078\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/index.htm": {
+    "file": "archive/objects/35/3555e082de2d2a3451760920df62f5e0094ee24ea077bb159d1fdc0fc63fd8e7.html",
+    "sha256": "3555e082de2d2a3451760920df62f5e0094ee24ea077bb159d1fdc0fc63fd8e7",
+    "title": "法人税基本通達の一部改正について（法令解釈通達）｜国税庁",
+    "validators": {
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "\"1613-6637122188b00\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/pdf/01.pdf": {
+    "file": "archive/objects/52/52a173c2f22a918d3e5897b4d1fa499ffe6d3e6b397c4b9c879bf6bae4c4b794.pdf",
+    "sha256": "52a173c2f22a918d3e5897b4d1fa499ffe6d3e6b397c4b9c879bf6bae4c4b794",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "W/\"1ec05-6637122182958\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/pdf/02.pdf": {
+    "file": "archive/objects/5a/5a3a9dbc9a95f17c18beef92b8df0918abc614bffbe1ad1c02bb7bd0ab5c4b42.pdf",
+    "sha256": "5a3a9dbc9a95f17c18beef92b8df0918abc614bffbe1ad1c02bb7bd0ab5c4b42",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "W/\"55a27-6637122179cb8\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/pdf/03.pdf": {
+    "file": "archive/objects/8e/8e9cc6a05948e0db7292d7036e43b4bc274fbd474808faa9877aa0959fbfdaf6.pdf",
+    "sha256": "8e9cc6a05948e0db7292d7036e43b4bc274fbd474808faa9877aa0959fbfdaf6",
+    "title": "03.pdf",
+    "validators": {
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "W/\"48b2c-6637122170078\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2612xx/index.htm": {
     "file": "archive/objects/62/6248b549a742a19aabc7a404413b6876588afe8bf3436efe25917a2baf7dd509.html",
     "sha256": "6248b549a742a19aabc7a404413b6876588afe8bf3436efe25917a2baf7dd509",
@@ -60540,6 +60576,24 @@
     "validators": {
       "If-Modified-Since": "Tue, 15 Dec 2026 08:30:03 GMT",
       "If-None-Match": "W/\"3985d-662a7f6fe66c0\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/261225/index.htm": {
+    "file": "archive/objects/36/36f18226a09a0ee9c44d4f8eca95e3a91a72a63668876c90dfab2f583509c343.html",
+    "sha256": "36f18226a09a0ee9c44d4f8eca95e3a91a72a63668876c90dfab2f583509c343",
+    "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+    "validators": {
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "\"131e-663712214e180\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/261225/pdf/01.pdf": {
+    "file": "archive/objects/0c/0ca51c505d26b6c1108d1c17ecc8844b77cf97ab3638744f3e9b24d49ed28e61.pdf",
+    "sha256": "0ca51c505d26b6c1108d1c17ecc8844b77cf97ab3638744f3e9b24d49ed28e61",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Fri, 25 Dec 2026 08:30:14 GMT",
+      "If-None-Match": "W/\"447d6-66371221483c0\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/981210/01.htm": {

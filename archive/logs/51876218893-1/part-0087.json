@@ -1,0 +1,340 @@
+{
+  "pending": 0,
+  "results": [
+    {
+      "file": "archive/objects/2b/2b2e7100f9cf67ce171b1d1528210588e65b70b47f6ae582e3953e7c63a90be4.pdf",
+      "sha256": "2b2e7100f9cf67ce171b1d1528210588e65b70b47f6ae582e3953e7c63a90be4",
+      "status": "変更なし",
+      "title": "01-002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/01-002.pdf"
+    },
+    {
+      "file": "archive/objects/11/11da5f35a6e5ab18471cce3564418ed7ebbfe2cab0304ce93df040d90b3d3f97.pdf",
+      "sha256": "11da5f35a6e5ab18471cce3564418ed7ebbfe2cab0304ce93df040d90b3d3f97",
+      "status": "変更なし",
+      "title": "01-003.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/01-003.pdf"
+    },
+    {
+      "file": "archive/objects/b5/b549a6f55d826983df397319d338b539f95c44a524925e7bc33e934255ff97f3.pdf",
+      "sha256": "b549a6f55d826983df397319d338b539f95c44a524925e7bc33e934255ff97f3",
+      "status": "変更なし",
+      "title": "01-004.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/01-004.pdf"
+    },
+    {
+      "file": "archive/objects/f1/f11d3dde82ac9814b63bb9d9bdd24a5f290ef5ae323119be805e232859688905.pdf",
+      "sha256": "f11d3dde82ac9814b63bb9d9bdd24a5f290ef5ae323119be805e232859688905",
+      "status": "変更なし",
+      "title": "01-005.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/01-005.pdf"
+    },
+    {
+      "file": "archive/objects/15/1585e958d0ebcb2435fb707ac2a89662a27a71d130e91837818381f74d33a693.pdf",
+      "sha256": "1585e958d0ebcb2435fb707ac2a89662a27a71d130e91837818381f74d33a693",
+      "status": "変更なし",
+      "title": "02-001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/02-001.pdf"
+    },
+    {
+      "file": "archive/objects/1e/1e8b6f32b982061c8eca0d236ee729d8e0bbb8681d336993ab8c3be7228959ab.pdf",
+      "sha256": "1e8b6f32b982061c8eca0d236ee729d8e0bbb8681d336993ab8c3be7228959ab",
+      "status": "変更なし",
+      "title": "02-002.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/02-002.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f226154ec85ecd890b2a3b6e893a77a8a72a67fb947f832bfab9d07c2570c1b8.pdf",
+      "sha256": "f226154ec85ecd890b2a3b6e893a77a8a72a67fb947f832bfab9d07c2570c1b8",
+      "status": "変更なし",
+      "title": "02-003.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/02-003.pdf"
+    },
+    {
+      "file": "archive/objects/37/37ca24d590593f7ebdb654ea6c986371f2448a42f5351e0674bd63535ac07f07.pdf",
+      "sha256": "37ca24d590593f7ebdb654ea6c986371f2448a42f5351e0674bd63535ac07f07",
+      "status": "変更なし",
+      "title": "02-004.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/sochiho/kaisei/080104/02-004.pdf"
+    },
+    {
+      "file": "archive/objects/da/da82ca79c9bbf67a1df971854772be7383b23e1b1a765d02d78ed1e140d12fe3.pdf",
+      "sha256": "da82ca79c9bbf67a1df971854772be7383b23e1b1a765d02d78ed1e140d12fe3",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/190823/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d5/d53c28d9c486d78cd3812e9049ddedc4729c9179aa8856d68799cc9505b415b1.pdf",
+      "sha256": "d53c28d9c486d78cd3812e9049ddedc4729c9179aa8856d68799cc9505b415b1",
+      "status": "変更なし",
+      "title": "list2_00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_00.pdf"
+    },
+    {
+      "file": "archive/objects/db/db8510f1c13ce052b77dfc45ea4a42177621eae67bda3a284a55cdd7f18b63f4.pdf",
+      "sha256": "db8510f1c13ce052b77dfc45ea4a42177621eae67bda3a284a55cdd7f18b63f4",
+      "status": "変更なし",
+      "title": "list2_01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_01.pdf"
+    },
+    {
+      "file": "archive/objects/43/43fd2ec186bb0e2c1dc453d46011b07620030ed21e59bca4b2edd3b3a5ec3b3f.pdf",
+      "sha256": "43fd2ec186bb0e2c1dc453d46011b07620030ed21e59bca4b2edd3b3a5ec3b3f",
+      "status": "変更なし",
+      "title": "list2_02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_02.pdf"
+    },
+    {
+      "file": "archive/objects/01/014f5d4dcf3179ecda71bc57a01e892fae7e16ecf8e839f77fbffe3ba54cf406.pdf",
+      "sha256": "014f5d4dcf3179ecda71bc57a01e892fae7e16ecf8e839f77fbffe3ba54cf406",
+      "status": "変更なし",
+      "title": "list2_03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_03.pdf"
+    },
+    {
+      "file": "archive/objects/1d/1dea2264f4a0da5e22594da65e2931e29f6af7e8b7d0cfb5436c70377c453342.pdf",
+      "sha256": "1dea2264f4a0da5e22594da65e2931e29f6af7e8b7d0cfb5436c70377c453342",
+      "status": "変更なし",
+      "title": "list2_04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_04.pdf"
+    },
+    {
+      "file": "archive/objects/38/3885887c993335a8beaa77aadc0f88bb71f4205e5b0ada9af2476a26d2de4fef.pdf",
+      "sha256": "3885887c993335a8beaa77aadc0f88bb71f4205e5b0ada9af2476a26d2de4fef",
+      "status": "変更なし",
+      "title": "list2_05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_05.pdf"
+    },
+    {
+      "file": "archive/objects/12/12104a327a852261cae2e98eb8369d7744f054aad800c9a866420575e1a018f3.pdf",
+      "sha256": "12104a327a852261cae2e98eb8369d7744f054aad800c9a866420575e1a018f3",
+      "status": "変更なし",
+      "title": "list2_06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_06.pdf"
+    },
+    {
+      "file": "archive/objects/72/728b249fc3e7b46076fb0242312018a2d2b1b5d4b23db7e131a1589e2de7d811.pdf",
+      "sha256": "728b249fc3e7b46076fb0242312018a2d2b1b5d4b23db7e131a1589e2de7d811",
+      "status": "変更なし",
+      "title": "list2_07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_07.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0d8f944ca56719a273a099ed590101d93f2de1adde67f923f1b85ecdae5dea43.pdf",
+      "sha256": "0d8f944ca56719a273a099ed590101d93f2de1adde67f923f1b85ecdae5dea43",
+      "status": "変更なし",
+      "title": "list2_08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_08.pdf"
+    },
+    {
+      "file": "archive/objects/f7/f7005520e27e6a72a671b1de4c206a85e08a172195396c41aa716601cb135b30.pdf",
+      "sha256": "f7005520e27e6a72a671b1de4c206a85e08a172195396c41aa716601cb135b30",
+      "status": "変更なし",
+      "title": "list2_09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_09.pdf"
+    },
+    {
+      "file": "archive/objects/f0/f046a69bb5978d6437957788ba79921dfc04b3e5ce29b2431eb048a5757e8b25.pdf",
+      "sha256": "f046a69bb5978d6437957788ba79921dfc04b3e5ce29b2431eb048a5757e8b25",
+      "status": "変更なし",
+      "title": "list2_10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_10.pdf"
+    },
+    {
+      "file": "archive/objects/bf/bfac2aff050d047e623878c4fbda9c881ada17b7b7df5b8cd0977fecf684d222.pdf",
+      "sha256": "bfac2aff050d047e623878c4fbda9c881ada17b7b7df5b8cd0977fecf684d222",
+      "status": "変更なし",
+      "title": "list2_11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_11.pdf"
+    },
+    {
+      "file": "archive/objects/d9/d98c239a1ff7d7193766b5bf4a236f88d5c65d66ebf52aafc86384ca3178001d.pdf",
+      "sha256": "d98c239a1ff7d7193766b5bf4a236f88d5c65d66ebf52aafc86384ca3178001d",
+      "status": "変更なし",
+      "title": "list2_12.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_12.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bcf3c53ab92021540c4c7a03e8bfea39883bf13dc290d2df7b1463b3637a0ae7.pdf",
+      "sha256": "bcf3c53ab92021540c4c7a03e8bfea39883bf13dc290d2df7b1463b3637a0ae7",
+      "status": "変更なし",
+      "title": "list2_13.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/170621_29/pdf/list2_13.pdf"
+    },
+    {
+      "file": "archive/objects/51/5197c7490efcaa950399ea2a00c6ed096db1813f98b3fccacf5053afdb5c6f92.pdf",
+      "sha256": "5197c7490efcaa950399ea2a00c6ed096db1813f98b3fccacf5053afdb5c6f92",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/kaisei/140317/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0c5804a7b26d0932c995dd3eb9122e67c4752eb7ffa75b5ac270b18cf41ff18b.html",
+      "sha256": "0c5804a7b26d0932c995dd3eb9122e67c4752eb7ffa75b5ac270b18cf41ff18b",
+      "status": "変更なし",
+      "title": "○　取得対価の額を証する書類（措規18の15の2(3)） ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/sochiho/020624/sanrin/1273_1/02.htm"
+    },
+    {
+      "file": "archive/objects/af/afed7646b830542acc3da429aaf0ca76ec787a88870fc62d19a9b144a8c0a86d.html",
+      "sha256": "afed7646b830542acc3da429aaf0ca76ec787a88870fc62d19a9b144a8c0a86d",
+      "status": "変更なし",
+      "title": "「公益通報関係事務取扱要領（外部の労働者等からの通報編）の制定について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/220518/index.htm"
+    },
+    {
+      "file": "archive/objects/77/77542914a9c092ce2533176fb467eaf8557e61e76825296d112984ef58095599.html",
+      "sha256": "77542914a9c092ce2533176fb467eaf8557e61e76825296d112984ef58095599",
+      "status": "変更なし",
+      "title": "「公益通報関係事務取扱要領（外部の労働者等からの通報編）の制定について」の一部改正について（事務運営指針）｜国税庁",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/261214/index.htm"
+    },
+    {
+      "file": "archive/objects/c8/c8051e61689979dcef1169788cfc6142f6d2f8fdcd4deb31e51edc1410619b35.html",
+      "sha256": "c8051e61689979dcef1169788cfc6142f6d2f8fdcd4deb31e51edc1410619b35",
+      "status": "変更なし",
+      "title": "相続税法基本通達等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/261200/index.htm"
+    },
+    {
+      "file": "archive/objects/33/337e76ed1ae6b12eeaaab9773e3a6c4a2e87a12e99f6692c8fdcfee5f9784088.html",
+      "sha256": "337e76ed1ae6b12eeaaab9773e3a6c4a2e87a12e99f6692c8fdcfee5f9784088",
+      "status": "変更なし",
+      "title": "「消費税法等の施行に伴う法人税の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/261223/index.htm"
+    },
+    {
+      "file": "archive/objects/39/39a1d66e09fbb3f9833a6dfdf29a3079a9bf6379f7eb3006ef3bcde6f13fd735.html",
+      "sha256": "39a1d66e09fbb3f9833a6dfdf29a3079a9bf6379f7eb3006ef3bcde6f13fd735",
+      "status": "変更なし",
+      "title": "「資産課税関係の申請、届出等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/261224/index.htm"
+    },
+    {
+      "file": "archive/objects/20/20b09829aa96170204963218f38e6f13fc6ec2509525748f48c43328834a5fab.html",
+      "sha256": "20b09829aa96170204963218f38e6f13fc6ec2509525748f48c43328834a5fab",
+      "status": "変更なし",
+      "title": "「消費税法等の施行に伴う所得税の取扱いについて」等の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/2612/index.htm"
+    },
+    {
+      "file": "archive/objects/7c/7c5f523b7aeca5e4dac82250db2cd330cf4e6ff32cd24307d83b5d2e23566ebc.html",
+      "sha256": "7c5f523b7aeca5e4dac82250db2cd330cf4e6ff32cd24307d83b5d2e23566ebc",
+      "status": "変更なし",
+      "title": "「国税通則法第7章の2（国税の調査）等関係通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/zeimuchosa/kaisei/2612/index.htm"
+    },
+    {
+      "file": "archive/objects/e2/e21e65d78fefe3b902b7f4ca18a10b51f69031e813013d924d38b80b2ccfac0c.pdf",
+      "sha256": "e21e65d78fefe3b902b7f4ca18a10b51f69031e813013d924d38b80b2ccfac0c",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/220518/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/6c/6c9a0902f48ee4f1a0bbbd4a1e8d089661a6d9f8ebf8553bd19bb658bca02715.pdf",
+      "sha256": "6c9a0902f48ee4f1a0bbbd4a1e8d089661a6d9f8ebf8553bd19bb658bca02715",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/jimu-unei/sonota/kaisei/261214/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/bf/bfb958839d67b7ce26bba1b49388a4ffa623db64ba6cf9d681d1c0664dbae6d9.pdf",
+      "sha256": "bfb958839d67b7ce26bba1b49388a4ffa623db64ba6cf9d681d1c0664dbae6d9",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/261200/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c1/c16035ebd27a8377230004179c74df70815d5a7e889f70b9a232894dab99dac9.pdf",
+      "sha256": "c16035ebd27a8377230004179c74df70815d5a7e889f70b9a232894dab99dac9",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/261200/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/45/4507b81f16218967a9e122740a8341c5490b22ce015d9be7c9a66d6b64751798.pdf",
+      "sha256": "4507b81f16218967a9e122740a8341c5490b22ce015d9be7c9a66d6b64751798",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/261223/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/97/97837702ca34cacf5c74ffd0be4124fa6a51a81eb5c0e26bf1ccb2c9097b1ed1.pdf",
+      "sha256": "97837702ca34cacf5c74ffd0be4124fa6a51a81eb5c0e26bf1ccb2c9097b1ed1",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/261223/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/44/440eb5926743f98c9e84103b6a8c9e7e29de742ae99bccfce1783255ab983bf1.pdf",
+      "sha256": "440eb5926743f98c9e84103b6a8c9e7e29de742ae99bccfce1783255ab983bf1",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/261224/pdf/01.pdf"
+    },
+    {
+      "reason": "40MB超過",
+      "status": "失敗",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/261224/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/a6/a6fd0530c053f90c090232950f25f865b0ba65fc00c4135d03c28b2be47a980f.pdf",
+      "sha256": "a6fd0530c053f90c090232950f25f865b0ba65fc00c4135d03c28b2be47a980f",
+      "status": "変更なし",
+      "title": "shinkyu.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/2612/pdf/shinkyu.pdf"
+    },
+    {
+      "file": "archive/objects/dc/dcffcf4a72d2009602ed5065df709e5cb8e6000983c2eb49e623f4a49520476f.pdf",
+      "sha256": "dcffcf4a72d2009602ed5065df709e5cb8e6000983c2eb49e623f4a49520476f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/zeimuchosa/kaisei/2612/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/35/3555e082de2d2a3451760920df62f5e0094ee24ea077bb159d1fdc0fc63fd8e7.html",
+      "sha256": "3555e082de2d2a3451760920df62f5e0094ee24ea077bb159d1fdc0fc63fd8e7",
+      "status": "初回",
+      "title": "法人税基本通達の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/index.htm"
+    },
+    {
+      "file": "archive/objects/36/36f18226a09a0ee9c44d4f8eca95e3a91a72a63668876c90dfab2f583509c343.html",
+      "sha256": "36f18226a09a0ee9c44d4f8eca95e3a91a72a63668876c90dfab2f583509c343",
+      "status": "初回",
+      "title": "「所得税基本通達の制定について」の一部改正について（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/261225/index.htm"
+    },
+    {
+      "file": "archive/objects/52/52a173c2f22a918d3e5897b4d1fa499ffe6d3e6b397c4b9c879bf6bae4c4b794.pdf",
+      "sha256": "52a173c2f22a918d3e5897b4d1fa499ffe6d3e6b397c4b9c879bf6bae4c4b794",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5a3a9dbc9a95f17c18beef92b8df0918abc614bffbe1ad1c02bb7bd0ab5c4b42.pdf",
+      "sha256": "5a3a9dbc9a95f17c18beef92b8df0918abc614bffbe1ad1c02bb7bd0ab5c4b42",
+      "status": "初回",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/8e/8e9cc6a05948e0db7292d7036e43b4bc274fbd474808faa9877aa0959fbfdaf6.pdf",
+      "sha256": "8e9cc6a05948e0db7292d7036e43b4bc274fbd474808faa9877aa0959fbfdaf6",
+      "status": "初回",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/261225/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0ca51c505d26b6c1108d1c17ecc8844b77cf97ab3638744f3e9b24d49ed28e61.pdf",
+      "sha256": "0ca51c505d26b6c1108d1c17ecc8844b77cf97ab3638744f3e9b24d49ed28e61",
+      "status": "初回",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/261225/pdf/01.pdf"
+    }
+  ],
+  "total": 16952
+}
