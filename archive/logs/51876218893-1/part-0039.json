@@ -1,0 +1,1413 @@
+{
+  "pending": 9240,
+  "results": [
+    {
+      "file": "archive/objects/a4/a4cdc63b18278417376468e1934f1d493ea798c08453e013b923705cbfa649f3.pdf",
+      "sha256": "a4cdc63b18278417376468e1934f1d493ea798c08453e013b923705cbfa649f3",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/201221/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/19/19343e1b5244ae1c9c9cdc775c49500624b0d3118fc7099fa147f91f52bc4184.pdf",
+      "sha256": "19343e1b5244ae1c9c9cdc775c49500624b0d3118fc7099fa147f91f52bc4184",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/201221/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/4f/4fe0c80a1bd1aa6239dfb34e9a0746dbac8e3eaa83f23975ec6545d701de36dd.pdf",
+      "sha256": "4fe0c80a1bd1aa6239dfb34e9a0746dbac8e3eaa83f23975ec6545d701de36dd",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/201221/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7a4b65e511c7d6a8e010aa8d0f35eac57f57074fa457c9f9369af609c94a3034.pdf",
+      "sha256": "7a4b65e511c7d6a8e010aa8d0f35eac57f57074fa457c9f9369af609c94a3034",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/201221/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6bfeb43522a97d18a237cdf8a592b38e7155ceb8e60299de21ef49ed66c1fb97.pdf",
+      "sha256": "6bfeb43522a97d18a237cdf8a592b38e7155ceb8e60299de21ef49ed66c1fb97",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2012xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/10/10b07413adc0de33b03123de46b7da267ba775566803075a12c134091e2a1ae4.pdf",
+      "sha256": "10b07413adc0de33b03123de46b7da267ba775566803075a12c134091e2a1ae4",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2012xx/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/14/14c4492c4d55cff8a637008834e0ba4bb627c0aafa08f6614d6b5fd67098a11f.pdf",
+      "sha256": "14c4492c4d55cff8a637008834e0ba4bb627c0aafa08f6614d6b5fd67098a11f",
+      "status": "変更なし",
+      "title": "kaisei.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2010xx/pdf/kaisei.pdf"
+    },
+    {
+      "file": "archive/objects/8b/8b5ce64f4a58563803ccab64654fd042d5c48a2f5addc4a73da5c7f541ead4cd.html",
+      "sha256": "8b5ce64f4a58563803ccab64654fd042d5c48a2f5addc4a73da5c7f541ead4cd",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2010xx/01.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc6cf1a63aab85e15962951b42b87f8eba348e840ba0cc9338472ca11b7457c4.html",
+      "sha256": "cc6cf1a63aab85e15962951b42b87f8eba348e840ba0cc9338472ca11b7457c4",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2010xx/02.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d09f5ffe959141154537e70b5a8f08017e9bbb306ad9344c1e30440d7f23444.html",
+      "sha256": "2d09f5ffe959141154537e70b5a8f08017e9bbb306ad9344c1e30440d7f23444",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2010xx/03.htm"
+    },
+    {
+      "file": "archive/objects/8a/8af9ecaaf0431cbdad45b729a19b48a75d57fb59d56d794f53b819e946e04ce9.html",
+      "sha256": "8af9ecaaf0431cbdad45b729a19b48a75d57fb59d56d794f53b819e946e04ce9",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2010xx/04.htm"
+    },
+    {
+      "file": "archive/objects/b2/b2e399678e8fb1c83f72e252617d648b19a229c3d70a0cbc250b35eac0544a22.pdf",
+      "sha256": "b2e399678e8fb1c83f72e252617d648b19a229c3d70a0cbc250b35eac0544a22",
+      "status": "変更なし",
+      "title": "kaisei.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2006xx/pdf/kaisei.pdf"
+    },
+    {
+      "file": "archive/objects/c7/c714d1eb75009ed9069b8c5f96fdd29757c48aab3daf9744298d4a3911669442.html",
+      "sha256": "c714d1eb75009ed9069b8c5f96fdd29757c48aab3daf9744298d4a3911669442",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2006xx/01.htm"
+    },
+    {
+      "file": "archive/objects/4b/4b73cd8a52c0f4fe293a401bb82e6c764de87a8af2354784cf15e191250ed125.html",
+      "sha256": "4b73cd8a52c0f4fe293a401bb82e6c764de87a8af2354784cf15e191250ed125",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2006xx/02.htm"
+    },
+    {
+      "file": "archive/objects/60/60ff33dcb1c2ff9b192166b5951b27e7f737c2d515fa50f133aee3bd4e860197.html",
+      "sha256": "60ff33dcb1c2ff9b192166b5951b27e7f737c2d515fa50f133aee3bd4e860197",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2006xx/03.htm"
+    },
+    {
+      "file": "archive/objects/73/73384a1cce42a45c59c5421cf893edcd352d78f101169befd92cdc5a327c795a.html",
+      "sha256": "73384a1cce42a45c59c5421cf893edcd352d78f101169befd92cdc5a327c795a",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2006xx/04.htm"
+    },
+    {
+      "file": "archive/objects/62/621f002e1f3fcc379ec77d09b08f1f9808df7572aaecb40c88643a856e52862e.html",
+      "sha256": "621f002e1f3fcc379ec77d09b08f1f9808df7572aaecb40c88643a856e52862e",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2006xx/05.htm"
+    },
+    {
+      "file": "archive/objects/13/13598574bbe8f7ff182636dfa336c892c5506b1a32c6a8fef2850abc073fc8d3.pdf",
+      "sha256": "13598574bbe8f7ff182636dfa336c892c5506b1a32c6a8fef2850abc073fc8d3",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2004xx/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0f9b2f03b43aa18f8e3673718a91d10a8820d293e01cc475b9f0b1c7242bceb3.pdf",
+      "sha256": "0f9b2f03b43aa18f8e3673718a91d10a8820d293e01cc475b9f0b1c7242bceb3",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2004xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/72/7285ee2adea51cd62ebe47476e073cd209fd5c22c9b214f6a7e3edd59b27e992.pdf",
+      "sha256": "7285ee2adea51cd62ebe47476e073cd209fd5c22c9b214f6a7e3edd59b27e992",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2004xx/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/94/949b6a8d5196bdf057471fdd2f2b4a531fa69f30f4dd50ade425bb044b97a92f.pdf",
+      "sha256": "949b6a8d5196bdf057471fdd2f2b4a531fa69f30f4dd50ade425bb044b97a92f",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2004xx/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/d2/d2b0e64342068a42855197c42c27fa3781a3fcfd13e4c171d44c603b2eb3e58d.pdf",
+      "sha256": "d2b0e64342068a42855197c42c27fa3781a3fcfd13e4c171d44c603b2eb3e58d",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/2004xx/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/79/79d5d1731d60d01044efe09709484d8001ef681255205bb3e01b2f5ac75d2c49.pdf",
+      "sha256": "79d5d1731d60d01044efe09709484d8001ef681255205bb3e01b2f5ac75d2c49",
+      "status": "変更なし",
+      "title": "index_I.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1912xx/pdf/index_I.pdf"
+    },
+    {
+      "file": "archive/objects/9d/9d50a4ad813e2ccc6c729e61c177f32db841561acd45d940456393da0791ccfa.html",
+      "sha256": "9d50a4ad813e2ccc6c729e61c177f32db841561acd45d940456393da0791ccfa",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1912xx/01.htm"
+    },
+    {
+      "file": "archive/objects/5c/5ccd8d8577b420e3dd8aee87e7c4fb4b4ea3ba389a39bd64d9eb53921d9aa566.html",
+      "sha256": "5ccd8d8577b420e3dd8aee87e7c4fb4b4ea3ba389a39bd64d9eb53921d9aa566",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1912xx/02.htm"
+    },
+    {
+      "file": "archive/objects/e6/e6730e5c141bba05c32e658dd3ce828ae5bc5023c3669dc108d2b420abdb6ffb.html",
+      "sha256": "e6730e5c141bba05c32e658dd3ce828ae5bc5023c3669dc108d2b420abdb6ffb",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1912xx/03.htm"
+    },
+    {
+      "file": "archive/objects/df/df9c6d91b8fb1057ee7ade8f9277d658e63d0f5037397854861a70371939d05b.html",
+      "sha256": "df9c6d91b8fb1057ee7ade8f9277d658e63d0f5037397854861a70371939d05b",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1912xx/04.htm"
+    },
+    {
+      "file": "archive/objects/7b/7b17bffeb591cf6cdcbac6b488cf3000fda234f3ae5a1f15631f1274faff27ff.pdf",
+      "sha256": "7b17bffeb591cf6cdcbac6b488cf3000fda234f3ae5a1f15631f1274faff27ff",
+      "status": "変更なし",
+      "title": "index_I.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/pdf/index_I.pdf"
+    },
+    {
+      "file": "archive/objects/65/65b9fee47068dfc571076df90e00137560e39e2ecd380268b4137197444e00bf.html",
+      "sha256": "65b9fee47068dfc571076df90e00137560e39e2ecd380268b4137197444e00bf",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/01.htm"
+    },
+    {
+      "file": "archive/objects/20/201067c28eb6f8f690bf9c2e29ec94b7368370cc6ad0ebaea85339a8846853fb.html",
+      "sha256": "201067c28eb6f8f690bf9c2e29ec94b7368370cc6ad0ebaea85339a8846853fb",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/02.htm"
+    },
+    {
+      "file": "archive/objects/e2/e2763da09caef6407dca17d6d080bb021f378988fc96ab5f2ca08ad4a235bcd5.html",
+      "sha256": "e2763da09caef6407dca17d6d080bb021f378988fc96ab5f2ca08ad4a235bcd5",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/03.htm"
+    },
+    {
+      "file": "archive/objects/5e/5e5adb4f217f7a574136a559773cdb6991bab457d3ffe4493d25ff3ef3306ab0.html",
+      "sha256": "5e5adb4f217f7a574136a559773cdb6991bab457d3ffe4493d25ff3ef3306ab0",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/04.htm"
+    },
+    {
+      "file": "archive/objects/92/929987c26ec2380b77d05cd173a94a47012a5b774ff0dc6721313fd7d4399133.html",
+      "sha256": "929987c26ec2380b77d05cd173a94a47012a5b774ff0dc6721313fd7d4399133",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/05.htm"
+    },
+    {
+      "file": "archive/objects/19/198062b186465a90375d17d8546ec80203715bd0222ae29f19b15b4fcf5e1520.pdf",
+      "sha256": "198062b186465a90375d17d8546ec80203715bd0222ae29f19b15b4fcf5e1520",
+      "status": "変更なし",
+      "title": "index_A.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/1906xx/pdf/index_A.pdf"
+    },
+    {
+      "file": "archive/objects/15/152b24c646e66df04793179719131e9a1959114c90064a1a60232e3a38ec6161.pdf",
+      "sha256": "152b24c646e66df04793179719131e9a1959114c90064a1a60232e3a38ec6161",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/190613/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/9f/9fdc57454b4b86fe05e82781b0333a7d7ffca0dcd0b02112ac53f08ce03dc53e.pdf",
+      "sha256": "9fdc57454b4b86fe05e82781b0333a7d7ffca0dcd0b02112ac53f08ce03dc53e",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/190613/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/e4/e4d114cb0401103a78346d4f39648eb1bf2b21f5051817403fe75f154dd3c798.pdf",
+      "sha256": "e4d114cb0401103a78346d4f39648eb1bf2b21f5051817403fe75f154dd3c798",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/181219/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/77/77f4fc0cb9be373f9d0b5f4ff77f03174e0fa249706d9e32598dda2b8fd00008.html",
+      "sha256": "77f4fc0cb9be373f9d0b5f4ff77f03174e0fa249706d9e32598dda2b8fd00008",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/181219/01.htm"
+    },
+    {
+      "file": "archive/objects/04/0418edfada7fc2ae3ec0f10fc08349c109d5cef214d472edaaf7a771adad1053.html",
+      "sha256": "0418edfada7fc2ae3ec0f10fc08349c109d5cef214d472edaaf7a771adad1053",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/181219/02.htm"
+    },
+    {
+      "file": "archive/objects/da/da6e40d066a3654eb259060fa3fdc0b7b9a8095730ddc8cf09cc12b82c1ea0ac.html",
+      "sha256": "da6e40d066a3654eb259060fa3fdc0b7b9a8095730ddc8cf09cc12b82c1ea0ac",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/181219/03.htm"
+    },
+    {
+      "file": "archive/objects/37/3756b79b2ecc246222c5d18cb9799913cdf03f64cda29a5c551fe1fddfa90f3a.html",
+      "sha256": "3756b79b2ecc246222c5d18cb9799913cdf03f64cda29a5c551fe1fddfa90f3a",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/181219/04.htm"
+    },
+    {
+      "file": "archive/objects/12/121fcdf6e6e28a4cd03f0818d50b95bd2d6f9f946cc87740face1a093a16ce77.html",
+      "sha256": "121fcdf6e6e28a4cd03f0818d50b95bd2d6f9f946cc87740face1a093a16ce77",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/181219/05.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b2fc030af578c1c51dcf4b065aa1e575a23e8b92a20dc40848e8afa1bbcdb7c.pdf",
+      "sha256": "0b2fc030af578c1c51dcf4b065aa1e575a23e8b92a20dc40848e8afa1bbcdb7c",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180629/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/61/615f567f4947a3cf6ea8c08534d6ec0eacabd7e9ad59311ccf51a1d30e7790bd.html",
+      "sha256": "615f567f4947a3cf6ea8c08534d6ec0eacabd7e9ad59311ccf51a1d30e7790bd",
+      "status": "変更なし",
+      "title": "「租税特別措置法関係通達（法人税編）等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180629/01.htm"
+    },
+    {
+      "file": "archive/objects/76/765c16c79322b63e01b2b8411152793368c036015e674229b753b074bc7557f7.html",
+      "sha256": "765c16c79322b63e01b2b8411152793368c036015e674229b753b074bc7557f7",
+      "status": "変更なし",
+      "title": "「租税特別措置法関係通達（法人税編）等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180629/02.htm"
+    },
+    {
+      "file": "archive/objects/30/30110726b15a4474a7ad99c7eb4d59f57fd1686eecfb3da7beed0046f8df0ff3.html",
+      "sha256": "30110726b15a4474a7ad99c7eb4d59f57fd1686eecfb3da7beed0046f8df0ff3",
+      "status": "変更なし",
+      "title": "「租税特別措置法関係通達（法人税編）等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180629/03.htm"
+    },
+    {
+      "file": "archive/objects/0e/0eca7cef35c934698ebc99e520e6b5af334fa846e767f551f0e3adfc0171ccba.html",
+      "sha256": "0eca7cef35c934698ebc99e520e6b5af334fa846e767f551f0e3adfc0171ccba",
+      "status": "変更なし",
+      "title": "「租税特別措置法関係通達（法人税編）等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180629/04.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0d8bd98828376e144bda829628ec1941ed04728ff4a4b0298bcefc0249124a1.pdf",
+      "sha256": "c0d8bd98828376e144bda829628ec1941ed04728ff4a4b0298bcefc0249124a1",
+      "status": "変更なし",
+      "title": "A.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180409/pdf/A.pdf"
+    },
+    {
+      "file": "archive/objects/76/76a9b194ff3ca5f52f16911d799a7408e31458adef5d33b3c10991fe7cf7c2e9.html",
+      "sha256": "76a9b194ff3ca5f52f16911d799a7408e31458adef5d33b3c10991fe7cf7c2e9",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180409/01.htm"
+    },
+    {
+      "file": "archive/objects/c2/c2a788d6d569011a94be32542b7c6570482b253b00ad9b0fc1ef697112f9f347.html",
+      "sha256": "c2a788d6d569011a94be32542b7c6570482b253b00ad9b0fc1ef697112f9f347",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180409/02.htm"
+    },
+    {
+      "file": "archive/objects/07/07f9077d05602e7e8b35dae39b4f00eaf0c69bd8e1ce09381c4e55d498d99da8.html",
+      "sha256": "07f9077d05602e7e8b35dae39b4f00eaf0c69bd8e1ce09381c4e55d498d99da8",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180409/03.htm"
+    },
+    {
+      "file": "archive/objects/5c/5ca47aa99efacdf42645b063e0d73233c6ae2234ff46d5e8dd1b8bd7e2c2aab7.html",
+      "sha256": "5ca47aa99efacdf42645b063e0d73233c6ae2234ff46d5e8dd1b8bd7e2c2aab7",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/180409/04.htm"
+    },
+    {
+      "file": "archive/objects/bf/bf2d4b6a8f57acdad1e50a540a13d5fa8e35793f38cb674840c9f097d5e70e37.pdf",
+      "sha256": "bf2d4b6a8f57acdad1e50a540a13d5fa8e35793f38cb674840c9f097d5e70e37",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/95/95e0208cfbb59db4066077ae54bd38f5f8c7794799a8a983f3cacb6374197937.html",
+      "sha256": "95e0208cfbb59db4066077ae54bd38f5f8c7794799a8a983f3cacb6374197937",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/01.htm"
+    },
+    {
+      "file": "archive/objects/ac/acd1576b012b9e335d218f278cff4355ad15b7f77183a4a9cd1ff4c0dd704151.html",
+      "sha256": "acd1576b012b9e335d218f278cff4355ad15b7f77183a4a9cd1ff4c0dd704151",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/02.htm"
+    },
+    {
+      "file": "archive/objects/3c/3cf490728d4849ea02275ac1294be58ba41ab6d819c3a346eae4c392ddd00c32.html",
+      "sha256": "3cf490728d4849ea02275ac1294be58ba41ab6d819c3a346eae4c392ddd00c32",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/03.htm"
+    },
+    {
+      "file": "archive/objects/f6/f6f5ebed46edc58b31b5c8224f05adb5ddd8b7f038a62d056b2678cc7a413c35.html",
+      "sha256": "f6f5ebed46edc58b31b5c8224f05adb5ddd8b7f038a62d056b2678cc7a413c35",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/04.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c79eb7896d47c135cbdd8c0ecc22a412e51958497282e6e50936a1b7a010484.pdf",
+      "sha256": "2c79eb7896d47c135cbdd8c0ecc22a412e51958497282e6e50936a1b7a010484",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/0f/0f9142cd6d4415fbc63208263965f18ed9b0ef4a433391e0a63ba0ec3c89e8f5.html",
+      "sha256": "0f9142cd6d4415fbc63208263965f18ed9b0ef4a433391e0a63ba0ec3c89e8f5",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/06.htm"
+    },
+    {
+      "file": "archive/objects/5f/5f08ab821da8ee4ade0f5ebe907c5b4fa1bb0c846e788c0f5e00860d04de33de.pdf",
+      "sha256": "5f08ab821da8ee4ade0f5ebe907c5b4fa1bb0c846e788c0f5e00860d04de33de",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170630/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/2a/2ab7a59f70715f3938a861d1afa9296231fbbfaf7c254937875e68cb90fdc3d0.pdf",
+      "sha256": "2ab7a59f70715f3938a861d1afa9296231fbbfaf7c254937875e68cb90fdc3d0",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170331/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/43/430543634d82d18a69973e9700d2ca24fc94bc3a0700eafcab6315ddc428ab61.html",
+      "sha256": "430543634d82d18a69973e9700d2ca24fc94bc3a0700eafcab6315ddc428ab61",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170331/01.htm"
+    },
+    {
+      "file": "archive/objects/08/08ac700abedb006a448567b341c0a7beb6a4893a3769b5c09afe640b511d0073.html",
+      "sha256": "08ac700abedb006a448567b341c0a7beb6a4893a3769b5c09afe640b511d0073",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170331/02.htm"
+    },
+    {
+      "file": "archive/objects/34/34b0be7cd4443a256f51081109f1da76fe7b086b12de989e2844e883839c0177.html",
+      "sha256": "34b0be7cd4443a256f51081109f1da76fe7b086b12de989e2844e883839c0177",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/170331/03.htm"
+    },
+    {
+      "file": "archive/objects/f2/f2f506658c7ebd9b8ef2e45996272b061b42f110b9744f06cd5f19a1b19c76dc.pdf",
+      "sha256": "f2f506658c7ebd9b8ef2e45996272b061b42f110b9744f06cd5f19a1b19c76dc",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/PDF/01.pdf"
+    },
+    {
+      "file": "archive/objects/07/07c5c318c31492b2e5ac899e5c26051c5a58bc9eee65fcd5eb7ea06293712414.html",
+      "sha256": "07c5c318c31492b2e5ac899e5c26051c5a58bc9eee65fcd5eb7ea06293712414",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/01.htm"
+    },
+    {
+      "file": "archive/objects/3b/3bb161a45a62d6ab8b49d28ba998a6ab6568562781f832d9cf8dd8251945ddef.html",
+      "sha256": "3bb161a45a62d6ab8b49d28ba998a6ab6568562781f832d9cf8dd8251945ddef",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/02.htm"
+    },
+    {
+      "file": "archive/objects/78/78f96802fe6f2dd8574910c03b7f492f45619da2a0c08f56bab0242a0d51e26d.html",
+      "sha256": "78f96802fe6f2dd8574910c03b7f492f45619da2a0c08f56bab0242a0d51e26d",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/03.htm"
+    },
+    {
+      "file": "archive/objects/19/19ae4805476fa7332ab47353af4ceea8d3a2d2dd32f079da70718957d4d1e794.html",
+      "sha256": "19ae4805476fa7332ab47353af4ceea8d3a2d2dd32f079da70718957d4d1e794",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/04.htm"
+    },
+    {
+      "file": "archive/objects/53/53202ddf44e31703a8bea1800fb153fe3261ec55313001f2506dc182bcaa15f2.pdf",
+      "sha256": "53202ddf44e31703a8bea1800fb153fe3261ec55313001f2506dc182bcaa15f2",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/PDF/02.pdf"
+    },
+    {
+      "file": "archive/objects/b7/b78056575eaf0b15c5b2941c68b212ccf62fd71f6c015055b6f1e74f4c2002c0.html",
+      "sha256": "b78056575eaf0b15c5b2941c68b212ccf62fd71f6c015055b6f1e74f4c2002c0",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/06.htm"
+    },
+    {
+      "file": "archive/objects/ed/edf1f23d633e834607f103d853019d2e23c7912d3dd45697d29365cc36d104f3.pdf",
+      "sha256": "edf1f23d633e834607f103d853019d2e23c7912d3dd45697d29365cc36d104f3",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/160628/PDF/03.pdf"
+    },
+    {
+      "file": "archive/objects/c4/c41c6c1d4f5696de4f7d231a24f3bd845c367068f7beb9e4110df1725a2035e2.pdf",
+      "sha256": "c41c6c1d4f5696de4f7d231a24f3bd845c367068f7beb9e4110df1725a2035e2",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/151218/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8af4238ecfecb8baac25731325fe70cbc70d8bd7df9c8bb263befa51410f58fb.html",
+      "sha256": "8af4238ecfecb8baac25731325fe70cbc70d8bd7df9c8bb263befa51410f58fb",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/151218/01.htm"
+    },
+    {
+      "file": "archive/objects/03/03578b74859d14793ee3547abe7a5ec2c426751f99c0c5c77244d3dafc57f89b.html",
+      "sha256": "03578b74859d14793ee3547abe7a5ec2c426751f99c0c5c77244d3dafc57f89b",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/151218/02.htm"
+    },
+    {
+      "file": "archive/objects/2e/2e7a5dc4ec8b373774ff288b7b470e2a4478bd3cbf7640a0f4957243bc4dd1a4.pdf",
+      "sha256": "2e7a5dc4ec8b373774ff288b7b470e2a4478bd3cbf7640a0f4957243bc4dd1a4",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bc8284dc51e2d7fd9cbf6171636284c00db0d79a5d6729080e8e9f463e290a69.html",
+      "sha256": "bc8284dc51e2d7fd9cbf6171636284c00db0d79a5d6729080e8e9f463e290a69",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/01.htm"
+    },
+    {
+      "file": "archive/objects/b4/b419d2fb9fb0239e27a33bb3e926d71d7c6e140904be572555ad5ac9d22f8fa9.html",
+      "sha256": "b419d2fb9fb0239e27a33bb3e926d71d7c6e140904be572555ad5ac9d22f8fa9",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/02.htm"
+    },
+    {
+      "file": "archive/objects/30/30ef4347fc07912763ac5e443b5a508d82badbd43058e4e430d77e7f62f5b370.html",
+      "sha256": "30ef4347fc07912763ac5e443b5a508d82badbd43058e4e430d77e7f62f5b370",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/03.htm"
+    },
+    {
+      "file": "archive/objects/c0/c0eda60f2c7e908604538da40548bb387b5c29f6c7e9d689ba4a48c5de2272d6.html",
+      "sha256": "c0eda60f2c7e908604538da40548bb387b5c29f6c7e9d689ba4a48c5de2272d6",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/04.htm"
+    },
+    {
+      "file": "archive/objects/16/16fc4be37dfd36dea20afc4ee847dd575a0f1accb88ac1d96d913fd11a3b58f7.html",
+      "sha256": "16fc4be37dfd36dea20afc4ee847dd575a0f1accb88ac1d96d913fd11a3b58f7",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/05.htm"
+    },
+    {
+      "file": "archive/objects/cf/cf9ea579f4db8b99bfab832ea2927af6d7ed48a0bfaf35344c058a94ada5c15d.pdf",
+      "sha256": "cf9ea579f4db8b99bfab832ea2927af6d7ed48a0bfaf35344c058a94ada5c15d",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/150626/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/09/098f65e037000d92368adbbc59980c846e6288733aa09c67e32431fb3621fe78.pdf",
+      "sha256": "098f65e037000d92368adbbc59980c846e6288733aa09c67e32431fb3621fe78",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/141200/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d8/d8389f961312ab7352217f76bbf301bfbfe2f1c7ef0f548b358a99aa386a0632.pdf",
+      "sha256": "d8389f961312ab7352217f76bbf301bfbfe2f1c7ef0f548b358a99aa386a0632",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/141200/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/d4/d4cbf1d237d320a3eb8e096e0b487737c64d8b65539735222297c5f501d06833.pdf",
+      "sha256": "d4cbf1d237d320a3eb8e096e0b487737c64d8b65539735222297c5f501d06833",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140709/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c32aa06c0e6af98ce40fb19063c7d0eedd98c8522f463eb5b62e482e2d273f55.html",
+      "sha256": "c32aa06c0e6af98ce40fb19063c7d0eedd98c8522f463eb5b62e482e2d273f55",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140709/01.htm"
+    },
+    {
+      "file": "archive/objects/bd/bddc072eec82a265c435b7c7f050bb137297ee665ba9a86d2dd2560b1bf1ff69.html",
+      "sha256": "bddc072eec82a265c435b7c7f050bb137297ee665ba9a86d2dd2560b1bf1ff69",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140709/02.htm"
+    },
+    {
+      "file": "archive/objects/11/110eddbea9047117a71d2953673eb766305e92d7b346856f3806879fe41287b6.html",
+      "sha256": "110eddbea9047117a71d2953673eb766305e92d7b346856f3806879fe41287b6",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140709/03.htm"
+    },
+    {
+      "file": "archive/objects/6b/6ba1f382bda3aa8270556efa941fa9c745ee670cfb6824a604a64091a10af82d.html",
+      "sha256": "6ba1f382bda3aa8270556efa941fa9c745ee670cfb6824a604a64091a10af82d",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140709/04.htm"
+    },
+    {
+      "file": "archive/objects/2c/2c87b2fed7b94adfb8161e9bee2268767fa11f8d113afbb762baac8b1807cc29.pdf",
+      "sha256": "2c87b2fed7b94adfb8161e9bee2268767fa11f8d113afbb762baac8b1807cc29",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/24/2416019e75b36a1b05d27b0136e49b5c0cbc6475ed5f667a26574b9365e4b3b4.html",
+      "sha256": "2416019e75b36a1b05d27b0136e49b5c0cbc6475ed5f667a26574b9365e4b3b4",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/01.htm"
+    },
+    {
+      "file": "archive/objects/0f/0f5d8e03041c796bcb3cf7a624cf54b4e509c0434420fd76edba5aff00bf5b92.html",
+      "sha256": "0f5d8e03041c796bcb3cf7a624cf54b4e509c0434420fd76edba5aff00bf5b92",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/02.htm"
+    },
+    {
+      "file": "archive/objects/51/5164cd7439d6bf961d1ad6f1d87b460c6b595772c9fd8df3c6004f4bf9cd35ba.html",
+      "sha256": "5164cd7439d6bf961d1ad6f1d87b460c6b595772c9fd8df3c6004f4bf9cd35ba",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/03.htm"
+    },
+    {
+      "file": "archive/objects/64/643c236ef0c2eb4aa1a327f92684cf094f00f69ddf1d7dfb629bd349f7baafba.html",
+      "sha256": "643c236ef0c2eb4aa1a327f92684cf094f00f69ddf1d7dfb629bd349f7baafba",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/04.htm"
+    },
+    {
+      "file": "archive/objects/4b/4ba411e258e292bfafeadcdfb41ffd5d5eeee63bc2a6d569522f4646da1eedc9.pdf",
+      "sha256": "4ba411e258e292bfafeadcdfb41ffd5d5eeee63bc2a6d569522f4646da1eedc9",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/90/90ad0dd971178c6e7da604b0c2622e5f95786572cda39d589b3cc3d6653bdb11.html",
+      "sha256": "90ad0dd971178c6e7da604b0c2622e5f95786572cda39d589b3cc3d6653bdb11",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/05.htm"
+    },
+    {
+      "file": "archive/objects/18/1895e0e92c74f8ea417c7dc0e93c9d72c895c3bb692ac7d99a006c3c8561d03c.pdf",
+      "sha256": "1895e0e92c74f8ea417c7dc0e93c9d72c895c3bb692ac7d99a006c3c8561d03c",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b31dfd48aee5473b3fbfe962f61050c4da937b49e4a10cfb35fd60bd8ec4f56f.pdf",
+      "sha256": "b31dfd48aee5473b3fbfe962f61050c4da937b49e4a10cfb35fd60bd8ec4f56f",
+      "status": "変更なし",
+      "title": "seigo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/140630/pdf/seigo.pdf"
+    },
+    {
+      "file": "archive/objects/c5/c5c90d9d807296a5c1fd93b64d2ea43c2223bd662814e86df98928e2940869ba.pdf",
+      "sha256": "c5c90d9d807296a5c1fd93b64d2ea43c2223bd662814e86df98928e2940869ba",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/75/756e4396d5eb5cc91406b9515b69b29d69c42e56b646aa37338da75bfff1bd46.html",
+      "sha256": "756e4396d5eb5cc91406b9515b69b29d69c42e56b646aa37338da75bfff1bd46",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/01.htm"
+    },
+    {
+      "file": "archive/objects/0b/0b5ac1da8c23893348bf16d6cb3cfa4dbc323acc1a83d7bbc6cef0956dea20a5.html",
+      "sha256": "0b5ac1da8c23893348bf16d6cb3cfa4dbc323acc1a83d7bbc6cef0956dea20a5",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/02.htm"
+    },
+    {
+      "file": "archive/objects/be/be3022ab793caec7d4b7693ecb3e1e8dee238aa78b8a3bce0dd31bdda7869f03.html",
+      "sha256": "be3022ab793caec7d4b7693ecb3e1e8dee238aa78b8a3bce0dd31bdda7869f03",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/03.htm"
+    },
+    {
+      "file": "archive/objects/69/69cef03dcd298b7a5e6a2077ea0fa6f6f59336ec1d79cd7bd3038e081b1e23a8.html",
+      "sha256": "69cef03dcd298b7a5e6a2077ea0fa6f6f59336ec1d79cd7bd3038e081b1e23a8",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/04.htm"
+    },
+    {
+      "file": "archive/objects/cb/cbf58b840f10256169d8a5ae3f29e5c9a27d8c9c84d864a50e1fe2bc201e2be3.html",
+      "sha256": "cbf58b840f10256169d8a5ae3f29e5c9a27d8c9c84d864a50e1fe2bc201e2be3",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/05.htm"
+    },
+    {
+      "file": "archive/objects/89/89deb6369f846a00566d19f7c1e4b6a5e58f6694af238ff0e0a544fb65b49340.pdf",
+      "sha256": "89deb6369f846a00566d19f7c1e4b6a5e58f6694af238ff0e0a544fb65b49340",
+      "status": "変更なし",
+      "title": "01-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/130627/pdf/01-2.pdf"
+    },
+    {
+      "file": "archive/objects/35/352bf63dcbdd08ed99d5cde00025f62f0c5c78f1bafcf58e5a31a8c35d202919.pdf",
+      "sha256": "352bf63dcbdd08ed99d5cde00025f62f0c5c78f1bafcf58e5a31a8c35d202919",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/dc/dcf11bac4d31333e3d725fe27f45837dedb5c5cf3e3b3a889f06ed32addc907e.html",
+      "sha256": "dcf11bac4d31333e3d725fe27f45837dedb5c5cf3e3b3a889f06ed32addc907e",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/01.htm"
+    },
+    {
+      "file": "archive/objects/83/836d7c8ca35556c8ed40eb9667c0a45872c6772c311e9c5738ab0156e0cab633.html",
+      "sha256": "836d7c8ca35556c8ed40eb9667c0a45872c6772c311e9c5738ab0156e0cab633",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/02.htm"
+    },
+    {
+      "file": "archive/objects/db/db6892b2317ddf9ae4a02796afae08a62b3e7dec6112662b4d88ec9a8e5f6117.html",
+      "sha256": "db6892b2317ddf9ae4a02796afae08a62b3e7dec6112662b4d88ec9a8e5f6117",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/03.htm"
+    },
+    {
+      "file": "archive/objects/55/55dfbe2353ed2c6e19581609a3fa708f31bc309248e0dd05a9dc2ec5dca271d3.html",
+      "sha256": "55dfbe2353ed2c6e19581609a3fa708f31bc309248e0dd05a9dc2ec5dca271d3",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/04.htm"
+    },
+    {
+      "file": "archive/objects/46/46afecb4f85b65b9f3eba4e9d4f65f8272f071cb3b9b1c997c9791b1c664d68c.html",
+      "sha256": "46afecb4f85b65b9f3eba4e9d4f65f8272f071cb3b9b1c997c9791b1c664d68c",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/05.htm"
+    },
+    {
+      "file": "archive/objects/ce/cec4165bc6562edc27366879087e2581350f3d440826d1f78660729376246e53.html",
+      "sha256": "cec4165bc6562edc27366879087e2581350f3d440826d1f78660729376246e53",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/120912/06.htm"
+    },
+    {
+      "file": "archive/objects/34/34a91480c26b2afa60554f83c9612a53696faff6af8e6a976761d84af7af823a.pdf",
+      "sha256": "34a91480c26b2afa60554f83c9612a53696faff6af8e6a976761d84af7af823a",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/9e/9e7e3f62c9ceac825adc87f120fb400fab5f038418b1ec33754c5e28e700fdf8.html",
+      "sha256": "9e7e3f62c9ceac825adc87f120fb400fab5f038418b1ec33754c5e28e700fdf8",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/01.htm"
+    },
+    {
+      "file": "archive/objects/3d/3d63c57a1a9a39ad9ba98e6aac8489ccb680680a6229d5a91964772d110d7265.html",
+      "sha256": "3d63c57a1a9a39ad9ba98e6aac8489ccb680680a6229d5a91964772d110d7265",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/02.htm"
+    },
+    {
+      "file": "archive/objects/56/56f3e75050326ac47736e436f6bdaf76fca4438d7c66765394115a45cf4aa345.html",
+      "sha256": "56f3e75050326ac47736e436f6bdaf76fca4438d7c66765394115a45cf4aa345",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/03.htm"
+    },
+    {
+      "file": "archive/objects/82/8248eeb0de06675b223ec8c599dd9c7ef544833fb2b4e3e36fc9760c1a4cdad4.html",
+      "sha256": "8248eeb0de06675b223ec8c599dd9c7ef544833fb2b4e3e36fc9760c1a4cdad4",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/04.htm"
+    },
+    {
+      "file": "archive/objects/e6/e63559a077e746dbc51e8ee4abb84afd0a3e309f403326eafd642e3f384d1be0.html",
+      "sha256": "e63559a077e746dbc51e8ee4abb84afd0a3e309f403326eafd642e3f384d1be0",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/05.htm"
+    },
+    {
+      "file": "archive/objects/cc/cc6bea290fca0a3e9dad3664d46b94da871484a5c54220ff5a415b369506e042.pdf",
+      "sha256": "cc6bea290fca0a3e9dad3664d46b94da871484a5c54220ff5a415b369506e042",
+      "status": "変更なし",
+      "title": "seigo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/111221/pdf/seigo.pdf"
+    },
+    {
+      "file": "archive/objects/01/01a63626f7dad08e29670bd25b649ea4a0a796248aec7865a66cdea8d3c4377e.pdf",
+      "sha256": "01a63626f7dad08e29670bd25b649ea4a0a796248aec7865a66cdea8d3c4377e",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/100630/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/db/dbc86ece77719b2a68898c04f87ec89bdda6cfec8a3618cc040c06e4838e1dea.html",
+      "sha256": "dbc86ece77719b2a68898c04f87ec89bdda6cfec8a3618cc040c06e4838e1dea",
+      "status": "変更なし",
+      "title": "第1　法人税基本通達関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/100630/01.htm"
+    },
+    {
+      "file": "archive/objects/cb/cb9ef9cd52fa94ca3674690e370b23237fa793fb5938c5b4052ce7204824eb6f.html",
+      "sha256": "cb9ef9cd52fa94ca3674690e370b23237fa793fb5938c5b4052ce7204824eb6f",
+      "status": "変更なし",
+      "title": "第2　連結納税基本通達関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/100630/02.htm"
+    },
+    {
+      "file": "archive/objects/4c/4c3122fdb863007b19cb5c7415a64928feef18e6a2fd1c2ed2910ce6242a4567.pdf",
+      "sha256": "4c3122fdb863007b19cb5c7415a64928feef18e6a2fd1c2ed2910ce6242a4567",
+      "status": "変更なし",
+      "title": "seigo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/100630/pdf/seigo.pdf"
+    },
+    {
+      "file": "archive/objects/74/743b5e33dd0552dcc0a42c826cbde18e8cffb46642155ebc3a2f51d99def64ed.pdf",
+      "sha256": "743b5e33dd0552dcc0a42c826cbde18e8cffb46642155ebc3a2f51d99def64ed",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/091228/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/ee/eed19726a671bdc34af263951fb7094b7f2d27ba9157f09e6409bcf844386326.html",
+      "sha256": "eed19726a671bdc34af263951fb7094b7f2d27ba9157f09e6409bcf844386326",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/091228/01.htm"
+    },
+    {
+      "file": "archive/objects/c3/c3db01077c7a266ae2405ba2afce4f7ceb26922b658bdf12a100955a8b0363d4.html",
+      "sha256": "c3db01077c7a266ae2405ba2afce4f7ceb26922b658bdf12a100955a8b0363d4",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/091228/02.htm"
+    },
+    {
+      "file": "archive/objects/45/45bc5b2d6041ee725e1a753a97841efdfa06bde9eafb7966d579dda023659b96.html",
+      "sha256": "45bc5b2d6041ee725e1a753a97841efdfa06bde9eafb7966d579dda023659b96",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/091228/03.htm"
+    },
+    {
+      "file": "archive/objects/42/42cb6e3810bfae5659b715fed02fc8a1b5cfdb254be7b91794e8e149f8c40e8b.html",
+      "sha256": "42cb6e3810bfae5659b715fed02fc8a1b5cfdb254be7b91794e8e149f8c40e8b",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/091228/04.htm"
+    },
+    {
+      "file": "archive/objects/bd/bd377418151aeeb3c1eb53da7a22cb48e6bc357688cac178b04f588d1e158123.pdf",
+      "sha256": "bd377418151aeeb3c1eb53da7a22cb48e6bc357688cac178b04f588d1e158123",
+      "status": "変更なし",
+      "title": "main.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/081226/pdf/main.pdf"
+    },
+    {
+      "file": "archive/objects/35/35653ecbf6e8fbc3e98b626caca432a7be576b0f13552d0131a5cb7acbeadfe0.pdf",
+      "sha256": "35653ecbf6e8fbc3e98b626caca432a7be576b0f13552d0131a5cb7acbeadfe0",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/081226/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/34/34c0814f0655b37ccc0ed5b57d750447b370b2ad901969205ad7a4cd26509817.html",
+      "sha256": "34c0814f0655b37ccc0ed5b57d750447b370b2ad901969205ad7a4cd26509817",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/081226/03.htm"
+    },
+    {
+      "file": "archive/objects/e8/e8ec143ae26b1432d4ec5436697855a3272da8e30d9326345b7e014923a517b8.html",
+      "sha256": "e8ec143ae26b1432d4ec5436697855a3272da8e30d9326345b7e014923a517b8",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/081226/04.htm"
+    },
+    {
+      "file": "archive/objects/40/40409a16d96d0c6ae4f60885782c01693693da6259ea7cb343c3da0475c841ef.html",
+      "sha256": "40409a16d96d0c6ae4f60885782c01693693da6259ea7cb343c3da0475c841ef",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/081226/05.htm"
+    },
+    {
+      "file": "archive/objects/ad/ad3adedb0c9389986b74991e753904e56fad10d702a0a6ee48721c8121f32dde.pdf",
+      "sha256": "ad3adedb0c9389986b74991e753904e56fad10d702a0a6ee48721c8121f32dde",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/080702/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/15/1523a46728cdb62a5eb21ddb37421c5185803111b4d804b3c9d244a5561b493b.html",
+      "sha256": "1523a46728cdb62a5eb21ddb37421c5185803111b4d804b3c9d244a5561b493b",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/080702/01.htm"
+    },
+    {
+      "file": "archive/objects/df/dfc23982ed0432d76f1389b9c7f3f75910bd10a2e83bf0f068483f1830ce83d2.html",
+      "sha256": "dfc23982ed0432d76f1389b9c7f3f75910bd10a2e83bf0f068483f1830ce83d2",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/080702/02.htm"
+    },
+    {
+      "file": "archive/objects/24/24a8b526a6bfdea4bd4685312c3c079703ba1e71e3fc91884cfb86eb8b3945fc.pdf",
+      "sha256": "24a8b526a6bfdea4bd4685312c3c079703ba1e71e3fc91884cfb86eb8b3945fc",
+      "status": "変更なし",
+      "title": "main.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/071207/main.pdf"
+    },
+    {
+      "file": "archive/objects/de/de2aee911109e1e31b22cabf55140b2dd25e0a3e4047b070bfb14a4463465be5.html",
+      "sha256": "de2aee911109e1e31b22cabf55140b2dd25e0a3e4047b070bfb14a4463465be5",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/071207/01.htm"
+    },
+    {
+      "file": "archive/objects/7a/7af30dce6d9d7f9b579250896231693c1ac72f3092d469cd415b6db842fed1aa.html",
+      "sha256": "7af30dce6d9d7f9b579250896231693c1ac72f3092d469cd415b6db842fed1aa",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/071207/02.htm"
+    },
+    {
+      "file": "archive/objects/1f/1f852881b7fdacb4c4923db57f92c640d9aac98886e8e3a67f4dfeb48262c1b9.pdf",
+      "sha256": "1f852881b7fdacb4c4923db57f92c640d9aac98886e8e3a67f4dfeb48262c1b9",
+      "status": "変更なし",
+      "title": "main.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070622/main.pdf"
+    },
+    {
+      "file": "archive/objects/18/18bede622e3ca10984c2db4a5dd476b7b8a0127317d010d2f9d45dbfbbf45259.html",
+      "sha256": "18bede622e3ca10984c2db4a5dd476b7b8a0127317d010d2f9d45dbfbbf45259",
+      "status": "変更なし",
+      "title": "「減価償却に関する法人税基本通達等の一部改正について」（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070622/01.htm"
+    },
+    {
+      "file": "archive/objects/c3/c3cd5a943786f542419af49f0464c86410f7ee11da7590cc936575cd1cc09f5f.html",
+      "sha256": "c3cd5a943786f542419af49f0464c86410f7ee11da7590cc936575cd1cc09f5f",
+      "status": "変更なし",
+      "title": "「減価償却に関する法人税基本通達等の一部改正について」（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070622/02.htm"
+    },
+    {
+      "file": "archive/objects/6f/6fe57e581ab3e608f5ceba0d6e7e8b018b3147f51d3f124cf846319b10c1d0a1.pdf",
+      "sha256": "6fe57e581ab3e608f5ceba0d6e7e8b018b3147f51d3f124cf846319b10c1d0a1",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070622/03.pdf"
+    },
+    {
+      "file": "archive/objects/91/91a859f4b5958d7eb66c70cf97642b03d998d9b696fde6780a8dcb57ff265798.pdf",
+      "sha256": "91a859f4b5958d7eb66c70cf97642b03d998d9b696fde6780a8dcb57ff265798",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070622/04.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e734afc0a0670b7b960a3764c10ba0fc79a70b890f9932c3e309f2effb51519c.html",
+      "sha256": "e734afc0a0670b7b960a3764c10ba0fc79a70b890f9932c3e309f2effb51519c",
+      "status": "変更なし",
+      "title": "「減価償却に関する法人税基本通達等の一部改正について」（法令解釈通達）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070622/05.htm"
+    },
+    {
+      "file": "archive/objects/11/11139b9255c581a1ac371cb26a5a3dfa411018fa2c7ce2848aa529d588ed0538.pdf",
+      "sha256": "11139b9255c581a1ac371cb26a5a3dfa411018fa2c7ce2848aa529d588ed0538",
+      "status": "変更なし",
+      "title": "main.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070620/pdf/main.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2d2c6cf788452ed0f41664a40ba2c3f43c8c39400fb465abab291c84adfa85d7.html",
+      "sha256": "2d2c6cf788452ed0f41664a40ba2c3f43c8c39400fb465abab291c84adfa85d7",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070620/01.htm"
+    },
+    {
+      "file": "archive/objects/6e/6e4d19e537ecc8f1b26f96dd45b2b03e7f8afff128e4d3aebf89970685718c0d.html",
+      "sha256": "6e4d19e537ecc8f1b26f96dd45b2b03e7f8afff128e4d3aebf89970685718c0d",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070620/02.htm"
+    },
+    {
+      "file": "archive/objects/39/3924d01aa4546e8255f297891ce0f665ec62447488a267069c1b66629ec233c0.html",
+      "sha256": "3924d01aa4546e8255f297891ce0f665ec62447488a267069c1b66629ec233c0",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070620/03.htm"
+    },
+    {
+      "file": "archive/objects/11/11cbdb4a911f67de9bb1afd7de5e077ba2cf9f00b5820a6416af53a1eb7fd6e1.html",
+      "sha256": "11cbdb4a911f67de9bb1afd7de5e077ba2cf9f00b5820a6416af53a1eb7fd6e1",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070620/04.htm"
+    },
+    {
+      "file": "archive/objects/b0/b0522bd3e50d3c9bb90122b160a9aea87a2f7d3494b73780f533c8895f6d64c0.pdf",
+      "sha256": "b0522bd3e50d3c9bb90122b160a9aea87a2f7d3494b73780f533c8895f6d64c0",
+      "status": "変更なし",
+      "title": "main.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/main.pdf"
+    },
+    {
+      "file": "archive/objects/54/54cc332dc53e113542bc11aa149c30a4557a338ed491a7d5be4bfeb8a86b9cf2.html",
+      "sha256": "54cc332dc53e113542bc11aa149c30a4557a338ed491a7d5be4bfeb8a86b9cf2",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/01.htm"
+    },
+    {
+      "file": "archive/objects/86/8657a3d36ed67c5df5c0a3b4a9b252ca213c7edb31d6855bf5550fd112e08995.html",
+      "sha256": "8657a3d36ed67c5df5c0a3b4a9b252ca213c7edb31d6855bf5550fd112e08995",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/02.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d6614766d6e30f6c0e1586c29daab97b5bd1a53532a4e226e44daad278968a6.html",
+      "sha256": "2d6614766d6e30f6c0e1586c29daab97b5bd1a53532a4e226e44daad278968a6",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/03.htm"
+    },
+    {
+      "file": "archive/objects/4f/4faf6a15b268ef6ae171a90c98f50cbc3b40893462949482de338e8b6574040d.html",
+      "sha256": "4faf6a15b268ef6ae171a90c98f50cbc3b40893462949482de338e8b6574040d",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/04.htm"
+    },
+    {
+      "file": "archive/objects/fe/fe53d4a23204e11edc0f1f36850691536a4a583af9db371c5eb21e03a800a8de.pdf",
+      "sha256": "fe53d4a23204e11edc0f1f36850691536a4a583af9db371c5eb21e03a800a8de",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/05.pdf"
+    },
+    {
+      "file": "archive/objects/0c/0c51d2d433ae66d61b812af7e86c5519cfdc4158de5ec40e7732ce02d3df1304.pdf",
+      "sha256": "0c51d2d433ae66d61b812af7e86c5519cfdc4158de5ec40e7732ce02d3df1304",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/06.pdf"
+    },
+    {
+      "file": "archive/objects/c5/c5d1817729845b0da872ba1737e688b59aac8255f5ffee8b52b50c0339bac81f.pdf",
+      "sha256": "c5d1817729845b0da872ba1737e688b59aac8255f5ffee8b52b50c0339bac81f",
+      "status": "変更なし",
+      "title": "fuhyo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/070313/fuhyo.pdf"
+    },
+    {
+      "file": "archive/objects/64/64b020869a896fc64748458a5fc0a387481623256b731825a649b22ce9618e61.pdf",
+      "sha256": "64b020869a896fc64748458a5fc0a387481623256b731825a649b22ce9618e61",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/bd/bddae171fb438fa588e9d3d03c330feb26e82893c7fefa0a347fc68ef64dae03.html",
+      "sha256": "bddae171fb438fa588e9d3d03c330feb26e82893c7fefa0a347fc68ef64dae03",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/01.htm"
+    },
+    {
+      "file": "archive/objects/92/929515ac3274e474d8b5e1995d1b3ba436f88eefd8ce1fd5eceaa3fdcac0de0c.html",
+      "sha256": "929515ac3274e474d8b5e1995d1b3ba436f88eefd8ce1fd5eceaa3fdcac0de0c",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/02.htm"
+    },
+    {
+      "file": "archive/objects/79/79ee0a7ef7c8a6f4462bfea3f53cfaba682caf1c731dcdf323ad320cda0aacda.html",
+      "sha256": "79ee0a7ef7c8a6f4462bfea3f53cfaba682caf1c731dcdf323ad320cda0aacda",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/03.htm"
+    },
+    {
+      "file": "archive/objects/84/84fee816178d420b3c6fd2eb8f581f085734d630d72c954c64773d52eba94e05.html",
+      "sha256": "84fee816178d420b3c6fd2eb8f581f085734d630d72c954c64773d52eba94e05",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/04.htm"
+    },
+    {
+      "file": "archive/objects/fc/fc9a788186cb75a3707e88248cf979be39a1066278d280c1698b6dcf272afd37.pdf",
+      "sha256": "fc9a788186cb75a3707e88248cf979be39a1066278d280c1698b6dcf272afd37",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/2e/2e61640e47631b24a02e535973bb2262bde74601493d227df067e88712dcd074.pdf",
+      "sha256": "2e61640e47631b24a02e535973bb2262bde74601493d227df067e88712dcd074",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/051226/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/af/afdc238644ddbff17ed84bf23f27af85e7e17cb62d54512b036098f8da07e94c.pdf",
+      "sha256": "afdc238644ddbff17ed84bf23f27af85e7e17cb62d54512b036098f8da07e94c",
+      "status": "変更なし",
+      "title": "00.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/pdf/00.pdf"
+    },
+    {
+      "file": "archive/objects/7b/7b86b2c75f41ae1843b15fa7924e0b4dc3c5f56c2a78e08cf067ebec9d3b8362.html",
+      "sha256": "7b86b2c75f41ae1843b15fa7924e0b4dc3c5f56c2a78e08cf067ebec9d3b8362",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/01.htm"
+    },
+    {
+      "file": "archive/objects/a9/a98d2ff306251a94717471ffd34d8f839417fbb274c675810a42fe89270b9dd6.html",
+      "sha256": "a98d2ff306251a94717471ffd34d8f839417fbb274c675810a42fe89270b9dd6",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/02.htm"
+    },
+    {
+      "file": "archive/objects/9a/9aa6853884b843d8e24cedaff805b795feacccdb88de16f4ea10ec05e6452a49.html",
+      "sha256": "9aa6853884b843d8e24cedaff805b795feacccdb88de16f4ea10ec05e6452a49",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/03.htm"
+    },
+    {
+      "file": "archive/objects/2d/2d9282833f4ca53cf1956398d8ca23a6d77e4a95cf69fc05daeae48b79e31611.html",
+      "sha256": "2d9282833f4ca53cf1956398d8ca23a6d77e4a95cf69fc05daeae48b79e31611",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/04.htm"
+    },
+    {
+      "file": "archive/objects/fa/fa9009796ce24d88e145310752d84b7b7f3a22362bbaf2d66f1daba126ce0341.html",
+      "sha256": "fa9009796ce24d88e145310752d84b7b7f3a22362bbaf2d66f1daba126ce0341",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/05.htm"
+    },
+    {
+      "file": "archive/objects/25/257dbbef04fb1bdb43e1f9bf5d372771b6bd524e1ddc807e98a3cf71bf6d9a51.pdf",
+      "sha256": "257dbbef04fb1bdb43e1f9bf5d372771b6bd524e1ddc807e98a3cf71bf6d9a51",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/041220/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/41/415b890c23abb143b7cec726bce76451083a2204fe1a0ae95e69a1d45345df8d.pdf",
+      "sha256": "415b890c23abb143b7cec726bce76451083a2204fe1a0ae95e69a1d45345df8d",
+      "status": "変更なし",
+      "title": "2263.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/031216/2263.pdf"
+    },
+    {
+      "file": "archive/objects/c5/c5d98bf6b3f666fe2ce35ff6564b9396dc1e2d8bae98779db48ff034abdf4ec0.html",
+      "sha256": "c5d98bf6b3f666fe2ce35ff6564b9396dc1e2d8bae98779db48ff034abdf4ec0",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/031216/02.htm"
+    },
+    {
+      "file": "archive/objects/2f/2f70205ca0a5f8089cc64df7a519ea2e11e115b5672669ce977983cb213d0e06.html",
+      "sha256": "2f70205ca0a5f8089cc64df7a519ea2e11e115b5672669ce977983cb213d0e06",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/031216/03.htm"
+    },
+    {
+      "file": "archive/objects/72/721f5c10aa7a46e2beee8aa6a11eabdd7e2f7183190b6d34d4acede324d7e237.html",
+      "sha256": "721f5c10aa7a46e2beee8aa6a11eabdd7e2f7183190b6d34d4acede324d7e237",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/031216/04.htm"
+    },
+    {
+      "file": "archive/objects/e4/e4458f5e51cf6a5d60bc239eaf94e465c869215f04bd7af51ccd26ac3552b4d0.html",
+      "sha256": "e4458f5e51cf6a5d60bc239eaf94e465c869215f04bd7af51ccd26ac3552b4d0",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/031216/05.htm"
+    },
+    {
+      "file": "archive/objects/21/216ec9fb6ad9fe9a7cd90ae6cbff2bb88b619b642ac2d8ad8e15a27a0af6682b.pdf",
+      "sha256": "216ec9fb6ad9fe9a7cd90ae6cbff2bb88b619b642ac2d8ad8e15a27a0af6682b",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/031216/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3b6c733b868af250961e5edc3a8dd6a9b090199d24c612490cce1b6ef3a93d4b.pdf",
+      "sha256": "3b6c733b868af250961e5edc3a8dd6a9b090199d24c612490cce1b6ef3a93d4b",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030611/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/40/40e355e2060644a2c7b683fcbca4cce51dcd2b545cc6ab9fbd9c64cc08d08651.pdf",
+      "sha256": "40e355e2060644a2c7b683fcbca4cce51dcd2b545cc6ab9fbd9c64cc08d08651",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030611/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/04/043b11faac9b21eff18e0a49f05f4c29dd8270802c4468f6a3ade890db9c0802.pdf",
+      "sha256": "043b11faac9b21eff18e0a49f05f4c29dd8270802c4468f6a3ade890db9c0802",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030611/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/bb/bb112e8644a3442182457884e5980e7560183940fcd7ef8df9bfd111ca65d51b.pdf",
+      "sha256": "bb112e8644a3442182457884e5980e7560183940fcd7ef8df9bfd111ca65d51b",
+      "status": "変更なし",
+      "title": "1595.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030228/1595.pdf"
+    },
+    {
+      "file": "archive/objects/f0/f09876dcda6be410bcaf9bd5a3dbd002f99c1fea63de3e2fa7c3675a86b93b44.html",
+      "sha256": "f09876dcda6be410bcaf9bd5a3dbd002f99c1fea63de3e2fa7c3675a86b93b44",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030228/02.htm"
+    },
+    {
+      "file": "archive/objects/b1/b1e3793b42b29ce5d727c7f725dd136dc20f40a2788896d8f65c878f7bd006f6.html",
+      "sha256": "b1e3793b42b29ce5d727c7f725dd136dc20f40a2788896d8f65c878f7bd006f6",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030228/03.htm"
+    },
+    {
+      "file": "archive/objects/2c/2cdda1239838d939b072f3f06d03371e8793eddec3f09d64f7469c183d581e17.html",
+      "sha256": "2cdda1239838d939b072f3f06d03371e8793eddec3f09d64f7469c183d581e17",
+      "status": "変更なし",
+      "title": "「法人税基本通達等の一部改正について」（法令解釈通達）（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/030228/04.htm"
+    },
+    {
+      "file": "archive/objects/13/13f2aa3b53737d2006aff31af16d5f47fee355ec558e42c03d031b595c5fc967.pdf",
+      "sha256": "13f2aa3b53737d2006aff31af16d5f47fee355ec558e42c03d031b595c5fc967",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/020215/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/fd/fde77074e265660425e6d160467cec9f975af3285b396f6412c03eaf49a450b6.html",
+      "sha256": "fde77074e265660425e6d160467cec9f975af3285b396f6412c03eaf49a450b6",
+      "status": "変更なし",
+      "title": "法人税基本通達等の一部改正について（法令解釈通達）」（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/020215/02.htm"
+    },
+    {
+      "file": "archive/objects/fd/fd2655fc3b4a2c6311c87fe0c1f97991d6dbb455aadb643d4925ca3c6bd24bf2.html",
+      "sha256": "fd2655fc3b4a2c6311c87fe0c1f97991d6dbb455aadb643d4925ca3c6bd24bf2",
+      "status": "変更なし",
+      "title": "法人税基本通達等の一部改正について（法令解釈通達）」（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/020215/03.htm"
+    },
+    {
+      "file": "archive/objects/76/7647bde8daa90ecddaa92bc356b5de80415dcb130e7cf7afc6ffbef48b8e3d18.html",
+      "sha256": "7647bde8daa90ecddaa92bc356b5de80415dcb130e7cf7afc6ffbef48b8e3d18",
+      "status": "変更なし",
+      "title": "法人税基本通達等の一部改正について（法令解釈通達）」（目次）｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/020215/04.htm"
+    },
+    {
+      "file": "archive/objects/27/27679ac8945fcae3e7e8f715b510369d1b5014c1f4a4572c645d1ccc394e23fa.pdf",
+      "sha256": "27679ac8945fcae3e7e8f715b510369d1b5014c1f4a4572c645d1ccc394e23fa",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/hojin/kaisei/020215/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e74f30356dc6f144c4fc6f12dcf5694ea1369cf40b54eb6506e93d920a2d9250.pdf",
+      "sha256": "e74f30356dc6f144c4fc6f12dcf5694ea1369cf40b54eb6506e93d920a2d9250",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/eb/eb3e9ff4d21fe755a05fa6ed98f2f1680e850efb1d62f1d6afe65cfecc00d337.pdf",
+      "sha256": "eb3e9ff4d21fe755a05fa6ed98f2f1680e850efb1d62f1d6afe65cfecc00d337",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/df/df12500afc1540265c69f20dde0d2b2bc9de710e6c442e3d66494bbb02b1ebed.pdf",
+      "sha256": "df12500afc1540265c69f20dde0d2b2bc9de710e6c442e3d66494bbb02b1ebed",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/04/0443b45ce39c440cc25ccceafc7373eb8be66a7e1719c23395d6c0b457ef9821.pdf",
+      "sha256": "0443b45ce39c440cc25ccceafc7373eb8be66a7e1719c23395d6c0b457ef9821",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/77/7709fdbe5cca3034ed6149cb382b8191c73b2cbc973157b8b13cbf3e43ff581f.pdf",
+      "sha256": "7709fdbe5cca3034ed6149cb382b8191c73b2cbc973157b8b13cbf3e43ff581f",
+      "status": "変更なし",
+      "title": "05.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/05.pdf"
+    },
+    {
+      "file": "archive/objects/63/63b054e287270055dbd7a1e383d9e797ea7cf54c719c108c4bd3624e28f7faa7.pdf",
+      "sha256": "63b054e287270055dbd7a1e383d9e797ea7cf54c719c108c4bd3624e28f7faa7",
+      "status": "変更なし",
+      "title": "06.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/06.pdf"
+    },
+    {
+      "file": "archive/objects/91/917fca35730bed22f629c3661a31f8543c9de824cb7497a6d03ece29feb46b00.pdf",
+      "sha256": "917fca35730bed22f629c3661a31f8543c9de824cb7497a6d03ece29feb46b00",
+      "status": "変更なし",
+      "title": "07.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/07.pdf"
+    },
+    {
+      "file": "archive/objects/54/548973a39c8416e26bcc8a5d140d5e6f2ca2e9227706f553c2020de3af111853.pdf",
+      "sha256": "548973a39c8416e26bcc8a5d140d5e6f2ca2e9227706f553c2020de3af111853",
+      "status": "変更なし",
+      "title": "08.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/08.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0bb36e049552512b52592e96468e328ee792119c507296f533919bf2ab43fc40.pdf",
+      "sha256": "0bb36e049552512b52592e96468e328ee792119c507296f533919bf2ab43fc40",
+      "status": "変更なし",
+      "title": "09.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/09.pdf"
+    },
+    {
+      "file": "archive/objects/cb/cb9bccfc8dd4f912f425251b1687742584dd8b5953beeabc9cf05c46ab70bfaa.pdf",
+      "sha256": "cb9bccfc8dd4f912f425251b1687742584dd8b5953beeabc9cf05c46ab70bfaa",
+      "status": "変更なし",
+      "title": "10.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/10.pdf"
+    },
+    {
+      "file": "archive/objects/ad/adc5c270d276d768a9a9eeeaae4dab957a6fc766729d30c0550f2a8dc7dfabb5.pdf",
+      "sha256": "adc5c270d276d768a9a9eeeaae4dab957a6fc766729d30c0550f2a8dc7dfabb5",
+      "status": "変更なし",
+      "title": "11.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/sisan/sozoku/kaisei/001226/pdf/11.pdf"
+    }
+  ],
+  "total": 16948
+}

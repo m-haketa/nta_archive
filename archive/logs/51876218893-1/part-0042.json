@@ -1,0 +1,1413 @@
+{
+  "pending": 8637,
+  "results": [
+    {
+      "file": "archive/objects/03/03d71e6746b39e58585edcbe127b63606326fec8487b4d9a8763961e8f4b40d1.html",
+      "sha256": "03d71e6746b39e58585edcbe127b63606326fec8487b4d9a8763961e8f4b40d1",
+      "status": "変更なし",
+      "title": "第3節　リース譲渡に係る資産の譲渡等の時期の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/03.htm"
+    },
+    {
+      "file": "archive/objects/46/463ef52939ce5736c2e834fc2cdd3a34e13fc7353b2a00426488eef9c07df44f.html",
+      "sha256": "463ef52939ce5736c2e834fc2cdd3a34e13fc7353b2a00426488eef9c07df44f",
+      "status": "変更なし",
+      "title": "消費税法基本通達の制定について｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/02.htm"
+    },
+    {
+      "file": "archive/objects/68/68c5954759d4b87a5da72c274ced2ad1b96ec408e7080a275ce83fc76ffb09c7.html",
+      "sha256": "68c5954759d4b87a5da72c274ced2ad1b96ec408e7080a275ce83fc76ffb09c7",
+      "status": "変更なし",
+      "title": "第1節　個人事業者の納税義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01/01.htm"
+    },
+    {
+      "file": "archive/objects/db/dbada9bdecd0511cba0dd09e8f069a9e198da474f124b15e4482dced65a2c1ea.html",
+      "sha256": "dbada9bdecd0511cba0dd09e8f069a9e198da474f124b15e4482dced65a2c1ea",
+      "status": "変更なし",
+      "title": "第2節　法人の納税義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01/02.htm"
+    },
+    {
+      "file": "archive/objects/81/8140a5121b72f2150405d40b17d30e1d047d32a0e50e5ad5eb616e47a6873a61.html",
+      "sha256": "8140a5121b72f2150405d40b17d30e1d047d32a0e50e5ad5eb616e47a6873a61",
+      "status": "変更なし",
+      "title": "第3節　共同事業に係る納税義務｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01/03.htm"
+    },
+    {
+      "file": "archive/objects/2f/2fee200322a63da3610c872aab2c25f4df188ce106c9294931101081c3536c45.html",
+      "sha256": "2fee200322a63da3610c872aab2c25f4df188ce106c9294931101081c3536c45",
+      "status": "変更なし",
+      "title": "第4節　納税義務の免除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01/04.htm"
+    },
+    {
+      "file": "archive/objects/01/013a687ee03ba818d2837a1e11099115c8a8eab96b4d203b2f60471b4622133b.html",
+      "sha256": "013a687ee03ba818d2837a1e11099115c8a8eab96b4d203b2f60471b4622133b",
+      "status": "変更なし",
+      "title": "第5節　納税義務の免除の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01/05.htm"
+    },
+    {
+      "file": "archive/objects/4e/4e7af070e6a551db55e0fef7476604aba2478cc2dfcace3fd471a4a956cdc083.html",
+      "sha256": "4e7af070e6a551db55e0fef7476604aba2478cc2dfcace3fd471a4a956cdc083",
+      "status": "変更なし",
+      "title": "第6節　国外事業者｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/01/06.htm"
+    },
+    {
+      "file": "archive/objects/0d/0d7aad743d141c298dadb16b0f61e8c432e9552eacd433d554e3e296b30820f3.html",
+      "sha256": "0d7aad743d141c298dadb16b0f61e8c432e9552eacd433d554e3e296b30820f3",
+      "status": "変更なし",
+      "title": "第1節　個人事業者の納税地｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/02/01.htm"
+    },
+    {
+      "file": "archive/objects/3a/3a622021b25de894b459093039cefbcee86d7ac43cae5a7fde50f3a5ef2fb207.html",
+      "sha256": "3a622021b25de894b459093039cefbcee86d7ac43cae5a7fde50f3a5ef2fb207",
+      "status": "変更なし",
+      "title": "第2節　法人の納税地｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/02/02.htm"
+    },
+    {
+      "file": "archive/objects/f9/f9165f7d2e7d144ba0bc6cd90ce416179b9bb8fd6e3ea86c19a3fb406963a6f8.html",
+      "sha256": "f9165f7d2e7d144ba0bc6cd90ce416179b9bb8fd6e3ea86c19a3fb406963a6f8",
+      "status": "変更なし",
+      "title": "第1節　個人事業者の課税期間｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/03/01.htm"
+    },
+    {
+      "file": "archive/objects/ad/adb4c38f8c002a0cc58c7d2b7724b7095afead16ceee33ae960eee525f019f22.html",
+      "sha256": "adb4c38f8c002a0cc58c7d2b7724b7095afead16ceee33ae960eee525f019f22",
+      "status": "変更なし",
+      "title": "第2節　法人の課税期間｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/03/02.htm"
+    },
+    {
+      "file": "archive/objects/be/be62fb2aa539a71a1fd08f7b897d900dfb557c38714a0230bbb9648ec3c62cb8.html",
+      "sha256": "be62fb2aa539a71a1fd08f7b897d900dfb557c38714a0230bbb9648ec3c62cb8",
+      "status": "変更なし",
+      "title": "第3節　課税期間の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/03/03.htm"
+    },
+    {
+      "file": "archive/objects/dd/dd5f23f56488a2d44653eb578f902b65a3a328a53c146a422c75e1b660870bfe.html",
+      "sha256": "dd5f23f56488a2d44653eb578f902b65a3a328a53c146a422c75e1b660870bfe",
+      "status": "変更なし",
+      "title": "第1節　実質主義｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/04/01.htm"
+    },
+    {
+      "file": "archive/objects/99/990b847b5209cfce3f6b425d209c9c1e87338c9ebaaaba79e2c7eb9d671d08c4.html",
+      "sha256": "990b847b5209cfce3f6b425d209c9c1e87338c9ebaaaba79e2c7eb9d671d08c4",
+      "status": "変更なし",
+      "title": "第2節　信託財産に係る譲渡等の帰属｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/04/02.htm"
+    },
+    {
+      "file": "archive/objects/75/75eb066f84ef0901c15b988d936b733b0684849791f2c76a836fdd3db21a0eae.html",
+      "sha256": "75eb066f84ef0901c15b988d936b733b0684849791f2c76a836fdd3db21a0eae",
+      "status": "変更なし",
+      "title": "第3節　受益者等課税信託に関する取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/04/03.htm"
+    },
+    {
+      "file": "archive/objects/16/16f95329c9a949ed28d17967be783ce5c6f1b414a66ca845d8cab00fa56313b0.html",
+      "sha256": "16f95329c9a949ed28d17967be783ce5c6f1b414a66ca845d8cab00fa56313b0",
+      "status": "変更なし",
+      "title": "第4節　法人課税信託に関する取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/04/04.htm"
+    },
+    {
+      "file": "archive/objects/32/32bbad142680a78aa7e27342cb6ad6944ecafc8b8239a8fcd33643e24f8b4af2.html",
+      "sha256": "32bbad142680a78aa7e27342cb6ad6944ecafc8b8239a8fcd33643e24f8b4af2",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/01.htm"
+    },
+    {
+      "file": "archive/objects/9a/9a30cfb5d131c36cb11cce38a47b1e9420f5851eede971b092b4039419477bd7.html",
+      "sha256": "9a30cfb5d131c36cb11cce38a47b1e9420f5851eede971b092b4039419477bd7",
+      "status": "変更なし",
+      "title": "第2節　資産の譲渡の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/02.htm"
+    },
+    {
+      "file": "archive/objects/37/3788e2624a2262b81666755298c6a62393fb8b9b7a46170e6f324c29bbcdcf35.html",
+      "sha256": "3788e2624a2262b81666755298c6a62393fb8b9b7a46170e6f324c29bbcdcf35",
+      "status": "変更なし",
+      "title": "第1款　個人事業者の家事消費等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/03/01.htm"
+    },
+    {
+      "file": "archive/objects/44/449520dd0dd37b95d2b8278aeb911806a265505ab09cdd6d1bae71311fc57787.html",
+      "sha256": "449520dd0dd37b95d2b8278aeb911806a265505ab09cdd6d1bae71311fc57787",
+      "status": "変更なし",
+      "title": "第2款　役員に対するみなし譲渡｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/03/02.htm"
+    },
+    {
+      "file": "archive/objects/ab/ab023376cd531203d3706ce50f07cc42076fef6072e7884b6537bde0a58aab63.html",
+      "sha256": "ab023376cd531203d3706ce50f07cc42076fef6072e7884b6537bde0a58aab63",
+      "status": "変更なし",
+      "title": "第4節　資産の貸付け｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/04.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b9249d01ebc32628fd6b3cec1cdff64bbccc158b264e11b4862a1162e97e6ce.html",
+      "sha256": "2b9249d01ebc32628fd6b3cec1cdff64bbccc158b264e11b4862a1162e97e6ce",
+      "status": "変更なし",
+      "title": "第5節　役務の提供｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/05.htm"
+    },
+    {
+      "file": "archive/objects/31/315d0d94e9cd608344f02d95fa7e5ccd77d6c7e8924cc220ba3bf51c6ee52e2a.html",
+      "sha256": "315d0d94e9cd608344f02d95fa7e5ccd77d6c7e8924cc220ba3bf51c6ee52e2a",
+      "status": "変更なし",
+      "title": "第6節　保税地域からの引取り｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/06.htm"
+    },
+    {
+      "file": "archive/objects/29/29bf27c2b8d698ee250f3fca63979f042155b781cc79af26ffdb560f7d4084ff.html",
+      "sha256": "29bf27c2b8d698ee250f3fca63979f042155b781cc79af26ffdb560f7d4084ff",
+      "status": "変更なし",
+      "title": "第7節　国内取引の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/07.htm"
+    },
+    {
+      "file": "archive/objects/b6/b6d1d9bfcf2f152f8ea38e430a6eb868815927d8b7179d3e3f21a304a0129ca5.html",
+      "sha256": "b6d1d9bfcf2f152f8ea38e430a6eb868815927d8b7179d3e3f21a304a0129ca5",
+      "status": "変更なし",
+      "title": "第8節　特定資産の譲渡等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/05/08.htm"
+    },
+    {
+      "file": "archive/objects/a7/a7468897dbd372d4d5b665fbf13b27457d67d748c7911c390688513331922341.html",
+      "sha256": "a7468897dbd372d4d5b665fbf13b27457d67d748c7911c390688513331922341",
+      "status": "変更なし",
+      "title": "第1節　土地等の譲渡及び貸付け関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/01.htm"
+    },
+    {
+      "file": "archive/objects/ba/bad2969e4a1d266cd37187929bccdc3ec62556811c6291bbbc57da6bc374cad2.html",
+      "sha256": "bad2969e4a1d266cd37187929bccdc3ec62556811c6291bbbc57da6bc374cad2",
+      "status": "変更なし",
+      "title": "第2節　有価証券等及び支払手段の譲渡等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/02.htm"
+    },
+    {
+      "file": "archive/objects/8a/8aa557320ec1d54463c0c09532db86be2094660034e2dba359abdde425745ec6.html",
+      "sha256": "8aa557320ec1d54463c0c09532db86be2094660034e2dba359abdde425745ec6",
+      "status": "変更なし",
+      "title": "第3節　利子を対価とする貸付金等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/03.htm"
+    },
+    {
+      "file": "archive/objects/6e/6e799b2c48202bf28e80a7cf0ccae6a03aa82bf6c73d71c767e6f412571c7d55.html",
+      "sha256": "6e799b2c48202bf28e80a7cf0ccae6a03aa82bf6c73d71c767e6f412571c7d55",
+      "status": "変更なし",
+      "title": "第4節　郵便切手類等及び物品切手等の譲渡関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/04.htm"
+    },
+    {
+      "file": "archive/objects/6e/6ebb36d3f7bd6910b81c6c2b5620bd02000fe0be99ae4b4265e8a6f8b32687b4.html",
+      "sha256": "6ebb36d3f7bd6910b81c6c2b5620bd02000fe0be99ae4b4265e8a6f8b32687b4",
+      "status": "変更なし",
+      "title": "第5節　国等の手数料、国際郵便為替及び外国為替業務等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/05.htm"
+    },
+    {
+      "file": "archive/objects/c7/c7c910b1b1725657d6b5b9e426068239fbd3cb4d57cba40c563c0990a43fd3ec.html",
+      "sha256": "c7c910b1b1725657d6b5b9e426068239fbd3cb4d57cba40c563c0990a43fd3ec",
+      "status": "変更なし",
+      "title": "第6節　医療の給付等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/06.htm"
+    },
+    {
+      "file": "archive/objects/38/3862789b4461c308e994d189595f92227e568f14c7b0e280406814f281a344b4.html",
+      "sha256": "3862789b4461c308e994d189595f92227e568f14c7b0e280406814f281a344b4",
+      "status": "変更なし",
+      "title": "第7節　社会福祉事業等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/07.htm"
+    },
+    {
+      "file": "archive/objects/d4/d496197ae830f43ebbee7f2dd50856b69b73d79aaeb397e5caabcd1c14ffb1bc.html",
+      "sha256": "d496197ae830f43ebbee7f2dd50856b69b73d79aaeb397e5caabcd1c14ffb1bc",
+      "status": "変更なし",
+      "title": "第8節　助産に係る資産の譲渡等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/08.htm"
+    },
+    {
+      "file": "archive/objects/18/18dccc60150d8aab6f94ec4140f189064c5c7ca1b48c1016a6fa0623253825cd.html",
+      "sha256": "18dccc60150d8aab6f94ec4140f189064c5c7ca1b48c1016a6fa0623253825cd",
+      "status": "変更なし",
+      "title": "第9節　埋葬料又は火葬料を対価とする役務の提供関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/09.htm"
+    },
+    {
+      "file": "archive/objects/72/72575a04a22ae97c651c8a85e27eb6d5c945032024b24b244f211f5e30d7e947.html",
+      "sha256": "72575a04a22ae97c651c8a85e27eb6d5c945032024b24b244f211f5e30d7e947",
+      "status": "変更なし",
+      "title": "第10節　身体障害者用物品の譲渡等関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/10.htm"
+    },
+    {
+      "file": "archive/objects/9a/9aa60d2e35b348863e480e9666b25e20ef59b3c822bbe14ebd9a15c96af5f2c1.html",
+      "sha256": "9aa60d2e35b348863e480e9666b25e20ef59b3c822bbe14ebd9a15c96af5f2c1",
+      "status": "変更なし",
+      "title": "第11節　学校教育関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/11.htm"
+    },
+    {
+      "file": "archive/objects/5d/5ddc8cabeef50739f924b59c91461779e1117e84a7f69d46273ea9ef61d3c110.html",
+      "sha256": "5ddc8cabeef50739f924b59c91461779e1117e84a7f69d46273ea9ef61d3c110",
+      "status": "変更なし",
+      "title": "第12節　教科用図書の譲渡関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/12.htm"
+    },
+    {
+      "file": "archive/objects/be/be9f9a98765fa2b55d56118b40a3621ab14ef80e8f41659ac4f7003328eb17ec.html",
+      "sha256": "be9f9a98765fa2b55d56118b40a3621ab14ef80e8f41659ac4f7003328eb17ec",
+      "status": "変更なし",
+      "title": "第13節　住宅の貸付け関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/06/13.htm"
+    },
+    {
+      "file": "archive/objects/a7/a7a9338d534421f65650c0a2a6140eb63f364957cecc27c5acea99b9dc00e775.html",
+      "sha256": "a7a9338d534421f65650c0a2a6140eb63f364957cecc27c5acea99b9dc00e775",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/07/01.htm"
+    },
+    {
+      "file": "archive/objects/1a/1a992d2cc6a4d4da75c6788d4e2ccc9b3a1fdadbffb1da4024954f1fa775bd48.html",
+      "sha256": "1a992d2cc6a4d4da75c6788d4e2ccc9b3a1fdadbffb1da4024954f1fa775bd48",
+      "status": "変更なし",
+      "title": "第2節　輸出免税等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/07/02.htm"
+    },
+    {
+      "file": "archive/objects/d8/d8006f0df315b2e290b2cf9ed568f0261cc3680016d3530e61ca885bbe5a0f62.html",
+      "sha256": "d8006f0df315b2e290b2cf9ed568f0261cc3680016d3530e61ca885bbe5a0f62",
+      "status": "変更なし",
+      "title": "第3節　租税特別措置法関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/07/03.htm"
+    },
+    {
+      "file": "archive/objects/63/63c5b9fc8185bb1ca4b6456b0fdeec493122af9bcaf002dc0fac22d7205c9f98.html",
+      "sha256": "63c5b9fc8185bb1ca4b6456b0fdeec493122af9bcaf002dc0fac22d7205c9f98",
+      "status": "変更なし",
+      "title": "第1節　適用範囲等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/08/01.htm"
+    },
+    {
+      "file": "archive/objects/07/073125af0b3b297d69cb84470af9705e6ea8074f03c9a5f1bbfa0a92eb5df475.html",
+      "sha256": "073125af0b3b297d69cb84470af9705e6ea8074f03c9a5f1bbfa0a92eb5df475",
+      "status": "変更なし",
+      "title": "第2節　輸出物品販売場の許可等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/08/02.htm"
+    },
+    {
+      "file": "archive/objects/0d/0dc9771d478a423dff7f7eed6ab4907e297a60ab6e7a3f46aed84d3bbf2effba.html",
+      "sha256": "0dc9771d478a423dff7f7eed6ab4907e297a60ab6e7a3f46aed84d3bbf2effba",
+      "status": "変更なし",
+      "title": "第3節　購入記録情報の提供等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/08/03.htm"
+    },
+    {
+      "file": "archive/objects/ef/ef45f09b0e61e0540b6f02772f8f9dc128a0ebb0e710d0cc8a1f9d4ac2adb511.html",
+      "sha256": "ef45f09b0e61e0540b6f02772f8f9dc128a0ebb0e710d0cc8a1f9d4ac2adb511",
+      "status": "変更なし",
+      "title": "第1款　棚卸資産の譲渡の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/01/01.htm"
+    },
+    {
+      "file": "archive/objects/91/91e9affd7c25e2b74eb76e29ec5b2d6e06599e5407a9ecadfec518e59f2642cc.html",
+      "sha256": "91e9affd7c25e2b74eb76e29ec5b2d6e06599e5407a9ecadfec518e59f2642cc",
+      "status": "変更なし",
+      "title": "第2款　請負による譲渡等の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/01/02.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b71690e6053c9f46c4fac61bd52db104a75717ff5e02189ddf26611d63c2603.html",
+      "sha256": "2b71690e6053c9f46c4fac61bd52db104a75717ff5e02189ddf26611d63c2603",
+      "status": "変更なし",
+      "title": "第3款　固定資産の譲渡の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/01/03.htm"
+    },
+    {
+      "file": "archive/objects/f9/f9553ad485924861005b81f68d24d200bff427fc113bc2c0a2ca6f035a94af5f.html",
+      "sha256": "f9553ad485924861005b81f68d24d200bff427fc113bc2c0a2ca6f035a94af5f",
+      "status": "変更なし",
+      "title": "第4款　有価証券の譲渡の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/01/04.htm"
+    },
+    {
+      "file": "archive/objects/25/2514d36a2a1caa947cad41abaf9701f56905c7f5ecda79b97323be0b04c6109e.html",
+      "sha256": "2514d36a2a1caa947cad41abaf9701f56905c7f5ecda79b97323be0b04c6109e",
+      "status": "変更なし",
+      "title": "第5款　利子、使用料等を対価とする資産の譲渡等の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/01/05.htm"
+    },
+    {
+      "file": "archive/objects/b8/b82e7ce6863f7538b8702395d3832ab2c7cc9df75c6778e88777a3294adfa4c8.html",
+      "sha256": "b82e7ce6863f7538b8702395d3832ab2c7cc9df75c6778e88777a3294adfa4c8",
+      "status": "変更なし",
+      "title": "第6款　その他の資産の譲渡等の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/01/06.htm"
+    },
+    {
+      "file": "archive/objects/5a/5ac6b4137acdaa07608864c75ee042dc28889a2a7539d48ab336d8c495b6edbe.html",
+      "sha256": "5ac6b4137acdaa07608864c75ee042dc28889a2a7539d48ab336d8c495b6edbe",
+      "status": "変更なし",
+      "title": "第4節　工事の請負に係る資産の譲渡等の時期の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/04.htm"
+    },
+    {
+      "file": "archive/objects/ee/ee994d2f8625134c3d70c9df5b29e2ccf22d42a769b85116c9054ce3f98e87ca.html",
+      "sha256": "ee994d2f8625134c3d70c9df5b29e2ccf22d42a769b85116c9054ce3f98e87ca",
+      "status": "変更なし",
+      "title": "第5節　小規模事業者等に係る資産の譲渡等の時期の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/05.htm"
+    },
+    {
+      "file": "archive/objects/e0/e007345d56360d3023c337a99178e7f61344d379ee7396f475e28f47072a8afa.html",
+      "sha256": "e007345d56360d3023c337a99178e7f61344d379ee7396f475e28f47072a8afa",
+      "status": "変更なし",
+      "title": "第6節　その他｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/09/06.htm"
+    },
+    {
+      "file": "archive/objects/0f/0fb074965c53bed861b28d64d8c15fe2707cf3838b68b2bf87d3374998c84540.html",
+      "sha256": "0fb074965c53bed861b28d64d8c15fe2707cf3838b68b2bf87d3374998c84540",
+      "status": "変更なし",
+      "title": "第1節　課税資産の譲渡等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/10/01.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9d64a0f71fdf0360e236a841956b8b66d0e044eaae4318285fbd03c7b5e1a79.html",
+      "sha256": "b9d64a0f71fdf0360e236a841956b8b66d0e044eaae4318285fbd03c7b5e1a79",
+      "status": "変更なし",
+      "title": "第2節　特定課税仕入れ｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/10/02.htm"
+    },
+    {
+      "file": "archive/objects/04/04798a50eecbdd70aea2eca69e82eacccc4e7d95236de486a441be5ef546b425.html",
+      "sha256": "04798a50eecbdd70aea2eca69e82eacccc4e7d95236de486a441be5ef546b425",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/01.htm"
+    },
+    {
+      "file": "archive/objects/13/13e11c576ae8c11cb23cc9f5fd860b6da888314dbef4ef361d0661542addb9f7.html",
+      "sha256": "13e11c576ae8c11cb23cc9f5fd860b6da888314dbef4ef361d0661542addb9f7",
+      "status": "変更なし",
+      "title": "第2節　課税仕入れの範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/02.htm"
+    },
+    {
+      "file": "archive/objects/ae/aee6c9c8709fe481a2f7d69eaac8e336ba910717a8d8fc3c02550c7830e57bd9.html",
+      "sha256": "aee6c9c8709fe481a2f7d69eaac8e336ba910717a8d8fc3c02550c7830e57bd9",
+      "status": "変更なし",
+      "title": "第3節　課税仕入れ等の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/03.htm"
+    },
+    {
+      "file": "archive/objects/7f/7f5fbda6b7c2265beecdfcd8f02c3d11daac4280b765dccda5390ce7877b9515.html",
+      "sha256": "7f5fbda6b7c2265beecdfcd8f02c3d11daac4280b765dccda5390ce7877b9515",
+      "status": "変更なし",
+      "title": "第4節　課税仕入れに係る支払対価の額｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/04.htm"
+    },
+    {
+      "file": "archive/objects/a4/a474a760d69199e100bf259e23c0731dcba8cd3866529ffa9a4e3d9a9f22692d.html",
+      "sha256": "a474a760d69199e100bf259e23c0731dcba8cd3866529ffa9a4e3d9a9f22692d",
+      "status": "変更なし",
+      "title": "第5節　課税売上割合の計算等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/05.htm"
+    },
+    {
+      "file": "archive/objects/3a/3ad3c26c7328f0eb39e09786cd26b53f36cd812507431f30a99713bae02c777b.html",
+      "sha256": "3ad3c26c7328f0eb39e09786cd26b53f36cd812507431f30a99713bae02c777b",
+      "status": "変更なし",
+      "title": "第6節　仕入税額の控除に係る帳簿及び請求書等の記載事項の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/06.htm"
+    },
+    {
+      "file": "archive/objects/35/35d68cffbb6f0a3db2d6732e10b457ce028984adadb7250b628621ce23f837b0.html",
+      "sha256": "35d68cffbb6f0a3db2d6732e10b457ce028984adadb7250b628621ce23f837b0",
+      "status": "変更なし",
+      "title": "第7節　居住用賃貸建物｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/08.htm"
+    },
+    {
+      "file": "archive/objects/83/833411b5118bad8728c2f6c4c295c24568865efc1b22d8fda60f7dbfdbf22439.html",
+      "sha256": "833411b5118bad8728c2f6c4c295c24568865efc1b22d8fda60f7dbfdbf22439",
+      "status": "変更なし",
+      "title": "第8節　非課税資産の輸出等を行った場合の仕入れに係る消費税額の控除の特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/11/07.htm"
+    },
+    {
+      "file": "archive/objects/23/238bfdd78e9a1fbd1d75d3e94383be74a672c1a769428c472956bfd9da7d207f.html",
+      "sha256": "238bfdd78e9a1fbd1d75d3e94383be74a672c1a769428c472956bfd9da7d207f",
+      "status": "変更なし",
+      "title": "第1款　対価の返還等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/01/01.htm"
+    },
+    {
+      "file": "archive/objects/e9/e9ab0367690d481d87292bce5081cdf8ef2c7e614a7d673f85b83a7e698abede.html",
+      "sha256": "e9ab0367690d481d87292bce5081cdf8ef2c7e614a7d673f85b83a7e698abede",
+      "status": "変更なし",
+      "title": "第2款　対価の返還等の時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/01/02.htm"
+    },
+    {
+      "file": "archive/objects/1c/1cf91aaa4216683607acb43a4897147d7fccf43b2966762376bfd24fbc3eaf70.html",
+      "sha256": "1cf91aaa4216683607acb43a4897147d7fccf43b2966762376bfd24fbc3eaf70",
+      "status": "変更なし",
+      "title": "第3款　課税貨物に係る消費税額の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/01/03.htm"
+    },
+    {
+      "file": "archive/objects/16/16f0b8e422cbc9eabb5253286be41a956a59e07833555b84fbf6a855b4503621.html",
+      "sha256": "16f0b8e422cbc9eabb5253286be41a956a59e07833555b84fbf6a855b4503621",
+      "status": "変更なし",
+      "title": "第2節　調整対象固定資産の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/02.htm"
+    },
+    {
+      "file": "archive/objects/db/dba88f765e930b93debad8fc62356d29321df0feed3046ee4be42019a7a39b38.html",
+      "sha256": "dba88f765e930b93debad8fc62356d29321df0feed3046ee4be42019a7a39b38",
+      "status": "変更なし",
+      "title": "第3節　課税売上割合が著しく変動した場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/03.htm"
+    },
+    {
+      "file": "archive/objects/c8/c804f06ce28da2f156f23e1f731881b07cc069c0269a30c6ff947406f5bbedfd.html",
+      "sha256": "c804f06ce28da2f156f23e1f731881b07cc069c0269a30c6ff947406f5bbedfd",
+      "status": "変更なし",
+      "title": "第4節　課税業務用から非課税業務用に転用した場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/04.htm"
+    },
+    {
+      "file": "archive/objects/25/2569ed11f017618bb4bed95e429347941ba4d873aea1e31c0f38a1ce3617c271.html",
+      "sha256": "2569ed11f017618bb4bed95e429347941ba4d873aea1e31c0f38a1ce3617c271",
+      "status": "変更なし",
+      "title": "第5節　非課税業務用から課税業務用に転用した場合の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/05.htm"
+    },
+    {
+      "file": "archive/objects/52/529c70e9ca86c45b983508cb1147389f160240330a898c98221fe127b118d9e9.html",
+      "sha256": "529c70e9ca86c45b983508cb1147389f160240330a898c98221fe127b118d9e9",
+      "status": "変更なし",
+      "title": "第6節　居住用賃貸建物を課税賃貸用に供した場合等の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/07.htm"
+    },
+    {
+      "file": "archive/objects/dd/ddb4362bcfae4e4365e8503b0ea1e355ea804b2e68cb1507ad6cf0b66b655925.html",
+      "sha256": "ddb4362bcfae4e4365e8503b0ea1e355ea804b2e68cb1507ad6cf0b66b655925",
+      "status": "変更なし",
+      "title": "第7節　納税義務の免除を受けないこととなった場合等の調整｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/12/06.htm"
+    },
+    {
+      "file": "archive/objects/2f/2f60cee44ba40d1231dd5745fbf6ca664a36990ca66f1d1834554e52ecab15f3.html",
+      "sha256": "2f60cee44ba40d1231dd5745fbf6ca664a36990ca66f1d1834554e52ecab15f3",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/13/01.htm"
+    },
+    {
+      "file": "archive/objects/b6/b6d547ab02d6c4cd89bb5c8ea0a18180ed3531932068cf16d75e9b8bbab930fb.html",
+      "sha256": "b6d547ab02d6c4cd89bb5c8ea0a18180ed3531932068cf16d75e9b8bbab930fb",
+      "status": "変更なし",
+      "title": "第2節　事業区分の判定｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/13/02.htm"
+    },
+    {
+      "file": "archive/objects/b8/b848f46b4f9485a60d3e96cab2d90a2b2b2ae48bafcfafffaa64c97ba932ae26.html",
+      "sha256": "b848f46b4f9485a60d3e96cab2d90a2b2b2ae48bafcfafffaa64c97ba932ae26",
+      "status": "変更なし",
+      "title": "第3節　事業の区分及び区分記載の方法｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/13/03.htm"
+    },
+    {
+      "file": "archive/objects/4f/4fdc7c10668091dbf8d1e18134b42030fcb22f312c06bf25ffce7fdbf73ea9d0.html",
+      "sha256": "4fdc7c10668091dbf8d1e18134b42030fcb22f312c06bf25ffce7fdbf73ea9d0",
+      "status": "変更なし",
+      "title": "第4節　二以上の事業を営む場合のみなし仕入率の適用関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/13/04.htm"
+    },
+    {
+      "file": "archive/objects/2b/2b9c08ab1ca15158764716cac07d3b0160cf5cf8421fc7ce1823ae9efa6cfdbc.html",
+      "sha256": "2b9c08ab1ca15158764716cac07d3b0160cf5cf8421fc7ce1823ae9efa6cfdbc",
+      "status": "変更なし",
+      "title": "第1款　売上げに係る対価の返還等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/14/01/01.htm"
+    },
+    {
+      "file": "archive/objects/de/def6bd51f212fa6058a20d68c54af65721ad0237b4c22c951ff6a72a73f35f52.html",
+      "sha256": "def6bd51f212fa6058a20d68c54af65721ad0237b4c22c951ff6a72a73f35f52",
+      "status": "変更なし",
+      "title": "第2款　対価の返還等を行った時期｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/14/01/02.htm"
+    },
+    {
+      "file": "archive/objects/0f/0fcad9ae7f1aae60c6e0864f38aa30353aaa6cbd5a99a11507d0699b7af158ee.html",
+      "sha256": "0fcad9ae7f1aae60c6e0864f38aa30353aaa6cbd5a99a11507d0699b7af158ee",
+      "status": "変更なし",
+      "title": "第3款　特定課税仕入れに係る対価の返還等の範囲｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/14/01/03.htm"
+    },
+    {
+      "file": "archive/objects/f1/f113039f7ec776abba869ae0f8b8485634bd21a2006a2fd257292b36e4e7df3d.html",
+      "sha256": "f113039f7ec776abba869ae0f8b8485634bd21a2006a2fd257292b36e4e7df3d",
+      "status": "変更なし",
+      "title": "第2節　貸倒れに係る消費税額の控除｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/14/02.htm"
+    },
+    {
+      "file": "archive/objects/1e/1efd4a1b372e46ed4e87d946efe0bc8bd16dc996142f2c6e5a9ac61b7447e428.html",
+      "sha256": "1efd4a1b372e46ed4e87d946efe0bc8bd16dc996142f2c6e5a9ac61b7447e428",
+      "status": "変更なし",
+      "title": "第1節　中間申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/15/01.htm"
+    },
+    {
+      "file": "archive/objects/60/60daebd5466980859a685be99b9a93989ec7e3be7ff8c71df886ee7420b82c10.html",
+      "sha256": "60daebd5466980859a685be99b9a93989ec7e3be7ff8c71df886ee7420b82c10",
+      "status": "変更なし",
+      "title": "第2節　確定申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/15/02.htm"
+    },
+    {
+      "file": "archive/objects/ee/eeede3f9773ee8374a7ae481d61f7a07121fd1ef1739cbb583ca0b75ebfb85a1.html",
+      "sha256": "eeede3f9773ee8374a7ae481d61f7a07121fd1ef1739cbb583ca0b75ebfb85a1",
+      "status": "変更なし",
+      "title": "第3節　還付を受けるための申告｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/15/03.htm"
+    },
+    {
+      "file": "archive/objects/ba/baf2da3bf38ea6f100e264362ee270133abe62780d0abaea8f5843f43ec1af6a.html",
+      "sha256": "baf2da3bf38ea6f100e264362ee270133abe62780d0abaea8f5843f43ec1af6a",
+      "status": "変更なし",
+      "title": "第4節　引取りに係る課税貨物についての申告及び納期限｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/15/04.htm"
+    },
+    {
+      "file": "archive/objects/79/7988629c29f37eca42bb932a42bd628a6e1c2d975091a1e08a426f6f2260c2ab.html",
+      "sha256": "7988629c29f37eca42bb932a42bd628a6e1c2d975091a1e08a426f6f2260c2ab",
+      "status": "変更なし",
+      "title": "第5節　仕入控除不足額の還付｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/15/05.htm"
+    },
+    {
+      "file": "archive/objects/b5/b54f98eb8ded51f34848ab5cc6a227c4130efbfcf5a1c691bc020265207f11e9.html",
+      "sha256": "b54f98eb8ded51f34848ab5cc6a227c4130efbfcf5a1c691bc020265207f11e9",
+      "status": "変更なし",
+      "title": "第1節　通則｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/16/01.htm"
+    },
+    {
+      "file": "archive/objects/b9/b9e97a40f016c02b7ca9407b6098b28702af2ba3e786ff22741a3940e75f9223.html",
+      "sha256": "b9e97a40f016c02b7ca9407b6098b28702af2ba3e786ff22741a3940e75f9223",
+      "status": "変更なし",
+      "title": "第2節　特定収入の取扱い｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/16/02.htm"
+    },
+    {
+      "file": "archive/objects/a3/a3b5dfa82d795ee763b682eaacfc1f05a1e64d068fdd9ee5a7833fce711ade30.html",
+      "sha256": "a3b5dfa82d795ee763b682eaacfc1f05a1e64d068fdd9ee5a7833fce711ade30",
+      "status": "変更なし",
+      "title": "第3節　申告関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/16/03.htm"
+    },
+    {
+      "file": "archive/objects/65/653324231f112c323169e8d6569e8f47bce4a432a54eb37f895e83cfb4504793.html",
+      "sha256": "653324231f112c323169e8d6569e8f47bce4a432a54eb37f895e83cfb4504793",
+      "status": "変更なし",
+      "title": "第1節　納税義務の免除が適用されなくなった場合等の届出｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/17/01.htm"
+    },
+    {
+      "file": "archive/objects/44/441dedc939ee8831013071a7bccfe5c051ef9198de6d689639804d0918b298e2.html",
+      "sha256": "441dedc939ee8831013071a7bccfe5c051ef9198de6d689639804d0918b298e2",
+      "status": "変更なし",
+      "title": "第2節　申告義務の承継｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/17/02.htm"
+    },
+    {
+      "file": "archive/objects/ac/ace0da132da103edb6b44f197f4294ddf58ad4e61fd3f408d3d02b097ce69332.html",
+      "sha256": "ace0da132da103edb6b44f197f4294ddf58ad4e61fd3f408d3d02b097ce69332",
+      "status": "変更なし",
+      "title": "第3節　帳簿等｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/17/03.htm"
+    },
+    {
+      "file": "archive/objects/63/636587f0aa14c6b5519c00cf5fcdceffee75fc441630b92aceafc3ee0c26255a.html",
+      "sha256": "636587f0aa14c6b5519c00cf5fcdceffee75fc441630b92aceafc3ee0c26255a",
+      "status": "変更なし",
+      "title": "第18章　消費税と地方消費税との関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/18/01.htm"
+    },
+    {
+      "file": "archive/objects/b6/b60c12519d195d18b249a94ced59b1d5939a8ee93c38b0c1bb94862f6c034210.html",
+      "sha256": "b60c12519d195d18b249a94ced59b1d5939a8ee93c38b0c1bb94862f6c034210",
+      "status": "変更なし",
+      "title": "第19章　特定非常災害の被災事業者からの届出等に関する特例｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/20230930/19/01.htm"
+    },
+    {
+      "file": "archive/objects/00/001854711086263290641bf2b26bf64db4cee4b6c37187ffb9be5afce062d22f.pdf",
+      "sha256": "001854711086263290641bf2b26bf64db4cee4b6c37187ffb9be5afce062d22f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0026003-067/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/f3/f36a89cc6753be01ac5f9ea740c67f7f5cc74e97371aba36db800faf45e048c7.pdf",
+      "sha256": "f36a89cc6753be01ac5f9ea740c67f7f5cc74e97371aba36db800faf45e048c7",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0025006-073/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/3e/3ea62d7fdbf3dce0bdd73a67af27cd75bae95e721271aa4a69f521ce3cf7185f.pdf",
+      "sha256": "3ea62d7fdbf3dce0bdd73a67af27cd75bae95e721271aa4a69f521ce3cf7185f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0025004-026/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/84/84fd70e0552cdcbe6b7b9a7433be7847c094e8228b3002b286627219c2107075.pdf",
+      "sha256": "84fd70e0552cdcbe6b7b9a7433be7847c094e8228b3002b286627219c2107075",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0025004-026/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/e9/e95bb374536693aa87dca3301e32d4f0979cb47621bab3f5c703f25111d5e555.pdf",
+      "sha256": "e95bb374536693aa87dca3301e32d4f0979cb47621bab3f5c703f25111d5e555",
+      "status": "変更なし",
+      "title": "b0025003-111.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/pdf/b0025003-111.pdf"
+    },
+    {
+      "file": "archive/objects/f7/f76eb011c6a8c2af4372abff1348b22d22634f19d3851bd9d55402ac6318cf60.pdf",
+      "sha256": "f76eb011c6a8c2af4372abff1348b22d22634f19d3851bd9d55402ac6318cf60",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0024005-033/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/5e/5e8720836c811dec1e7552c1a0c76a8d10dcfd118f50d0c10e04ca043037b708.pdf",
+      "sha256": "5e8720836c811dec1e7552c1a0c76a8d10dcfd118f50d0c10e04ca043037b708",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0024005-033/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2ff54693aa4b4d269c2f266e7f7b41cfe127c2d504393c035437cbc1baa0ec2f.pdf",
+      "sha256": "2ff54693aa4b4d269c2f266e7f7b41cfe127c2d504393c035437cbc1baa0ec2f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/240401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3bbe69f8ca281c9cbd63c3be0196c820a328c67c306da56fe14e0e6b4a5b3933.pdf",
+      "sha256": "3bbe69f8ca281c9cbd63c3be0196c820a328c67c306da56fe14e0e6b4a5b3933",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/240401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/60/606b135ae3ae0b122461b4aaf6ad2d94a90421d71bfada8d961e2b41f263c429.pdf",
+      "sha256": "606b135ae3ae0b122461b4aaf6ad2d94a90421d71bfada8d961e2b41f263c429",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/240401/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/67/6760765d0b0e952da3af23423fdd2c08e34a1f37823cf2f8a4658d37e3c5dd14.pdf",
+      "sha256": "6760765d0b0e952da3af23423fdd2c08e34a1f37823cf2f8a4658d37e3c5dd14",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/tougou/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d1/d135d7d05861a9382cc36497f87ffbea7a392a965d48f4cdd00b4c42149ee614.pdf",
+      "sha256": "d135d7d05861a9382cc36497f87ffbea7a392a965d48f4cdd00b4c42149ee614",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/230331/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/22/22c9f6eab2ecb5f6c6d7330c2037e56b79fc77e9efbd8ba0ba19230271cb4624.pdf",
+      "sha256": "22c9f6eab2ecb5f6c6d7330c2037e56b79fc77e9efbd8ba0ba19230271cb4624",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/230331/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/af/af2716126d87e32cbd463c968d01c53d06ce9f6d1e31aefe2738c626d1765083.pdf",
+      "sha256": "af2716126d87e32cbd463c968d01c53d06ce9f6d1e31aefe2738c626d1765083",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/230331/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4ac24c041e173bfe6b60e17121a1918d40cbd7481a6bc4e0e67103b1c5c92f8.pdf",
+      "sha256": "b4ac24c041e173bfe6b60e17121a1918d40cbd7481a6bc4e0e67103b1c5c92f8",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/220401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/53/53368dd52d1d7a081621d4b0e2e5c33c43fc87146ce2cc98464e26fadc7240c2.pdf",
+      "sha256": "53368dd52d1d7a081621d4b0e2e5c33c43fc87146ce2cc98464e26fadc7240c2",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/220401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/32/3206969414a82ecf73bafc422bb651a9876ff76829eb79e140869710b3e42c6d.pdf",
+      "sha256": "3206969414a82ecf73bafc422bb651a9876ff76829eb79e140869710b3e42c6d",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/220401/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/52/527962c354f28d77fee3a006a2ef5189cd2617a064c48bbfc22ce8cca8772f73.pdf",
+      "sha256": "527962c354f28d77fee3a006a2ef5189cd2617a064c48bbfc22ce8cca8772f73",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/220401/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/83/8327e06c18aceefb71dcfcbc75734e7918ac147d366ebd90babf5ed6753aa539.pdf",
+      "sha256": "8327e06c18aceefb71dcfcbc75734e7918ac147d366ebd90babf5ed6753aa539",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/210401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d9/d94cad575cf7c4f49198fb246111f7b5b202bf707d20e0914162a329a17f2d2f.pdf",
+      "sha256": "d94cad575cf7c4f49198fb246111f7b5b202bf707d20e0914162a329a17f2d2f",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/210401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/ee/eec9b41f319bdb646aca30654fa3bbcd9e3c4a32b87ca09ce0153e82172b53a6.pdf",
+      "sha256": "eec9b41f319bdb646aca30654fa3bbcd9e3c4a32b87ca09ce0153e82172b53a6",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/210401/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/27/27b7ebd84d7abc4f445bf0abfa3dfba406a049376498de748fe15b59eaa93d38.pdf",
+      "sha256": "27b7ebd84d7abc4f445bf0abfa3dfba406a049376498de748fe15b59eaa93d38",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/210401/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/73/73b60052c661e9f52d4cc9223821fa7e7367d0ab2d6f323fb8a6f85f2d9399c6.pdf",
+      "sha256": "73b60052c661e9f52d4cc9223821fa7e7367d0ab2d6f323fb8a6f85f2d9399c6",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0020006-036/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/18/1873cbdd2136a9b1080a2461b06c81ab1d63b9d27c5f3fda2052ec0d38f70b4e.pdf",
+      "sha256": "1873cbdd2136a9b1080a2461b06c81ab1d63b9d27c5f3fda2052ec0d38f70b4e",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0020006-036/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/27/27636ac37f50a3ec0e90e0b99a3cf1d64075d24d58290defc3e48792411ecbd0.pdf",
+      "sha256": "27636ac37f50a3ec0e90e0b99a3cf1d64075d24d58290defc3e48792411ecbd0",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0020006-036/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/32/328e9b8ed441cdbc07238c8526a236b775a784e0f1bfeb7107aefe3dd2535c02.pdf",
+      "sha256": "328e9b8ed441cdbc07238c8526a236b775a784e0f1bfeb7107aefe3dd2535c02",
+      "status": "変更なし",
+      "title": "04.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0020006-036/pdf/04.pdf"
+    },
+    {
+      "file": "archive/objects/78/78d99252837fedd6d9220033baba9d74c0f520191d47b4e499a7ccb885f1f05e.pdf",
+      "sha256": "78d99252837fedd6d9220033baba9d74c0f520191d47b4e499a7ccb885f1f05e",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/200401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/be/befeaef92990c5a75d091eb0375be9807e9230c7314c9452bb9dc898ee34fac7.pdf",
+      "sha256": "befeaef92990c5a75d091eb0375be9807e9230c7314c9452bb9dc898ee34fac7",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/200401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/00/00f0c13072ab6c56c5a6e8d4f0475849265241818f9c05e0c0449c83ceadfff5.pdf",
+      "sha256": "00f0c13072ab6c56c5a6e8d4f0475849265241818f9c05e0c0449c83ceadfff5",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/200401/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/ee/ee0d054b584a87d49de98ecbeda471f55b192da01ba05878b7125fe6aabaf1d1.pdf",
+      "sha256": "ee0d054b584a87d49de98ecbeda471f55b192da01ba05878b7125fe6aabaf1d1",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/191001/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/1e/1e0e0d2530c11d6b2fe68e4c5a06ee82ce1a6fd9c9557c4c881f0e1702018a9a.pdf",
+      "sha256": "1e0e0d2530c11d6b2fe68e4c5a06ee82ce1a6fd9c9557c4c881f0e1702018a9a",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0019004-082/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/08/08ff051f51da6357633ec3456cf17dc30b8473f5e20b062bd391667329ca4796.pdf",
+      "sha256": "08ff051f51da6357633ec3456cf17dc30b8473f5e20b062bd391667329ca4796",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0019004-082/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/ba/bac74b334e0193f4c6d6b18b5dafa7f45648bf8f56fcb01fa43f0dab34d2ea4d.pdf",
+      "sha256": "bac74b334e0193f4c6d6b18b5dafa7f45648bf8f56fcb01fa43f0dab34d2ea4d",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/0019004-082/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/89/89b7453f9fd89b6a811bc54a235b3b42f1f5e2106c661db428e68827ad8f5a43.pdf",
+      "sha256": "89b7453f9fd89b6a811bc54a235b3b42f1f5e2106c661db428e68827ad8f5a43",
+      "status": "変更なし",
+      "title": "001.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/180518/pdf/001.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0e753c3300e19ec5ff60e18679d9c5ac932f218b3e955da97e272ed2545f3d40.pdf",
+      "sha256": "0e753c3300e19ec5ff60e18679d9c5ac932f218b3e955da97e272ed2545f3d40",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/170331/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c4/c437840a85790cf2ae0a61975c8e7d149125c0596788d0565fcb9dda0c59d27f.pdf",
+      "sha256": "c437840a85790cf2ae0a61975c8e7d149125c0596788d0565fcb9dda0c59d27f",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/170331/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bc27c3ebd3d9be3832f36ae2233fcf4eb13a295f05b8991d5047a83c45a02111.pdf",
+      "sha256": "bc27c3ebd3d9be3832f36ae2233fcf4eb13a295f05b8991d5047a83c45a02111",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/160401/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/bb/bb3bf7f5bd92d6fb7b22d4b5208416417624b4b6aae987ae58d1a37fc894f198.pdf",
+      "sha256": "bb3bf7f5bd92d6fb7b22d4b5208416417624b4b6aae987ae58d1a37fc894f198",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/160401/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/1e/1e6a21cdb3a938bfc9a4c1c04e3a8b6d61497331950f1af837396af26e34b0ea.pdf",
+      "sha256": "1e6a21cdb3a938bfc9a4c1c04e3a8b6d61497331950f1af837396af26e34b0ea",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/ac/aca766b1db8555ce664200196d95855903e0da5628d20f783a2777cd3b9914bc.pdf",
+      "sha256": "aca766b1db8555ce664200196d95855903e0da5628d20f783a2777cd3b9914bc",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/7e/7e0d94b23bd2eb872e262057e7fd4fe30f7b60aa4241b7c21aa40187f9572f58.pdf",
+      "sha256": "7e0d94b23bd2eb872e262057e7fd4fe30f7b60aa4241b7c21aa40187f9572f58",
+      "status": "変更なし",
+      "title": "02_1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02_1.pdf"
+    },
+    {
+      "file": "archive/objects/b6/b6f858b3ede381b8f7b642a45d757a658e6b61d565c065875b4722de0039fa0a.pdf",
+      "sha256": "b6f858b3ede381b8f7b642a45d757a658e6b61d565c065875b4722de0039fa0a",
+      "status": "変更なし",
+      "title": "02_2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02_2.pdf"
+    },
+    {
+      "file": "archive/objects/50/5079547b66260c240002d201911347b3ec8f81e5e1c95dad59fe178cc1cfafad.pdf",
+      "sha256": "5079547b66260c240002d201911347b3ec8f81e5e1c95dad59fe178cc1cfafad",
+      "status": "変更なし",
+      "title": "02_3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02_3.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0ec21e992b65a34c65f9da6674b5619bc41721b912a0497f51040b6d52e0e7ed.pdf",
+      "sha256": "0ec21e992b65a34c65f9da6674b5619bc41721b912a0497f51040b6d52e0e7ed",
+      "status": "変更なし",
+      "title": "02_4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02_4.pdf"
+    },
+    {
+      "file": "archive/objects/9a/9aea0de1b04775ea25d06d4ded8e26b2ccac8a8d62e16b4019017527f695a806.pdf",
+      "sha256": "9aea0de1b04775ea25d06d4ded8e26b2ccac8a8d62e16b4019017527f695a806",
+      "status": "変更なし",
+      "title": "02_5.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02_5.pdf"
+    },
+    {
+      "file": "archive/objects/63/63172fd5e5756d86ae287f7d85419b87c5b8eadefbbed8946e77599c2dcfa2fa.pdf",
+      "sha256": "63172fd5e5756d86ae287f7d85419b87c5b8eadefbbed8946e77599c2dcfa2fa",
+      "status": "変更なし",
+      "title": "02_6.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150508/pdf/02_6.pdf"
+    },
+    {
+      "file": "archive/objects/41/416ee29bda5b7c5a3090205b64ddcb20ff0a7885a400d1597bbd065b48596f0a.pdf",
+      "sha256": "416ee29bda5b7c5a3090205b64ddcb20ff0a7885a400d1597bbd065b48596f0a",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150331/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/0d/0d4b526fb63860ea40d8c473344415c7b8fea2ea9ffdcab7be02a039e321c1a5.pdf",
+      "sha256": "0d4b526fb63860ea40d8c473344415c7b8fea2ea9ffdcab7be02a039e321c1a5",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/150331/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/95/95a7354ca4c14fcdda793c324110940b600c77b7bd8c5b1e41adff6dc45a186c.pdf",
+      "sha256": "95a7354ca4c14fcdda793c324110940b600c77b7bd8c5b1e41adff6dc45a186c",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/140529/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c7/c70c905d4b6b1bb898ae5caba71c4c900970fe26426a3f1d27ae6216ad1e821b.pdf",
+      "sha256": "c70c905d4b6b1bb898ae5caba71c4c900970fe26426a3f1d27ae6216ad1e821b",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/130701/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/19/19157f377889e2a780e901744ccb9bd089aa3e1a0be545ae25f386526caa2cf8.pdf",
+      "sha256": "19157f377889e2a780e901744ccb9bd089aa3e1a0be545ae25f386526caa2cf8",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/130701/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/df/df3feee13f1eee90ba654292d64bb259565d080c1cf13c3dda6b6bbb3acea27e.pdf",
+      "sha256": "df3feee13f1eee90ba654292d64bb259565d080c1cf13c3dda6b6bbb3acea27e",
+      "status": "変更なし",
+      "title": "besshi01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/120402/besshi01.pdf"
+    },
+    {
+      "file": "archive/objects/4a/4ab1d9f0ea50e122521d291bfc72c13967e6c02822c126a56dcdc9901ff57a08.pdf",
+      "sha256": "4ab1d9f0ea50e122521d291bfc72c13967e6c02822c126a56dcdc9901ff57a08",
+      "status": "変更なし",
+      "title": "besshi01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/110930/besshi01.pdf"
+    },
+    {
+      "file": "archive/objects/29/29ef5632d718316bb9f14187ac55a29c8dffbbc516248d4e8101f82faceee6c2.pdf",
+      "sha256": "29ef5632d718316bb9f14187ac55a29c8dffbbc516248d4e8101f82faceee6c2",
+      "status": "変更なし",
+      "title": "besshi02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/110930/besshi02.pdf"
+    },
+    {
+      "file": "archive/objects/6a/6ae246cc49bf3af1c9f611854a0ef61956b48b80a4ad753c9a3f70ab814fe202.pdf",
+      "sha256": "6ae246cc49bf3af1c9f611854a0ef61956b48b80a4ad753c9a3f70ab814fe202",
+      "status": "変更なし",
+      "title": "besshi03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/110930/besshi03.pdf"
+    },
+    {
+      "file": "archive/objects/8d/8db5c265143202472588ae35b318f9e10290b8dec4074d65bfe63d7d79f52fc5.pdf",
+      "sha256": "8db5c265143202472588ae35b318f9e10290b8dec4074d65bfe63d7d79f52fc5",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/100401/01.pdf"
+    },
+    {
+      "file": "archive/objects/20/20298617f410cc32e6897d96c56d257a9650c88cf84076930bf58916ddeaf274.pdf",
+      "sha256": "20298617f410cc32e6897d96c56d257a9650c88cf84076930bf58916ddeaf274",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/100401/02.pdf"
+    },
+    {
+      "file": "archive/objects/c1/c1b19841c2a4fbaeda9dda5ddf8ce150b3fcc3cbc3afe782eb788226332d08f5.pdf",
+      "sha256": "c1b19841c2a4fbaeda9dda5ddf8ce150b3fcc3cbc3afe782eb788226332d08f5",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/090330/01.pdf"
+    },
+    {
+      "file": "archive/objects/af/afa72f29af7fc6da72938781b9e1c30640bf85adb9e81fb62a9bced60cb36be2.pdf",
+      "sha256": "afa72f29af7fc6da72938781b9e1c30640bf85adb9e81fb62a9bced60cb36be2",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/080328/01.pdf"
+    },
+    {
+      "file": "archive/objects/0e/0e0ed83d4366758e6a182f175bc003b5cb0a492aa1157e18e25830364775d149.pdf",
+      "sha256": "0e0ed83d4366758e6a182f175bc003b5cb0a492aa1157e18e25830364775d149",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/080328/02.pdf"
+    },
+    {
+      "file": "archive/objects/9d/9d43972446260906b5b7aad595a36a12ef20878571f08bceb8cf809cf69c6fd3.pdf",
+      "sha256": "9d43972446260906b5b7aad595a36a12ef20878571f08bceb8cf809cf69c6fd3",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/080219/01.pdf"
+    },
+    {
+      "file": "archive/objects/29/298c749c99efc8d6082a3c9b8f3c61f6dd26ac7f89f744c0abbb0c009cbb34d2.pdf",
+      "sha256": "298c749c99efc8d6082a3c9b8f3c61f6dd26ac7f89f744c0abbb0c009cbb34d2",
+      "status": "変更なし",
+      "title": "070622-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/070622/070622-1.pdf"
+    },
+    {
+      "file": "archive/objects/8c/8c39c3f75f3798d7d2b23512614688b061eaec48acab4266abf524b2175ec532.pdf",
+      "sha256": "8c39c3f75f3798d7d2b23512614688b061eaec48acab4266abf524b2175ec532",
+      "status": "変更なし",
+      "title": "070622-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/070622/070622-2.pdf"
+    },
+    {
+      "file": "archive/objects/13/131a37e8cc4b4c7778e79450927ab96919dd8e2a432fdb624ef80387f30db919.pdf",
+      "sha256": "131a37e8cc4b4c7778e79450927ab96919dd8e2a432fdb624ef80387f30db919",
+      "status": "変更なし",
+      "title": "060929_1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/060929_1.pdf"
+    },
+    {
+      "file": "archive/objects/74/74ff0d4ed8a5f8a79a6df1003da455c9a7a51b8ab29b4258cb5571f82194c1a3.pdf",
+      "sha256": "74ff0d4ed8a5f8a79a6df1003da455c9a7a51b8ab29b4258cb5571f82194c1a3",
+      "status": "変更なし",
+      "title": "5077-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/5077-1.pdf"
+    },
+    {
+      "file": "archive/objects/20/2087ae5111a0f12115ab9ff49f676b65b1ec512edca3b60e144902795e2f8aff.pdf",
+      "sha256": "2087ae5111a0f12115ab9ff49f676b65b1ec512edca3b60e144902795e2f8aff",
+      "status": "変更なし",
+      "title": "5077-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/5077-2.pdf"
+    },
+    {
+      "file": "archive/objects/be/be5ef51957052b104683663e6f9bbcd75c1462c3997c0513d259aba64390ee72.pdf",
+      "sha256": "be5ef51957052b104683663e6f9bbcd75c1462c3997c0513d259aba64390ee72",
+      "status": "変更なし",
+      "title": "5012-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/5012-1.pdf"
+    },
+    {
+      "file": "archive/objects/ad/ada7b7f908485eb355a576f6ca027c03eff2c0e547d3de9697aa3b62c3db39a7.pdf",
+      "sha256": "ada7b7f908485eb355a576f6ca027c03eff2c0e547d3de9697aa3b62c3db39a7",
+      "status": "変更なし",
+      "title": "5012-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/5012-2.pdf"
+    },
+    {
+      "file": "archive/objects/97/973f25299b5b14834fda9987953f3d03e8d593a559631bffda23090c2f277534.pdf",
+      "sha256": "973f25299b5b14834fda9987953f3d03e8d593a559631bffda23090c2f277534",
+      "status": "変更なし",
+      "title": "5012-3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/5012-3.pdf"
+    },
+    {
+      "file": "archive/objects/83/835d6888e4550d7e39fc2f0412f61f237a364190f14249282fbaa9ee4467e297.pdf",
+      "sha256": "835d6888e4550d7e39fc2f0412f61f237a364190f14249282fbaa9ee4467e297",
+      "status": "変更なし",
+      "title": "5012-4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/5012-4.pdf"
+    },
+    {
+      "file": "archive/objects/a4/a46ff05a40680a5b1e92df9c7f78bf73fbb855a92a0116c973a1728e57e9da2b.pdf",
+      "sha256": "a46ff05a40680a5b1e92df9c7f78bf73fbb855a92a0116c973a1728e57e9da2b",
+      "status": "変更なし",
+      "title": "050929.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/060929/050929.pdf"
+    },
+    {
+      "file": "archive/objects/f6/f640f64a303780308f69521fc0df04dbaa7ef44af11ce9f7143a61330fdeb3f6.pdf",
+      "sha256": "f640f64a303780308f69521fc0df04dbaa7ef44af11ce9f7143a61330fdeb3f6",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/050414/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/96/96dd10ac2b0676e804b7c751cb7b19f133cb80899553022e371b461a3c55da70.pdf",
+      "sha256": "96dd10ac2b0676e804b7c751cb7b19f133cb80899553022e371b461a3c55da70",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/040607/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/4a/4a0c1e49a96b0ad566db5d8e9bf2d9ed01e8225888bd5ac9a7b92b9885136ee0.pdf",
+      "sha256": "4a0c1e49a96b0ad566db5d8e9bf2d9ed01e8225888bd5ac9a7b92b9885136ee0",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/030630/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8ad260c3b200034890bda1551932c234f9bbf2f2021630365539fb699e04a249.pdf",
+      "sha256": "8ad260c3b200034890bda1551932c234f9bbf2f2021630365539fb699e04a249",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/030630/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/cf/cff3a4fb31af904ad9b1683a523ad26d2b8a3012466d442492eee0493caa32ef.pdf",
+      "sha256": "cff3a4fb31af904ad9b1683a523ad26d2b8a3012466d442492eee0493caa32ef",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/030430/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/bf/bf2ff659d830573c0f7a383f2f4d492519ebece0b241346d9b3fd04f63ccd88c.pdf",
+      "sha256": "bf2ff659d830573c0f7a383f2f4d492519ebece0b241346d9b3fd04f63ccd88c",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/021202/01.pdf"
+    },
+    {
+      "file": "archive/objects/18/187547dd2840293edc23c519045947116a9b8c3e35e101ad1d803553c695ec0e.pdf",
+      "sha256": "187547dd2840293edc23c519045947116a9b8c3e35e101ad1d803553c695ec0e",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/020925/01.pdf"
+    },
+    {
+      "file": "archive/objects/b1/b1b3f8c063528daed35faa1592625a758c2205c37f9e245ab7de69a3b613405f.pdf",
+      "sha256": "b1b3f8c063528daed35faa1592625a758c2205c37f9e245ab7de69a3b613405f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/020617/01.pdf"
+    },
+    {
+      "file": "archive/objects/62/6260aab754550923f65394f96bd3efe4a48725a4460609efe4e5b6cd9e77b641.pdf",
+      "sha256": "6260aab754550923f65394f96bd3efe4a48725a4460609efe4e5b6cd9e77b641",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/010507/01.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1e138cfec02099e613612798b6768769a38a434b93d7f6e4d727e9f5fdd42f7.pdf",
+      "sha256": "a1e138cfec02099e613612798b6768769a38a434b93d7f6e4d727e9f5fdd42f7",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/010507/02.pdf"
+    },
+    {
+      "file": "archive/objects/a6/a63133288e33e7c2760b311d5dab456d7ca5c20e3ebd15a68e1552b08f2beec8.pdf",
+      "sha256": "a63133288e33e7c2760b311d5dab456d7ca5c20e3ebd15a68e1552b08f2beec8",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/000512/01.pdf"
+    },
+    {
+      "file": "archive/objects/52/52326e39fad4f6664ae4426793ac3357cf233cb263eec107ca5d6b0f83f12044.pdf",
+      "sha256": "52326e39fad4f6664ae4426793ac3357cf233cb263eec107ca5d6b0f83f12044",
+      "status": "変更なし",
+      "title": "tutatu.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/990412/tutatu.pdf"
+    },
+    {
+      "file": "archive/objects/0b/0b15e148fb22c3c7182e7db7aa28407d1d176f8c903063b2626927513ac7a279.html",
+      "sha256": "0b15e148fb22c3c7182e7db7aa28407d1d176f8c903063b2626927513ac7a279",
+      "status": "変更なし",
+      "title": "新旧対照表｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/990305/02.htm"
+    },
+    {
+      "file": "archive/objects/7c/7cd3a1e476604f7029d443be018bf61e33d41ae236a39d10fa1d7fda6dd3502d.html",
+      "sha256": "7cd3a1e476604f7029d443be018bf61e33d41ae236a39d10fa1d7fda6dd3502d",
+      "status": "変更なし",
+      "title": "法第23条から第35条まで（各種所得）共通関係｜国税庁",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/04/11.htm"
+    },
+    {
+      "file": "archive/objects/27/27fca3f3c0541e618a119be4ada70d99d6675def219b4f6f0f32c3e666cf2e90.pdf",
+      "sha256": "27fca3f3c0541e618a119be4ada70d99d6675def219b4f6f0f32c3e666cf2e90",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/261211/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/20/2013978892d197fe08be0c1df03e40c8db2ef29ef6fec53500b4662041b1f473.pdf",
+      "sha256": "2013978892d197fe08be0c1df03e40c8db2ef29ef6fec53500b4662041b1f473",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/2606/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/db/db5966a57518ec9f8e3da4930cdf42ee7ccd936fc4e1d4d4ffc152f535362c0f.pdf",
+      "sha256": "db5966a57518ec9f8e3da4930cdf42ee7ccd936fc4e1d4d4ffc152f535362c0f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/260331/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a8/a84b1df1765e541eeb89348acadacae907fa6274ee433bb3ffd346ba3c4ac8a2.pdf",
+      "sha256": "a84b1df1765e541eeb89348acadacae907fa6274ee433bb3ffd346ba3c4ac8a2",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/251128/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/a1/a1a8f6cb36baa3373979a0ccc8e9ca38cf9888c3f7ecd752e10f5da9a6db1485.pdf",
+      "sha256": "a1a8f6cb36baa3373979a0ccc8e9ca38cf9888c3f7ecd752e10f5da9a6db1485",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/250619/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/45/45bbc40e3b47e67b479f0a4a4dc73e9626fadd8742f48c92c6ded2d1e1afd9e9.pdf",
+      "sha256": "45bbc40e3b47e67b479f0a4a4dc73e9626fadd8742f48c92c6ded2d1e1afd9e9",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/240628/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/c8/c8088b32ac198d49dd8ee49aac485f688526ad7c97e266afacedf2b94b218502.pdf",
+      "sha256": "c8088b32ac198d49dd8ee49aac485f688526ad7c97e266afacedf2b94b218502",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230908/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/95/95004dd85bd67d11f583d47afa44c1009523aa6ca4a015869443f080c4a557bd.pdf",
+      "sha256": "95004dd85bd67d11f583d47afa44c1009523aa6ca4a015869443f080c4a557bd",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230908/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/70/7059d3378457edba52fb1896fef8de5bb2afa11685d29cf4effa2718a7cf520d.pdf",
+      "sha256": "7059d3378457edba52fb1896fef8de5bb2afa11685d29cf4effa2718a7cf520d",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230707/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/40/40ccfd64f7ef63558fec322ce4788d393fd5e2d4abadf07a927b8db34100afd0.pdf",
+      "sha256": "40ccfd64f7ef63558fec322ce4788d393fd5e2d4abadf07a927b8db34100afd0",
+      "status": "変更なし",
+      "title": "03.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230707/pdf/03.pdf"
+    },
+    {
+      "file": "archive/objects/70/70bc4ef53af1169fbc3b4eb2b99e511cc7d85a459c42f0ed26401fbc0a5424dd.pdf",
+      "sha256": "70bc4ef53af1169fbc3b4eb2b99e511cc7d85a459c42f0ed26401fbc0a5424dd",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/230707/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/58/583b370eb1cf3e8477e2ae088dfc8a9a74f344c70f269fd95f9e4a03e45ad838.pdf",
+      "sha256": "583b370eb1cf3e8477e2ae088dfc8a9a74f344c70f269fd95f9e4a03e45ad838",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/221007/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/2f/2f3ff1a810a6f7755059be0e0f468f7177f49a013506d8c0f9917d9be43e0489.pdf",
+      "sha256": "2f3ff1a810a6f7755059be0e0f468f7177f49a013506d8c0f9917d9be43e0489",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/221007/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/81/8147a4cb4f70452c2db0a11ea992f05f987c18e54c2640e9fdc36ea5f232615f.pdf",
+      "sha256": "8147a4cb4f70452c2db0a11ea992f05f987c18e54c2640e9fdc36ea5f232615f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/220701/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/5e/5e45c165577438066234f541cadd4b9d4ed6735144e0d4426f1b99ffe6ff11b6.pdf",
+      "sha256": "5e45c165577438066234f541cadd4b9d4ed6735144e0d4426f1b99ffe6ff11b6",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/2111xx/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/7a/7a1df48ce3027cb3a3502ab06de77d992a996dca45d0ea31761ab5129e1503a6.pdf",
+      "sha256": "7a1df48ce3027cb3a3502ab06de77d992a996dca45d0ea31761ab5129e1503a6",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/210702/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/b1/b18093f100863b7553372c6dc40837eb3b7c2a570811ae55b3d77ac82010159f.pdf",
+      "sha256": "b18093f100863b7553372c6dc40837eb3b7c2a570811ae55b3d77ac82010159f",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/210621/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/47/47b92a0bb8c9f76d796fc357c1db0ba5a78eae723da397e8a8fccb7bfaedd468.pdf",
+      "sha256": "47b92a0bb8c9f76d796fc357c1db0ba5a78eae723da397e8a8fccb7bfaedd468",
+      "status": "変更なし",
+      "title": "02.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/210621/pdf/02.pdf"
+    },
+    {
+      "file": "archive/objects/67/675985924efad07fc093c63dfd9a6edfdd2b4f1d0b71d93fedfe4bc7e93930b3.pdf",
+      "sha256": "675985924efad07fc093c63dfd9a6edfdd2b4f1d0b71d93fedfe4bc7e93930b3",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/201218/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/45/455a9b499163638ebcbad72ac23c82668e2594a4291421cf23e7b932dd3bdbaf.pdf",
+      "sha256": "455a9b499163638ebcbad72ac23c82668e2594a4291421cf23e7b932dd3bdbaf",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/200924/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/d8/d8f8f2f6381815cd4861d421ea8d3a3f1130f62a7dbc73b1ce54f84a1a065b05.pdf",
+      "sha256": "d8f8f2f6381815cd4861d421ea8d3a3f1130f62a7dbc73b1ce54f84a1a065b05",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/200821/pdf/01.pdf"
+    },
+    {
+      "file": "archive/objects/6b/6bbf97c315273d9ac131f51338395ad542ae918b6aae192de4ca036905ecd74a.pdf",
+      "sha256": "6bbf97c315273d9ac131f51338395ad542ae918b6aae192de4ca036905ecd74a",
+      "status": "変更なし",
+      "title": "01.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/200629/pdf/01.pdf"
+    }
+  ],
+  "total": 16948
+}

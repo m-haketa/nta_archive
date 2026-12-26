@@ -1,0 +1,566 @@
+{
+  "pending": 6348,
+  "results": [
+    {
+      "file": "archive/objects/bf/bf2917c910fb40e5df59f58fadaf33f5c75bf832dfb463fe900163d80d2f7e99.pdf",
+      "sha256": "bf2917c910fb40e5df59f58fadaf33f5c75bf832dfb463fe900163d80d2f7e99",
+      "status": "変更なし",
+      "title": "CC1-5414-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5414-2.pdf"
+    },
+    {
+      "file": "archive/objects/c8/c8c0807ced670c2886223df15bbadad522a837c5d2fcbfef9edfa4b64d239c26.pdf",
+      "sha256": "c8c0807ced670c2886223df15bbadad522a837c5d2fcbfef9edfa4b64d239c26",
+      "status": "変更なし",
+      "title": "CC1-5416.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5416.pdf"
+    },
+    {
+      "file": "archive/objects/5a/5a4a7dbec9ad39221ee4b6d4942f0cb3359f6eb5a19c5bf15bc91a8e4db39c9d.pdf",
+      "sha256": "5a4a7dbec9ad39221ee4b6d4942f0cb3359f6eb5a19c5bf15bc91a8e4db39c9d",
+      "status": "変更なし",
+      "title": "CC1-5417.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5417.pdf"
+    },
+    {
+      "file": "archive/objects/b3/b38b1680bb6997eec3b61844feeaf6f1aa12e48b87aa2cc8918a2b1a7a4d6bfa.pdf",
+      "sha256": "b38b1680bb6997eec3b61844feeaf6f1aa12e48b87aa2cc8918a2b1a7a4d6bfa",
+      "status": "変更なし",
+      "title": "CC1-5418.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5418.pdf"
+    },
+    {
+      "file": "archive/objects/7d/7dee184100f4d8a44b6a82ef6c54cc117ba20090b57cf395d13cefaacce1ea9d.pdf",
+      "sha256": "7dee184100f4d8a44b6a82ef6c54cc117ba20090b57cf395d13cefaacce1ea9d",
+      "status": "変更なし",
+      "title": "CC1-5418_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5418_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/6f/6f881555592cd79bb3d27da58f69b8d79a4a6a5c6f82ad3e2142264e22f805ed.pdf",
+      "sha256": "6f881555592cd79bb3d27da58f69b8d79a4a6a5c6f82ad3e2142264e22f805ed",
+      "status": "変更なし",
+      "title": "CC1-5419.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5419.pdf"
+    },
+    {
+      "file": "archive/objects/32/322f05d3facce4aaa7feca4d03e19a4ada7b070205a5f163ba3f21a14a220f96.pdf",
+      "sha256": "322f05d3facce4aaa7feca4d03e19a4ada7b070205a5f163ba3f21a14a220f96",
+      "status": "変更なし",
+      "title": "CC1-5419_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5419_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/13/13f1f4d5d96727ff8658fd93a9335381b67a56eab8fa3925bec2f6f89719226e.pdf",
+      "sha256": "13f1f4d5d96727ff8658fd93a9335381b67a56eab8fa3925bec2f6f89719226e",
+      "status": "変更なし",
+      "title": "CC1-5420.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5420.pdf"
+    },
+    {
+      "file": "archive/objects/55/5569fbb16704515546f1d346bded07523fb532ce640cddfb936b7d1444e81f60.pdf",
+      "sha256": "5569fbb16704515546f1d346bded07523fb532ce640cddfb936b7d1444e81f60",
+      "status": "変更なし",
+      "title": "CC1-5420_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5420_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/dc/dc5981562488c1b97bd8702fc90ad72bd4176a0c6573edb0f29a401abba9150d.pdf",
+      "sha256": "dc5981562488c1b97bd8702fc90ad72bd4176a0c6573edb0f29a401abba9150d",
+      "status": "変更なし",
+      "title": "CC1-5420-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5420-1.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3b485d43b4e8e2e48590e1a23758f299e4634d960a26b5f046a3650bcd3ad0e1.pdf",
+      "sha256": "3b485d43b4e8e2e48590e1a23758f299e4634d960a26b5f046a3650bcd3ad0e1",
+      "status": "変更なし",
+      "title": "CC1-5420-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5420-2.pdf"
+    },
+    {
+      "file": "archive/objects/f2/f212ef4f7921516d6a01e78182af50d30fd73b4f365021b1559377aab7ecd6eb.pdf",
+      "sha256": "f212ef4f7921516d6a01e78182af50d30fd73b4f365021b1559377aab7ecd6eb",
+      "status": "変更なし",
+      "title": "CC1-5421.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5421.pdf"
+    },
+    {
+      "file": "archive/objects/77/77f0706b2395579c7698cbaa705bcb48e27b565e14171ff9b4ce2e7ec473618a.pdf",
+      "sha256": "77f0706b2395579c7698cbaa705bcb48e27b565e14171ff9b4ce2e7ec473618a",
+      "status": "変更なし",
+      "title": "CC1-5421_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5421_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/8a/8abf0e34abaa0d7c05b6ce1f53a0dbb608c9e8821c0f2c2e95441b75c3ae707c.pdf",
+      "sha256": "8abf0e34abaa0d7c05b6ce1f53a0dbb608c9e8821c0f2c2e95441b75c3ae707c",
+      "status": "変更なし",
+      "title": "CC1-5421-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5421-1.pdf"
+    },
+    {
+      "file": "archive/objects/19/199b0635ee36d78281ab737434115bcb5d9c8ef8445428bd7aa04fd465cc2bf0.pdf",
+      "sha256": "199b0635ee36d78281ab737434115bcb5d9c8ef8445428bd7aa04fd465cc2bf0",
+      "status": "変更なし",
+      "title": "CC1-5421-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5421-2.pdf"
+    },
+    {
+      "file": "archive/objects/c1/c122651b55ac86358fab61eb803a1ae80888ec8d22ad5f06f04801a0006219e1.pdf",
+      "sha256": "c122651b55ac86358fab61eb803a1ae80888ec8d22ad5f06f04801a0006219e1",
+      "status": "変更なし",
+      "title": "CC1-5422.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5422.pdf"
+    },
+    {
+      "file": "archive/objects/55/5544297cef8c6e30052b42637f71e0e7370f37eb3ddc235b98d0004c2a102c66.pdf",
+      "sha256": "5544297cef8c6e30052b42637f71e0e7370f37eb3ddc235b98d0004c2a102c66",
+      "status": "変更なし",
+      "title": "CC1-5422-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5422-1.pdf"
+    },
+    {
+      "file": "archive/objects/b9/b9e6a83f8e0d336e4057e99ca99173db15d553cb2ee535b301be1b22b1465199.pdf",
+      "sha256": "b9e6a83f8e0d336e4057e99ca99173db15d553cb2ee535b301be1b22b1465199",
+      "status": "変更なし",
+      "title": "CC1-5422-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5422-2.pdf"
+    },
+    {
+      "file": "archive/objects/01/01a30201e95692924498822a3e40b5c10510b70d6239c7e7337770498ca788d8.pdf",
+      "sha256": "01a30201e95692924498822a3e40b5c10510b70d6239c7e7337770498ca788d8",
+      "status": "変更なし",
+      "title": "CC1-5422-3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5422-3.pdf"
+    },
+    {
+      "file": "archive/objects/3e/3e397106ab27037cfaf6ae2bd84980d0881c6ab625c73f7f6e9b9e3921742ef9.pdf",
+      "sha256": "3e397106ab27037cfaf6ae2bd84980d0881c6ab625c73f7f6e9b9e3921742ef9",
+      "status": "変更なし",
+      "title": "CC1-5423.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5423.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f9f7cd296db5f19919c80bd0e08721a80ebdb68e3c26f2ca77ad6b95deeb8c48.pdf",
+      "sha256": "f9f7cd296db5f19919c80bd0e08721a80ebdb68e3c26f2ca77ad6b95deeb8c48",
+      "status": "変更なし",
+      "title": "CC1-5424.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5424.pdf"
+    },
+    {
+      "file": "archive/objects/c1/c13ff6e8c4ba47e1b373dc22863152359f6fd06de79a60660b34a21a7d4400be.pdf",
+      "sha256": "c13ff6e8c4ba47e1b373dc22863152359f6fd06de79a60660b34a21a7d4400be",
+      "status": "変更なし",
+      "title": "CC1-5424_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5424_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/05/05dcdf3dd933cffe8c1b33a3b5fafefa033fdb3bd638713d2705f965d2c53e06.pdf",
+      "sha256": "05dcdf3dd933cffe8c1b33a3b5fafefa033fdb3bd638713d2705f965d2c53e06",
+      "status": "変更なし",
+      "title": "CC1-5424-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5424-1.pdf"
+    },
+    {
+      "file": "archive/objects/b7/b74bb5e155995a9f73d09484764028f97b7fcd1ed8918d37e451582fe0a00ac1.pdf",
+      "sha256": "b74bb5e155995a9f73d09484764028f97b7fcd1ed8918d37e451582fe0a00ac1",
+      "status": "変更なし",
+      "title": "CC1-5424-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5424-2.pdf"
+    },
+    {
+      "file": "archive/objects/34/346aeeb9de8e6eb8911f2b9d643c7cd2a3daf8d2a693a0de109b729c40125ba5.pdf",
+      "sha256": "346aeeb9de8e6eb8911f2b9d643c7cd2a3daf8d2a693a0de109b729c40125ba5",
+      "status": "変更なし",
+      "title": "CC1-5425.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5425.pdf"
+    },
+    {
+      "file": "archive/objects/b0/b022d676e2d39c8da419d00361484c079dd655d7a47db5c65ea126c55a0c147d.pdf",
+      "sha256": "b022d676e2d39c8da419d00361484c079dd655d7a47db5c65ea126c55a0c147d",
+      "status": "変更なし",
+      "title": "CC1-5425_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5425_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/6a/6aa6d3209cd828b35b93b8f15ba9da025a75d7577734df766162c319b0b5ceef.pdf",
+      "sha256": "6aa6d3209cd828b35b93b8f15ba9da025a75d7577734df766162c319b0b5ceef",
+      "status": "変更なし",
+      "title": "CC1-5425-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5425-1.pdf"
+    },
+    {
+      "file": "archive/objects/b4/b4e034aebbc3e74e3d84705dcc1b8020dd520658f878e38039008620f198300d.pdf",
+      "sha256": "b4e034aebbc3e74e3d84705dcc1b8020dd520658f878e38039008620f198300d",
+      "status": "変更なし",
+      "title": "CC1-5425-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5425-2.pdf"
+    },
+    {
+      "file": "archive/objects/b1/b1785695229d50a0404f6ba55b46a9f4623474aa26d2f9fcdc40596d3180f479.pdf",
+      "sha256": "b1785695229d50a0404f6ba55b46a9f4623474aa26d2f9fcdc40596d3180f479",
+      "status": "変更なし",
+      "title": "CC1-5426.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426.pdf"
+    },
+    {
+      "file": "archive/objects/7c/7c0af7ddfc3241208065a2c12e7ed009f3094b4b0282057580abe082b9278b2c.pdf",
+      "sha256": "7c0af7ddfc3241208065a2c12e7ed009f3094b4b0282057580abe082b9278b2c",
+      "status": "変更なし",
+      "title": "CC1-5426_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/3d/3d048afa51817c10b89fb04675bf77f6c224db3916bc82df58b32c7a094515b1.pdf",
+      "sha256": "3d048afa51817c10b89fb04675bf77f6c224db3916bc82df58b32c7a094515b1",
+      "status": "変更なし",
+      "title": "CC1-5426_1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426_1.pdf"
+    },
+    {
+      "file": "archive/objects/f3/f35c23b443fa81e9520efb7a239386c8269eee7c599715478410f1ada0fafe82.pdf",
+      "sha256": "f35c23b443fa81e9520efb7a239386c8269eee7c599715478410f1ada0fafe82",
+      "status": "変更なし",
+      "title": "CC1-5426-1_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426-1_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/08/08e637f7134ec1bec9e94173fc6c4b5a07bfd748162c39396cb0c4b31eafd8a6.pdf",
+      "sha256": "08e637f7134ec1bec9e94173fc6c4b5a07bfd748162c39396cb0c4b31eafd8a6",
+      "status": "変更なし",
+      "title": "CC1-5426-1-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426-1-1.pdf"
+    },
+    {
+      "file": "archive/objects/bc/bcffc8f0c6cbb18e83c9139141f5d149b75e7876ae114d0389e8cb210a8b2158.pdf",
+      "sha256": "bcffc8f0c6cbb18e83c9139141f5d149b75e7876ae114d0389e8cb210a8b2158",
+      "status": "変更なし",
+      "title": "CC1-5426-1-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426-1-2.pdf"
+    },
+    {
+      "file": "archive/objects/f7/f7a2ddb736f3cf19fac2e9e257f558c8560271cf7c55375bce2e2492a15d6d84.pdf",
+      "sha256": "f7a2ddb736f3cf19fac2e9e257f558c8560271cf7c55375bce2e2492a15d6d84",
+      "status": "変更なし",
+      "title": "CC1-5426-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426-2.pdf"
+    },
+    {
+      "file": "archive/objects/94/9487dba66da62cc2ebdb2b6de20f99c3405e8df39193f0ed998433dd40078010.pdf",
+      "sha256": "9487dba66da62cc2ebdb2b6de20f99c3405e8df39193f0ed998433dd40078010",
+      "status": "変更なし",
+      "title": "CC1-5426-3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5426-3.pdf"
+    },
+    {
+      "file": "archive/objects/6c/6c5a114fd122824153b758455eafd8d4e8ae929b5ac3be49756344dfa179e185.pdf",
+      "sha256": "6c5a114fd122824153b758455eafd8d4e8ae929b5ac3be49756344dfa179e185",
+      "status": "変更なし",
+      "title": "CC1-5427.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5427.pdf"
+    },
+    {
+      "file": "archive/objects/41/41ae04b55a13037a95251d86fac66482d646bd22ba5c6725eab90dfda6d04e6c.pdf",
+      "sha256": "41ae04b55a13037a95251d86fac66482d646bd22ba5c6725eab90dfda6d04e6c",
+      "status": "変更なし",
+      "title": "CC1-5427_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5427_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/fe/fe0937fe1a79b4ebbc621f58313602404e6cc8707d6c4fc23ba38781d84e16ba.pdf",
+      "sha256": "fe0937fe1a79b4ebbc621f58313602404e6cc8707d6c4fc23ba38781d84e16ba",
+      "status": "変更なし",
+      "title": "CC1-5427-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5427-1.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3be9b70b5fa6cc22710390c9b17de47da74aff7ec4dfb954b68556d57080b2e7.pdf",
+      "sha256": "3be9b70b5fa6cc22710390c9b17de47da74aff7ec4dfb954b68556d57080b2e7",
+      "status": "変更なし",
+      "title": "CC1-5427-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5427-2.pdf"
+    },
+    {
+      "file": "archive/objects/dc/dcaf0752af0cea3bbb43e0da015e495c0d4827ac46a4ab2d353bf2e02266b81c.pdf",
+      "sha256": "dcaf0752af0cea3bbb43e0da015e495c0d4827ac46a4ab2d353bf2e02266b81c",
+      "status": "変更なし",
+      "title": "CC1-5428.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5428.pdf"
+    },
+    {
+      "file": "archive/objects/97/97b2d79cc39cc454f458bed1ef56b28b26fcf01b15a44df09f96d6e8200d69a6.pdf",
+      "sha256": "97b2d79cc39cc454f458bed1ef56b28b26fcf01b15a44df09f96d6e8200d69a6",
+      "status": "変更なし",
+      "title": "CC1-5428_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5428_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/d9/d91f4d551738ef85dfb3632d0a51ab8d9b87329b4342cc9d6673e07ebd6bdb82.pdf",
+      "sha256": "d91f4d551738ef85dfb3632d0a51ab8d9b87329b4342cc9d6673e07ebd6bdb82",
+      "status": "変更なし",
+      "title": "CC1-5429.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5429.pdf"
+    },
+    {
+      "file": "archive/objects/97/97a6a298dca910f96d51272e1dd735e0101f400d0271be5eb26b0c9e26f4fe85.pdf",
+      "sha256": "97a6a298dca910f96d51272e1dd735e0101f400d0271be5eb26b0c9e26f4fe85",
+      "status": "変更なし",
+      "title": "CC1-5429_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5429_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/cb/cba7d67693d84d6f5f4c71b6d530da84f7523fc94b0eaf566da559e1f394c613.pdf",
+      "sha256": "cba7d67693d84d6f5f4c71b6d530da84f7523fc94b0eaf566da559e1f394c613",
+      "status": "変更なし",
+      "title": "CC1-5429-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5429-1.pdf"
+    },
+    {
+      "file": "archive/objects/85/85d2b179c907f63ff442d0caa626a00a24e02af1b4148169f79a4db2d7fb86c8.pdf",
+      "sha256": "85d2b179c907f63ff442d0caa626a00a24e02af1b4148169f79a4db2d7fb86c8",
+      "status": "変更なし",
+      "title": "CC1-5429-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5429-2.pdf"
+    },
+    {
+      "file": "archive/objects/01/01c2965ac16c61831d9e4372a633575039991fb5bfc61699f7392b953fc63f85.pdf",
+      "sha256": "01c2965ac16c61831d9e4372a633575039991fb5bfc61699f7392b953fc63f85",
+      "status": "変更なし",
+      "title": "CC1-5430.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5430.pdf"
+    },
+    {
+      "file": "archive/objects/08/08153bfb8714b5697586f4140bf3bd58c7bda18006988728baba48aa3be9396a.pdf",
+      "sha256": "08153bfb8714b5697586f4140bf3bd58c7bda18006988728baba48aa3be9396a",
+      "status": "変更なし",
+      "title": "CC1-5430_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5430_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/ed/ed87fffdf53d8880a97f0bb145c86e89295dac0321ea70ba610cf83ed58723be.pdf",
+      "sha256": "ed87fffdf53d8880a97f0bb145c86e89295dac0321ea70ba610cf83ed58723be",
+      "status": "変更なし",
+      "title": "CC1-5430-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5430-1.pdf"
+    },
+    {
+      "file": "archive/objects/a5/a5828f6e77efcc5ac7c299e87deef36a53e965a0e90944a9c7728ed14df1df0a.pdf",
+      "sha256": "a5828f6e77efcc5ac7c299e87deef36a53e965a0e90944a9c7728ed14df1df0a",
+      "status": "変更なし",
+      "title": "CC1-5430-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5430-2.pdf"
+    },
+    {
+      "file": "archive/objects/29/292e9ffc5b0b412f8dc64b6a836240468e0177e65e3a329c17413011b29c2d76.pdf",
+      "sha256": "292e9ffc5b0b412f8dc64b6a836240468e0177e65e3a329c17413011b29c2d76",
+      "status": "変更なし",
+      "title": "CC1-5431.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5431.pdf"
+    },
+    {
+      "file": "archive/objects/12/121a92b836de2eda8a500dbaf4aacb09adfceb0e1fb2a657d5f9aa5753773664.pdf",
+      "sha256": "121a92b836de2eda8a500dbaf4aacb09adfceb0e1fb2a657d5f9aa5753773664",
+      "status": "変更なし",
+      "title": "CC1-5432.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5432.pdf"
+    },
+    {
+      "file": "archive/objects/b8/b84719bcaaaaefe33e9609ab92a11bdf4376190d93be28e8ba652b80bf4d992e.pdf",
+      "sha256": "b84719bcaaaaefe33e9609ab92a11bdf4376190d93be28e8ba652b80bf4d992e",
+      "status": "変更なし",
+      "title": "CC1-5433.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5433.pdf"
+    },
+    {
+      "file": "archive/objects/e1/e10f6b0a1d5b308f4bb1301322322e1995e75e7b68bec6f269b37d8fb479bcfa.pdf",
+      "sha256": "e10f6b0a1d5b308f4bb1301322322e1995e75e7b68bec6f269b37d8fb479bcfa",
+      "status": "変更なし",
+      "title": "CC1-5433-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5433-1.pdf"
+    },
+    {
+      "file": "archive/objects/8f/8fd19cc0f16670e3ae1002373057cc4b6ef96d8d590b0bbb1f73bd41df54b3e5.pdf",
+      "sha256": "8fd19cc0f16670e3ae1002373057cc4b6ef96d8d590b0bbb1f73bd41df54b3e5",
+      "status": "変更なし",
+      "title": "CC1-5433-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5433-2.pdf"
+    },
+    {
+      "file": "archive/objects/c3/c39e4cc00e0e78e984e4be3b1955efd60891e22c9cca2dbb3ed18ae9a300a6a2.pdf",
+      "sha256": "c39e4cc00e0e78e984e4be3b1955efd60891e22c9cca2dbb3ed18ae9a300a6a2",
+      "status": "変更なし",
+      "title": "CC1-5433-3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5433-3.pdf"
+    },
+    {
+      "file": "archive/objects/a3/a32394c7cbc4bf415e60efd0be9f92e82aa101470fc4d5ae6dd908c77c27b352.pdf",
+      "sha256": "a32394c7cbc4bf415e60efd0be9f92e82aa101470fc4d5ae6dd908c77c27b352",
+      "status": "変更なし",
+      "title": "CC1-5436.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5436.pdf"
+    },
+    {
+      "file": "archive/objects/02/028f12b1f901e340b1a422c753b0a58554889d477fe8e6d35ecca04aed6ed59b.pdf",
+      "sha256": "028f12b1f901e340b1a422c753b0a58554889d477fe8e6d35ecca04aed6ed59b",
+      "status": "変更なし",
+      "title": "CC1-5436-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5436-1.pdf"
+    },
+    {
+      "file": "archive/objects/f9/f99786e04b07a8ce0944da111c14a31183a785b3f29d67da214f1cc7a9525908.pdf",
+      "sha256": "f99786e04b07a8ce0944da111c14a31183a785b3f29d67da214f1cc7a9525908",
+      "status": "変更なし",
+      "title": "CC1-5438.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5438.pdf"
+    },
+    {
+      "file": "archive/objects/fb/fb4ecb7c98bb21260bf7de9ded7acc3142c922c68c5d52178364de97c66c5aca.pdf",
+      "sha256": "fb4ecb7c98bb21260bf7de9ded7acc3142c922c68c5d52178364de97c66c5aca",
+      "status": "変更なし",
+      "title": "CC1-5439.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5439.pdf"
+    },
+    {
+      "file": "archive/objects/3b/3bef25dc505eb62382763264d0e7de92589f44c85d8645e6a4eacf88d0289660.pdf",
+      "sha256": "3bef25dc505eb62382763264d0e7de92589f44c85d8645e6a4eacf88d0289660",
+      "status": "変更なし",
+      "title": "CC1-5439-1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5439-1.pdf"
+    },
+    {
+      "file": "archive/objects/a0/a047902d0db22a8490cd732adc46250597510986f95574afffd74f2cbde8d157.pdf",
+      "sha256": "a047902d0db22a8490cd732adc46250597510986f95574afffd74f2cbde8d157",
+      "status": "変更なし",
+      "title": "CC1-5439-2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5439-2.pdf"
+    },
+    {
+      "file": "archive/objects/27/270a106376cedf3d7674e0ae006f015add9f821282499677aa90327f84cfb0c8.pdf",
+      "sha256": "270a106376cedf3d7674e0ae006f015add9f821282499677aa90327f84cfb0c8",
+      "status": "変更なし",
+      "title": "CC1-5440.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5440.pdf"
+    },
+    {
+      "file": "archive/objects/28/28fbb278d7fdf20e16bf40530e845c4b8909ee3a849cc303a8ac9d24e85235a1.pdf",
+      "sha256": "28fbb278d7fdf20e16bf40530e845c4b8909ee3a849cc303a8ac9d24e85235a1",
+      "status": "変更なし",
+      "title": "CC1-5441.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5441.pdf"
+    },
+    {
+      "file": "archive/objects/d9/d9251afb2bc487987c1d2ed3b458dbc303eefe40c9899c2fd94481d496ac25c0.pdf",
+      "sha256": "d9251afb2bc487987c1d2ed3b458dbc303eefe40c9899c2fd94481d496ac25c0",
+      "status": "変更なし",
+      "title": "CC1-5443.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5443.pdf"
+    },
+    {
+      "file": "archive/objects/d6/d6764622c09df5de8910df2332014f3fafdedea4622f5ae597d9996bbb93b8ac.pdf",
+      "sha256": "d6764622c09df5de8910df2332014f3fafdedea4622f5ae597d9996bbb93b8ac",
+      "status": "変更なし",
+      "title": "CC1-5460.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5460.pdf"
+    },
+    {
+      "file": "archive/objects/7b/7bd16aff37da8977ae7b8d242c82b2d97e28b1c3702de8d89689da126922e04f.pdf",
+      "sha256": "7bd16aff37da8977ae7b8d242c82b2d97e28b1c3702de8d89689da126922e04f",
+      "status": "変更なし",
+      "title": "CC1-5460_1_1.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5460_1_1.pdf"
+    },
+    {
+      "file": "archive/objects/e9/e98d1f415320e8d9278c7cdd20bdec10aa47f123aa8b4fd2ed3f16f7f3e59a44.pdf",
+      "sha256": "e98d1f415320e8d9278c7cdd20bdec10aa47f123aa8b4fd2ed3f16f7f3e59a44",
+      "status": "変更なし",
+      "title": "CC1-5460_1_2.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5460_1_2.pdf"
+    },
+    {
+      "file": "archive/objects/09/09380a3f1359d3f7e8e2723abe3e064383363964cdabe75bf3c0b06e9ea44299.pdf",
+      "sha256": "09380a3f1359d3f7e8e2723abe3e064383363964cdabe75bf3c0b06e9ea44299",
+      "status": "変更なし",
+      "title": "CC1-5460_1_3.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5460_1_3.pdf"
+    },
+    {
+      "file": "archive/objects/eb/eb3878b355884688dcf3a53581092afd061d8b1b086fdb33a985bb0d9ac0f131.pdf",
+      "sha256": "eb3878b355884688dcf3a53581092afd061d8b1b086fdb33a985bb0d9ac0f131",
+      "status": "変更なし",
+      "title": "CC1-5460_1_4.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5460_1_4.pdf"
+    },
+    {
+      "file": "archive/objects/75/75156fdd9efa5bf5ddb898e554a1482f3beb7a68a3f6ce18a3fce10a5febb39a.pdf",
+      "sha256": "75156fdd9efa5bf5ddb898e554a1482f3beb7a68a3f6ce18a3fce10a5febb39a",
+      "status": "変更なし",
+      "title": "CC1-5461.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5461.pdf"
+    },
+    {
+      "file": "archive/objects/5f/5f28621ceaf3de8e51f64c2ca0c68fe830663952e5040e6438e1e84721224261.pdf",
+      "sha256": "5f28621ceaf3de8e51f64c2ca0c68fe830663952e5040e6438e1e84721224261",
+      "status": "変更なし",
+      "title": "CC1-5462.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5462.pdf"
+    },
+    {
+      "file": "archive/objects/e7/e70723fe23436eb682675e514a47c5cff2610303a6d32d0154eeb88f16b960cd.pdf",
+      "sha256": "e70723fe23436eb682675e514a47c5cff2610303a6d32d0154eeb88f16b960cd",
+      "status": "変更なし",
+      "title": "CC1-5463.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5463.pdf"
+    },
+    {
+      "file": "archive/objects/d0/d09a9bae9f6affcd26eff935878ebbaba8b6ea43f1b19cfa8e1693ec0ab5fcc6.pdf",
+      "sha256": "d09a9bae9f6affcd26eff935878ebbaba8b6ea43f1b19cfa8e1693ec0ab5fcc6",
+      "status": "変更なし",
+      "title": "CC1-5464.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5464.pdf"
+    },
+    {
+      "file": "archive/objects/d5/d53e9d2bc33c695c260bc52c25e41e0b15fc106a9f65912f162ddb743c83c7dc.pdf",
+      "sha256": "d53e9d2bc33c695c260bc52c25e41e0b15fc106a9f65912f162ddb743c83c7dc",
+      "status": "変更なし",
+      "title": "CC1-5464_kisaiyoryo.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5464_kisaiyoryo.pdf"
+    },
+    {
+      "file": "archive/objects/35/354a1d13df1b69284d1080bcf4f97d726e977a19158b5b8b69613385ed499986.pdf",
+      "sha256": "354a1d13df1b69284d1080bcf4f97d726e977a19158b5b8b69613385ed499986",
+      "status": "変更なし",
+      "title": "CC1-5465.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5465.pdf"
+    },
+    {
+      "file": "archive/objects/33/33e5d1f3cad3ef0cd97175075a1aeba2037f529182e23b96ee00b16d163117f9.pdf",
+      "sha256": "33e5d1f3cad3ef0cd97175075a1aeba2037f529182e23b96ee00b16d163117f9",
+      "status": "変更なし",
+      "title": "CC1-5466.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5466.pdf"
+    },
+    {
+      "file": "archive/objects/a6/a6302ead023c6a13b5f6b1aeb34b553a6ec9171b84aabb99b1996c869221127a.pdf",
+      "sha256": "a6302ead023c6a13b5f6b1aeb34b553a6ec9171b84aabb99b1996c869221127a",
+      "status": "変更なし",
+      "title": "CC1-5467.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5467.pdf"
+    },
+    {
+      "file": "archive/objects/2d/2da41e84d5a5e3aa43bf3d35a94f8a2957ee7862ef3923ba93334d44b81554a5.pdf",
+      "sha256": "2da41e84d5a5e3aa43bf3d35a94f8a2957ee7862ef3923ba93334d44b81554a5",
+      "status": "変更なし",
+      "title": "CC1-5468.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5468.pdf"
+    },
+    {
+      "file": "archive/objects/6e/6e8d807dd37c5e27b1bd50337654a1b0012d525eadb21b0f0115169427f9af8a.pdf",
+      "sha256": "6e8d807dd37c5e27b1bd50337654a1b0012d525eadb21b0f0115169427f9af8a",
+      "status": "変更なし",
+      "title": "CC1-5469.pdf",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/kansetsu/050825/pdf/01/CC1-5469.pdf"
+    }
+  ],
+  "total": 16948
+}

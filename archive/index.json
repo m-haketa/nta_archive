@@ -78518,7 +78518,11 @@
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/140929/index.htm": {
     "file": "archive/objects/27/270ad51af13059d85d00e9db3abac36b2612c48915cc1c5fe86e32c977909459.html",
     "sha256": "270ad51af13059d85d00e9db3abac36b2612c48915cc1c5fe86e32c977909459",
-    "title": "「法人課税関係の申請、届出等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁"
+    "title": "「法人課税関係の申請、届出等の様式の制定について」の一部改正について（法令解釈通達）｜国税庁",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:43:17 GMT",
+      "If-None-Match": "\"1260-6626a1fa99da8\""
+    }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/140929/pdf/260929.pdf": {
     "file": "archive/objects/ff/ff17dbb580b32d650aa6d3a88cba8c6ba5c36fb2809947dae8a474ba342ee839.pdf",
