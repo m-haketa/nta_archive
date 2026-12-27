@@ -151793,6 +151793,15 @@
       "If-None-Match": "W/\"4f12a-6635a14a1b788\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/261224/pdf/02.pdf": {
+    "file": "archive/objects/56/56b824eead485695389568a611a27d8c4ddb7649c2e32233e4eb655739865cb9.pdf.json",
+    "sha256": "56b824eead485695389568a611a27d8c4ddb7649c2e32233e4eb655739865cb9",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Thu, 24 Dec 2026 05:00:04 GMT",
+      "If-None-Match": "\"73a64ca-6635a14a04470\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/kaisei2.htm": {
     "file": "archive/objects/de/de590bb51e5d2ab45319e33f2c60c25ef998b78c66e141f658a516031d26782f.html",
     "sha256": "de590bb51e5d2ab45319e33f2c60c25ef998b78c66e141f658a516031d26782f",
