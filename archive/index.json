@@ -140417,6 +140417,15 @@
       "If-None-Match": "\"129e-6626a039229f0\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/181230/pdf/001.pdf": {
+    "file": "archive/objects/93/9305a7d22809eb52bf76888c9f7ace069af1c533affc0a32cef567f411601757.pdf",
+    "sha256": "9305a7d22809eb52bf76888c9f7ace069af1c533affc0a32cef567f411601757",
+    "title": "001.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:35:26 GMT",
+      "If-None-Match": "\"28da744-6626a03915318\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/190329/index.htm": {
     "file": "archive/objects/f6/f60e2e73981ad64ffc6f05652a8d406e2ae5dc16ed9bf23a6478500edfae1c8d.html",
     "sha256": "f60e2e73981ad64ffc6f05652a8d406e2ae5dc16ed9bf23a6478500edfae1c8d",
@@ -140822,6 +140831,15 @@
       "If-None-Match": "W/\"22bfa-6626a03489218\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/230317/pdf/02.pdf": {
+    "file": "archive/objects/ba/bac2f80aceb0fa88f41377192ab6e5539102cab36607c74071688feb92fdd005.pdf",
+    "sha256": "bac2f80aceb0fa88f41377192ab6e5539102cab36607c74071688feb92fdd005",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:35:21 GMT",
+      "If-None-Match": "\"33e6b45-6626a034780a8\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/230630/index.htm": {
     "file": "archive/objects/91/9199d9935f9bb1b82c604fde349f375e8ea669f683c253462c442c9ffdcf0f4a.html",
     "sha256": "9199d9935f9bb1b82c604fde349f375e8ea669f683c253462c442c9ffdcf0f4a",
@@ -141018,6 +141036,15 @@
     "validators": {
       "If-Modified-Since": "Sat, 12 Dec 2026 06:35:19 GMT",
       "If-None-Match": "W/\"21894-6626a03287b40\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/241220/pdf/02.pdf": {
+    "file": "archive/objects/3d/3da2ecc83d261c27dc67ba6cddd932af1ab86785bd58912686584ab300695276.pdf",
+    "sha256": "3da2ecc83d261c27dc67ba6cddd932af1ab86785bd58912686584ab300695276",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:35:19 GMT",
+      "If-None-Match": "\"27edf62-6626a03278910\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/250321/index.htm": {
