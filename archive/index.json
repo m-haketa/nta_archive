@@ -57887,6 +57887,15 @@
       "If-None-Match": "\"14d4-6626a2871b948\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/260630/pdf/01.pdf": {
+    "file": "archive/objects/04/045157c4b46599c22c475c8e0a45bcbc8302ebf6c5a7868f5bd4aaeb6d97631e.pdf",
+    "sha256": "045157c4b46599c22c475c8e0a45bcbc8302ebf6c5a7868f5bd4aaeb6d97631e",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:45:44 GMT",
+      "If-None-Match": "\"4b328d1-6626a287124d8\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kihon/shohi/kaisei/260831/index.htm": {
     "file": "archive/objects/0a/0af7d850c38ac66dc66655d7f97ffa9e96c43a1f49ea91f7e77be711765da46e.html",
     "sha256": "0af7d850c38ac66dc66655d7f97ffa9e96c43a1f49ea91f7e77be711765da46e",
@@ -141101,6 +141110,15 @@
       "If-None-Match": "W/\"32a1e-6626a03180468\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/250630/pdf/02.pdf": {
+    "file": "archive/objects/35/356593f02de665eeaa7600ca3153a3fa8fb75ded974bff7a338cd47c04f57d0a.pdf.json",
+    "sha256": "356593f02de665eeaa7600ca3153a3fa8fb75ded974bff7a338cd47c04f57d0a",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:35:18 GMT",
+      "If-None-Match": "\"9bb83e5-6626a03171238\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/shotoku/shinkoku/kaisei/251222/index.htm": {
     "file": "archive/objects/a7/a7cccc4f86cde4463418de30533d1483c6ab831d5d5d42b8620a2aeec88d6524.html",
     "sha256": "a7cccc4f86cde4463418de30533d1483c6ab831d5d5d42b8620a2aeec88d6524",
@@ -151064,6 +151082,15 @@
       "If-None-Match": "\"123e-66269fe375458\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/151225/pdf/01.pdf": {
+    "file": "archive/objects/0e/0e428dda663a561a4509594b168fe697050f91b587032352fda1a02846717794.pdf",
+    "sha256": "0e428dda663a561a4509594b168fe697050f91b587032352fda1a02846717794",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:33:56 GMT",
+      "If-None-Match": "\"2da0bce-66269fe368550\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/160324/index.htm": {
     "file": "archive/objects/a8/a8937771b765a9bde9f806216a10a5bce38bf0723ac2aff621a031f37e8a7fea.html",
     "sha256": "a8937771b765a9bde9f806216a10a5bce38bf0723ac2aff621a031f37e8a7fea",
@@ -151089,6 +151116,15 @@
     "validators": {
       "If-Modified-Since": "Sat, 12 Dec 2026 06:33:55 GMT",
       "If-None-Match": "\"1209-66269fe2cf418\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/160616/pdf/01.pdf": {
+    "file": "archive/objects/da/da628f1c4de98397be681584959a91a6b5a0606f08cec8b9e194ef19b13c738c.pdf",
+    "sha256": "da628f1c4de98397be681584959a91a6b5a0606f08cec8b9e194ef19b13c738c",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:33:55 GMT",
+      "If-None-Match": "\"311fc9b-66269fe2bdad8\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/160624_01/01.htm": {
@@ -151334,6 +151370,15 @@
       "If-None-Match": "\"1158-66269fdf70b50\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/181221/pdf/01.pdf": {
+    "file": "archive/objects/74/7448cfc6a9bc3754decd764f8488c1b7e2a2be1755bf0d9170c9588559dd3c0d.pdf",
+    "sha256": "7448cfc6a9bc3754decd764f8488c1b7e2a2be1755bf0d9170c9588559dd3c0d",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:33:52 GMT",
+      "If-None-Match": "\"3072778-66269fdf653b8\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/190624/index.htm": {
     "file": "archive/objects/5c/5c18ba30bce6bfce0126482239a1daad267fd56a9afc25a0b3ae9e2eeea693bd.html",
     "sha256": "5c18ba30bce6bfce0126482239a1daad267fd56a9afc25a0b3ae9e2eeea693bd",
@@ -151341,6 +151386,15 @@
     "validators": {
       "If-Modified-Since": "Sat, 12 Dec 2026 06:33:51 GMT",
       "If-None-Match": "\"11df-66269fdeeed30\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/190624/pdf/01.pdf": {
+    "file": "archive/objects/5c/5cff2e0ae8543d3416f8e34de01c7558f57a40f6098e742c5782637c9812bf7d.pdf",
+    "sha256": "5cff2e0ae8543d3416f8e34de01c7558f57a40f6098e742c5782637c9812bf7d",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:33:51 GMT",
+      "If-None-Match": "\"3875843-66269fdee31b0\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/sozoku/sochiho/kaisei/191223/index.htm": {
