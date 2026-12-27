@@ -27,16 +27,45 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+PART_SIZE = 50_000_000
+SPLIT_THRESHOLD = 100_000_000
+
+
+def write_object(path, data):
+    if not path.exists() or digest(path.read_bytes()) != digest(data):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_name(path.name + ".tmp")
+        tmp.write_bytes(data)
+        tmp.replace(path)
+
+
+def read_object(path):
+    if not path.name.endswith(".pdf.json"):
+        return path.read_bytes()
+    manifest = load(path, {})
+    sha = path.name.split(".")[0]
+    count = manifest.get("parts")
+    if not isinstance(count, int) or not 1 <= count <= 9999:
+        raise ValueError("分割数が不正です")
+    data = b"".join(path.with_suffix(f".{n:04d}").read_bytes() for n in range(count))
+    if digest(data) != sha:
+        raise ValueError("分割PDFのSHA-256が一致しません")
+    return data
+
+
 def store(folder, url, raw, text, previous, validators=None):
     sha = digest(raw)
     pdf = raw.startswith(b"%PDF-")
     ext = ".pdf" if pdf else ".html"
     path = folder / "objects" / sha[:2] / (sha + ext)
-    if not path.exists() or digest(path.read_bytes()) != sha:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = path.with_suffix(".tmp")
-        tmp.write_bytes(raw)
-        tmp.replace(path)
+    if pdf and len(raw) > SPLIT_THRESHOLD:
+        offsets = range(0, len(raw), PART_SIZE)
+        for n, start in enumerate(offsets):
+            write_object(path.with_suffix(f".pdf.{n:04d}"), memoryview(raw)[start:start + PART_SIZE])
+        path = path.with_suffix(".pdf.json")
+        save(path, dict(parts=len(offsets), sha256=sha, size=len(raw)))
+    else:
+        write_object(path, raw)
     if not pdf and not path.with_suffix(".txt").exists():
         save(path.with_suffix(".txt"), text)
     title = "" if pdf else text.partition("\n")[0]
@@ -46,6 +75,7 @@ def store(folder, url, raw, text, previous, validators=None):
     old = previous.get("sha256")
     status = "初回" if not old else "変更なし" if old == sha else "変更"
     row = dict(url=url, status=status, sha256=sha, file=str(path), title=entry["title"])
+    row["size"] = len(raw)
     if status == "変更":
         row.update(previous=previous["file"], previous_sha256=old)
     return entry, row
@@ -117,3 +147,16 @@ def report(folder, logdir, counts):
             items.append(f"- {group(r['url'])} [{label}]({link}) [保存版](../../{path})")
         save(chunk, "\n".join(items) + "\n")
     save(dest.with_suffix(".md"), "\n".join(lines) + "\n")
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="分割PDFを復元します")
+    parser.add_argument("manifest", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    if not args.manifest.name.endswith(".pdf.json"):
+        parser.error("対象は .pdf.json です")
+    data = read_object(args.manifest)
+    with args.output.open("xb") as out:
+        out.write(data)

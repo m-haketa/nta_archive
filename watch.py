@@ -1,5 +1,5 @@
 import os
-from history import digest, load, report as write_report, save, store
+from history import digest, load, report as write_report, save, store, read_object
 import json
 import posixpath
 import time
@@ -85,14 +85,16 @@ class Client:
                 raise ValueError("robots.txt の形式エラー")
             if not robots and mime not in ("text/html", "application/xhtml+xml", "application/pdf"):
                 raise ValueError(f"対象外 {mime}")
+            pdf = not robots and (mime == "application/pdf" or url.lower().endswith(".pdf"))
+            limit = 1_000_000_000 if pdf else 40_000_000
             data = bytearray()
             for chunk in r.iter_content(65536):
                 data.extend(chunk)
-                if len(data) > 40_000_000:
-                    raise ValueError("40MB超過")
+                if len(data) > limit:
+                    raise ValueError(f"{limit // 1_000_000}MB超過")
             if not data:
                 raise ValueError("空の応答")
-            if (mime == "application/pdf" or url.lower().endswith(".pdf")) and not data.startswith(b"%PDF-"):
+            if pdf and not data.startswith(b"%PDF-"):
                 raise ValueError("PDF形式エラー")
             for source, target in (("ETag", "If-None-Match"), ("Last-Modified", "If-Modified-Since")):
                 if source in r.headers:
@@ -106,8 +108,11 @@ class Client:
         try:
             raw = self.request(url)
             if raw is None:
-                raw = path.read_bytes()
-                if digest(raw) != previous["sha256"]:
+                try:
+                    raw = read_object(path)
+                except (OSError, ValueError):
+                    raw = None
+                if raw is None or digest(raw) != previous["sha256"]:
                     self.conditions = {}
                     raw = self.request(url)
             return raw
@@ -220,7 +225,7 @@ def main():
         report = crawl(cfg, client.request, folder, resume=summary.exists(),
                        deadline=min(end, start + 600), batch_bytes=size_limit)
         rows = report["results"]
-        size_limit -= sum(Path(r["file"]).stat().st_size for r in rows
+        size_limit -= sum(r["size"] for r in rows
                           if r["status"] in ("初回", "変更"))
         counts["parts"] += 1
         counts["checked"] += len(rows)

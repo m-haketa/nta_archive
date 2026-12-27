@@ -61,3 +61,34 @@ class WatchTest(unittest.TestCase):
             self.assertEqual(len(result["results"]), 321)
             self.assertEqual(len({r["url"] for r in result["results"]}), 321)
             self.assertEqual(result["results"][-1]["status"], "変更なし" if day else "初回")
+
+    @patch("history.SPLIT_THRESHOLD", 12)
+    @patch("history.PART_SIZE", 7)
+    def test_split_pdf(self):
+        from history import read_object
+        data = b"%PDF-1.7\n" + bytes(range(23))
+        row = crawl(self.cfg, lambda url: data, self.folder)["results"][0]
+        path = Path(row["file"])
+        self.assertEqual(row["size"], len(data))
+        self.assertEqual(read_object(path), data)
+        with patch.object(Client, "request", return_value=b"User-agent: *\nAllow: /"):
+            client = Client(3)
+        with patch.object(client, "request", return_value=None) as request:
+            self.assertEqual(client.conditional(ROOT, row), data)
+            request.assert_called_once()
+        path.with_suffix(".0001").unlink()
+        with patch.object(client, "request", side_effect=[None, data]):
+            self.assertEqual(client.conditional(ROOT, row), data)
+        crawl(self.cfg, lambda url: data, self.folder)
+        self.assertEqual(read_object(path), data)
+
+    @patch("watch.requests.get")
+    def test_large_pdf_response(self, get):
+        with patch.object(Client, "request", return_value=b"User-agent: *\nAllow: /"):
+            client = Client(3)
+        response = get.return_value.__enter__.return_value
+        response.status_code = 200
+        response.is_redirect = False
+        response.headers = {"Content-Type": "application/pdf"}
+        response.iter_content.return_value = [b"%PDF-", b"x" * 40_000_000]
+        self.assertEqual(len(client.request(ROOT + "large.pdf")), 40_000_005)

@@ -25,7 +25,7 @@
 
 [起点一覧](urls.csv)の設定は [targets.json](targets.json) で変更できます。pages のURLと directories の目次を毎回確認し、各目次を含むディレクトリ配下で見つかるHTMLとPDFを再帰的に取得します。酒税、税理士の別階層は目次のみです。既知のURLも毎回確認します。
 
-www.nta.go.jp の HTTPS が対象です。クエリ付きリンク、JavaScriptで追加されるリンク、転送先、未リンク資料は自動探索しません。robots.txt に従い、原則3秒間隔で直列に確認します。1ファイル40MB超は取得失敗として記録します。サーバーが対応する場合は ETag または Last-Modified で条件付き取得を行います。
+www.nta.go.jp の HTTPS が対象です。クエリ付きリンク、JavaScriptで追加されるリンク、転送先、未リンク資料は自動探索しません。robots.txt に従い、原則3秒間隔で直列に確認します。PDFは1GB、その他は40MBまで取得します。サーバーが対応する場合は ETag または Last-Modified で条件付き取得を行います。
 
 Python 3.11 以降で実行できます。進捗は約10分ごとに保存します。同じ日本時間の日付で再実行すると続きから再開し、完了済みなら集計を表示します。翌日以降に中断分を再開する場合は開始日の値を指定します。同じ作業場所での同時実行は避けてください。
 
@@ -43,3 +43,13 @@ WATCH_RUN=2026-12-23 .venv/bin/python watch.py
 公開前に原文の利用条件と公開範囲を確認してください。自動実行を有効にすると、その後取得する原文や加工結果も自動公開されます。GitHub提供ランナーの利用は[利用条件](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features)に適合する場合に限ります。ローカル定期実行も可能です。
 
 GitHub Actions は初期状態では停止しています。利用する場合は既定ブランチへの Actions の書き込みを許可し、リポジトリ変数 NTA_DAILY_ENABLED を true に設定します。「国税庁の更新確認」を手動実行でき、毎日日本時間6時17分にも起動予定です。最大5ジョブで順次実行し、未完了や取得失敗があれば失敗を表示します。ローカル実行では自動コミットしません。
+
+## 大容量PDFの復元
+
+100MBを超えるPDFは50MBずつ分割し、保存版のリンク先に分割情報（.pdf.json）を記録します。リポジトリを取得した後、次の例のパスを実際の保存先に置き換えて実行してください。
+
+```bash
+python history.py archive/objects/ab/abcdef.pdf.json restored.pdf
+```
+
+同じフォルダの .pdf.0000 以降のファイルを順に結合し、原文のSHA-256と一致した場合だけ出力します。既存ファイルは上書きしません。
