@@ -80099,6 +80099,15 @@
       "If-None-Match": "W/\"3e63d-6626a1eb5eed8\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/260630/pdf/02.pdf": {
+    "file": "archive/objects/50/506255b77c297da52e4374c58d1ac08a1a407582896400ef248eadb6cef51adb.pdf.json",
+    "sha256": "506255b77c297da52e4374c58d1ac08a1a407582896400ef248eadb6cef51adb",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:43:01 GMT",
+      "If-None-Match": "\"9772f99-6626a1eb46450\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/260831/index.htm": {
     "file": "archive/objects/5a/5a2f4cc8a9592d283b16b9189f2709071e012d6220f6ae108348863ce8db43d3.html",
     "sha256": "5a2f4cc8a9592d283b16b9189f2709071e012d6220f6ae108348863ce8db43d3",
@@ -80144,6 +80153,15 @@
       "If-None-Match": "W/\"41856-6626a1e9ce4b0\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/2608xx/pdf/02.pdf": {
+    "file": "archive/objects/7e/7e6e3cc56ea939292abd29c670c2ddc2abf9ec31178cdbe57f0f2e78f5dbc71f.pdf.json",
+    "sha256": "7e6e3cc56ea939292abd29c670c2ddc2abf9ec31178cdbe57f0f2e78f5dbc71f",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:42:59 GMT",
+      "If-None-Match": "\"6952bee-6626a1e9bd340\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/261216/index.htm": {
     "file": "archive/objects/31/318110307a122ddd13e5fdb02aeef899f4714f02ec46f071dd8e40940894d561.html",
     "sha256": "318110307a122ddd13e5fdb02aeef899f4714f02ec46f071dd8e40940894d561",
@@ -80160,6 +80178,15 @@
     "validators": {
       "If-Modified-Since": "Fri, 18 Dec 2026 08:30:13 GMT",
       "If-None-Match": "W/\"2bf62-662e451263560\""
+    }
+  },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/261216/pdf/02.pdf": {
+    "file": "archive/objects/01/0199806a88435d281c380500304c91712e598d7bba142046e847e64ab5c70278.pdf",
+    "sha256": "0199806a88435d281c380500304c91712e598d7bba142046e847e64ab5c70278",
+    "title": "02.pdf",
+    "validators": {
+      "If-Modified-Since": "Fri, 18 Dec 2026 08:30:13 GMT",
+      "If-None-Match": "\"34ebab0-662e451259538\""
     }
   },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/261223/index.htm": {
