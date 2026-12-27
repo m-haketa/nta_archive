@@ -79631,6 +79631,15 @@
       "If-None-Match": "\"14f1-6626a1f095668\""
     }
   },
+  "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/210630/pdf/01.pdf": {
+    "file": "archive/objects/c3/c3db7af00e148e088ace64d3d768d4b6aec0233f93c4fb25e091d09f5f2a28b6.pdf",
+    "sha256": "c3db7af00e148e088ace64d3d768d4b6aec0233f93c4fb25e091d09f5f2a28b6",
+    "title": "01.pdf",
+    "validators": {
+      "If-Modified-Since": "Sat, 12 Dec 2026 06:43:06 GMT",
+      "If-None-Match": "\"4f8aa0a-6626a1f08b258\""
+    }
+  },
   "https://www.nta.go.jp/law/tsutatsu/kobetsu/hojin/kaisei/210630_10/index.htm": {
     "file": "archive/objects/a5/a5d3b11217879a1cdf1051819e19689db4ae0dd6250dcd38572e33a50ac5c687.html",
     "sha256": "a5d3b11217879a1cdf1051819e19689db4ae0dd6250dcd38572e33a50ac5c687",
