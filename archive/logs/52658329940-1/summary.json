@@ -1,12 +1,12 @@
 {
-  "checked": 10600,
-  "elapsed_seconds": 31801.32,
+  "checked": 15900,
+  "elapsed_seconds": 47701.74,
   "errors": 0,
   "excluded": 0,
-  "missing": 3,
-  "parts": 54,
-  "pending": 6352,
+  "missing": 4,
+  "parts": 81,
+  "pending": 1052,
   "started": "2026-12-30T10:58:41.149051+09:00",
   "total": 16952,
-  "updated": "2026-12-30T19:53:13.671280+09:00"
+  "updated": "2026-12-31T00:22:13.169360+09:00"
 }
