@@ -1,0 +1,12 @@
+{
+  "checked": 5300,
+  "elapsed_seconds": 15900.37,
+  "errors": 0,
+  "excluded": 0,
+  "missing": 2,
+  "parts": 27,
+  "pending": 11652,
+  "started": "2027-01-02T11:04:57.787834+09:00",
+  "total": 16952,
+  "updated": "2027-01-02T15:29:58.717831+09:00"
+}
